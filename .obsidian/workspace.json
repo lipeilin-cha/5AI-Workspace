@@ -1,0 +1,191 @@
+{
+  "main": {
+    "id": "18d4d5384fad2fa2",
+    "type": "split",
+    "children": [
+      {
+        "id": "7406ea6f06a1c0bf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d26c6100822deba",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_大脑_Obsidian/00_宪法与进化/SOUL_主智能体.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SOUL_主智能体"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e49cff3d72e08a83",
+    "type": "split",
+    "children": [
+      {
+        "id": "8432d1be2ed2f0f5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5816bd19fca575b3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "ee5e0f93407d2805",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "1a9c926cdecf7f1a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "16f364eef2191e51",
+    "type": "split",
+    "children": [
+      {
+        "id": "632ab74d20914438",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "de23838691fc9df3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00_大脑_Obsidian/00_宪法与进化/SOUL_主智能体.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "SOUL_主智能体 的反向链接列表"
+            }
+          },
+          {
+            "id": "62f36be402a1af5a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "00_大脑_Obsidian/00_宪法与进化/SOUL_主智能体.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "SOUL_主智能体 的出链列表"
+            }
+          },
+          {
+            "id": "5f6e42f604d19732",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "4730e7dd1fb7c595",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "dd106a147b974af7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00_大脑_Obsidian/00_宪法与进化/SOUL_主智能体.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "SOUL_主智能体 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "5d26c6100822deba",
+  "lastOpenFiles": [
+    "00_大脑_Obsidian/00_宪法与进化/WinClaw-运维手册.md",
+    "00_大脑_Obsidian/00_宪法与进化/USER.md"
+  ]
+}

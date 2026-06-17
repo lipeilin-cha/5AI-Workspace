@@ -1,0 +1,27 @@
+﻿# WinClaw Prometheus 抓取配置
+# 安装: 下载 prometheus.exe 到 D:	ools\prometheus# 启动: prometheus.exe --config.file=prometheus.yml
+
+global:
+  scrape_interval: 30s
+  evaluation_interval: 30s
+
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets: ['localhost:9093']
+
+rule_files:
+  - 'D:\5AI-Workspace\tools\prometheus\alert_rules.yml'
+
+scrape_configs:
+  - job_name: 'winclaw-gateway'
+    metrics_path: '/metrics'
+    static_configs:
+      - targets: ['localhost:18789']
+        labels:
+          service: 'winclaw'
+
+  - job_name: 'winclaw-self'
+    metrics_path: '/metrics'
+    static_configs:
+      - targets: ['localhost:9090']

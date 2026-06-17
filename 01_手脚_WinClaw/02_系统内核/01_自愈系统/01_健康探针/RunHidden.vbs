@@ -1,0 +1,2 @@
+Set WshShell = CreateObject("WScript.Shell")
+WshShell.Run "powershell.exe -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File ""D:\5AI-Workspace\01_??_WinClaw\02_????\01_????\01_????\HealthCheck.ps1""", 0, False

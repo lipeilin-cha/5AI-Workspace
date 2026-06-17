@@ -1,0 +1,43 @@
+# WinClaw Prometheus Alert Rules
+groups:
+  - name: winclaw_alerts
+    rules:
+      # 智能体失败率告警
+      - alert: AgentFailureRateHigh
+        expr: rate(winclaw_agent_errors_total[5m]) / rate(winclaw_agent_requests_total[5m]) > 0.1
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Agent failure rate > 10%"
+          description: "Agent {{ $labels.agent }} error rate is {{ $value | humanizePercentage }}"
+
+      # Token 日消耗告警
+      - alert: TokenUsageHigh
+        expr: increase(winclaw_token_usage_total[24h]) > 500000
+        for: 1h
+        labels:
+          severity: warning
+        annotations:
+          summary: "Daily token usage > 500K"
+          description: "24h token consumption is {{ $value }} tokens"
+
+      # 审计日志停滞告警
+      - alert: AuditLogStalled
+        expr: time() - winclaw_audit_last_timestamp_seconds > 86400
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Audit log stalled > 24h"
+          description: "Last audit event was {{ $value | humanizeDuration }} ago"
+
+      # Cron 作业失败告警
+      - alert: CronJobFailed
+        expr: winclaw_cron_last_success_timestamp_seconds{status="failed"} > 0
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Cron job failed"
+          description: "Cron {{ $labels.job }} failed at {{ $value }}"

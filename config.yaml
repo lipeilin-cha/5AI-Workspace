@@ -1,0 +1,15 @@
+# 雄安北排 & 京水 AI 工作区 — 全局路径锚点
+workspace:    "D:/5AI-Workspace"
+大脑:         "D:/5AI-Workspace/00_大脑_Obsidian"
+手脚:         "D:/5AI-Workspace/01_手脚_WinClaw"
+业务执行库:   "D:/5AI-Workspace/01_手脚_WinClaw/01_业务执行库"
+系统内核:     "D:/5AI-Workspace/01_手脚_WinClaw/02_系统内核"
+工具箱:       "D:/5AI-Workspace/01_手脚_WinClaw/03_工具箱"
+共享中枢:     "D:/5AI-Workspace/03_共享中枢"
+日志:         "D:/5AI-Workspace/04_运行日志"
+备份恢复:     "D:/5AI-Workspace/_备份恢复"
+临时文件:     "D:/5AI-Workspace/_临时文件"
+
+thresholds:
+  contract_approval: 400000
+  purchase_approval: 500000
