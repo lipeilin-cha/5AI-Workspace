@@ -1,0 +1,57 @@
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+*.log
+*.db
+*.sqlite
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+
+# OpenClaw 运行时
+.openclaw/
+.openclaw.*
+openclaw.json
+.env
+
+# 备份恢复
+_备份恢复/
+
+# 临时文件
+_临时文件/
+tmp/
+temp/
+
+# 缓存
+.cache/
+.cache*
+
+# 数据库
+*.db
+*.sqlitedb
+
+# 日志
+04_运行日志/
+
+# 编译产物
+*.so
+*.dll
+*.exe
+
+# 配置文件
+params.default.json
