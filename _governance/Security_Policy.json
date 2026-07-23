@@ -1,0 +1,17 @@
+{
+  "version": "1.2",
+  "path_rules": {
+    "max_depth": 4,
+    "exceptions": [
+      "contract_mgmt/03_合同模板/①物资采购合同/制式版/",
+      "contract_mgmt/03_合同模板/①物资采购合同/示例版/",
+      "contract_mgmt/02_规则库/审核标准/",
+      "contract_mgmt/02_规则库/合同范本/"
+    ],
+    "forbidden_paths": ["D:/5AI-Workspace/", "C:/Windows/", "C:/Program Files/"]
+  },
+  "agent_rules": {
+    "allowed_write_areas": ["_staging", "_inbox", "_archive/L0_graveyard"],
+    "forbidden_write_areas": ["_approved", "_governance", "01_winclaw_core"]
+  }
+}
