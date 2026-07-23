@@ -1,0 +1,49 @@
+# agent.territory.yaml — 投标助手领土执照 v1.1
+
+agent_id: bid
+
+## Read/Write 白名单（deny-by-default）
+
+| 领地 | 权限 | 路径 |
+|------|:--:|------|
+| 宪法与规则 | 只读 | _approved/宪法与进化/ |
+| 投标知识库 | 只读 | _approved/业务知识库/投标管理/ |
+| 投标工作区 | 读写 | _staging/bids/<project_id>/ |
+| 投标台账 | append-only | 03_共享中枢/bid_ledger.jsonl |
+| 采购台账 | 只读 | 03_共享中枢/purchase_ledger.jsonl |
+| 经营台账 | 只读 | 03_共享中枢/analysis_ledger.jsonl |
+| 审计日志 | append-only | 03_共享中枢/audit.log |
+| 投标归档 | write-once | _archive/原始文件/投标/ |
+
+## 禁区
+
+- .env、_approved/ 直接写入
+- 其他智能体业务库
+- 合同台账、采购台账写操作
+
+## 商机数据获取架构（爬虫与解析分离）
+
+```yaml
+network_access:
+  default: deny
+  note: "投标助手不持有任何网络访问权"
+
+bid_data_pipeline:
+  crawler:
+    executor: "独立低权限脚本 bid_scraper.py"
+    permission: "仅写入 03_共享中枢/_数据原料库/bids/inbox/"
+    network: "受限出站（仅招标网站白名单）"
+    status: planned  # 待建设
+  parser:
+    executor: "投标助手"
+    permission: "只读 inbox/，不访问网络"
+    note: "即使爬虫被攻破，核心智能体不受影响"
+```
+
+## 检疫区
+
+```
+03_共享中枢/_数据原料库/bids/inbox/<project_id>/
+```
+
+INTAKE.md 标记 quarantine_status: cleared 之前，不进入解析管线。

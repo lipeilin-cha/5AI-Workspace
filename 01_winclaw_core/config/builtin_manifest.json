@@ -1,0 +1,29 @@
+﻿{
+    "skills":  [
+                   {
+                       "id":  "constitution_sentry",
+                       "name":  "Constitution Sentry",
+                       "risk_level":  "low",
+                       "description":  "System鑷",
+                       "path":  "01_winclaw_core/skills/constitution_sentry.py",
+                       "enabled":  true
+                   },
+                   {
+                       "id":  "L0_death_penalty",
+                       "name":  "L0 Death Penalty",
+                       "risk_level":  "medium",
+                       "description":  "Archive L0 junk",
+                       "path":  "01_winclaw_core/skills/L0_death_penalty.ps1",
+                       "enabled":  true
+                   },
+                   {
+                       "id":  "path_refresh",
+                       "name":  "Path Refresh",
+                       "risk_level":  "medium",
+                       "description":  "Migrate paths",
+                       "path":  "01_winclaw_core/skills/path_refresh.ps1",
+                       "enabled":  true
+                   }
+               ],
+    "manifest_version":  "1.0"
+}

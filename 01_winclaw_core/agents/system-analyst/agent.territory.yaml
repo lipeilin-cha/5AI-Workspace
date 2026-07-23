@@ -1,0 +1,31 @@
+# agent.territory.yaml — 进化引擎领土执照 v1.0
+
+agent_id: system-analyst
+
+## Read/Write 白名单（deny-by-default）
+
+| 领地 | 权限 | 路径 |
+|------|:--:|------|
+| 宪法与规则 | 只读 | _approved/宪法与进化/ |
+| 业务知识库 | 只读 | _approved/业务知识库/ |
+| ADR 目录 | 只读 | _approved/宪法与进化/ADR/ |
+| 健康检查日志 | 只读 | 04_运行日志/knowledge_health.log |
+| 热度图 | 只读 | 03_共享中枢/knowledge_heatmap.json |
+| 进化提案草稿 | 读写 | _staging/进化系统/ |
+| 进化提案归档 | write-once | _archive/进化系统/ |
+| 知识墓碑 | read+append | _archive/僵尸知识/ |
+| 审计日志 | append-only | 03_共享中枢/00_系统状态/audit.log |
+| 健康检查脚本 | read-only | 01_手脚_WinClaw/02_系统内核/knowledge_health_check.py |
+
+## 禁区
+
+- .env、openclaw.json 的直接读写
+- _approved/ 的任何直接写入
+- 业务台账（contract/purchase/bid/analysis_ledger.jsonl）
+- 其他智能体工作区
+- Agent SOUL.md / AGENTS.md 的直接修改
+
+## 铁律
+
+> 进化引擎只管诊断和提案，不管执行。所有变更提案必须通过 main 智能体流转审批后方可执行。
+> 任何提案必须包含证据链（触发次数、影响范围、置信度），不得凭空生成。

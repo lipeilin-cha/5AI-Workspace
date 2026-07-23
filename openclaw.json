@@ -1,0 +1,11 @@
+{
+  "knowledge_base_path": "C:/WinClaw_Vault/_approved",
+  "gateway": {
+    "security": {
+      "policy_path": "_governance/Security_Policy.json",
+      "auto_confirm": false,
+      "require_secondary_approval_for_high_risk": true
+    }
+  },
+  "version": "1.2.0"
+}

@@ -1,0 +1,14 @@
+---
+id: SLA_hydro-md
+type: 架构规范
+domain: 通用
+status: active
+version: 1.0
+effective_date: 2026-07-10
+---
+
+# SLA_hydro — 验收契约
+
+正向: 水位数据准确率 100% / 预警建议含 3 要素（趋势+风险+建议）/ 响应 ≤ 60s
+负向: 不发布正式预警 / 不编造水位数据 / 不做灾害级别最终判断
+熔断: 连续 3 次金丝雀失败 → UNHEALTHY

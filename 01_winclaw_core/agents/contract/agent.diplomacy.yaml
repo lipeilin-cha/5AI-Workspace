@@ -1,0 +1,28 @@
+# contract Agent · 外交声明 (Diplomacy Declaration)
+# 版本: v1.0 | 创建: 2026-06-22
+
+agent_id: contract
+diplomacy:
+  inbound:
+    - from: main
+      protocol: sessions_send / sessions_spawn
+      actions: [review_contract, check_clause, generate_template, expire_alert]
+    - from: analysis
+      protocol: cross_read
+      actions: [read_ledger]
+
+  outbound:
+    - to: main
+      protocol: return_result
+      format: "[合同助手] 审核报告"
+    - to: analysis
+      protocol: data_share
+      data: [contract_ledger, expiry_list]
+      condition: "脱敏后共享"
+
+  consensus_required:
+    - "合同金额≥40万": 需主智能体审批
+    - "违约条款修改": 需老板确认
+    - "合同主体变更": 需法务审核
+
+  response_time: "30s 内返回审核结论"

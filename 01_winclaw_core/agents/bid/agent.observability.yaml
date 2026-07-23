@@ -1,0 +1,27 @@
+# agent.observability.yaml — 投标助手监察登记 v1.1
+
+agent_id: bid
+
+## Trace 字段标准
+
+```json
+{
+    "ts": "2026-06-19T11:00:00+08:00",
+    "agent_id": "bid",
+    "project_id": "TB-2026-001",
+    "action": "bid_analysis|compliance_check|quote_strategy|competitor_analysis|bid_submit",
+    "rule_set_version": "v2.1",
+    "outcome": "pass|fail|needs_review",
+    "duration_ms": 3456,
+    "trace_id": "uuid-trace-001"
+}
+```
+
+## 观测四等级
+
+| 等级 | 记录内容 | 策略 |
+|:--:|------|:--:|
+| L0 生存 | 启动/退出/health/fail | ✅ 永远开 |
+| L1 作业 | parse→score→strategy→report | ✅ 永远开 |
+| L2 推理 | 模型 input/output 摘要（命中 rule-id 列表、置信度） | ✅ 初期全开，稳定后 10% 采样 |
+| L3 全文 | prompt/output 全文 | ❌ 默认关，调试手动开 |

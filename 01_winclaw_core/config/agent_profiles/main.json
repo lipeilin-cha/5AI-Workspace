@@ -1,0 +1,19 @@
+﻿{
+    "name":  "Main Agent",
+    "permissions":  {
+                        "skill_execution":  [
+                                                "constitution_sentry",
+                                                "path_refresh"
+                                            ],
+                        "knowledge_access":  [
+                                                 "approved/*",
+                                                 "shared/*"
+                                             ]
+                    },
+    "agent_id":  "main",
+    "capabilities":  [
+                         "task_planning",
+                         "knowledge_retrieval",
+                         "agent_coordination"
+                     ]
+}

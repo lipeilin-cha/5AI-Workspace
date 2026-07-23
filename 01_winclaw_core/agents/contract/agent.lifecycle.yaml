@@ -1,0 +1,23 @@
+# agent.lifecycle.yaml — 合同助手生命登记
+
+agent_id: contract
+life_mode: hybrid  # 事件触发 + Cron 定时
+
+## 唤醒方式
+
+- 事件触发: 主智能体路由到 @contract（同步，60s 超时）
+- Cron 定时: 每日 08:30 合同到期预警
+
+## 冷启动契约
+
+每次启动（crash/重启）后必须执行:
+
+1. 校验 agent_id 与 charter_ref 是否匹配
+2. 扫描 contract_ledger.jsonl 末行 prev_line_hash 是否有效
+3. 扫描 _staging/ 下 status=pending 的 deal，重新入队（幂等恢复）
+4. 确认 rule_set 版本与 _approved/ 中当前生效版本一致
+
+## 心跳述职
+
+频率: 每次任务完成后自动记录
+格式: {"agent_id":"contract","version":"v1.0","rule_set":"rule-contract-v2.1","pending_deals":N,"last_success_on":"ISO8601","circuit_status":"closed|open"}

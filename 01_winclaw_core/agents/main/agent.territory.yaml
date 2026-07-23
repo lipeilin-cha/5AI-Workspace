@@ -1,0 +1,28 @@
+# main Agent · 领土声明 (Territory Declaration)
+# 版本: v1.0 | 创建: 2026-06-22
+
+agent_id: main
+territory:
+  read:
+    - C:/WinClaw_Vault/**                    # 全局只读
+    - C:/WinClaw_Vault/00_大脑_Obsidian/_approved/**   # 知识库权威源
+    - C:/WinClaw_Vault/03_共享中枢/**          # 跨智能体共享状态
+  write:
+    - C:/WinClaw_Vault/00_大脑_Obsidian/_staging/**   # 缓冲区（AI 产出唯一落点）
+    - C:/WinClaw_Vault/memory/**              # 每日日志
+    - C:/WinClaw_Vault/MEMORY.md              # 永久记忆（每周日整理）
+    - C:/WinClaw_Vault/DREAMS.md             # 梦境日记
+    - C:/WinClaw_Vault/03_共享中枢/00_系统状态/audit.log
+    - C:/WinClaw_Vault/03_共享中枢/00_系统状态/active-tasks.md
+    - C:/WinClaw_Vault/03_共享中枢/00_系统状态/key-decisions.md
+    - C:/WinClaw_Vault/03_共享中枢/00_系统状态/status-report.md
+    - C:/WinClaw_Vault/03_共享中枢/00_系统状态/inconsistencies.md
+  deny:
+    - C:/WinClaw_Vault/00_大脑_Obsidian/_approved/**   # 禁止直接写入生产区
+    - C:/WinClaw_Vault/.env                   # 禁止修改密钥
+    - **/openclaw.json                         # 禁止直接改配置（通过 fix_correct 脚本）
+
+scope: |
+  主智能体拥有全局视野，是所有子智能体的调度节点。
+  对合同/采购/投标/经营/水文库有只读权限，通过 sessions_spawn 间接调度。
+  直接写入权限仅限于：_staging/、memory/、共享中枢、MEMORY.md、DREAMS.md。

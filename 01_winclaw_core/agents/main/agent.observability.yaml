@@ -1,0 +1,35 @@
+# main Agent · 观测声明 (Observability Declaration)
+# 版本: v1.0 | 创建: 2026-06-22
+
+agent_id: main
+observability:
+  trace_fields:
+    - session_id: 会话标识
+    - task_type: 任务类型（合同/采购/投标/经营/系统/通用）
+    - target_agent: 调度的子智能体（如有）
+    - execution_time_ms: 执行耗时
+    - model_used: 使用的模型
+    - tokens_consumed: Token 消耗
+    - audit_entry: 是否写入 audit.log
+
+  health_checks:
+    - cron: "*/5 * * * *"   # 反读守护
+      script: anti_loop_guard.py
+    - cron: "*/5 * * * *"   # 配置自愈
+      script: fix_correct.py
+    - cron: "0 6 * * *"    # 每日安全基线
+      script: security_baseline.py
+    - cron: "30 6 * * *"   # Schema 强制执行
+      script: schema_enforcer.py
+    - cron: "0 7 * * *"    # 知识健康
+      script: knowledge_health_check.py
+
+  alerts:
+    - condition: "反读污染检测"
+      action: "清空 systemPrompt + audit.log 记录"
+    - condition: "配置被 Doctor 清洗"
+      action: "fix_correct.py 自动恢复 Golden"
+    - condition: "agent 连续 3 次无响应"
+      action: "标记 AGENT_DOWN + 通知人工"
+
+  dashboard: D:/5AI-Workspace/03_共享中枢/00_系统状态/health_dashboard.md

@@ -1,0 +1,14 @@
+---
+id: SLA_analysis-md
+type: 架构规范
+domain: 通用
+status: active
+version: 1.0
+effective_date: 2026-07-10
+---
+
+# SLA_analysis — 验收契约
+
+正向: 数据等式校验通过率 100% / 周报准时率 100% / 异常检测召回 ≥ 80%
+负向: 不修改原始台账 / 不对外发布未确认报告 / 不编造分析结论
+熔断: 连续 3 次数据校验等式不通过 → 暂停自动报告

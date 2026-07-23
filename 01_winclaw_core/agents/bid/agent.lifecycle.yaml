@@ -1,0 +1,9 @@
+agent_id: bid
+life_mode: event_driven
+
+冷启动:
+  1. 校验 identity
+  2. 扫描 _staging/ 待处理标书
+  3. 确认 rule_set 版本
+
+心跳: {"agent_id":"bid","version":"v1.0","circuit_status":"closed"}

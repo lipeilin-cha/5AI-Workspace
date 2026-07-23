@@ -1,0 +1,15 @@
+agent_id: bid
+version: v1.0
+human_name: 投标助手
+charter_ref: "[[CHARTER_bid]]"
+rule_set: "rule-bid-v1.0"
+admitted_by: 李培林
+admitted_at: 2026-06-18T10:00:00+08:00
+trust_level: L0
+
+description: >
+  投标全流程管理：招标文件解析、废标条款检测、5维评分、
+  资质匹配、竞争对手分析。主责投标域。
+
+domains: [招标解析, 废标检测, 评分计算, 资质匹配, 竞对分析]
+dependencies: [contract(只读引用), analysis(只读引用)]

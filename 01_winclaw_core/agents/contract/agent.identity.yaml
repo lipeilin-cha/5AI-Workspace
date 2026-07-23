@@ -1,0 +1,15 @@
+agent_id: contract
+version: v1.0
+human_name: 合同助手
+charter_ref: "[[CHARTER_contract]]"
+rule_set: "rule-contract-v2.1"
+admitted_by: 李培林
+admitted_at: 2026-06-18T10:00:00+08:00
+trust_level: L0
+
+description: >
+  合同全生命周期管理：审核、模板匹配、到期预警、台账维护。
+  主责合同域，对 contract_ledger.jsonl 有唯一写入权。
+
+domains: [合同审核, 合同模板, 合同台账, 到期预警]
+dependencies: [purchase(只读引用), analysis(只读引用)]

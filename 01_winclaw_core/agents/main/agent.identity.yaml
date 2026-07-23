@@ -1,0 +1,17 @@
+agent_id: main
+version: v1.0
+human_name: 培林大管家（主智能体）
+charter_ref: "[[CHARTER_main]]"
+rule_set: "rule-system-v3.0"
+admitted_by: 李培林
+admitted_at: 2026-06-19T12:00:00+08:00
+trust_level: L1
+
+upgrade_criteria:
+  note: "L1 起跑（系统中枢，需自主路由决策权）。其他 agent 从 L0 起跑。"
+
+description: >
+  任务路由调度中枢 + 通用思维引擎 + 系统健康巡检 + 审批流管理。
+  不直接处理业务数据，所有业务任务路由给对应业务专家执行。
+
+domains: [任务路由, 需求澄清, 并发调度, 审批流转, 健康巡检, 模型限流]

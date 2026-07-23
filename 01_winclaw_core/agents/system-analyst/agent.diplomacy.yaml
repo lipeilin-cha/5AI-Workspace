@@ -1,0 +1,34 @@
+agent_id: system-analyst
+
+# 外交登记 — 进化引擎
+
+## 与其他智能体的关系
+
+| 智能体 | 关系类型 | 交互方向 | 交互内容 |
+|------|:--:|:--:|------|
+| main | 唯一调用方 + 审批中枢 | → 单向输出 | 进化提案、健康报告 |
+| contract | 数据源（只读） | ← 单向读取 | 合同知识库、审核标准 |
+| purchase | 数据源（只读） | ← 单向读取 | 采购知识库 |
+| bid | 数据源（只读） | ← 单向读取 | 投标知识库 |
+| analysis | 数据源（只读） | ← 单向读取 | 经营分析知识库 |
+
+## 跨域只读引用协议
+
+system-analyst 在不声明所有权的前提下，可以：
+- 读取任何 _approved/ 下的文件
+- 读取健康检查日志、热度图、audit.log
+- 引用其他智能体的知识文件（通过双链 [[ ]] 语法）
+
+system-analyst 不得：
+- 修改其他智能体的工作区文件
+- 向其他智能体发送指令
+- 在其他智能体的台账中追加记录
+
+## 台账唯一写者声明
+
+| 台账文件 | 唯一写者 |
+|------|------|
+| _staging/进化系统/evolution_signals_*.md | system-analyst |
+| _staging/进化系统/evo-proposal-*.md | system-analyst |
+| 03_共享中枢/knowledge_evolution_monthly.md | system-analyst |
+| 03_共享中枢/00_系统状态/audit.log | shared（append-only） |

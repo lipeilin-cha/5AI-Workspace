@@ -1,0 +1,25 @@
+# contract Agent · 观测声明 (Observability Declaration)
+# 版本: v1.0 | 创建: 2026-06-22
+
+agent_id: contract
+observability:
+  trace_fields:
+    - contract_id: 合同编号
+    - audit_phase: 七阶段当前阶段（1-7）
+    - risk_level: 风险等级（低/中/高/极高）
+    - approval_card: 是否触发审批卡点
+    - execution_time_ms: 审核耗时
+
+  health_checks:
+    - check: HEARTBEAT.md 最后更新时间 > 今日
+      interval: daily
+    - check: memory/ 最近 3 天日志存在
+      interval: daily
+
+  alerts:
+    - condition: "高/极高风险合同进入签署流程"
+      action: "输出 [需审批] 标记 + 等待老板确认"
+    - condition: "合同金额 ≥ 40 万无审批记录"
+      action: "立即中止 + 推送告警"
+
+  dashboard: D:/5AI-Workspace/01_手脚_WinClaw/01_业务执行库/01_合同管理执行库/HEARTBEAT.md

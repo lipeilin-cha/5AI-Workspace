@@ -1,0 +1,27 @@
+agent_id: system-analyst
+
+# 观测配置 — 进化引擎
+
+## Trace 字段标准
+
+| 字段 | 说明 | 示例 |
+|------|------|------|
+| agent_id | 智能体标识 | system-analyst |
+| trace_id | 每次任务唯一 ID | evo-20260707-001 |
+| proposal_id | 关联提案 ID | evo-proposal-2026-003 |
+| trigger_source | 触发来源 | cron/health_check/heatmap/manual |
+| detection_type | 检测类型 | expired/zombie/conflict/stagnation/deviation |
+| attribution | 归因分类 | alpha/beta/gamma |
+| confidence | 置信度 0-1 | 0.85 |
+| affected_files | 涉及文件列表 | ["rule-contract-overdue-v2.0.md"] |
+| duration_ms | 执行耗时 | 2345 |
+| result | 结果 | proposal_generated/rejected/abstained |
+
+## 观测四等级
+
+| 等级 | 触发条件 | 记录内容 |
+|:--:|------|------|
+| L0 调试 | 每次 Cron 执行 | 完整 trace |
+| L1 信息 | 日常运行 | 检测摘要 + 结果计数 |
+| L2 警告 | 偏差发现 / 提案驳回 | 详细归因 + 证据链 |
+| L3 错误 | 脚本异常 / 熔断触发 | 完整堆栈 + 环境快照 |

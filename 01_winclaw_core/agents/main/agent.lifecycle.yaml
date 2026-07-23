@@ -1,0 +1,25 @@
+agent_id: main
+life_mode: event_driven + cron
+
+Cron:
+  - 每日 07:55 系统健康巡检
+  - 每日 23:00 孤儿任务回收
+  - 每日 23:00 审计日志活跃度检查
+  - 每周日 10:00 记忆整理
+
+冷启动:
+  1. 校验自身 agent_id 与 charter_ref 是否匹配
+  2. 检查四个业务专家是否在线（心跳检测 + circuit_status）:
+     - contract: 发送心跳探测
+     - purchase: 发送心跳探测
+     - bid: 发送心跳探测
+     - analysis: 发送心跳探测
+     - 任一 agent circuit_open → 标记 [AGENT_SICK]，暂停向其分发新任务
+  3. 校验 active-tasks.md 完整性，标记 crash 前未完成的任务为 [CRASH_INTERRUPTED]
+  4. 确认 rule_set 版本与 _approved/ 当前生效版本一致
+  5. 规则内容哈希校验:
+     path: "_approved/宪法与进化/"
+     expected_hash_source: "_approved/宪法与进化/agents/rule_hash_registry.yaml"
+     on_mismatch: "拒绝启动，写入 audit.log"
+
+心跳: {"agent_id":"main","version":"v1.0","rule_set":"rule-system-v3.0","active_agents":4,"circuit_open_agents":0,"pending_approvals":0,"orphan_tasks":0,"circuit_status":"closed"}
