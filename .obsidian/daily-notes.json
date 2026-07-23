@@ -1,0 +1,6 @@
+{
+  "folder": "01_日记",
+  "format": "YYYY-MM-DD",
+  "template": "Templates/日记模板.md",
+  "autorun": false
+}
