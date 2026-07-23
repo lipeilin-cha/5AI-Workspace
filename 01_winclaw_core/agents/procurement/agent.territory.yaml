@@ -1,0 +1,27 @@
+# purchase Agent · 领土声明 (Territory Declaration)
+# 版本: v1.0 | 创建: 2026-06-22
+
+agent_id: purchase
+territory:
+  read:
+    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/02_采购管理执行库/**   # 自身全部
+    - C:/WinClaw_Vault/00_大脑_Obsidian/_approved/业务知识库/03_采购管理/**  # 采购知识库
+    - C:/WinClaw_Vault/03_共享中枢/**          # 跨智能体共享状态（只读）
+  write:
+    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/02_采购管理执行库/memory/**  # 每日日志
+    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/02_采购管理执行库/HEARTBEAT.md
+    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/02_采购管理执行库/01_供应商库/**
+    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/02_采购管理执行库/02_采购订单/**
+    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/02_采购管理执行库/03_比价记录/**
+  deny:
+    - C:/WinClaw_Vault/00_大脑_Obsidian/_approved/**   # 禁止写入生产区知识库
+    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/01_合同管理执行库/**
+    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/03_投标管理执行库/**
+    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/04_经营分析执行库/**
+
+scope: |
+  采购助手仅管辖采购管理执行库。
+  对其他业务库（合同/投标/经营）无任何权限。
+  不可修改 _approved/ 知识库——所有产出经人工审核后移入。
+  供应商报价、评审得分等核心数据本地处理，敏感信息脱敏。
+

@@ -1,0 +1,66 @@
+# safety.yaml — 采购助手逃生舱 v1.1
+
+agent_id: purchase
+
+## 故障场景 SOP
+
+### 场景 1：比价偏差连续异常
+
+| 项目 | 内容 |
+|------|------|
+| **触发条件** | 连续 3 次比价偏差 > 50% |
+| **逃生舱动作** | 人工 Excel 比价：收集报价 → 计算均价 → 标记偏离 |
+| **恢复验证** | 对比人工 vs AI 结果 → 校准偏差阈值 → 重开比价管线 |
+| **耗时** | < 15min |
+
+### 场景 2：台账链断裂
+
+同 contract — 从 audit_backup/ 恢复 purchase_ledger.jsonl。
+
+### 场景 3：供应商数据缺失
+
+| 项目 | 内容 |
+|------|------|
+| **触发条件** | 供应商不在已审核库中 |
+| **逃生舱动作** | 人工收集供应商资质 → 填写供应商能力画像模板 → 手动准入 |
+| **恢复验证** | 确认供应商入库 → 下次自动识别 |
+| **耗时** | < 20min |
+
+### 场景 4：采购助手完全不可用
+
+| 项目 | 内容 |
+|------|------|
+| **触发条件** | 连续 24h 无响应 |
+| **逃生舱动作** | 手动 Excel 比价 + 手动供应商评估 + 手动台账追加 |
+| **恢复验证** | 冷启动契约全部检查项 |
+| **耗时** | < 25min |
+
+## 关键数据
+- 供应商库: `01_手脚_WinClaw/01_业务执行库/02_采购管理执行库/knowledge/`
+- 台账: `03_共享中枢/purchase_ledger.jsonl`
+- 审计备份: `03_共享中枢/00_系统状态/audit_backup/`
+- 逃生舱 Excel 模板: `TCO比价模板.xlsx`（人工填入三供应商报价 → 自动计算 TCO → 标红异常）
+
+## 执行安全
+
+```yaml
+exec:
+  mode: deny
+  allow_list: []  # 暂无白名单命令
+
+resource_limits:
+  max_file_size_mb: 50
+  max_execution_time_sec: 30
+  allowed_extensions: [".pdf", ".docx", ".xlsx", ".txt", ".md"]
+  deny_execution_on_limit_hit: true
+
+outbound_traffic:
+  default: deny
+  allowlist:
+    - domain: "api.lvhang.com"
+      port: 443
+      protocol: "https"
+      purpose: "市场行情数据查询"
+      require_approval: true
+      status: disabled  # 默认关闭，需人工确认后启用
+```

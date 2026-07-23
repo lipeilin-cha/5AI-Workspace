@@ -1,0 +1,30 @@
+# purchase Agent · 观测声明 (Observability Declaration)
+# 版本: v1.0 | 创建: 2026-06-22
+
+agent_id: purchase
+observability:
+  trace_fields:
+    - purchase_id: 采购编号
+    - vendor_count: 参与报价供应商数
+    - price_spread: 三假设比价最大偏差(%)
+    - tco_score: 全生命周期成本评分
+    - approval_status: 审批状态
+    - execution_time_ms: 比价耗时
+
+  health_checks:
+    - check: HEARTBEAT.md 最后更新时间 > 今日
+      interval: daily
+    - check: memory/ 最近 3 天日志存在
+      interval: daily
+    - check: 供应商库文件完整性
+      interval: weekly
+
+  alerts:
+    - condition: "三假设比价偏差 > 30%"
+      action: "输出价格波动预警 + 建议重新核实需求"
+    - condition: "供应商数据连续 30 天无更新"
+      action: "建议刷新供应商信息"
+    - condition: "单次采购金额 > 50 万无审批"
+      action: "标记 [需审批] + 暂停流程"
+
+  dashboard: D:/5AI-Workspace/01_手脚_WinClaw/01_业务执行库/02_采购管理执行库/HEARTBEAT.md

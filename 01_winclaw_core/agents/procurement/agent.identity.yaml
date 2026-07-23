@@ -1,0 +1,15 @@
+agent_id: purchase
+version: v1.0
+human_name: 采购助手
+charter_ref: "[[CHARTER_purchase]]"
+rule_set: "rule-purchase-v1.0"
+admitted_by: 李培林
+admitted_at: 2026-06-18T10:00:00+08:00
+trust_level: L0
+
+description: >
+  采购全流程管理：需求分析、供应商评估、比价、框架协议。
+  主责采购域，对 purchase_ledger.jsonl 有唯一写入权。
+
+domains: [采购需求, 供应商管理, 比价分析, 框架协议]
+dependencies: [contract(只读引用), analysis(只读引用)]

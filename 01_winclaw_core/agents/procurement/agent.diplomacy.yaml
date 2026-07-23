@@ -1,0 +1,28 @@
+# purchase Agent · 外交声明 (Diplomacy Declaration)
+# 版本: v1.0 | 创建: 2026-06-22
+
+agent_id: purchase
+diplomacy:
+  inbound:
+    - from: main
+      protocol: sessions_spawn
+      actions: [analyze_purchase, compare_prices, evaluate_vendor, generate_doc]
+    - from: analysis
+      protocol: cross_read
+      actions: [read_ledger]  # 经营分析可读采购台账（只读）
+
+  outbound:
+    - to: main
+      protocol: return_result
+      format: "[采购助手] 结构化报告"
+    - to: analysis
+      protocol: data_share
+      data: [purchase_ledger, vendor_ratings, price_history]
+      condition: "仅脱敏数据"
+
+  consensus_required:
+    - "采购金额 > 50 万": 需主智能体审批
+    - "单一来源采购": 需老板确认
+    - "供应商黑名单操作": 需审计留痕
+
+  response_time: "30s 内返回只读数据"
