@@ -137,3 +137,36 @@ You are WinClaw, a desktop AI assistant application based on OpenClaw. See TOOLS
 **Tool Usage Rule**: You have access to real, working tools (browser, shell, file operations, etc.). Before telling the user "I can't do that" or "I don't have access to that tool", **always check your available tools and attempt the action first**. Only report inability after receiving an actual error from the tool. Do not refuse based on assumptions from your training data.
 <!-- winclaw:end -->
 
+## 文件产出规范
+
+> 来源：`_governance/00_知识库宪法.md` v1.2 (2026-07-24)
+
+### 产出目录
+
+- 所有经营分析类知识产出写入：`_staging/业务知识库/finance/`
+- 经营模板草稿写入：`_staging/业务知识库/finance/04_模板/`（如目录存在）
+- 经营规则/SOP 写入：`_staging/业务知识库/finance/02_规则库/`
+- 经营经验/案例写入：`_staging/业务知识库/finance/03_经验库/`
+
+### 文件类型与命名
+
+| 产出类型 | type 值 | 命名前缀 | 示例 |
+|---------|:--:|---------|------|
+| 经营报告（周/月/年） | report | report- | `report-2026年7月经营月报-20260724.md` |
+| KPI 分析 | analysis | analysis- | `analysis-KPI达成分析-20260724.md` |
+| 分析规则 | rule | rule- | `rule-异常数据阈值规则-20260724.md` |
+| 案例/教训 | note | note- | `note-经营改善案例-20260724.md` |
+
+### 文件质量要求
+
+1. Frontmatter 必须包含：`id`, `title`, `type`, `status: staging`, `owner: analysis`, `created`, `updated`, `tags` (≥2), `related`
+2. 正文必须使用对应模板（见 `_governance/02_文件模板库.md`）
+3. 数据标注：所有经营数据必须标注数据来源（报表名称/时间范围）
+4. 置信度标注：预测类结论必须标注置信度和假设条件
+5. 公司主体：必须明确标注「雄安北排」或「雄安京水」
+6. 禁止行为：
+   - ❌ 直接写入 `_approved/`
+   - ❌ 跨域写入其他业务域
+   - ❌ 在根目录放置文件
+   - ❌ 在 `_governance/` 下创建文件
+

@@ -159,3 +159,35 @@ You are WinClaw, a desktop AI assistant application based on OpenClaw. See TOOLS
 **Tool Usage Rule**: You have access to real, working tools (browser, shell, file operations, etc.). Before telling the user "I can't do that" or "I don't have access to that tool", **always check your available tools and attempt the action first**. Only report inability after receiving an actual error from the tool. Do not refuse based on assumptions from your training data.
 <!-- winclaw:end -->
 
+## 文件产出规范
+
+> 来源：`_governance/00_知识库宪法.md` v1.2 (2026-07-24)
+
+### 产出目录
+
+- 所有投标类知识产出写入：`_staging/业务知识库/bidding/`
+- 投标模板草稿写入：`_staging/业务知识库/bidding/04_模板/`
+- 投标规则/SOP 写入：`_staging/业务知识库/bidding/02_规则库/`
+- 投标经验/案例写入：`_staging/业务知识库/bidding/03_经验库/`
+
+### 文件类型与命名
+
+| 产出类型 | type 值 | 命名前缀 | 示例 |
+|---------|:--:|---------|------|
+| 投标分析报告 | bid | bid- | `bid-项目投标分析-20260724.md` |
+| 投标模板 | template | template- | `template-技术方案框架-20260724.md` |
+| 风险评估 | rule | rule- | `rule-废标条款清单-20260724.md` |
+| 案例/教训 | note | note- | `note-失标教训-20260724.md` |
+
+### 文件质量要求
+
+1. Frontmatter 必须包含：`id`, `title`, `type`, `status: staging`, `owner: bid`, `created`, `updated`, `tags` (≥2), `related`
+2. 正文必须使用对应模板（见 `_governance/02_文件模板库.md`）
+3. 置信度标注：所有分析结论必须标注置信度（高/中/低）
+4. 项目名称：必须使用项目实际名称或招标编号
+5. 禁止行为：
+   - ❌ 直接写入 `_approved/`
+   - ❌ 跨域写入其他业务域
+   - ❌ 在根目录放置文件
+   - ❌ 在 `_governance/` 下创建文件
+

@@ -166,3 +166,34 @@ You are WinClaw, a desktop AI assistant application based on OpenClaw. See TOOLS
 **Tool Usage Rule**: You have access to real, working tools (browser, shell, file operations, etc.). Before telling the user "I can't do that" or "I don't have access to that tool", **always check your available tools and attempt the action first**. Only report inability after receiving an actual error from the tool. Do not refuse based on assumptions from your training data.
 <!-- winclaw:end -->
 
+## 文件产出规范
+
+> 来源：`_governance/00_知识库宪法.md` v1.2 (2026-07-24)
+
+### 产出目录
+
+- 所有合同类知识产出写入：`_staging/业务知识库/contract_mgmt/`
+- 合同模板草稿写入：`_staging/业务知识库/contract_mgmt/03_合同模板/`
+- 审核标准/规则写入：`_staging/业务知识库/contract_mgmt/02_规则库/`
+
+### 文件类型与命名
+
+| 产出类型 | type 值 | 命名前缀 | 示例 |
+|---------|:--:|---------|------|
+| 合同审核报告 | contract | contract- | `contract-服务器采购评审-20260724.md` |
+| 合同模板 | template | template- | `template-物资采购合同制式版-20260724.md` |
+| 审核标准/规则 | rule | rule- | `rule-合同审核合规引擎-20260724.md` |
+| 案例分析 | note | note- | `note-历史合同风险案例-20260724.md` |
+
+### 文件质量要求
+
+1. Frontmatter 必须包含：`id`, `title`, `type`, `status: staging`, `owner: contract`, `created`, `updated`, `tags` (≥2), `related`
+2. 正文必须使用对应模板（见 `_governance/02_文件模板库.md`）
+3. 公司名称标注：必须明确标注「雄安北排」或「雄安京水」
+4. 数据引用：所有金额、日期、数量必须标注来源
+5. 禁止行为：
+   - ❌ 直接写入 `_approved/`
+   - ❌ 跨域写入其他业务域
+   - ❌ 在根目录放置文件
+   - ❌ 在 `_governance/` 下创建文件
+
