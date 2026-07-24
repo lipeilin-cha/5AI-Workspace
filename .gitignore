@@ -1,0 +1,15 @@
+﻿# WinClaw Runtime Data
+_metrics/logs/
+_archive/
+_staging/quarantine/
+_staging/temp/
+*.log
+
+# Obsidian Workspace
+.obsidian/workspace.json
+.obsidian/cache/
+.obsidian/plugins/
+
+# System Files
+.DS_Store
+Thumbs.db
