@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 ---
 id: CONSTITUTION_BINDING-md
 type: 架构规范
@@ -59,3 +60,4 @@ effective_date: 2026-07-10
 - ❌ 猜测模糊指令
 - ❌ 阻碍容灾降级
 - ❌ 删除审计日志
+

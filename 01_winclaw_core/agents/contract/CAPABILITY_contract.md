@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 ---
 id: CAPABILITY_contract-md
 type: 架构规范
@@ -36,3 +37,4 @@ effective_date: 2026-07-10
 1. Qwen3.6-35b 不可用 → DeepSeek-v4-pro
 2. DeepSeek 不可用 → Nemotron-70B（仅摘要类）
 3. 全部不可用 → 人工使用审核模板对照要点库
+

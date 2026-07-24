@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 # contract Agent · 外交声明 (Diplomacy Declaration)
 # 版本: v1.0 | 创建: 2026-06-22
 
@@ -26,3 +27,4 @@ diplomacy:
     - "合同主体变更": 需法务审核
 
   response_time: "30s 内返回审核结论"
+

@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (procurement.ToUpper())
 # safety.yaml — 采购助手逃生舱 v1.1
 
 agent_id: purchase
@@ -64,3 +65,4 @@ outbound_traffic:
       require_approval: true
       status: disabled  # 默认关闭，需人工确认后启用
 ```
+

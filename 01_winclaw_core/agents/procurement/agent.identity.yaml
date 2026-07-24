@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (procurement.ToUpper())
 agent_id: purchase
 version: v1.0
 human_name: 采购助手
@@ -13,3 +14,4 @@ description: >
 
 domains: [采购需求, 供应商管理, 比价分析, 框架协议]
 dependencies: [contract(只读引用), analysis(只读引用)]
+

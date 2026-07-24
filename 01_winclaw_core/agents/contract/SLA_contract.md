@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 ---
 id: SLA_contract-md
 type: 架构规范
@@ -34,3 +35,4 @@ effective_date: 2026-07-10
 | 连续 3 次响应超时 | 暂停新任务，告警 |
 | 连续 3 次金丝雀测试失败 | 标记 UNHEALTHY，降级到人工 |
 | 月度 SLA 不达标 | 季度重审 |
+

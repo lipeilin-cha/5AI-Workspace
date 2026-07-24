@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 # safety.yaml — 合同助手逃生舱 v1.1
 
 agent_id: contract
@@ -46,3 +47,4 @@ agent_id: contract
 - 合同台账: `03_共享中枢/contract_ledger.jsonl`
 - 审计备份: `03_共享中枢/00_系统状态/audit_backup/`
 - 逃生舱模板: `Templates/RISK_REPORT_模板.md`
+

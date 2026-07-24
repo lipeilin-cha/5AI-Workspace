@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (system-analyst.ToUpper())
 agent_id: system-analyst
 version: v1.0
 human_name: 进化引擎
@@ -27,3 +28,4 @@ dependencies: [main(审批中枢)]
 linked_scripts:
   - knowledge_health_check.py (知识活性检测 v3.0)
   - daily_maintenance.py (每日维护 v1.2)
+

@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (procurement.ToUpper())
 # 市场数据源定义
 
 > 来源：采购助手 Deploy Dossier v1.1 §2.4
@@ -45,3 +46,4 @@ secondary:
 | 5 | 专家估算 | ⭐ |
 
 > 低优先级数据必须用高优先级数据交叉验证。
+

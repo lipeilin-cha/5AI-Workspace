@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 agent_id: main
 life_mode: event_driven + cron
 
@@ -23,3 +24,4 @@ Cron:
      on_mismatch: "拒绝启动，写入 audit.log"
 
 心跳: {"agent_id":"main","version":"v1.0","rule_set":"rule-system-v3.0","active_agents":4,"circuit_open_agents":0,"pending_approvals":0,"orphan_tasks":0,"circuit_status":"closed"}
+

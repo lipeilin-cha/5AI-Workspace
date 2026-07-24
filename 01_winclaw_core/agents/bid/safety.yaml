@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (bid.ToUpper())
 # safety.yaml — 投标助手逃生舱 v1.1
 
 agent_id: bid
@@ -53,3 +54,4 @@ network_access:
 ```
 
 ## ⚠️ 投标底价属于 [绝密]，绝不输入任何 AI 工具。
+

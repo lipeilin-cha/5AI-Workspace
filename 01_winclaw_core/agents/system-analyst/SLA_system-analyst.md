@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (system-analyst.ToUpper())
 ---
 schema_version: "1.0"
 schema_type: "knowledge"
@@ -27,3 +28,4 @@ tags: []
 1. 连续 3 个 α 提案被人工驳回 → 熔断 α 类提案 24h
 2. 单日生成提案数 ≥ 日上限 → 当日不再生成新提案
 3. 提案准确率（最近 10 个）< 40% → 熔断全部提案 48h，需老板手动重置
+

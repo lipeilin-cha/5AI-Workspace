@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (system-analyst.ToUpper())
 agent_id: system-analyst
 
 # 外交登记 — 进化引擎
@@ -32,3 +33,4 @@ system-analyst 不得：
 | _staging/进化系统/evo-proposal-*.md | system-analyst |
 | 03_共享中枢/knowledge_evolution_monthly.md | system-analyst |
 | 03_共享中枢/00_系统状态/audit.log | shared（append-only） |
+

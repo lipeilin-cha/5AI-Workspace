@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (system-analyst.ToUpper())
 ---
 schema_version: "1.0"
 schema_type: "knowledge"
@@ -37,3 +38,4 @@ tags: []
 - 不修改系统配置
 - 不与外部 API 通信（纯本地分析）
 - 不绕过审批流程
+

@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (system-analyst.ToUpper())
 agent_id: system-analyst
 life_mode: cron
 
@@ -21,3 +22,4 @@ Cron:
   {"agent_id":"system-analyst","version":"v1.0","rule_set":"rule-evolution-v1.0",
   "pending_proposals":0,"last_health_check":"ISO8601","active_signals":0,
   "circuit_status":"closed"}
+

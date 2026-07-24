@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (procurement.ToUpper())
 # purchase Agent · 领土声明 (Territory Declaration)
 # 版本: v1.0 | 创建: 2026-06-22
 
@@ -24,4 +25,5 @@ scope: |
   对其他业务库（合同/投标/经营）无任何权限。
   不可修改 _approved/ 知识库——所有产出经人工审核后移入。
   供应商报价、评审得分等核心数据本地处理，敏感信息脱敏。
+
 

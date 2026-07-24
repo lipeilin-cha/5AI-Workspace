@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (procurement.ToUpper())
 ---
 id: SLA_purchase-md
 type: 架构规范
@@ -32,3 +33,4 @@ effective_date: 2026-07-10
 |------|------|
 | 连续 3 次比价偏差 > 50% | 暂停，人工复核 |
 | 连续 3 次金丝雀失败 | 标记 UNHEALTHY |
+

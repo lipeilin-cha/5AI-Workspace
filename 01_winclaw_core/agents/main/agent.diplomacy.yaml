@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # main Agent · 外交声明 (Diplomacy Declaration)
 # 版本: v1.0 | 创建: 2026-06-22
 
@@ -35,3 +36,4 @@ diplomacy:
     degrade_on_timeout: true
 
   response_time: "即时 (主智能体直接处理)"
+

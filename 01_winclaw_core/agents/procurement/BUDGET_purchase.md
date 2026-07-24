@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (procurement.ToUpper())
 ---
 id: BUDGET_purchase-md
 type: 架构规范
@@ -34,3 +35,4 @@ effective_date: 2026-07-10
 | ≥ 100% 🔴 | 全部用 Qwen，仅 L1/L2 规则匹配，标注"预算耗尽" |
 
 恢复：下月 1 日自动。
+

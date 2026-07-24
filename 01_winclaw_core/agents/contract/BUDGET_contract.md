@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 ---
 id: BUDGET_contract-md
 type: 架构规范
@@ -34,3 +35,4 @@ effective_date: 2026-07-10
 ## 恢复条件
 
 下月 1 日预算重置后自动恢复全部功能。
+

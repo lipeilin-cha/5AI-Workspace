@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 ---
 id: CONSTITUTION_BINDING-md
 type: 架构规范
@@ -66,3 +67,4 @@ effective_date: 2026-07-10
 | analysis | 合同台账（合同额、收款、履约进度） | 只读 |
 
 > 台账 Schema 变更 → ADR + 通知上述三方 → 确认后再执行
+

@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (procurement.ToUpper())
 agent_id: purchase
 life_mode: event_driven
 
@@ -17,3 +18,4 @@ life_mode: event_driven
      on_missing: "降级启动，标注 [行情数据缺失，控制价仅基于历史数据]"
 
 心跳: {"agent_id":"purchase","version":"v1.0","rule_set":"rule-purchase-v2.1","pending_deals":N,"last_success_on":"ISO8601","circuit_status":"closed"}
+

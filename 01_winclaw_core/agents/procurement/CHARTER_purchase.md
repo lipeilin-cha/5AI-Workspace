@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (procurement.ToUpper())
 ---
 id: CHARTER_purchase-md
 type: 架构规范
@@ -38,3 +39,4 @@ effective_date: 2026-07-10
 2. 不与供应商直接通信
 3. 不修改 `_approved/` 中采购规则
 4. 不将供应商报价数据发送到外部 API
+

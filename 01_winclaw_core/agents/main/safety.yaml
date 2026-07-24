@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # safety.yaml — 主智能体逃生舱 v1.1
 
 agent_id: main
@@ -58,3 +59,4 @@ permission_isolation:
 | **触发条件** | health_dashboard.md > 1h 未刷新 |
 | **逃生舱** | 手动查看最后刷新时间 + circuit_status 列 |
 | **耗时** | < 5min |
+

@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (bid.ToUpper())
 # agent.diplomacy.yaml — 投标助手外交登记 v1.1
 
 agent_id: bid
@@ -31,3 +32,4 @@ bid_ledger.jsonl 的唯一写者是投标助手。合同/采购/经营分析助�
 ### 降级原则
 - 不得在冲突未解决时自动选择任一方的数据
 - 不得在未收齐回复时擅自补全缺失数据
+

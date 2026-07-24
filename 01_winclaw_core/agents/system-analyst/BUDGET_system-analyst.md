@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (system-analyst.ToUpper())
 ---
 schema_version: "1.0"
 schema_type: "knowledge"
@@ -19,3 +20,4 @@ tags: []
 | Cron 执行频率 | 3 次/天 | 07:05 日常 + 周日 + 月 1 日 |
 | 单次最大 Token | ≤ 4,000 | 超出则分批 |
 | 文件读写限制 | ≤ 20 个/次 | 防止全量遍历 |
+

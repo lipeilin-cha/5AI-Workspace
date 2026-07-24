@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 ---
 id: BUDGET_main-md
 type: 架构规范
@@ -39,3 +40,4 @@ effective_date: 2026-07-10
 - 审计日志 Markdown 文本格式（压缩率最高）
 - 知识库去重引用（不复制子智能体数据）
 - 历史审计日志 90 天后自动归档压缩
+

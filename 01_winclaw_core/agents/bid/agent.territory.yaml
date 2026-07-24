@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (bid.ToUpper())
 # agent.territory.yaml — 投标助手领土执照 v1.1
 
 agent_id: bid
@@ -47,3 +48,4 @@ bid_data_pipeline:
 ```
 
 INTAKE.md 标记 quarantine_status: cleared 之前，不进入解析管线。
+

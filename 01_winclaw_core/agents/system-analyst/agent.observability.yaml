@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (system-analyst.ToUpper())
 agent_id: system-analyst
 
 # 观测配置 — 进化引擎
@@ -25,3 +26,4 @@ agent_id: system-analyst
 | L1 信息 | 日常运行 | 检测摘要 + 结果计数 |
 | L2 警告 | 偏差发现 / 提案驳回 | 详细归因 + 证据链 |
 | L3 错误 | 脚本异常 / 熔断触发 | 完整堆栈 + 环境快照 |
+

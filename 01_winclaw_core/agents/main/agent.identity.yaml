@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 agent_id: main
 version: v1.0
 human_name: 培林大管家（主智能体）
@@ -15,3 +16,4 @@ description: >
   不直接处理业务数据，所有业务任务路由给对应业务专家执行。
 
 domains: [任务路由, 需求澄清, 并发调度, 审批流转, 健康巡检, 模型限流]
+

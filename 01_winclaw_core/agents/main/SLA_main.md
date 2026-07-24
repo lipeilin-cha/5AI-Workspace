@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 ---
 id: SLA_main-md
 type: 架构规范
@@ -45,3 +46,4 @@ effective_date: 2026-07-10
 | 路由准确率 < 85% (连续3天) | 人工复核路由决策 |
 | main 不可用 > 15min | 受限独立模式 |
 | 审计日志丢失 > 24h | 标记 [审计中断] + 企微告警 |
+

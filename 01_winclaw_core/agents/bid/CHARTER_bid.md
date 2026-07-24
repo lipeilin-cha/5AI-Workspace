@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (bid.ToUpper())
 ---
 id: CHARTER_bid-md
 type: 架构规范
@@ -38,3 +39,4 @@ effective_date: 2026-07-10
 2. 不生成/提交正式投标文件
 3. 不将投标底价等 `[绝密]` 数据传输到外部 API
 4. 不自行修改资质证书文件
+

@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (procurement.ToUpper())
 ---
 id: CAPABILITY_purchase-md
 type: 架构规范
@@ -29,3 +30,4 @@ effective_date: 2026-07-10
 
 1. Qwen3.6-35b → DeepSeek-v4-pro
 2. 全部不可用 → 手动 Excel 比价
+

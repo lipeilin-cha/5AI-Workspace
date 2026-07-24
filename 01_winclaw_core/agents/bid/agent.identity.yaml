@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (bid.ToUpper())
 agent_id: bid
 version: v1.0
 human_name: 投标助手
@@ -13,3 +14,4 @@ description: >
 
 domains: [招标解析, 废标检测, 评分计算, 资质匹配, 竞对分析]
 dependencies: [contract(只读引用), analysis(只读引用)]
+

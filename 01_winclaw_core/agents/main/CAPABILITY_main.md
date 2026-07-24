@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 ---
 id: CAPABILITY_main-md
 type: 架构规范
@@ -47,3 +48,4 @@ effective_date: 2026-07-10
 | 审批矩阵 | `knowledge/02_规则库/审批人矩阵.md` |
 | 权限协议 | `knowledge/02_规则库/中枢权限使用协议.md` |
 | 宪法绑定 | `CONSTITUTION_BINDING.md` |
+

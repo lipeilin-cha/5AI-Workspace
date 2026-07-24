@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # main Agent · 领土声明 (Territory Declaration)
 # 版本: v1.0 | 创建: 2026-06-22
 
@@ -26,3 +27,4 @@ scope: |
   主智能体拥有全局视野，是所有子智能体的调度节点。
   对合同/采购/投标/经营/水文库有只读权限，通过 sessions_spawn 间接调度。
   直接写入权限仅限于：_staging/、memory/、共享中枢、MEMORY.md、DREAMS.md。
+

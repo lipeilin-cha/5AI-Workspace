@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 ---
 id: ADR_main-md
 type: 架构规范
@@ -158,3 +159,4 @@ effective_date: 2026-07-10
 | 6 | system-guardian 轻量方案 | ✅ 已采纳 |
 | 7 | 需求澄清选择题优先 | ✅ 已采纳 |
 | 8 | 路由规则灰度发布 | ⏸️ 草案 |
+

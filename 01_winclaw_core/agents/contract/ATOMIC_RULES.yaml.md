@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 ---
 id: ATOMIC_RULES-yaml-md
 type: 架构规范
@@ -190,3 +191,4 @@ rules:
 violation: "修改/删除已有记录 → [ERR_CONTRACT_010] 台账完整性破坏"
 reference: CONSTITUTION_BINDING.md 真理锁第6条
 ```
+

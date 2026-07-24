@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (system-analyst.ToUpper())
 # agent.territory.yaml — 进化引擎领土执照 v1.0
 
 agent_id: system-analyst
@@ -29,3 +30,4 @@ agent_id: system-analyst
 
 > 进化引擎只管诊断和提案，不管执行。所有变更提案必须通过 main 智能体流转审批后方可执行。
 > 任何提案必须包含证据链（触发次数、影响范围、置信度），不得凭空生成。
+

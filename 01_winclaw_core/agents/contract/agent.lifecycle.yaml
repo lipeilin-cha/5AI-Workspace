@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 # agent.lifecycle.yaml — 合同助手生命登记
 
 agent_id: contract
@@ -21,3 +22,4 @@ life_mode: hybrid  # 事件触发 + Cron 定时
 
 频率: 每次任务完成后自动记录
 格式: {"agent_id":"contract","version":"v1.0","rule_set":"rule-contract-v2.1","pending_deals":N,"last_success_on":"ISO8601","circuit_status":"closed|open"}
+

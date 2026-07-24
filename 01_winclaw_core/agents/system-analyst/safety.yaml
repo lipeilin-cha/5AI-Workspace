@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (system-analyst.ToUpper())
 agent_id: system-analyst
 
 # 安全配置 — 进化引擎
@@ -25,3 +26,4 @@ agent_id: system-analyst
 1. 检测到自身尝试写入 _approved/ → 立即熔断，记录 audit.log
 2. 连续 3 次提案被驳回 → 暂停对应类别 24h
 3. 信任降级：trust_level 从 L0 升级到 L1 前，提案需双人复核
+

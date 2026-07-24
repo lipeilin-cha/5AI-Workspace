@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (bid.ToUpper())
 ---
 id: CAPABILITY_bid-md
 type: 架构规范
@@ -25,3 +26,4 @@ effective_date: 2026-07-10
 | 竞争对手公开信息分析 | Nemotron-70B |
 
 降级: Qwen3.6-35b → DeepSeek-v4-pro → 人工对照废标清单
+

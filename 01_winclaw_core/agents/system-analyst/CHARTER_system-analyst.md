@@ -1,3 +1,4 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (system-analyst.ToUpper())
 ---
 schema_version: "1.0"
 schema_type: "knowledge"
@@ -58,3 +59,4 @@ tags: []
 - 周提案上限：10 个
 - 同一文件 30 天内修改 ≤ 2 次（防振荡）
 - 冲突安全锁：涉及同一文件的多个提案，按时间顺序串行处理
+
