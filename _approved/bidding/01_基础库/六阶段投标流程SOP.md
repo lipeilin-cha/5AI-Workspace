@@ -7,6 +7,10 @@ version: "v1.0"
 business_line: "投标管理"
 status: "approved"
 tags: ["投标"]
+id: sop-bid-liujieduan-toubiao-sop-20260723
+type: sop
+effective_date: 2026-07-23
+trust_level: L1
 ---
 # 六阶段投标流程 SOP
 

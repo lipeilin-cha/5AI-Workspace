@@ -7,8 +7,11 @@ version: "v1.0"
 business_line: "采购管理"
 status: "approved"
 tags: []
+id: doc-purchase-caigou-zhushou-moc-v1-20260723
+type: doc
+effective_date: 2026-07-23
+trust_level: L1
 ---
-
 # 采购助手 — 知识图谱 MOC
 
 > Map of Content | 自动生成 2026-06-25

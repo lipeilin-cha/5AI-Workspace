@@ -7,8 +7,11 @@ version: "v1.0"
 business_line: "经营分析"
 status: "approved"
 tags: []
+id: rule-finance-kpi-dongtai-ybp-20260723
+type: rule
+effective_date: 2026-07-23
+trust_level: L1
 ---
-
 # KPI动态仪表盘
 > v1.0 | 一键掌握经营全貌
 

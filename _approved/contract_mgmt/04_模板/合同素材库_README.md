@@ -5,8 +5,8 @@ domain: 合同管理
 status: active
 version: 1.0
 effective_date: 2026-07-10
+trust_level: L1
 ---
-
 # 合同素材库 —— 可复用模块索引
 
 > 来源：投标助手 标书素材库（移植适配版）

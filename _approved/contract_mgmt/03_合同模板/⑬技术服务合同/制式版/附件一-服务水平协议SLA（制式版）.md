@@ -5,8 +5,8 @@ domain: 合同管理
 status: active
 version: 1.0
 effective_date: 2026-07-10
+trust_level: L1
 ---
-
 # 附件一：服务水平协议（SLA）（制式版）
 
 > 本附件为⑬技术服务合同的组成部分。

@@ -7,8 +7,11 @@ version: "v1.0"
 business_line: "经营分析"
 status: "approved"
 tags: []
+id: rule-finance-kpi-zhibiao-tx-20260723
+type: rule
+effective_date: 2026-07-23
+trust_level: L1
 ---
-
 # KPI 指标体系
 
 > 版本：v1.0 | 2026-05-29

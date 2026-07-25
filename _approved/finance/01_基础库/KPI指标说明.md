@@ -7,8 +7,11 @@ version: "v1.0"
 business_line: "经营分析"
 status: "approved"
 tags: []
+id: rule-finance-kpi-zhibiao-sm-20260723
+type: rule
+effective_date: 2026-07-23
+trust_level: L1
 ---
-
 # 经营分析库 - KPI 数据
 
 > 年度经营目标 + 月度实际值，自动计算达成率。经营分析助手维护。

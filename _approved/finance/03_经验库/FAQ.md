@@ -7,8 +7,11 @@ version: "v1.0"
 business_line: "经营分析"
 status: "approved"
 tags: []
+id: case-finance-faq-20260723
+type: case
+effective_date: 2026-07-23
+trust_level: L1
 ---
-
 # 经营分析 FAQ
 
 > 更新频率：每次老板/业务部门提问自动追加

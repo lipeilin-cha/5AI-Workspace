@@ -5,8 +5,8 @@ domain: 合同管理
 status: active
 version: 1.0
 effective_date: 2026-07-10
+trust_level: L1
 ---
-
 # 合同管理知识库索引
 
 > 知识库根目录：`_approved/业务知识库/01_合同管理/`

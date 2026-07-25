@@ -7,6 +7,10 @@ version: "v1.0"
 business_line: "采购管理"
 status: "approved"
 tags: ["purchase/01_基础库"]
+id: sop-purchase-wujieduan-caigou-sop-20260723
+type: sop
+effective_date: 2026-07-23
+trust_level: L1
 ---
 # 五阶段采购流程 SOP
 

@@ -7,8 +7,11 @@ version: "v1.0"
 business_line: "采购管理"
 status: "approved"
 tags: []
+id: doc-purchase-knowledge-md-20260723
+type: doc
+effective_date: 2026-07-23
+trust_level: L1
 ---
-
 # 采购管理知识库索引 v1.0
 
 > 知识库根目录：`knowledge/` | 最后更新：2026-06-25

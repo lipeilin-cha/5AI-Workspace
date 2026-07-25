@@ -7,8 +7,11 @@ version: "v1.0"
 business_line: "经营分析"
 status: "approved"
 tags: []
+id: sop-finance-jingying-fenxi-sop-20260723
+type: sop
+effective_date: 2026-07-23
+trust_level: L1
 ---
-
 # 经营分析工作流SOP
 > v1.0 | 雄安北排 & 雄安京水
 

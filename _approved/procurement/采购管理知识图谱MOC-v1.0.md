@@ -7,8 +7,11 @@ version: "v1.0"
 business_line: "采购管理"
 status: "staging"
 tags: ["MOC", "索引", "采购管理"]
+id: doc-purchase-caigou-guanli-zstp-moc-v1-20260723
+type: doc
+effective_date: 2026-07-23
+trust_level: L1
 ---
-
 # 采购管理 — 知识图谱 MOC
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
