@@ -1,0 +1,17 @@
+{
+  "questions": {
+    "2cb324d16779": {
+      "question": "雄安北排的采购管理办法是什么",
+      "answer": "雄安北排采购管理办法共7章...",
+      "hits": 3,
+      "first_seen": "2026-07-26T07:09:19",
+      "last_seen": "2026-07-26T07:09:25",
+      "promoted": true,
+      "high_value": false
+    }
+  },
+  "faq_proposals": [
+    "faq-雄安北排的采购管理办法是什么-20260726_070925.md"
+  ],
+  "last_check": null
+}

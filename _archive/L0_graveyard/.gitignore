@@ -1,15 +1,19 @@
-﻿# WinClaw Runtime Data
+# WinClaw Vault .gitignore
+
+# Memory logs (auto-generated daily)
+memory/
+
+# Runtime logs and metrics
 _metrics/logs/
-_archive/
-_staging/quarantine/
-_staging/temp/
-*.log
+_metrics/conflicts/
 
-# Obsidian Workspace
-.obsidian/workspace.json
-.obsidian/cache/
-.obsidian/plugins/
+# Auto-generated outputs
+outputs/
 
-# System Files
-.DS_Store
+# OS files
 Thumbs.db
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
