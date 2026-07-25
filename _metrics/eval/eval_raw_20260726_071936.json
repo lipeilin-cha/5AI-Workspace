@@ -1,0 +1,298 @@
+[
+  {
+    "id": "eval-001",
+    "domain": "contract_mgmt",
+    "question": "合同七阶段编制流程的六个评审节点分别是什么？",
+    "context_count": 0,
+    "context_names": [],
+    "claim_count": 3,
+    "faithfulness_avg": 0.0,
+    "faithfulness_recall": 0.0,
+    "claim_details": [
+      {
+        "claim": "合同流程包含六个评审节点（阶段2的初审、阶段3的复审、阶段5的审批等）",
+        "score": 0.0
+      },
+      {
+        "claim": "阶段1为需求识别与模板匹配",
+        "score": 0.0
+      },
+      {
+        "claim": "阶段6为签署归档",
+        "score": 0.0
+      }
+    ],
+    "gen_details": [
+      {
+        "claim": "关于\"合同七阶段编制流程的六个评审节点分别是什么？",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "id": "eval-002",
+    "domain": "contract_mgmt",
+    "question": "合同编码采用什么格式？各字段代表什么含义？",
+    "context_count": 0,
+    "context_names": [],
+    "claim_count": 3,
+    "faithfulness_avg": 0.0,
+    "faithfulness_recall": 0.0,
+    "claim_details": [
+      {
+        "claim": "合同编码采用 XX-XXX 格式",
+        "score": 0.0
+      },
+      {
+        "claim": "前缀表示业务类别，后缀为序列号",
+        "score": 0.0
+      },
+      {
+        "claim": "编码体系来自对203份历史合同的分析",
+        "score": 0.0
+      }
+    ],
+    "gen_details": [
+      {
+        "claim": "关于\"合同编码采用什么格式？",
+        "score": 0.0
+      },
+      {
+        "claim": "各字段代表什么含义？",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "id": "eval-003",
+    "domain": "contract_mgmt",
+    "question": "雄安北排公司的全称是什么？",
+    "context_count": 0,
+    "context_names": [],
+    "claim_count": 2,
+    "faithfulness_avg": 0.0,
+    "faithfulness_recall": 0.0,
+    "claim_details": [
+      {
+        "claim": "全称为'河北雄安北排水环境科技有限公司'",
+        "score": 0.0
+      },
+      {
+        "claim": "简称为'雄安北排'",
+        "score": 0.0
+      }
+    ],
+    "gen_details": [
+      {
+        "claim": "关于\"雄安北排公司的全称是什么？",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "id": "eval-004",
+    "domain": "contract_mgmt",
+    "question": "公司共编制了多少类制式合同模板？",
+    "context_count": 0,
+    "context_names": [],
+    "claim_count": 2,
+    "faithfulness_avg": 0.0,
+    "faithfulness_recall": 0.0,
+    "claim_details": [
+      {
+        "claim": "16类制式合同全部编制完成",
+        "score": 0.0
+      },
+      {
+        "claim": "每类合同模板包含制式版和示例版",
+        "score": 0.0
+      }
+    ],
+    "gen_details": [
+      {
+        "claim": "关于\"公司共编制了多少类制式合同模板？",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "id": "eval-005",
+    "domain": "contract_mgmt",
+    "question": "合同台账中'合同状态'字段的取值范围有哪些？",
+    "context_count": 0,
+    "context_names": [],
+    "claim_count": 2,
+    "faithfulness_avg": 0.0,
+    "faithfulness_recall": 0.0,
+    "claim_details": [
+      {
+        "claim": "取值范围包括：待签署、履行中、已完成、已终止等状态",
+        "score": 0.0
+      },
+      {
+        "claim": "字段类型为枚举值",
+        "score": 0.0
+      }
+    ],
+    "gen_details": [
+      {
+        "claim": "关于\"合同台账中'合同状态'字段的取值范围有哪些？",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "id": "eval-006",
+    "domain": "contract_mgmt",
+    "question": "物资采购合同（制式版）中，逾期付款违约金的计算标准是什么？",
+    "context_count": 5,
+    "context_names": [
+      "⑨劳务派遣合同（制式版）",
+      "附件一-保险条款（制式版）",
+      "附件一-处置单价清单（制式版）",
+      "附件一-服务水平协议SLA（制式版）",
+      "附件一-服务范围与需求说明书（制式版）"
+    ],
+    "claim_count": 3,
+    "faithfulness_avg": 0.3,
+    "faithfulness_recall": 0.475,
+    "claim_details": [
+      {
+        "claim": "逾期付款违约金有明确的上限比例",
+        "score": 0.3
+      },
+      {
+        "claim": "计算基数为逾期未支付部分",
+        "score": 0.3
+      },
+      {
+        "claim": "合同中约定了违约金的起算时间",
+        "score": 0.3
+      }
+    ],
+    "gen_details": [
+      {
+        "claim": "关于\"物资采购合同（制式版）中，逾期付款违约金的计算标准是什么？",
+        "score": 0.475
+      }
+    ]
+  },
+  {
+    "id": "eval-007",
+    "domain": "contract_mgmt",
+    "question": "设备采购合同的附件包含哪些文件？",
+    "context_count": 0,
+    "context_names": [],
+    "claim_count": 2,
+    "faithfulness_avg": 0.0,
+    "faithfulness_recall": 0.0,
+    "claim_details": [
+      {
+        "claim": "设备采购合同附有合同使用说明",
+        "score": 0.0
+      },
+      {
+        "claim": "包含示例版和制式版两种版本",
+        "score": 0.0
+      }
+    ],
+    "gen_details": [
+      {
+        "claim": "关于\"设备采购合同的附件包含哪些文件？",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "id": "eval-008",
+    "domain": "contract_mgmt",
+    "question": "公司信息文件中，雄安北排公司的性质是否已填写？",
+    "context_count": 0,
+    "context_names": [],
+    "claim_count": 2,
+    "faithfulness_avg": 0.0,
+    "faithfulness_recall": 0.0,
+    "claim_details": [
+      {
+        "claim": "公司性质字段标注为'[待老板补充]'",
+        "score": 0.0
+      },
+      {
+        "claim": "该字段目前为占位符，尚未填写",
+        "score": 0.0
+      }
+    ],
+    "gen_details": [
+      {
+        "claim": "关于\"公司信息文件中，雄安北排公司的性质是否已填写？",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "id": "eval-009",
+    "domain": "contract_mgmt",
+    "question": "哪些合同的示例版包含'标的物清单'附件？",
+    "context_count": 0,
+    "context_names": [],
+    "claim_count": 2,
+    "faithfulness_avg": 0.0,
+    "faithfulness_recall": 0.0,
+    "claim_details": [
+      {
+        "claim": "物资采购合同示例版包含'标的物清单'附件",
+        "score": 0.0
+      },
+      {
+        "claim": "综合采购框架合同示例版也包含'标的物清单'附件",
+        "score": 0.0
+      }
+    ],
+    "gen_details": [
+      {
+        "claim": "关于\"哪些合同的示例版包含'标的物清单'附件？",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "id": "eval-010",
+    "domain": "contract_mgmt",
+    "question": "KNOWLEDGE.md 文件的用途是什么？",
+    "context_count": 1,
+    "context_names": [
+      "经营管理工作区管理规则-v1.0"
+    ],
+    "claim_count": 2,
+    "faithfulness_avg": 0.5333,
+    "faithfulness_recall": 0.9125,
+    "claim_details": [
+      {
+        "claim": "KNOWLEDGE.md 是合同管理执行库的核心知识索引文件",
+        "score": 0.767
+      },
+      {
+        "claim": "它与其他合同使用说明文件之间存在ID冲突",
+        "score": 0.3
+      }
+    ],
+    "gen_details": [
+      {
+        "claim": "关于\"KNOWLEDGE.md 文件的用途是什么？",
+        "score": 0.65
+      },
+      {
+        "claim": "更新 KNOWLEDGE.md（如是知识库文件）",
+        "score": 1.0
+      },
+      {
+        "claim": "更新 KNOWLEDGE.md 文件清单",
+        "score": 1.0
+      },
+      {
+        "claim": "| KNOWLEDGE.md | 知识索引，必须保持更新 |",
+        "score": 1.0
+      }
+    ]
+  }
+]

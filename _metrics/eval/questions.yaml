@@ -1,0 +1,449 @@
+# WinClaw v1.4 Phase 3a 评测集
+# 50 个核心业务问题，覆盖 4 个业务域
+# 用于 knowledge_eval.py 空运行评测 Faithfulness 分数
+# 格式：问题 → 标准答案要点（3-5 个关键断言）
+
+- id: eval-001
+  domain: contract_mgmt
+  question: "合同七阶段编制流程的六个评审节点分别是什么？"
+  key_claims:
+    - "合同流程包含六个评审节点（阶段2的初审、阶段3的复审、阶段5的审批等）"
+    - "阶段1为需求识别与模板匹配"
+    - "阶段6为签署归档"
+  source_ref: "contract_mgmt/01_基础库/七阶段流程SOP.md"
+
+- id: eval-002
+  domain: contract_mgmt
+  question: "合同编码采用什么格式？各字段代表什么含义？"
+  key_claims:
+    - "合同编码采用 XX-XXX 格式"
+    - "前缀表示业务类别，后缀为序列号"
+    - "编码体系来自对203份历史合同的分析"
+  source_ref: "contract_mgmt/01_基础库/合同编码体系.md"
+
+- id: eval-003
+  domain: contract_mgmt
+  question: "雄安北排公司的全称是什么？"
+  key_claims:
+    - "全称为'河北雄安北排水环境科技有限公司'"
+    - "简称为'雄安北排'"
+  source_ref: "contract_mgmt/01_基础库/公司信息.md"
+
+- id: eval-004
+  domain: contract_mgmt
+  question: "公司共编制了多少类制式合同模板？"
+  key_claims:
+    - "16类制式合同全部编制完成"
+    - "每类合同模板包含制式版和示例版"
+  source_ref: "contract_mgmt/01_基础库/合同分类与模板映射.md"
+
+- id: eval-005
+  domain: contract_mgmt
+  question: "合同台账中'合同状态'字段的取值范围有哪些？"
+  key_claims:
+    - "取值范围包括：待签署、履行中、已完成、已终止等状态"
+    - "字段类型为枚举值"
+  source_ref: "contract_mgmt/01_基础库/合同台账字段定义.md"
+
+- id: eval-006
+  domain: contract_mgmt
+  question: "物资采购合同（制式版）中，逾期付款违约金的计算标准是什么？"
+  key_claims:
+    - "逾期付款违约金有明确的上限比例"
+    - "计算基数为逾期未支付部分"
+    - "合同中约定了违约金的起算时间"
+  source_ref: "contract_mgmt/03_合同模板/①物资采购合同/制式版"
+
+- id: eval-007
+  domain: contract_mgmt
+  question: "设备采购合同的附件包含哪些文件？"
+  key_claims:
+    - "设备采购合同附有合同使用说明"
+    - "包含示例版和制式版两种版本"
+  source_ref: "contract_mgmt/03_合同模板/②设备采购合同"
+
+- id: eval-008
+  domain: contract_mgmt
+  question: "公司信息文件中，雄安北排公司的性质是否已填写？"
+  key_claims:
+    - "公司性质字段标注为'[待老板补充]'"
+    - "该字段目前为占位符，尚未填写"
+  source_ref: "contract_mgmt/01_基础库/公司信息.md"
+
+- id: eval-009
+  domain: contract_mgmt
+  question: "哪些合同的示例版包含'标的物清单'附件？"
+  key_claims:
+    - "物资采购合同示例版包含'标的物清单'附件"
+    - "综合采购框架合同示例版也包含'标的物清单'附件"
+  source_ref: "contract_mgmt/03_合同模板"
+
+- id: eval-010
+  domain: contract_mgmt
+  question: "KNOWLEDGE.md 文件的用途是什么？"
+  key_claims:
+    - "KNOWLEDGE.md 是合同管理执行库的核心知识索引文件"
+    - "它与其他合同使用说明文件之间存在ID冲突"
+  source_ref: "contract_mgmt/KNOWLEDGE.md"
+
+- id: eval-011
+  domain: contract_mgmt
+  question: "合同审核标准中，逾期违约金上限为合同总额的多少？"
+  key_claims:
+    - "逾期违约金上限有明确的比例规定"
+    - "该比例在合同风险条款中有定义"
+  source_ref: "contract_mgmt/02_规则库"
+
+- id: eval-012
+  domain: contract_mgmt
+  question: "合同分类中'①物资采购合同'的英文缩写是什么？"
+  key_claims:
+    - "物资采购合同是16类制式合同之一"
+    - "编号①表示该类合同在模板体系中的顺序"
+  source_ref: "contract_mgmt/01_基础库/合同分类与模板映射.md"
+
+- id: eval-013
+  domain: contract_mgmt
+  question: "制式合同编制工作手册的内容适用于哪些合同类型？"
+  key_claims:
+    - "适用于所有16类制式合同"
+    - "包含编制规范和使用说明"
+  source_ref: "contract_mgmt/03_合同模板/制式合同编制工作手册.md"
+
+# === procurement (采购管理, 13 题) ===
+
+- id: eval-014
+  domain: procurement
+  question: "采购流程分为几个阶段？各阶段的核心任务是什么？"
+  key_claims:
+    - "采购流程分为五个阶段"
+    - "包括需求识别、寻源、评审、签约、履约等阶段"
+    - "每个阶段有明确的输出物和检查点"
+  source_ref: "procurement/01_基础库/五阶段采购流程SOP.md"
+
+- id: eval-015
+  domain: procurement
+  question: "供应商分级体系中，A级供应商的标准是什么？"
+  key_claims:
+    - "A级为战略供应商"
+    - "年采购金额≥100万"
+    - "合作年限≥3年"
+    - "质量合格率≥98%"
+  source_ref: "procurement/01_基础库/供应商分级体系.md"
+
+- id: eval-016
+  domain: procurement
+  question: "供应商分级体系中，E级供应商是什么意思？"
+  key_claims:
+    - "E级为淘汰供应商"
+    - "绩效不合格或存在重大风险"
+    - "处理方式为暂停合作、启动替代"
+  source_ref: "procurement/01_基础库/供应商分级体系.md"
+
+- id: eval-017
+  domain: procurement
+  question: "雄安北排采购管理办法的制定依据是什么？"
+  key_claims:
+    - "依据《中华人民共和国招标投标法》及其实施条例"
+    - "依据《北排京津冀公司采购管理办法》（京津冀办发〔2025〕73号）"
+    - "依据国资监管关于企业采购管理提升的对标指标"
+  source_ref: "procurement/05_制度法规/雄安北排公司_采购管理办法.md"
+
+- id: eval-018
+  domain: procurement
+  question: "采购管理办法中，采购管理职能部门是哪个部门？"
+  key_claims:
+    - "市场经营部是公司采购管理职能部门"
+    - "负责采购业务的归口管理和指导"
+    - "负责拟订采购管理制度、标准和流程"
+  source_ref: "procurement/05_制度法规/雄安北排公司_采购管理办法.md"
+
+- id: eval-019
+  domain: procurement
+  question: "公司采购管理原则包含哪些内容？"
+  key_claims:
+    - "严格遵守国家、地区相关法律法规"
+    - "全面推行科学理性采购"
+    - "对大宗、通用重要物资实行集中采购"
+    - "发挥北京排水集团的品牌优势"
+  source_ref: "procurement/05_制度法规/雄安北排公司_采购管理办法.md"
+
+- id: eval-020
+  domain: procurement
+  question: "供应商升降级规则中，什么情况会直接降为E级？"
+  key_claims:
+    - "出现重大质量事故直接降为E级"
+    - "暂停合作、启动替代"
+  source_ref: "procurement/01_基础库/供应商分级体系.md"
+
+- id: eval-021
+  domain: procurement
+  question: "供应商分级维度的权重是如何分配的？"
+  key_claims:
+    - "年采购金额权重30%"
+    - "合作年限权重15%"
+    - "供货占比权重20%"
+    - "质量合格率权重20%"
+    - "交付及时率权重15%"
+  source_ref: "procurement/01_基础库/供应商分级体系.md"
+
+- id: eval-022
+  domain: procurement
+  question: "采购领导小组的组长由谁担任？"
+  key_claims:
+    - "由公司总经理担任组长"
+    - "采购管理职能部门的分管领导担任常务副组长"
+    - "其余各部门的分管领导为副组长"
+  source_ref: "procurement/05_制度法规/雄安北排公司_采购管理办法.md"
+
+- id: eval-023
+  domain: procurement
+  question: "供应商报价行为库记录了哪些指标？"
+  key_claims:
+    - "记录各供应商历史报价偏离度"
+    - "包含平均偏离度、最高偏离度、最低偏离度"
+    - "包含样本数和趋势分析"
+  source_ref: "procurement/01_基础库/供应商报价行为库.md"
+
+- id: eval-024
+  domain: procurement
+  question: "采购管理办法中，合同期限一般是多久？"
+  key_claims:
+    - "合同期限为1个预算年度内"
+    - "一般不得跨预算年度采购"
+    - "特殊情况需经总经理办公会批准"
+  source_ref: "procurement/05_制度法规/雄安北排公司_采购管理办法.md"
+
+- id: eval-025
+  domain: procurement
+  question: "采购领导小组的成员构成和主要职责是什么？"
+  key_claims:
+    - "由公司总经理、分管领导、各部门组成"
+    - "审定采购方式、采购方案和采购结果"
+    - "审定供应商管理重要事项"
+  source_ref: "procurement/05_制度法规/雄安北排公司_采购管理办法.md"
+
+- id: eval-026
+  domain: procurement
+  question: "供应商能力画像模板包含哪些字段？"
+  key_claims:
+    - "包含供应商名称"
+    - "包含年产值信息"
+    - "用于需求分析时检查参数是否超出供应商能力上限"
+  source_ref: "procurement/01_基础库/供应商能力画像模板.md"
+
+# === bidding (投标管理, 12 题) ===
+
+- id: eval-027
+  domain: bidding
+  question: "投标流程分为几个阶段？"
+  key_claims:
+    - "投标流程分为六个阶段"
+    - "包括商机识别、标前评审、标书编制等阶段"
+  source_ref: "bidding/01_基础库/六阶段投标流程SOP.md"
+
+- id: eval-028
+  domain: bidding
+  question: "废标条款清单中，F01条款是什么？"
+  key_claims:
+    - "F01为'投标文件逾期送达'"
+    - "法律依据为招标投标法第28条"
+    - "预防措施为提前1天送达，预留4小时缓冲"
+  source_ref: "bidding/02_规则库/废标条款清单.md"
+
+- id: eval-029
+  domain: bidding
+  question: "废标条款中，资格废标项包含哪些内容？"
+  key_claims:
+    - "包含资质证书到期、业绩不满足要求"
+    - "包含项目负责人资质不满足要求"
+    - "包含财务状况不满足要求"
+    - "包含被列入失信被执行人名单"
+  source_ref: "bidding/02_规则库/废标条款清单.md"
+
+- id: eval-030
+  domain: bidding
+  question: "投标报价废标的B01条款是什么？"
+  key_claims:
+    - "B01为'投标报价超过最高投标限价'"
+    - "法律依据是条例第51条(五)"
+    - "预防措施为报价后双人交叉核验"
+  source_ref: "bidding/02_规则库/废标条款清单.md"
+
+- id: eval-031
+  domain: bidding
+  question: "废标条款中，法律禁止项包含哪些违法行为？"
+  key_claims:
+    - "以他人名义投标或借用资质（L01）"
+    - "使用伪造/变造的许可证件或业绩材料（L02）"
+    - "提供虚假财务状况或业绩（L03）"
+    - "串通投标（L04）"
+    - "行贿谋取中标（L05）"
+  source_ref: "bidding/02_规则库/废标条款清单.md"
+
+- id: eval-032
+  domain: bidding
+  question: "投标管理办法中，哪些情况属于形式废标？"
+  key_claims:
+    - "逾期送达（F01）"
+    - "未按规定密封和标记（F02）"
+    - "投标函未经签字（F03）"
+    - "未加盖公章或印章不符（F04）"
+  source_ref: "bidding/02_规则库/废标条款清单.md"
+
+- id: eval-033
+  domain: bidding
+  question: "雄安京水公司历史上中标了几个项目？"
+  key_claims:
+    - "雄安京水公司有5个中标案例"
+    - "案例记录在历史投标索引中"
+  source_ref: "bidding/01_基础库/历史投标索引.md"
+
+- id: eval-034
+  domain: bidding
+  question: "投标工作中，★号技术条款如何处理？"
+  key_claims:
+    - "★号条款为实质性技术参数"
+    - "必须逐条核对响应情况（X04）"
+    - "不满足即触发废标"
+  source_ref: "bidding/02_规则库/废标条款清单.md"
+
+- id: eval-035
+  domain: bidding
+  question: "投标管理涉及的四大核心品类是什么？"
+  key_claims:
+    - "覆盖4大品类"
+    - "10个竞争对手"
+    - "数据来源于22个重点关注项目"
+  source_ref: "bidding/01_基础库/商机品类匹配.md"
+
+- id: eval-036
+  domain: bidding
+  question: "废标条款清单中，响应性废标X05条款是什么？"
+  key_claims:
+    - "X05为'未提供招标文件要求的技术方案/施工组织设计'"
+    - "法律依据为条例第51条(三)"
+    - "预防措施为编制前先列大纲，对照招标要求"
+  source_ref: "bidding/02_规则库/废标条款清单.md"
+
+- id: eval-037
+  domain: bidding
+  question: "投标管理工作区的管理规则要求采用什么工作方法？"
+  key_claims:
+    - "采用Obsidian + Git + AI的工作方法"
+    - "有版本v1.0的正式管理规则"
+  source_ref: "bidding/01_基础库/投标管理工作区管理规则-v1.0.md"
+
+- id: eval-038
+  domain: bidding
+  question: "投标报价中如何处理暂列金和暂估价？"
+  key_claims:
+    - "必须按招标文件规定的金额填报（B04）"
+    - "未按规定填报触发废标"
+    - "建议在报价系统中设置自动校验"
+  source_ref: "bidding/02_规则库/废标条款清单.md"
+
+# === finance (经营分析, 12 题) ===
+
+- id: eval-039
+  domain: finance
+  question: "KPI核心指标中，营收达成率的警戒线是多少？"
+  key_claims:
+    - "营收达成率警戒线为<80%"
+    - "低于80%时触发红色预警"
+    - "计算方式为月度同比+环比"
+  source_ref: "finance/01_基础库/KPI指标体系.md"
+
+- id: eval-040
+  domain: finance
+  question: "毛利率的警戒线是多少？低于该值触发什么级别的预警？"
+  key_claims:
+    - "毛利率警戒线为<15%"
+    - "触发红色预警[RED]"
+    - "按月/季/年计算"
+  source_ref: "finance/01_基础库/KPI指标体系.md"
+
+- id: eval-041
+  domain: finance
+  question: "净利润率的计算方式和预警条件是什么？"
+  key_claims:
+    - "净利润率 = 净利润 / 营收"
+    - "按季/年计算"
+    - "低于5%触发红色预警"
+  source_ref: "finance/01_基础库/KPI指标体系.md"
+
+- id: eval-042
+  domain: finance
+  question: "应收账款周转天数超过多少天会触发预警？"
+  key_claims:
+    - "超过180天触发红色预警"
+    - "计算公式为 360/应收周转率"
+  source_ref: "finance/01_基础库/KPI指标体系.md"
+
+- id: eval-043
+  domain: finance
+  question: "报表模板体系包含哪些报表类型？"
+  key_claims:
+    - "报表体系分不同级别和频率"
+    - "包含年度复核机制"
+  source_ref: "finance/01_基础库/报表模板库.md"
+
+- id: eval-044
+  domain: finance
+  question: "经营分析数据字典中核心指标的定义是什么？"
+  key_claims:
+    - "数据字典统一数据口径"
+    - "包含指标名称、英文、计算公式、数据来源和更新频率"
+  source_ref: "finance/01_基础库/数据字典.md"
+
+- id: eval-045
+  domain: finance
+  question: "红色预警的触发条件和响应措施是什么？"
+  key_claims:
+    - "任一核心指标触发警戒线即触发红色预警"
+    - "响应措施为立即通知老板+生成专项分析"
+  source_ref: "finance/01_基础库/KPI指标体系.md"
+
+- id: eval-046
+  domain: finance
+  question: "黄色预警的触发条件是什么？"
+  key_claims:
+    - "环比波动>20%或同比>30%触发黄色预警"
+    - "响应措施为标注原因分析"
+  source_ref: "finance/01_基础库/KPI指标体系.md"
+
+- id: eval-047
+  domain: finance
+  question: "单一客户占比超过多少触发预警？该指标反映什么风险？"
+  key_claims:
+    - "超过50%触发红色预警"
+    - "反映集中度风险"
+  source_ref: "finance/01_基础库/KPI指标体系.md"
+
+- id: eval-048
+  domain: finance
+  question: "经营分析的维度有哪些？各维度的分析频率是多少？"
+  key_claims:
+    - "同比（与去年同期比）按月"
+    - "环比（与上月比）按月"
+    - "预算比（与年度预算比）按月"
+    - "趋势线（过去12个月趋势）按月"
+    - "公司对比（雄安北排vs雄安京水）按季度"
+  source_ref: "finance/01_基础库/KPI指标体系.md"
+
+- id: eval-049
+  domain: finance
+  question: "人均产值的计算公式是什么？警戒线是多少？"
+  key_claims:
+    - "人均产值 = 营收 / 员工数"
+    - "按年计算"
+    - "低于30万/人触发黄色预警"
+  source_ref: "finance/01_基础库/KPI指标体系.md"
+
+- id: eval-050
+  domain: finance
+  question: "项目利润率的定义和用途是什么？"
+  key_claims:
+    - "项目利润率 = 项目利润 / 项目收入"
+    - "用于项目盈利排行"
+  source_ref: "finance/01_基础库/KPI指标体系.md"

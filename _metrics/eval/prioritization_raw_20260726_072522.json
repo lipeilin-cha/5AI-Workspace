@@ -1,0 +1,662 @@
+[
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\制式合同编制工作手册.md",
+    "title": "contract_mgmt\\03_合同模板\\制式合同编制工作手册.md",
+    "conflict_type": "structural",
+    "priority_score": 70,
+    "hit_cnt": 4,
+    "weighted_sum": 40.0,
+    "doc_type": "sop",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\①物资采购合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\①物资采购合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 65,
+    "hit_cnt": 8,
+    "weighted_sum": 57.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\①物资采购合同（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\①物资采购合同（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 65,
+    "hit_cnt": 8,
+    "weighted_sum": 40.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\②设备采购合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\②设备采购合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 65,
+    "hit_cnt": 8,
+    "weighted_sum": 39.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\②设备采购合同（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\②设备采购合同（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 65,
+    "hit_cnt": 6,
+    "weighted_sum": 22.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\③设备维修合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\③设备维修合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 49.0,
+    "hit_cnt": 3,
+    "weighted_sum": 19.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\⑯综合采购框架合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\⑯综合采购框架合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 43.0,
+    "hit_cnt": 4,
+    "weighted_sum": 8.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\⑥运输服务合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\⑥运输服务合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 42.0,
+    "hit_cnt": 3,
+    "weighted_sum": 7.0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 38.0,
+    "hit_cnt": 2,
+    "weighted_sum": 8.0,
+    "doc_type": "sop",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 33.0,
+    "hit_cnt": 1,
+    "weighted_sum": 10.0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\⑮专业服务合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\⑮专业服务合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 31.0,
+    "hit_cnt": 2,
+    "weighted_sum": 6.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件一-标的物清单（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件一-标的物清单（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 30.0,
+    "hit_cnt": 1,
+    "weighted_sum": 10.0,
+    "doc_type": "doc",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 30.0,
+    "hit_cnt": 1,
+    "weighted_sum": 5.0,
+    "doc_type": "sop",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\⑮专业服务合同（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\⑮专业服务合同（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 29.0,
+    "hit_cnt": 2,
+    "weighted_sum": 4.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\⑦处置服务合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\⑦处置服务合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 28.0,
+    "hit_cnt": 1,
+    "weighted_sum": 3.0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\⑫物业服务合同（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\⑫物业服务合同（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 28.0,
+    "hit_cnt": 1,
+    "weighted_sum": 3.0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 26.0,
+    "hit_cnt": 1,
+    "weighted_sum": 1.0,
+    "doc_type": "sop",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 25.0,
+    "hit_cnt": 1,
+    "weighted_sum": 5.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\⑯综合采购框架合同（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\⑯综合采购框架合同（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 25.0,
+    "hit_cnt": 1,
+    "weighted_sum": 5.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\⑧劳务服务合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\⑧劳务服务合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 21.0,
+    "hit_cnt": 1,
+    "weighted_sum": 1.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\⑬技术服务合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\⑬技术服务合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 21.0,
+    "hit_cnt": 1,
+    "weighted_sum": 1.0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件一-标的物清单（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件一-标的物清单（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 21.0,
+    "hit_cnt": 1,
+    "weighted_sum": 1.0,
+    "doc_type": "doc",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\KNOWLEDGE.md",
+    "title": "contract_mgmt\\KNOWLEDGE.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "sop",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "bidding\\01_基础库\\资质证书_标准清单.md",
+    "title": "bidding\\01_基础库\\资质证书_标准清单.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "bidding\\01_基础库\\资质证书库.md",
+    "title": "bidding\\01_基础库\\资质证书库.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\04_模板\\C03_常见合同风险条款库.md",
+    "title": "contract_mgmt\\04_模板\\C03_常见合同风险条款库.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\⑤检测技术服务合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\⑤检测技术服务合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\⑤检测技术服务合同（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\⑤检测技术服务合同（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\⑦处置服务合同（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\⑦处置服务合同（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\⑧劳务服务合同（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\⑧劳务服务合同（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\⑨劳务派遣合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\⑨劳务派遣合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "sop",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\⑭保险合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\⑭保险合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 20,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "rule",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "bidding\\01_基础库\\资质证书管理.md",
+    "title": "bidding\\01_基础库\\资质证书管理.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "bidding\\01_基础库\\资质证书自动预警系统.md",
+    "title": "bidding\\01_基础库\\资质证书自动预警系统.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\04_模板\\合同素材库_README.md",
+    "title": "contract_mgmt\\04_模板\\合同素材库_README.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件三-安全生产管理协议（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件三-安全生产管理协议（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 18,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "template",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\04_模板\\C02_审核意见标准模板.md",
+    "title": "contract_mgmt\\04_模板\\C02_审核意见标准模板.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "模板",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "模板",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "模板",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "模板",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "模板",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "模板",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件五-安全生产管理协议（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件五-安全生产管理协议（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\⑩房屋土地租赁合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\⑩房屋土地租赁合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\⑪车辆设备租赁合同（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\⑪车辆设备租赁合同（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件三-安全生产管理协议（制式版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件三-安全生产管理协议（制式版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\⑪车辆设备租赁合同（示例版）.md",
+    "title": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\⑪车辆设备租赁合同（示例版）.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  },
+  {
+    "rel_path": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\合同使用说明.md",
+    "title": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\合同使用说明.md",
+    "conflict_type": "structural",
+    "priority_score": 15,
+    "hit_cnt": 0,
+    "weighted_sum": 0,
+    "doc_type": "reg",
+    "lifecycle_state": ""
+  }
+]

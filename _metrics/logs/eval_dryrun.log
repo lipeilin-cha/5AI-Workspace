@@ -1,0 +1,107 @@
+[07:19:10] [INIT] 加载 50 个评测问题
+[07:19:10] [INIT] 快速模式：前10题
+[07:19:11] [INIT] 索引 462 个文件
+[07:19:11] [EVAL] eval-001: FA=0.0000
+[07:19:11] [EVAL] eval-002: FA=0.0000
+[07:19:11] [EVAL] eval-003: FA=0.0000
+[07:19:11] [EVAL] eval-004: FA=0.0000
+[07:19:11] [EVAL] eval-005: FA=0.0000
+[07:19:36] [INIT] 加载 50 个评测问题
+[07:19:36] [INIT] 快速模式：前10题
+[07:19:36] [INIT] 索引 462 个文件
+[07:19:36] [EVAL] eval-001: FA=0.0000
+[07:19:36] [EVAL] eval-002: FA=0.0000
+[07:19:36] [EVAL] eval-003: FA=0.0000
+[07:19:36] [EVAL] eval-004: FA=0.0000
+[07:19:36] [EVAL] eval-005: FA=0.0000
+[07:19:36] [EVAL] eval-006: FA=0.3000
+[07:19:36] [EVAL] eval-007: FA=0.0000
+[07:19:36] [EVAL] eval-008: FA=0.0000
+[07:19:36] [EVAL] eval-009: FA=0.0000
+[07:19:36] [EVAL] eval-010: FA=0.5333
+[07:19:36] [DONE] 报告已保存: C:\WinClaw_Vault\_metrics\eval\report_dryrun_20260726_071936.md
+[07:19:36] [DONE] 原始数据: C:\WinClaw_Vault\_metrics\eval\eval_raw_20260726_071936.json
+[07:19:58] [INIT] 加载 50 个评测问题
+[07:19:58] [INIT] 快速模式：前10题
+[07:19:58] [INIT] 索引 462 个文件
+[07:19:58] [EVAL] eval-001: FA=0.0000
+[07:19:58] [EVAL] eval-002: FA=0.0000
+[07:19:58] [EVAL] eval-003: FA=0.0000
+[07:19:58] [EVAL] eval-004: FA=0.0000
+[07:19:58] [EVAL] eval-005: FA=0.0000
+[07:19:58] [EVAL] eval-006: FA=0.3447
+[07:19:58] [EVAL] eval-007: FA=0.0000
+[07:19:58] [EVAL] eval-008: FA=0.0000
+[07:19:58] [EVAL] eval-009: FA=0.0000
+[07:19:58] [EVAL] eval-010: FA=0.3401
+[07:19:58] [DONE] 报告已保存: C:\WinClaw_Vault\_metrics\eval\report_dryrun_20260726_071958.md
+[07:19:58] [DONE] 原始数据: C:\WinClaw_Vault\_metrics\eval\eval_raw_20260726_071958.json
+[07:20:44] [INIT] 加载 50 个评测问题
+[07:20:44] [INIT] 快速模式：前10题
+[07:20:45] [INIT] 索引 462 个文件
+[07:20:45] [EVAL] eval-001: FA=0.3404
+[07:20:45] [EVAL] eval-002: FA=0.5647
+[07:20:45] [EVAL] eval-003: FA=0.7451
+[07:20:45] [EVAL] eval-004: FA=0.8869
+[07:20:45] [EVAL] eval-005: FA=0.3429
+[07:20:46] [EVAL] eval-006: FA=0.7048
+[07:20:46] [EVAL] eval-007: FA=0.5000
+[07:20:46] [EVAL] eval-008: FA=0.1571
+[07:20:46] [EVAL] eval-009: FA=0.5485
+[07:20:46] [EVAL] eval-010: FA=0.3934
+[07:20:46] [DONE] 报告已保存: C:\WinClaw_Vault\_metrics\eval\report_dryrun_20260726_072046.md
+[07:20:46] [DONE] 原始数据: C:\WinClaw_Vault\_metrics\eval\eval_raw_20260726_072046.json
+[07:20:50] [INIT] 加载 50 个评测问题
+[07:20:50] [INIT] 索引 462 个文件
+[07:20:50] [EVAL] eval-001: FA=0.3404
+[07:20:50] [EVAL] eval-002: FA=0.5647
+[07:20:50] [EVAL] eval-003: FA=0.7451
+[07:20:51] [EVAL] eval-004: FA=0.8869
+[07:20:51] [EVAL] eval-005: FA=0.3429
+[07:20:51] [EVAL] eval-006: FA=0.7048
+[07:20:51] [EVAL] eval-007: FA=0.5000
+[07:20:51] [EVAL] eval-008: FA=0.1571
+[07:20:52] [EVAL] eval-009: FA=0.5485
+[07:20:52] [EVAL] eval-010: FA=0.3934
+[07:20:52] [EVAL] eval-011: FA=0.4780
+[07:20:52] [EVAL] eval-012: FA=0.4420
+[07:20:52] [EVAL] eval-013: FA=0.7591
+[07:20:52] [EVAL] eval-014: FA=0.4368
+[07:20:52] [EVAL] eval-015: FA=0.7938
+[07:20:52] [EVAL] eval-016: FA=0.7500
+[07:20:52] [EVAL] eval-017: FA=0.9149
+[07:20:53] [EVAL] eval-018: FA=0.9487
+[07:20:53] [EVAL] eval-019: FA=1.0000
+[07:20:53] [EVAL] eval-020: FA=0.5357
+[07:20:53] [EVAL] eval-021: FA=0.7357
+[07:20:53] [EVAL] eval-022: FA=1.0000
+[07:20:53] [EVAL] eval-023: FA=0.7912
+[07:20:53] [EVAL] eval-024: FA=0.9744
+[07:20:54] [EVAL] eval-025: FA=0.5706
+[07:20:54] [EVAL] eval-026: FA=0.6905
+[07:20:54] [EVAL] eval-027: FA=0.5035
+[07:20:54] [EVAL] eval-028: FA=0.8428
+[07:20:54] [EVAL] eval-029: FA=0.8163
+[07:20:54] [EVAL] eval-030: FA=0.8368
+[07:20:54] [EVAL] eval-031: FA=0.9667
+[07:20:55] [EVAL] eval-032: FA=0.6051
+[07:20:55] [EVAL] eval-033: FA=0.5152
+[07:20:55] [EVAL] eval-034: FA=0.6693
+[07:20:55] [EVAL] eval-035: FA=0.7308
+[07:20:55] [EVAL] eval-036: FA=0.8699
+[07:20:55] [EVAL] eval-037: FA=0.6894
+[07:20:55] [EVAL] eval-038: FA=0.5276
+[07:20:55] [EVAL] eval-039: FA=0.6333
+[07:20:55] [EVAL] eval-040: FA=0.6750
+[07:20:56] [EVAL] eval-041: FA=0.7083
+[07:20:56] [EVAL] eval-042: FA=0.5265
+[07:20:56] [EVAL] eval-043: FA=0.4675
+[07:20:56] [EVAL] eval-044: FA=0.7625
+[07:20:56] [EVAL] eval-045: FA=0.4688
+[07:20:56] [EVAL] eval-046: FA=0.7063
+[07:20:56] [EVAL] eval-047: FA=0.5833
+[07:20:56] [EVAL] eval-048: FA=0.4782
+[07:20:56] [EVAL] eval-049: FA=0.7374
+[07:20:56] [EVAL] eval-050: FA=0.8571
+[07:20:56] [DONE] 报告已保存: C:\WinClaw_Vault\_metrics\eval\report_dryrun_20260726_072056.md
+[07:20:56] [DONE] 原始数据: C:\WinClaw_Vault\_metrics\eval\eval_raw_20260726_072056.json
