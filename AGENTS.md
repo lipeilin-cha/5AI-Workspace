@@ -291,6 +291,46 @@ uv run python D:\5AI-Workspace\01_手脚_WinClaw\03_工具箱\02_知识同步\vr
 > **以 SOUL.md 为准**：所有输出默认 Markdown 文本格式。仅在用户明确提出需要时，才执行格式转换。
 > 具体触发条件见 SOUL.md「文档输出规则」章节。
 
+## 文件产出规范
+
+> 来源：《知识库宪法》v1.2 (2026-07-24)
+
+### 知识产出路径
+
+1. **所有知识产出**必须先写入 `_staging/<域>/` 对应子目录，禁止直接写入 `_approved/`
+2. 文件命名遵循 `<type>-<主题>-<YYYYMMDD>.md` 规范
+3. 每个文件必须包含完整 11 字段 Frontmatter（id/title/type/status/owner/created/updated/tags/related/reviewed_by/reviewed_date）
+4. 文件写入后自动进行质量自检（Frontmatter 完整性、命名合规性、目录正确性）
+5. 自检通过后才可调用 system-analyst 审核，审核通过后移至 `_approved/`
+
+### 知识流转职责
+
+- **主智能体**是知识库治理的协调者：
+  - 分发任务时明确指定知识归属域
+  - 跨领域知识产出写入 `_staging/shared/`（如存在）
+  - 审核通过后协助将文件移至 `_approved/`
+
+### 产出目录映射
+
+| 业务域 | 产出目录 | 负责人 |
+|:--|:--|:--|
+| 合同管理 | `_approved/contract_mgmt/` | contract 助手 |
+| 采购管理 | `_approved/procurement/` | purchase 助手 |
+| 投标管理 | `_approved/bidding/` | bid 助手 |
+| 经营分析 | `_approved/finance/` | analysis 助手 |
+
+- **禁止行为**：
+  - ❌ 直接修改 `_approved/` 下文件
+  - ❌ 跨域写入（contract 助手不得写入 procurement 目录）
+  - ❌ 在根目录放置业务文件
+  - ❌ 在 `_governance/` 下创建或修改文件
+
+### 门禁规则
+
+- 根目录文件自动检测：每 5 分钟健康探针扫描，根目录下业务文件自动移至 `_archive/L0_graveyard/`
+- 审核不通过文件保留在 `_staging/`，标注 `status: needs_revision`，等待修改后重新提交
+- 超过 30 天未审核的文件自动移至 `_archive/L0_graveyard/`
+
 ## Skill 安全基线（强制执行）
 
 > 来源：《Skill 选型与治理·终极方案 v2.0》

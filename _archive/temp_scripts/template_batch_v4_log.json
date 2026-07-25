@@ -1,0 +1,1274 @@
+[
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\①物资采购合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-01-物资采购合同-20260710.md",
+    "size": 35292,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 12642,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件一-标的物清单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-标的物清单-20260710.md",
+    "size": 2235,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件三-任务单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-任务单-20260710.md",
+    "size": 2042,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件二-结算单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-结算单-20260710.md",
+    "size": 1564,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件四-验收单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-验收单-20260710.md",
+    "size": 2395,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\①物资采购合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-01-物资采购合同-20260710.md",
+    "size": 35598,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件一-标的物清单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-标的物清单-20260710.md",
+    "size": 2701,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件三-任务单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-任务单-20260710.md",
+    "size": 2303,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件二-结算单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-结算单-20260710.md",
+    "size": 1917,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件四-验收单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-验收单-20260710.md",
+    "size": 2753,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\②设备采购合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-02-设备采购合同-20260710.md",
+    "size": 45210,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 8534,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件一-设备清单及报价（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-设备清单及报价-20260710.md",
+    "size": 1661,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件三-备品备件清单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-备品备件清单-20260710.md",
+    "size": 1596,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件二-设备技术规格书（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-设备技术规格书-20260710.md",
+    "size": 2725,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件五-设备验收单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-设备验收单-20260710.md",
+    "size": 4359,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件六-培训计划与售后服务承诺书（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-培训计划与售后服务承诺书-20260710.md",
+    "size": 3292,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件四-安装调试方案（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-安装调试方案-20260710.md",
+    "size": 3031,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\②设备采购合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-02-设备采购合同-20260710.md",
+    "size": 46030,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件一-设备清单及报价（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-设备清单及报价-20260710.md",
+    "size": 1989,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件三-备品备件清单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-备品备件清单-20260710.md",
+    "size": 1770,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件二-设备技术规格书（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-设备技术规格书-20260710.md",
+    "size": 3357,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件五-设备验收单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-设备验收单-20260710.md",
+    "size": 4881,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件六-培训计划与售后服务承诺书（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-培训计划与售后服务承诺书-20260710.md",
+    "size": 3519,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件四-安装调试方案（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-安装调试方案-20260710.md",
+    "size": 4077,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\③设备维修合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-03-设备维修合同-20260710.md",
+    "size": 39786,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 6096,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\附件一-维修设备清单（含备件报价）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-维修设备清单-20260710.md",
+    "size": 3415,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\附件七-巡检计划表与故障响应矩阵.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件七-巡检计划表与故障响应矩阵-20260710.md",
+    "size": 7969,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\附件三-维修进度计划.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-维修进度计划-20260710.md",
+    "size": 3180,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\附件二-维修范围与技术标准.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-维修范围与技术标准-20260710.md",
+    "size": 4124,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\附件五-安全生产管理协议.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-安全生产管理协议-20260710.md",
+    "size": 5444,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\附件八-维修验收单.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件八-维修验收单-20260710.md",
+    "size": 3684,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\附件六-有限空间作业方案.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-有限空间作业方案-20260710.md",
+    "size": 6100,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\附件四-验收标准.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-验收标准-20260710.md",
+    "size": 4427,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\③设备维修合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-03-设备维修合同-20260710.md",
+    "size": 12140,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件一-维修设备清单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-维修设备清单-20260710.md",
+    "size": 4112,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件七-巡检计划表与故障响应矩阵（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件七-巡检计划表与故障响应矩阵-20260710.md",
+    "size": 4738,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件三-维修进度计划（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-维修进度计划-20260710.md",
+    "size": 2366,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件二-维修范围与技术标准（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-维修范围与技术标准-20260710.md",
+    "size": 3099,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-安全生产管理协议-20260710.md",
+    "size": 2498,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件八-维修验收单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件八-维修验收单-20260710.md",
+    "size": 1518,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件六-有限空间作业方案（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-有限空间作业方案-20260710.md",
+    "size": 6261,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件四-验收标准（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-验收标准-20260710.md",
+    "size": 2314,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\④零星工程维修合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-04-零星工程维修合同-20260710.md",
+    "size": 39504,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 8100,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\附件一-维修工程清单及单价（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-维修工程清单及单价-20260710.md",
+    "size": 7795,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\附件七-有限空间作业专项方案（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件七-有限空间作业专项方案-20260710.md",
+    "size": 8077,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\附件三-安全文明施工协议（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-安全文明施工协议-20260710.md",
+    "size": 9281,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\附件二-技术标准与验收规范（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-技术标准与验收规范-20260710.md",
+    "size": 7063,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\附件五-施工任务单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-施工任务单-20260710.md",
+    "size": 3994,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\附件六-工程量确认单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-工程量确认单-20260710.md",
+    "size": 4581,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\附件四-工程质量保修书（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-工程质量保修书-20260710.md",
+    "size": 4494,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\示例版\\④零星工程维修合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-04-零星工程维修合同-20260710.md",
+    "size": 4445,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\示例版\\附件一-维修工程清单及单价（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-维修工程清单及单价-20260710.md",
+    "size": 5763,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\示例版\\附件七-有限空间作业专项方案（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件七-有限空间作业专项方案-20260710.md",
+    "size": 6595,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\示例版\\附件三-安全文明施工协议（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-安全文明施工协议-20260710.md",
+    "size": 2696,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\示例版\\附件二-技术标准与验收规范（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-技术标准与验收规范-20260710.md",
+    "size": 4197,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\示例版\\附件五-施工任务单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-施工任务单-20260710.md",
+    "size": 4508,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\示例版\\附件六-工程量确认单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-工程量确认单-20260710.md",
+    "size": 3945,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\④零星工程维修合同\\示例版\\附件四-工程质量保修书（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-工程质量保修书-20260710.md",
+    "size": 1760,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\⑤检测技术服务合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-05-检测技术服务合同-20260710.md",
+    "size": 21684,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 8034,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件一-检测项目清单及单价（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-检测项目清单及单价-20260710.md",
+    "size": 1879,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件三-检测报告模板（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-检测报告模板-20260710.md",
+    "size": 3354,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件二-检测标准与方法（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-检测标准与方法-20260710.md",
+    "size": 1423,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件五-在线监测设备清单及运维要求（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-在线监测设备清单及运维要求-20260710.md",
+    "size": 2792,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-结算确认单-20260710.md",
+    "size": 2400,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件四-检测报告异议处理流程（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-检测报告异议处理流程-20260710.md",
+    "size": 6286,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\⑤检测技术服务合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-05-检测技术服务合同-20260710.md",
+    "size": 20904,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件一-检测项目清单及单价（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-检测项目清单及单价-20260710.md",
+    "size": 1927,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件三-检测报告模板（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-检测报告模板-20260710.md",
+    "size": 3616,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件二-检测标准与方法（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-检测标准与方法-20260710.md",
+    "size": 1922,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件五-在线监测设备清单及运维要求（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-在线监测设备清单及运维要求-20260710.md",
+    "size": 3492,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-结算确认单-20260710.md",
+    "size": 2616,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件四-检测报告异议处理流程（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-检测报告异议处理流程-20260710.md",
+    "size": 6284,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\⑥运输服务合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-06-运输服务合同-20260710.md",
+    "size": 21337,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 7315,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件一-运输范围与路线（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-运输范围与路线-20260710.md",
+    "size": 1141,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件三-运输交接单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-运输交接单-20260710.md",
+    "size": 1534,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-运输单价及费用说明-20260710.md",
+    "size": 1366,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件五-运输质量检查表（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-运输质量检查表-20260710.md",
+    "size": 1523,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-结算确认单-20260710.md",
+    "size": 1363,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-安全生产管理协议-20260710.md",
+    "size": 1283,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\⑥运输服务合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-06-运输服务合同-20260710.md",
+    "size": 16521,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件一-运输范围与路线（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-运输范围与路线-20260710.md",
+    "size": 1294,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件三-运输交接单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-运输交接单-20260710.md",
+    "size": 1260,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件二-运输单价及费用说明（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-运输单价及费用说明-20260710.md",
+    "size": 1295,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件五-运输质量检查表（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-运输质量检查表-20260710.md",
+    "size": 1318,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-结算确认单-20260710.md",
+    "size": 1296,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-安全生产管理协议-20260710.md",
+    "size": 1117,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\⑦处置服务合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-07-处置服务合同-20260710.md",
+    "size": 22793,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 6676,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件一-处置单价清单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-处置单价清单-20260710.md",
+    "size": 2111,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件七-处置方资质清单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件七-处置方资质清单-20260710.md",
+    "size": 2677,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件三-处置物交接单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-处置物交接单-20260710.md",
+    "size": 1941,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件二-技术标准与验收规范（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-技术标准与验收规范-20260710.md",
+    "size": 3691,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件五-有限空间作业方案（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-有限空间作业方案-20260710.md",
+    "size": 3175,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-结算确认单-20260710.md",
+    "size": 2635,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-安全生产管理协议-20260710.md",
+    "size": 3442,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\⑦处置服务合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-07-处置服务合同-20260710.md",
+    "size": 21794,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件一-处置单价清单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-处置单价清单-20260710.md",
+    "size": 2145,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件七-处置方资质清单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件七-处置方资质清单-20260710.md",
+    "size": 3266,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件三-处置物交接单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-处置物交接单-20260710.md",
+    "size": 2282,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件二-技术标准与验收规范（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-技术标准与验收规范-20260710.md",
+    "size": 3577,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件五-有限空间作业方案（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-有限空间作业方案-20260710.md",
+    "size": 3355,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-结算确认单-20260710.md",
+    "size": 3877,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-安全生产管理协议-20260710.md",
+    "size": 3625,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\⑧劳务服务合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-08-劳务服务合同-20260710.md",
+    "size": 20247,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 5110,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件一-甲方技术规范（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-甲方技术规范-20260710.md",
+    "size": 1142,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件三-工作条件与现场配合（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-工作条件与现场配合-20260710.md",
+    "size": 1280,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件二-劳务服务单价明细表（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-劳务服务单价明细表-20260710.md",
+    "size": 1293,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件五-安全生产管理协议（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-安全生产管理协议-20260710.md",
+    "size": 1233,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件六-工作成果验收单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-工作成果验收单-20260710.md",
+    "size": 1219,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件四-特种作业人员证书清单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-特种作业人员证书清单-20260710.md",
+    "size": 1235,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\⑧劳务服务合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-08-劳务服务合同-20260710.md",
+    "size": 19071,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件一-甲方技术规范（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-甲方技术规范-20260710.md",
+    "size": 1235,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件三-工作条件与现场配合（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-工作条件与现场配合-20260710.md",
+    "size": 1353,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件二-劳务服务单价明细表（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-劳务服务单价明细表-20260710.md",
+    "size": 1118,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-安全生产管理协议-20260710.md",
+    "size": 1146,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件六-工作成果验收单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件六-工作成果验收单-20260710.md",
+    "size": 1003,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件四-特种作业人员证书清单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-特种作业人员证书清单-20260710.md",
+    "size": 1098,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\⑨劳务派遣合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-09-劳务派遣合同-20260710.md",
+    "size": 10620,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 4588,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\附件一-派遣岗位说明书（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-派遣岗位说明书-20260710.md",
+    "size": 1385,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\附件二-派遣人员名册（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-派遣人员名册-20260710.md",
+    "size": 1247,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\示例版\\⑨劳务派遣合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-09-劳务派遣合同-20260710.md",
+    "size": 11124,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\示例版\\附件一-派遣岗位说明书（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-派遣岗位说明书-20260710.md",
+    "size": 1336,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\示例版\\附件二-派遣人员名册（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-派遣人员名册-20260710.md",
+    "size": 1396,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\⑩房屋土地租赁合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-10-房屋土地租赁合同-20260710.md",
+    "size": 19586,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 6863,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\附件一-租赁物交割清单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-租赁物交割清单-20260710.md",
+    "size": 1561,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\附件三-产权证明文件（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-产权证明文件-20260710.md",
+    "size": 1314,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\附件二-租赁物平面图（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-租赁物平面图-20260710.md",
+    "size": 1124,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\示例版\\⑩房屋土地租赁合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-10-房屋土地租赁合同-20260710.md",
+    "size": 15511,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\示例版\\附件一-租赁物交割清单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-租赁物交割清单-20260710.md",
+    "size": 1398,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\示例版\\附件三-产权证明文件（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-产权证明文件-20260710.md",
+    "size": 893,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\示例版\\附件二-租赁物平面图（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-租赁物平面图-20260710.md",
+    "size": 890,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\⑪车辆设备租赁合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-11-车辆设备租赁合同-20260710.md",
+    "size": 20492,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 5510,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件一-租赁物进退场签认单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-租赁物进退场签认单-20260710.md",
+    "size": 1226,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件三-安全生产管理协议（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-安全生产管理协议-20260710.md",
+    "size": 1183,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件二-租赁物台班确认单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-租赁物台班确认单-20260710.md",
+    "size": 1306,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附表一-租赁物丢失损坏赔偿标准（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附表一-租赁物丢失损坏赔偿标准-20260710.md",
+    "size": 1269,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附表二-租赁物维修标准（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附表二-租赁物维修标准-20260710.md",
+    "size": 1285,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\⑪车辆设备租赁合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-11-车辆设备租赁合同-20260710.md",
+    "size": 18049,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件一-租赁物进退场签认单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-租赁物进退场签认单-20260710.md",
+    "size": 990,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件三-安全生产管理协议（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-安全生产管理协议-20260710.md",
+    "size": 1025,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件二-租赁物台班确认单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-租赁物台班确认单-20260710.md",
+    "size": 1069,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附表一-租赁物丢失损坏赔偿标准（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附表一-租赁物丢失损坏赔偿标准-20260710.md",
+    "size": 1182,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附表二-租赁物维修标准（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附表二-租赁物维修标准-20260710.md",
+    "size": 1132,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-12-物业服务合同-20260710.md",
+    "size": 11743,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 5384,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件一-物业服务标准及质量要求（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-物业服务标准及质量要求-20260710.md",
+    "size": 1597,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件三-服务质量考核评分表（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-服务质量考核评分表-20260710.md",
+    "size": 1645,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件二-食堂餐饮服务细则（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-食堂餐饮服务细则-20260710.md",
+    "size": 1572,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件四-安全及保险要求（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-安全及保险要求-20260710.md",
+    "size": 1285,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\⑫物业服务合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-12-物业服务合同-20260710.md",
+    "size": 12668,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件一-物业服务标准及质量要求（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-物业服务标准及质量要求-20260710.md",
+    "size": 2006,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件三-服务质量考核评分表（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-服务质量考核评分表-20260710.md",
+    "size": 1753,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件二-食堂餐饮服务细则（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-食堂餐饮服务细则-20260710.md",
+    "size": 1652,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件四-安全及保险要求（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-安全及保险要求-20260710.md",
+    "size": 1271,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\⑬技术服务合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-13-技术服务合同-20260710.md",
+    "size": 12513,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 5552,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件一-服务水平协议SLA（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-服务水平协议SLA-20260710.md",
+    "size": 1717,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-验收标准及流程-20260710.md",
+    "size": 1349,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件二-技术需求说明书（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-技术需求说明书-20260710.md",
+    "size": 1230,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件四-知识产权及数据安全条款（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-知识产权及数据安全条款-20260710.md",
+    "size": 1686,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\⑬技术服务合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-13-技术服务合同-20260710.md",
+    "size": 14273,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件一-服务水平协议SLA（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-服务水平协议SLA-20260710.md",
+    "size": 1782,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件三-验收标准及流程（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-验收标准及流程-20260710.md",
+    "size": 1570,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件二-技术需求说明书（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-技术需求说明书-20260710.md",
+    "size": 1778,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件四-知识产权及数据安全条款（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-知识产权及数据安全条款-20260710.md",
+    "size": 1456,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\⑭保险合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-14-保险合同-20260710.md",
+    "size": 13878,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 5587,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件一-保险条款（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-保险条款-20260710.md",
+    "size": 809,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件三-投保单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-投保单-20260710.md",
+    "size": 1140,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件二-保险单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-保险单-20260710.md",
+    "size": 982,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件四-特别约定事项（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-特别约定事项-20260710.md",
+    "size": 848,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\⑭保险合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-14-保险合同-20260710.md",
+    "size": 14059,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件一-保险条款（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-保险条款-20260710.md",
+    "size": 1305,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件三-投保单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-投保单-20260710.md",
+    "size": 1155,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件二-保险单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-保险单-20260710.md",
+    "size": 921,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件四-特别约定事项（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-特别约定事项-20260710.md",
+    "size": 1196,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\⑮专业服务合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-15-专业服务合同-20260710.md",
+    "size": 31393,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 11145,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\附件一-服务范围与需求说明书（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-服务范围与需求说明书-20260710.md",
+    "size": 8020,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\附件三-服务进度与付款计划表（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-服务进度与付款计划表-20260710.md",
+    "size": 5468,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\附件二-项目团队配置表（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-项目团队配置表-20260710.md",
+    "size": 4732,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\附件五-授权委托书（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-授权委托书-20260710.md",
+    "size": 3164,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\附件四-履约评价表（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-履约评价表-20260710.md",
+    "size": 4411,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\⑮专业服务合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-15-专业服务合同-20260710.md",
+    "size": 25653,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\附件一-服务范围与需求说明书（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-服务范围与需求说明书-20260710.md",
+    "size": 4748,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\附件三-服务进度与付款计划表（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-服务进度与付款计划表-20260710.md",
+    "size": 4009,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\附件二-项目团队配置表（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-项目团队配置表-20260710.md",
+    "size": 4071,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\附件五-授权委托书（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件五-授权委托书-20260710.md",
+    "size": 1447,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\附件四-履约评价表（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-履约评价表-20260710.md",
+    "size": 4223,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\⑯综合采购框架合同（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-16-综合采购框架合同-20260710.md",
+    "size": 37036,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\合同使用说明.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-合同使用说明-20260710.md",
+    "size": 7465,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\综合采购框架合同（阶段四修改）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-综合采购框架合同-20260710.md",
+    "size": 37497,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\附件一-标的物清单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-标的物清单-20260710.md",
+    "size": 2560,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\附件三-任务单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-任务单-20260710.md",
+    "size": 2612,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\附件二-结算单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-结算单-20260710.md",
+    "size": 2252,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\附件四-验收单（制式版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-验收单-20260710.md",
+    "size": 2655,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\⑯综合采购框架合同（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-16-综合采购框架合同-20260710.md",
+    "size": 13425,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件一-标的物清单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件一-标的物清单-20260710.md",
+    "size": 2270,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件三-任务单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件三-任务单-20260710.md",
+    "size": 2008,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件二-结算单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件二-结算单-20260710.md",
+    "size": 2184,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件四-验收单（示例版）.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\template-附件四-验收单-20260710.md",
+    "size": 2156,
+    "status": "ok"
+  },
+  {
+    "src": "C:\\WinClaw_Vault\\_staging\\contract_mgmt\\03_合同模板\\制式合同编制工作手册.md",
+    "dest": "C:\\WinClaw_Vault\\_approved\\contract_mgmt\\rule-制式合同编制工作手册-20260710.md",
+    "size": 24458,
+    "status": "ok"
+  }
+]

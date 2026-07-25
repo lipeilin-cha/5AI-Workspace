@@ -11,14 +11,10 @@
             "id": "c8ba4f4d5026f6ce",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "主智能体-MOC.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "主智能体-MOC"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
             }
           }
         ]
@@ -171,19 +167,34 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "bases:新建数据库": false
+      "bases:新建数据库": false,
+      "obsidian-git:Open Git source control": false,
+      "templater-obsidian:Templater": false
     }
   },
   "active": "c8ba4f4d5026f6ce",
   "lastOpenFiles": [
+    "_approved/contract_mgmt/rule-劳务派遣审核标准-20260529.md",
+    "_approved/contract_mgmt/rule-劳务服务审核标准-20260529.md",
+    "_approved/contract_mgmt/rule-处置服务审核标准-20260529.md",
+    "_approved/contract_mgmt/rule-运输服务审核标准-20260529.md",
+    "_approved/contract_mgmt/rule-检测技术服务审核标准-20260529.md",
+    "_approved/contract_mgmt/rule-零星工程维修审核标准-20260529.md",
+    "_approved/contract_mgmt/rule-设备维修审核标准-20260529.md",
+    "_approved/contract_mgmt/rule-设备采购审核标准-20260529.md",
+    "_approved/contract_mgmt/rule-物资采购审核标准-20260529.md",
+    "_approved/contract_mgmt/note-合同术语与定义-20260529.md",
+    "_approved/contract_mgmt/rule-合同编码体系-20260529.md",
+    "_approved/contract_mgmt/rule-合同台账字段定义-20260602.md",
+    "_approved/contract_mgmt/rule-合同分类与模板映射-20260529.md",
+    "_approved/contract_mgmt/note-公司信息-20260529.md",
+    "_approved/contract_mgmt/rule-七阶段流程SOP-20260724.md",
     "_approved/业务知识库/01_合同管理/02_规则库/审核标准/⑬类-技术服务审核标准.md",
     "_approved/业务知识库/01_合同管理/02_规则库/审核标准/⑫类-物业服务审核标准.md",
     "_approved/业务知识库/01_合同管理/02_规则库/审核标准/⑪类-车辆设备审核标准.md",
@@ -195,12 +206,6 @@
     "_approved/业务知识库/01_合同管理/02_规则库/审核标准/⑤类-检测技术服务审核标准.md",
     "_approved/业务知识库/01_合同管理/02_规则库/审核标准/④类-零星工程维修审核标准.md",
     "_approved/业务知识库/01_合同管理/02_规则库/审核标准/③类-设备维修审核标准.md",
-    "_approved/业务知识库/01_合同管理/02_规则库/审核标准/②类-设备采购审核标准.md",
-    "投标管理-MOC.md",
-    "经营分析-MOC.md",
-    "合同管理-MOC.md",
-    "采购管理-MOC.md",
-    "Resources/知识索引.md",
     "_staging/待审核规则/新建 文本文档.txt",
     "Scripts/git_submit.js",
     "Scripts/frontmatter_check.js",

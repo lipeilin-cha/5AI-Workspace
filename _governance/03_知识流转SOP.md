@@ -52,10 +52,10 @@
 **步骤 1：确定知识类型和业务域**
 
 智能体根据任务性质确定知识归属：
-- 合同相关 → `contract` 智能体 → `_staging/业务知识库/contract_mgmt/`
-- 采购相关 → `procurement` 智能体 → `_staging/业务知识库/procurement/`
-- 投标相关 → `bid` 智能体 → `_staging/业务知识库/bidding/`
-- 经营分析 → `analysis` 智能体 → `_staging/业务知识库/finance/`
+- 合同相关 → `contract` 智能体 → `_staging/contract_mgmt/`
+- 采购相关 → `procurement` 智能体 → `_staging/procurement/`
+- 投标相关 → `bid` 智能体 → `_staging/bidding/`
+- 经营分析 → `analysis` 智能体 → `_staging/finance/`
 
 **步骤 2：创建文件**
 
@@ -106,7 +106,7 @@ related: []
 
 **步骤 1：扫描待审队列**
 
-system-analyst 定期（每日或收到审核请求时）扫描 `_staging/业务知识库/` 下所有 `status: staging` 的文件。
+system-analyst 定期（每日或收到审核请求时）扫描 `_staging/` 下所有 `status: staging` 的文件。
 
 **步骤 2：审核维度**
 
@@ -122,7 +122,7 @@ system-analyst 定期（每日或收到审核请求时）扫描 `_staging/业务
 
 #### A. 审核通过
 
-1. 移动文件：`_staging/<域>/xxx.md` → `_approved/业务知识库/<域>/xxx.md`
+1. 移动文件：`_staging/<域>/xxx.md` → `_approved/<域>/xxx.md`
 2. 更新 Frontmatter：
    ```yaml
    status: approved
@@ -228,11 +228,11 @@ Get-ChildItem -Path "C:\WinClaw_Vault\_staging" -Recurse -Filter "*.md" |
   Where-Object { (Select-String -Path $_.FullName -Pattern "^status: staging" -Quiet) }
 
 # 移动文件（审核通过）
-Move-Item -Path "C:\WinClaw_Vault\_staging\业务知识库\contract_mgmt\xxx.md" `
-            -Destination "C:\WinClaw_Vault\_approved\业务知识库\contract_mgmt\xxx.md"
+Move-Item -Path "C:\WinClaw_Vault\_staging\contract_mgmt\xxx.md" `
+            -Destination "C:\WinClaw_Vault\_approved\contract_mgmt\xxx.md"
 
 # 移动文件（归档）
-Move-Item -Path "C:\WinClaw_Vault\_approved\业务知识库\contract_mgmt\xxx.md" `
+Move-Item -Path "C:\WinClaw_Vault\_approved\contract_mgmt\xxx.md" `
             -Destination "C:\WinClaw_Vault\_archive\L0_graveyard\[ARCHIVED]-xxx.md"
 
 # 扫描根目录业务文件
@@ -247,8 +247,8 @@ Get-ChildItem -Path "C:\WinClaw_Vault\_staging\temp" -File |
 ### 4.2 文件移动方向规则
 
 ```
-_staging/<域>/ → _approved/业务知识库/<域>/    (审核通过)
-_staging/<域>/ → _staging/quarantine/<域>/      (审核不通过，隔离)
+_staging/<域>/ → _approved/<域>/    (审核通过)
+_staging/<域>/ → _staging/quarantine/      (审核不通过，隔离)
 _staging/<域>/ → _archive/L0_graveyard/          (超期未审核)
 _approved/<域>/ → _archive/L0_graveyard/         (被替代归档)
 根目录 → _archive/L0_graveyard/                  (门禁回收)
