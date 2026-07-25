@@ -1,16 +1,15 @@
 ---
-id: contract-七阶段流程SOP
-type: knowledge
+id: sop-七阶段流程SOP
+type: sop
 domain: 合同管理
 subdomain: 合同管理
 version: 1.0
 effective_date: 2026-06-24
-source: 合同助手 knowledge/ 迁移
+source: "合同助手 knowledge/ 迁移"
 trust_level: L1
 automation_ready: false
 last_referenced_at: null
 ---
-
 # 七阶段合同编制 SOP
 
 > 更新日期：2026-05-29 | 版本：V2.0

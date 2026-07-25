@@ -1,6 +1,6 @@
 ---
-id: 合同素材库_README-md
-type: 模板
+id: template-md
+type: template
 domain: 合同管理
 status: active
 version: 1.0

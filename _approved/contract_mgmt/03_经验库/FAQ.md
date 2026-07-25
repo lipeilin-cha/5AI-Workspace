@@ -1,16 +1,15 @@
 ---
-id: contract-FAQ
-type: case
+id: sop-FAQ
+type: sop
 domain: 合同管理
 subdomain: 合同管理
 version: 1.0
 effective_date: 2026-06-24
-source: 合同助手 knowledge/ 迁移
+source: "合同助手 knowledge/ 迁移"
 trust_level: L1
 automation_ready: false
 last_referenced_at: null
 ---
-
 # FAQ — 合同管理常见问题
 
 > 更新频率：每次老板/业务部门提出新问题时自动追加 | 自动化入库

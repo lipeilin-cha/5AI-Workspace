@@ -1,6 +1,6 @@
 ---
-id: 附件一-服务水平协议SLA-制式版--md
-type: 模板
+id: doc-服务水平协议SLA-制式版--md
+type: doc
 domain: 合同管理
 status: active
 version: 1.0

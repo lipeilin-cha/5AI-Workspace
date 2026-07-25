@@ -1,6 +1,6 @@
 ---
-id: KNOWLEDGE-md
-type: 通用
+id: sop-md
+type: sop
 domain: 合同管理
 status: active
 version: 1.0
