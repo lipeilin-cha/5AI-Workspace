@@ -105,3 +105,128 @@
 [07:20:56] [EVAL] eval-050: FA=0.8571
 [07:20:56] [DONE] 报告已保存: C:\WinClaw_Vault\_metrics\eval\report_dryrun_20260726_072056.md
 [07:20:56] [DONE] 原始数据: C:\WinClaw_Vault\_metrics\eval\eval_raw_20260726_072056.json
+[09:08:25] [INIT] 加载 50 个问题
+[09:08:25] [INIT] 快速模式：前10题
+[09:08:26] [INIT] 索引 462 个文件
+[09:08:26] [EVAL] eval-001: FA=0.3404
+[09:08:26] [EVAL] eval-002: FA=0.5647
+[09:08:26] [EVAL] eval-003: FA=0.7451
+[09:08:27] [EVAL] eval-004: FA=0.8869
+[09:08:27] [EVAL] eval-005: FA=0.3429
+[09:08:27] [EVAL] eval-006: FA=0.7048
+[09:08:27] [EVAL] eval-007: FA=0.5000
+[09:08:27] [EVAL] eval-008: FA=0.1571
+[09:08:28] [EVAL] eval-009: FA=0.5485
+[09:08:28] [EVAL] eval-010: FA=0.3934
+[09:08:28] [DONE] 报告: C:\WinClaw_Vault\_metrics\eval\report_dryrun_20260726_090828.md
+[09:08:28] [DONE] JSON: C:\WinClaw_Vault\_metrics\eval\eval_raw_20260726_090828.json
+[09:08:43] [INIT] 加载 50 个问题
+[09:08:43] [INIT] 快速模式：前10题
+[09:08:44] [INIT] 索引 462 个文件
+[09:08:44] [EVAL] eval-001: FA=0.3404
+[09:08:44] [EVAL] eval-002: FA=0.5647
+[09:08:44] [EVAL] eval-003: FA=0.7451
+[09:08:45] [EVAL] eval-004: FA=0.8869
+[09:08:45] [EVAL] eval-005: FA=0.3429
+[09:08:45] [EVAL] eval-006: FA=0.7048
+[09:08:45] [EVAL] eval-007: FA=0.5000
+[09:08:45] [EVAL] eval-008: FA=0.1571
+[09:08:45] [EVAL] eval-009: FA=0.5485
+[09:08:45] [EVAL] eval-010: FA=0.3934
+[09:08:45] [ALERT] RED: ❌ 趋势熔断触发：连续 3 个月 FA 均值 < 0.65（最近: 0.5485, 0.3934, 0.5149）
+[09:08:45] [GAP] 检测到 4 个知识缺口
+[09:08:45] [GAP_PROPOSAL] 已生成: gap-eval_001-2026-07-26.md
+[09:08:45] [GAP_PROPOSAL] 已生成: gap-eval_005-2026-07-26.md
+[09:08:45] [GAP_PROPOSAL] 已生成: gap-eval_008-2026-07-26.md
+[09:08:45] [GAP_PROPOSAL] 已生成: gap-eval_010-2026-07-26.md
+[09:08:45] [SEMANTIC_CONFLICT] 🚨 语义冲突 628 对，告警: CRITICAL_SEMANTIC_CONFLICT_2026-07-26_090845.md
+[09:08:45] [LOCK] 🚫 自动修剪和 FAQ 入库已暂停（语义冲突锁）
+[09:08:45] [DONE] 报告: C:\WinClaw_Vault\_metrics\eval\report_dryrun_20260726_090845.md
+[09:08:45] [DONE] JSON: C:\WinClaw_Vault\_metrics\eval\eval_raw_20260726_090845.json
+[09:09:16] [INIT] 加载 50 个问题
+[09:09:16] [INIT] 快速模式：前10题
+[09:09:17] [INIT] 索引 462 个文件
+[09:09:17] [EVAL] eval-001: FA=0.3404
+[09:09:17] [EVAL] eval-002: FA=0.5647
+[09:09:17] [EVAL] eval-003: FA=0.7451
+[09:09:17] [EVAL] eval-004: FA=0.8869
+[09:09:17] [EVAL] eval-005: FA=0.3429
+[09:09:18] [EVAL] eval-006: FA=0.7048
+[09:09:18] [EVAL] eval-007: FA=0.5000
+[09:09:18] [EVAL] eval-008: FA=0.1571
+[09:09:18] [EVAL] eval-009: FA=0.5485
+[09:09:18] [EVAL] eval-010: FA=0.3934
+[09:09:18] [ALERT] RED: ❌ 趋势熔断触发：连续 3 个月 FA 均值 < 0.65（最近: 0.5485, 0.3934, 0.5149）
+[09:09:18] [GAP] 检测到 4 个知识缺口
+[09:09:18] [GAP_PROPOSAL] 已生成: gap-eval_001-2026-07-26.md
+[09:09:18] [GAP_PROPOSAL] 已生成: gap-eval_005-2026-07-26.md
+[09:09:18] [GAP_PROPOSAL] 已生成: gap-eval_008-2026-07-26.md
+[09:09:18] [GAP_PROPOSAL] 已生成: gap-eval_010-2026-07-26.md
+[09:10:33] [INIT] 加载 50 个问题
+[09:10:33] [INIT] 快速模式
+[09:10:34] [INIT] 索引 462 个文件
+[09:10:34] [EVAL] eval-001: FA=0.3404
+[09:10:34] [EVAL] eval-002: FA=0.5647
+[09:10:34] [EVAL] eval-003: FA=0.7451
+[09:10:34] [EVAL] eval-004: FA=0.8869
+[09:10:34] [EVAL] eval-005: FA=0.3429
+[09:10:35] [EVAL] eval-006: FA=0.7048
+[09:10:35] [EVAL] eval-007: FA=0.5000
+[09:10:35] [EVAL] eval-008: FA=0.1571
+[09:10:35] [EVAL] eval-009: FA=0.5485
+[09:10:35] [EVAL] eval-010: FA=0.3934
+[09:10:35] [ALERT] RED: 趋势熔断：连续 3 个月 FA < 0.65 (最近: 0.5485, 0.3934, 0.5149)
+[09:10:35] [GAP] 检测到 4 个知识缺口
+[09:10:35] [GAP_PROPOSAL] 已生成: gap-eval_001-2026-07-26.md
+[09:10:35] [GAP_PROPOSAL] 已生成: gap-eval_005-2026-07-26.md
+[09:10:35] [GAP_PROPOSAL] 已生成: gap-eval_008-2026-07-26.md
+[09:10:35] [GAP_PROPOSAL] 已生成: gap-eval_010-2026-07-26.md
+[09:10:35] [SEMANTIC_CONFLICT] 语义冲突 316 对
+[09:10:35] [LOCK] 自动修剪和 FAQ 入库已暂停（语义冲突锁）
+[09:10:35] [DONE] 报告: C:\WinClaw_Vault\_metrics\eval\report_dryrun_20260726_091035.md
+[09:10:35] [DONE] JSON: C:\WinClaw_Vault\_metrics\eval\eval_raw_20260726_091035.json
+[09:10:55] [INIT] 加载 50 个问题
+[09:10:55] [INIT] 快速模式
+[09:10:55] [INIT] 索引 462 个文件
+[09:10:55] [EVAL] eval-001: FA=0.3404
+[09:10:55] [EVAL] eval-002: FA=0.5647
+[09:10:56] [EVAL] eval-003: FA=0.7451
+[09:10:56] [EVAL] eval-004: FA=0.8869
+[09:10:56] [EVAL] eval-005: FA=0.3429
+[09:10:56] [EVAL] eval-006: FA=0.7048
+[09:10:57] [EVAL] eval-007: FA=0.5000
+[09:10:57] [EVAL] eval-008: FA=0.1571
+[09:10:57] [EVAL] eval-009: FA=0.5485
+[09:10:57] [EVAL] eval-010: FA=0.3934
+[09:10:57] [ALERT] RED: 趋势熔断：连续 3 个月 FA < 0.65 (最近: 0.5485, 0.3934, 0.5149)
+[09:10:57] [GAP] 检测到 4 个知识缺口
+[09:10:57] [GAP_PROPOSAL] 已生成: gap-eval_001-2026-07-26.md
+[09:10:57] [GAP_PROPOSAL] 已生成: gap-eval_005-2026-07-26.md
+[09:10:57] [GAP_PROPOSAL] 已生成: gap-eval_008-2026-07-26.md
+[09:10:57] [GAP_PROPOSAL] 已生成: gap-eval_010-2026-07-26.md
+[09:10:57] [SEMANTIC_CONFLICT] 语义冲突 31 对
+[09:10:57] [LOCK] 自动修剪和 FAQ 入库已暂停（语义冲突锁）
+[09:10:57] [DONE] 报告: C:\WinClaw_Vault\_metrics\eval\report_dryrun_20260726_091057.md
+[09:10:57] [DONE] JSON: C:\WinClaw_Vault\_metrics\eval\eval_raw_20260726_091057.json
+[09:11:20] [INIT] 加载 50 个问题
+[09:11:20] [INIT] 快速模式
+[09:11:20] [INIT] 索引 462 个文件
+[09:11:20] [EVAL] eval-001: FA=0.3404
+[09:11:21] [EVAL] eval-002: FA=0.5647
+[09:11:21] [EVAL] eval-003: FA=0.7451
+[09:11:21] [EVAL] eval-004: FA=0.8869
+[09:11:21] [EVAL] eval-005: FA=0.3429
+[09:11:21] [EVAL] eval-006: FA=0.7048
+[09:11:22] [EVAL] eval-007: FA=0.5000
+[09:11:22] [EVAL] eval-008: FA=0.1571
+[09:11:22] [EVAL] eval-009: FA=0.5485
+[09:11:22] [EVAL] eval-010: FA=0.3934
+[09:11:22] [ALERT] RED: 趋势熔断：连续 3 个月 FA < 0.65 (最近: 0.5485, 0.3934, 0.5149)
+[09:11:22] [GAP] 检测到 4 个知识缺口
+[09:11:22] [GAP_PROPOSAL] 已生成: gap-eval_001-2026-07-26.md
+[09:11:22] [GAP_PROPOSAL] 已生成: gap-eval_005-2026-07-26.md
+[09:11:22] [GAP_PROPOSAL] 已生成: gap-eval_008-2026-07-26.md
+[09:11:22] [GAP_PROPOSAL] 已生成: gap-eval_010-2026-07-26.md
+[09:11:22] [SEMANTIC_CONFLICT] 无语义冲突（未检测到高确信度矛盾）
+[09:11:22] [DONE] 报告: C:\WinClaw_Vault\_metrics\eval\report_dryrun_20260726_091122.md
+[09:11:22] [DONE] JSON: C:\WinClaw_Vault\_metrics\eval\eval_raw_20260726_091122.json

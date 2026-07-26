@@ -1,0 +1,3361 @@
+[
+  {
+    "hits": 14,
+    "weighted_sum": 88.0,
+    "domains": [
+      "procurement",
+      "bidding",
+      "contract_mgmt",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-003",
+        "question": "雄安北排公司的全称是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-008",
+        "question": "公司信息文件中，雄安北排公司的性质是否已填写？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-017",
+        "question": "雄安北排采购管理办法的制定依据是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-018",
+        "question": "采购管理办法中，采购管理职能部门是哪个部门？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-019",
+        "question": "公司采购管理原则包含哪些内容？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-022",
+        "question": "采购领导小组的组长由谁担任？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-023",
+        "question": "供应商报价行为库记录了哪些指标？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-029",
+        "question": "废标条款中，资格废标项包含哪些内容？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-032",
+        "question": "投标管理办法中，哪些情况属于形式废标？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-033",
+        "question": "雄安京水公司历史上中标了几个项目？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-035",
+        "question": "投标管理涉及的四大核心品类是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-037",
+        "question": "投标管理工作区的管理规则要求采用什么工作方法？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-038",
+        "question": "投标报价中如何处理暂列金和暂估价？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-047",
+        "question": "单一客户占比超过多少触发预警？该指标反映什么风险？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      2,
+      1,
+      2,
+      3,
+      1,
+      1,
+      3,
+      4,
+      2,
+      1,
+      5,
+      3,
+      2,
+      5
+    ],
+    "domain": "procurement",
+    "type": "reg",
+    "title": "",
+    "name": "雄安北排公司_招标采购管理规定",
+    "rel_path": "procurement\\05_制度法规\\雄安北排公司_招标采购管理规定.md",
+    "dominance": 0.067692,
+    "avg_rank": 2.5,
+    "cross_domain": 4
+  },
+  {
+    "hits": 8,
+    "weighted_sum": 57.0,
+    "domains": [
+      "procurement",
+      "contract_mgmt",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-006",
+        "question": "物资采购合同（制式版）中，逾期付款违约金的计算标准是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-007",
+        "question": "设备采购合同的附件包含哪些文件？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-012",
+        "question": "合同分类中'①物资采购合同'的英文缩写是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-013",
+        "question": "制式合同编制工作手册的内容适用于哪些合同类型？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-022",
+        "question": "采购领导小组的组长由谁担任？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-024",
+        "question": "采购管理办法中，合同期限一般是多久？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-025",
+        "question": "采购领导小组的成员构成和主要职责是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-050",
+        "question": "项目利润率的定义和用途是什么？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      1,
+      3,
+      1,
+      2,
+      3,
+      4,
+      1,
+      2
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "①物资采购合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\①物资采购合同（制式版）.md",
+    "dominance": 0.043846,
+    "avg_rank": 2.12,
+    "cross_domain": 3
+  },
+  {
+    "hits": 7,
+    "weighted_sum": 54.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-028",
+        "question": "废标条款清单中，F01条款是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-029",
+        "question": "废标条款中，资格废标项包含哪些内容？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-030",
+        "question": "投标报价废标的B01条款是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-031",
+        "question": "废标条款中，法律禁止项包含哪些违法行为？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-032",
+        "question": "投标管理办法中，哪些情况属于形式废标？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-034",
+        "question": "投标工作中，★号技术条款如何处理？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-038",
+        "question": "投标报价中如何处理暂列金和暂估价？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      2,
+      2,
+      2,
+      1,
+      4,
+      1,
+      1
+    ],
+    "domain": "procurement",
+    "type": "reg",
+    "title": "",
+    "name": "中华人民共和国招标投标法实施条例",
+    "rel_path": "procurement\\05_制度法规\\4.法规\\中华人民共和国招标投标法实施条例.md",
+    "dominance": 0.041538,
+    "avg_rank": 1.86,
+    "cross_domain": 1
+  },
+  {
+    "hits": 8,
+    "weighted_sum": 48.0,
+    "domains": [
+      "procurement",
+      "bidding",
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-003",
+        "question": "雄安北排公司的全称是什么？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-008",
+        "question": "公司信息文件中，雄安北排公司的性质是否已填写？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-017",
+        "question": "雄安北排采购管理办法的制定依据是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-018",
+        "question": "采购管理办法中，采购管理职能部门是哪个部门？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-019",
+        "question": "公司采购管理原则包含哪些内容？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-022",
+        "question": "采购领导小组的组长由谁担任？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-024",
+        "question": "采购管理办法中，合同期限一般是多久？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-032",
+        "question": "投标管理办法中，哪些情况属于形式废标？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      3,
+      4,
+      1,
+      1,
+      2,
+      2,
+      3,
+      5
+    ],
+    "domain": "procurement",
+    "type": "reg",
+    "title": "",
+    "name": "雄安北排公司_采购管理办法",
+    "rel_path": "procurement\\05_制度法规\\雄安北排公司_采购管理办法.md",
+    "dominance": 0.036923,
+    "avg_rank": 2.62,
+    "cross_domain": 3
+  },
+  {
+    "hits": 5,
+    "weighted_sum": 42.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-039",
+        "question": "KPI核心指标中，营收达成率的警戒线是多少？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-041",
+        "question": "净利润率的计算方式和预警条件是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-046",
+        "question": "黄色预警的触发条件是什么？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-049",
+        "question": "人均产值的计算公式是什么？警戒线是多少？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-050",
+        "question": "项目利润率的定义和用途是什么？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1,
+      1,
+      3,
+      2,
+      1
+    ],
+    "domain": "finance",
+    "type": "rule",
+    "title": "",
+    "name": "KPI指标体系",
+    "rel_path": "finance\\01_基础库\\KPI指标体系.md",
+    "dominance": 0.032308,
+    "avg_rank": 1.6,
+    "cross_domain": 1
+  },
+  {
+    "hits": 6,
+    "weighted_sum": 41.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-028",
+        "question": "废标条款清单中，F01条款是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-029",
+        "question": "废标条款中，资格废标项包含哪些内容？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-030",
+        "question": "投标报价废标的B01条款是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-031",
+        "question": "废标条款中，法律禁止项包含哪些违法行为？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-034",
+        "question": "投标工作中，★号技术条款如何处理？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-036",
+        "question": "废标条款清单中，响应性废标X05条款是什么？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1,
+      5,
+      1,
+      2,
+      4,
+      1
+    ],
+    "domain": "bidding",
+    "type": "rule",
+    "title": "",
+    "name": "废标条款清单",
+    "rel_path": "bidding\\02_规则库\\废标条款清单.md",
+    "dominance": 0.031538,
+    "avg_rank": 2.33,
+    "cross_domain": 1
+  },
+  {
+    "hits": 4,
+    "weighted_sum": 40.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-001",
+        "question": "合同七阶段编制流程的六个评审节点分别是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-002",
+        "question": "合同编码采用什么格式？各字段代表什么含义？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-004",
+        "question": "公司共编制了多少类制式合同模板？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-013",
+        "question": "制式合同编制工作手册的内容适用于哪些合同类型？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "domain": "contract_mgmt",
+    "type": "sop",
+    "title": "",
+    "name": "制式合同编制工作手册",
+    "rel_path": "contract_mgmt\\03_合同模板\\制式合同编制工作手册.md",
+    "dominance": 0.030769,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 7,
+    "weighted_sum": 40.0,
+    "domains": [
+      "procurement",
+      "contract_mgmt",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-004",
+        "question": "公司共编制了多少类制式合同模板？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-020",
+        "question": "供应商升降级规则中，什么情况会直接降为E级？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-039",
+        "question": "KPI核心指标中，营收达成率的警戒线是多少？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-040",
+        "question": "毛利率的警戒线是多少？低于该值触发什么级别的预警？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-041",
+        "question": "净利润率的计算方式和预警条件是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-042",
+        "question": "应收账款周转天数超过多少天会触发预警？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-049",
+        "question": "人均产值的计算公式是什么？警戒线是多少？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      4,
+      3,
+      4,
+      3,
+      2,
+      2,
+      1
+    ],
+    "domain": "contract_mgmt",
+    "type": "template",
+    "title": "",
+    "name": "④零星工程维修合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\④零星工程维修合同（制式版）.md",
+    "dominance": 0.030769,
+    "avg_rank": 2.71,
+    "cross_domain": 3
+  },
+  {
+    "hits": 8,
+    "weighted_sum": 40.0,
+    "domains": [
+      "procurement",
+      "contract_mgmt",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-006",
+        "question": "物资采购合同（制式版）中，逾期付款违约金的计算标准是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-007",
+        "question": "设备采购合同的附件包含哪些文件？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-009",
+        "question": "哪些合同的示例版包含'标的物清单'附件？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-012",
+        "question": "合同分类中'①物资采购合同'的英文缩写是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-022",
+        "question": "采购领导小组的组长由谁担任？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-024",
+        "question": "采购管理办法中，合同期限一般是多久？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-025",
+        "question": "采购领导小组的成员构成和主要职责是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-050",
+        "question": "项目利润率的定义和用途是什么？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      2,
+      4,
+      2,
+      2,
+      4,
+      5,
+      2,
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "①物资采购合同（示例版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\①物资采购合同（示例版）.md",
+    "dominance": 0.030769,
+    "avg_rank": 3.0,
+    "cross_domain": 3
+  },
+  {
+    "hits": 7,
+    "weighted_sum": 40.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-040",
+        "question": "毛利率的警戒线是多少？低于该值触发什么级别的预警？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-042",
+        "question": "应收账款周转天数超过多少天会触发预警？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-044",
+        "question": "经营分析数据字典中核心指标的定义是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-045",
+        "question": "红色预警的触发条件和响应措施是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-046",
+        "question": "黄色预警的触发条件是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-047",
+        "question": "单一客户占比超过多少触发预警？该指标反映什么风险？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-048",
+        "question": "经营分析的维度有哪些？各维度的分析频率是多少？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      1,
+      3,
+      4,
+      2,
+      5,
+      2,
+      2
+    ],
+    "domain": "finance",
+    "type": "rule",
+    "title": "",
+    "name": "成本结构分析模型",
+    "rel_path": "finance\\02_规则库\\成本结构分析模型.md",
+    "dominance": 0.030769,
+    "avg_rank": 2.71,
+    "cross_domain": 1
+  },
+  {
+    "hits": 8,
+    "weighted_sum": 39.0,
+    "domains": [
+      "procurement",
+      "contract_mgmt",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-004",
+        "question": "公司共编制了多少类制式合同模板？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-006",
+        "question": "物资采购合同（制式版）中，逾期付款违约金的计算标准是什么？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-007",
+        "question": "设备采购合同的附件包含哪些文件？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-012",
+        "question": "合同分类中'①物资采购合同'的英文缩写是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-013",
+        "question": "制式合同编制工作手册的内容适用于哪些合同类型？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-022",
+        "question": "采购领导小组的组长由谁担任？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-025",
+        "question": "采购领导小组的成员构成和主要职责是什么？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-050",
+        "question": "项目利润率的定义和用途是什么？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      2,
+      3,
+      1,
+      4,
+      3,
+      5,
+      3,
+      4
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "②设备采购合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\②设备采购合同（制式版）.md",
+    "dominance": 0.03,
+    "avg_rank": 3.12,
+    "cross_domain": 3
+  },
+  {
+    "hits": 8,
+    "weighted_sum": 38.0,
+    "domains": [
+      "procurement",
+      "bidding",
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-003",
+        "question": "雄安北排公司的全称是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-008",
+        "question": "公司信息文件中，雄安北排公司的性质是否已填写？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-017",
+        "question": "雄安北排采购管理办法的制定依据是什么？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-018",
+        "question": "采购管理办法中，采购管理职能部门是哪个部门？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-019",
+        "question": "公司采购管理原则包含哪些内容？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-033",
+        "question": "雄安京水公司历史上中标了几个项目？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-037",
+        "question": "投标管理工作区的管理规则要求采用什么工作方法？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-038",
+        "question": "投标报价中如何处理暂列金和暂估价？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      4,
+      2,
+      3,
+      4,
+      3,
+      2,
+      4,
+      3
+    ],
+    "domain": "procurement",
+    "type": "reg",
+    "title": "",
+    "name": "雄安北排公司_非招标方式采购管理规定",
+    "rel_path": "procurement\\05_制度法规\\雄安北排公司_非招标方式采购管理规定.md",
+    "dominance": 0.029231,
+    "avg_rank": 3.12,
+    "cross_domain": 3
+  },
+  {
+    "hits": 5,
+    "weighted_sum": 30.0,
+    "domains": [
+      "procurement",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-015",
+        "question": "供应商分级体系中，A级供应商的标准是什么？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-023",
+        "question": "供应商报价行为库记录了哪些指标？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-026",
+        "question": "供应商能力画像模板包含哪些字段？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-044",
+        "question": "经营分析数据字典中核心指标的定义是什么？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-048",
+        "question": "经营分析的维度有哪些？各维度的分析频率是多少？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      3,
+      4,
+      2,
+      3,
+      1
+    ],
+    "domain": "bidding",
+    "type": "case",
+    "title": "",
+    "name": "中标数据分析库",
+    "rel_path": "bidding\\03_经验库\\中标数据分析库.md",
+    "dominance": 0.023077,
+    "avg_rank": 2.6,
+    "cross_domain": 2
+  },
+  {
+    "hits": 6,
+    "weighted_sum": 28.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-028",
+        "question": "废标条款清单中，F01条款是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-030",
+        "question": "投标报价废标的B01条款是什么？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-031",
+        "question": "废标条款中，法律禁止项包含哪些违法行为？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-032",
+        "question": "投标管理办法中，哪些情况属于形式废标？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-034",
+        "question": "投标工作中，★号技术条款如何处理？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-038",
+        "question": "投标报价中如何处理暂列金和暂估价？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4,
+      3,
+      3,
+      3,
+      2,
+      4
+    ],
+    "domain": "bidding",
+    "type": "reg",
+    "title": "",
+    "name": "中华人民共和国招标投标法",
+    "rel_path": "bidding\\05_制度法规\\中华人民共和国招标投标法.md",
+    "dominance": 0.021538,
+    "avg_rank": 3.17,
+    "cross_domain": 1
+  },
+  {
+    "hits": 3,
+    "weighted_sum": 27.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-015",
+        "question": "供应商分级体系中，A级供应商的标准是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-016",
+        "question": "供应商分级体系中，E级供应商是什么意思？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-021",
+        "question": "供应商分级维度的权重是如何分配的？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      1,
+      1,
+      2
+    ],
+    "domain": "procurement",
+    "type": "entity",
+    "title": "",
+    "name": "供应商分级体系",
+    "rel_path": "procurement\\01_基础库\\供应商分级体系.md",
+    "dominance": 0.020769,
+    "avg_rank": 1.33,
+    "cross_domain": 1
+  },
+  {
+    "hits": 5,
+    "weighted_sum": 26.0,
+    "domains": [
+      "procurement",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-015",
+        "question": "供应商分级体系中，A级供应商的标准是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-021",
+        "question": "供应商分级维度的权重是如何分配的？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-023",
+        "question": "供应商报价行为库记录了哪些指标？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-026",
+        "question": "供应商能力画像模板包含哪些字段？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-049",
+        "question": "人均产值的计算公式是什么？警戒线是多少？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      2,
+      1,
+      2,
+      5,
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "供应商评级与知识图谱方案",
+    "rel_path": "contract_mgmt\\03_经验库\\供应商评级与知识图谱方案.md",
+    "dominance": 0.02,
+    "avg_rank": 3.0,
+    "cross_domain": 2
+  },
+  {
+    "hits": 4,
+    "weighted_sum": 25.0,
+    "domains": [
+      "procurement",
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-003",
+        "question": "雄安北排公司的全称是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-008",
+        "question": "公司信息文件中，雄安北排公司的性质是否已填写？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-017",
+        "question": "雄安北排采购管理办法的制定依据是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-024",
+        "question": "采购管理办法中，合同期限一般是多久？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      1,
+      3,
+      4,
+      2
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "河北雄安北排水环境科技有限公司合同管理办法",
+    "name": "雄安北排_合同管理办法-2025",
+    "rel_path": "contract_mgmt\\05_制度法规\\雄安北排_合同管理办法-2025.md",
+    "dominance": 0.019231,
+    "avg_rank": 2.5,
+    "cross_domain": 2
+  },
+  {
+    "hits": 3,
+    "weighted_sum": 24.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-040",
+        "question": "毛利率的警戒线是多少？低于该值触发什么级别的预警？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-045",
+        "question": "红色预警的触发条件和响应措施是什么？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-046",
+        "question": "黄色预警的触发条件是什么？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      2,
+      1,
+      2
+    ],
+    "domain": "finance",
+    "type": "rule",
+    "title": "",
+    "name": "预警分级响应机制",
+    "rel_path": "finance\\02_规则库\\预警分级响应机制.md",
+    "dominance": 0.018462,
+    "avg_rank": 1.67,
+    "cross_domain": 1
+  },
+  {
+    "hits": 6,
+    "weighted_sum": 22.0,
+    "domains": [
+      "procurement",
+      "contract_mgmt",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-007",
+        "question": "设备采购合同的附件包含哪些文件？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-009",
+        "question": "哪些合同的示例版包含'标的物清单'附件？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-012",
+        "question": "合同分类中'①物资采购合同'的英文缩写是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-020",
+        "question": "供应商升降级规则中，什么情况会直接降为E级？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-025",
+        "question": "采购领导小组的成员构成和主要职责是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-050",
+        "question": "项目利润率的定义和用途是什么？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      2,
+      4,
+      5,
+      2,
+      4,
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "②设备采购合同（示例版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\②设备采购合同（示例版）.md",
+    "dominance": 0.016923,
+    "avg_rank": 3.67,
+    "cross_domain": 3
+  },
+  {
+    "hits": 6,
+    "weighted_sum": 22.0,
+    "domains": [
+      "procurement",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-014",
+        "question": "采购流程分为几个阶段？各阶段的核心任务是什么？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-039",
+        "question": "KPI核心指标中，营收达成率的警戒线是多少？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-040",
+        "question": "毛利率的警戒线是多少？低于该值触发什么级别的预警？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-044",
+        "question": "经营分析数据字典中核心指标的定义是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-045",
+        "question": "红色预警的触发条件和响应措施是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-047",
+        "question": "单一客户占比超过多少触发预警？该指标反映什么风险？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3,
+      2,
+      4,
+      5,
+      5,
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "核心法规要点",
+    "rel_path": "contract_mgmt\\02_规则库\\法规库\\核心法规要点.md",
+    "dominance": 0.016923,
+    "avg_rank": 3.67,
+    "cross_domain": 2
+  },
+  {
+    "hits": 5,
+    "weighted_sum": 20.0,
+    "domains": [
+      "procurement",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-020",
+        "question": "供应商升降级规则中，什么情况会直接降为E级？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-023",
+        "question": "供应商报价行为库记录了哪些指标？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-041",
+        "question": "净利润率的计算方式和预警条件是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-047",
+        "question": "单一客户占比超过多少触发预警？该指标反映什么风险？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-049",
+        "question": "人均产值的计算公式是什么？警戒线是多少？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4,
+      5,
+      4,
+      1,
+      4
+    ],
+    "domain": "procurement",
+    "type": "case",
+    "title": "",
+    "name": "价格谈判策略库",
+    "rel_path": "procurement\\03_经验库\\价格谈判策略库.md",
+    "dominance": 0.015385,
+    "avg_rank": 3.6,
+    "cross_domain": 2
+  },
+  {
+    "hits": 3,
+    "weighted_sum": 19.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-001",
+        "question": "合同七阶段编制流程的六个评审节点分别是什么？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-002",
+        "question": "合同编码采用什么格式？各字段代表什么含义？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-004",
+        "question": "公司共编制了多少类制式合同模板？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      2,
+      2,
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "③设备维修合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\③设备维修合同（制式版）.md",
+    "dominance": 0.014615,
+    "avg_rank": 2.33,
+    "cross_domain": 1
+  },
+  {
+    "hits": 4,
+    "weighted_sum": 19.0,
+    "domains": [
+      "procurement",
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-018",
+        "question": "采购管理办法中，采购管理职能部门是哪个部门？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-028",
+        "question": "废标条款清单中，F01条款是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-032",
+        "question": "投标管理办法中，哪些情况属于形式废标？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-036",
+        "question": "废标条款清单中，响应性废标X05条款是什么？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      5,
+      5,
+      1,
+      2
+    ],
+    "domain": "procurement",
+    "type": "reg",
+    "title": "",
+    "name": "河北省实施《中华人民共和国招标投标法》办法",
+    "rel_path": "procurement\\05_制度法规\\4.法规\\河北省实施《中华人民共和国招标投标法》办法.md",
+    "dominance": 0.014615,
+    "avg_rank": 3.25,
+    "cross_domain": 2
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 17.0,
+    "domains": [
+      "procurement",
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-005",
+        "question": "合同台账中'合同状态'字段的取值范围有哪些？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-014",
+        "question": "采购流程分为几个阶段？各阶段的核心任务是什么？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      1,
+      2
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "综合采购框架合同（阶段四修改）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\综合采购框架合同（阶段四修改）.md",
+    "dominance": 0.013077,
+    "avg_rank": 1.5,
+    "cross_domain": 2
+  },
+  {
+    "hits": 4,
+    "weighted_sum": 16.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-015",
+        "question": "供应商分级体系中，A级供应商的标准是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-016",
+        "question": "供应商分级体系中，E级供应商是什么意思？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-021",
+        "question": "供应商分级维度的权重是如何分配的？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-026",
+        "question": "供应商能力画像模板包含哪些字段？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4,
+      2,
+      4,
+      4
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "供应商能力评估矩阵",
+    "rel_path": "procurement\\02_规则库\\供应商能力评估矩阵.md",
+    "dominance": 0.012308,
+    "avg_rank": 3.5,
+    "cross_domain": 1
+  },
+  {
+    "hits": 4,
+    "weighted_sum": 15.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-029",
+        "question": "废标条款中，资格废标项包含哪些内容？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-030",
+        "question": "投标报价废标的B01条款是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-035",
+        "question": "投标管理涉及的四大核心品类是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-037",
+        "question": "投标管理工作区的管理规则要求采用什么工作方法？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      1,
+      5,
+      4,
+      5
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "投标人资质要求对照表",
+    "rel_path": "procurement\\02_规则库\\投标人资质要求对照表.md",
+    "dominance": 0.011538,
+    "avg_rank": 3.75,
+    "cross_domain": 1
+  },
+  {
+    "hits": 5,
+    "weighted_sum": 14.0,
+    "domains": [
+      "procurement",
+      "bidding",
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-003",
+        "question": "雄安北排公司的全称是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-008",
+        "question": "公司信息文件中，雄安北排公司的性质是否已填写？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-017",
+        "question": "雄安北排采购管理办法的制定依据是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-024",
+        "question": "采购管理办法中，合同期限一般是多久？",
+        "rank": 1
+      },
+      {
+        "qid": "eval-033",
+        "question": "雄安京水公司历史上中标了几个项目？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5,
+      5,
+      5,
+      1,
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "河北雄安京水环境科技有限公司合同管理办法",
+    "name": "雄安京水_合同管理办法-2025",
+    "rel_path": "contract_mgmt\\05_制度法规\\雄安京水_合同管理办法-2025.md",
+    "dominance": 0.010769,
+    "avg_rank": 4.2,
+    "cross_domain": 3
+  },
+  {
+    "hits": 4,
+    "weighted_sum": 12.0,
+    "domains": [
+      "bidding",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-029",
+        "question": "废标条款中，资格废标项包含哪些内容？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-031",
+        "question": "废标条款中，法律禁止项包含哪些违法行为？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-036",
+        "question": "废标条款清单中，响应性废标X05条款是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-045",
+        "question": "红色预警的触发条件和响应措施是什么？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      3,
+      4,
+      5,
+      4
+    ],
+    "domain": "bidding",
+    "type": "rule",
+    "title": "",
+    "name": "标书自我检查与风险防控引擎",
+    "rel_path": "bidding\\02_规则库\\标书自我检查与风险防控引擎.md",
+    "dominance": 0.009231,
+    "avg_rank": 4.0,
+    "cross_domain": 2
+  },
+  {
+    "hits": 3,
+    "weighted_sum": 11.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-006",
+        "question": "物资采购合同（制式版）中，逾期付款违约金的计算标准是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-011",
+        "question": "合同审核标准中，逾期违约金上限为合同总额的多少？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-012",
+        "question": "合同分类中'①物资采购合同'的英文缩写是什么？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      5,
+      3,
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "01-物资采购审核标准",
+    "rel_path": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+    "dominance": 0.008462,
+    "avg_rank": 3.67,
+    "cross_domain": 1
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 11.0,
+    "domains": [
+      "procurement",
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-019",
+        "question": "公司采购管理原则包含哪些内容？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-037",
+        "question": "投标管理工作区的管理规则要求采用什么工作方法？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      5,
+      1
+    ],
+    "domain": "procurement",
+    "type": "doc",
+    "title": "",
+    "name": "采购管理工作区管理规则-v2.0",
+    "rel_path": "procurement\\01_基础库\\采购管理工作区管理规则-v2.0.md",
+    "dominance": 0.008462,
+    "avg_rank": 3.0,
+    "cross_domain": 2
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 11.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-034",
+        "question": "投标工作中，★号技术条款如何处理？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-035",
+        "question": "投标管理涉及的四大核心品类是什么？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      5,
+      1
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "17-安全生产管理协议审核标准",
+    "rel_path": "contract_mgmt\\02_规则库\\审核标准\\17-安全生产管理协议审核标准.md",
+    "dominance": 0.008462,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-009",
+        "question": "哪些合同的示例版包含'标的物清单'附件？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "contract_mgmt",
+    "type": "doc",
+    "title": "",
+    "name": "附件一-标的物清单（示例版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件一-标的物清单（示例版）.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-010",
+        "question": "KNOWLEDGE.md 文件的用途是什么？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "contract_mgmt",
+    "type": "template",
+    "title": "",
+    "name": "合同使用说明",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\合同使用说明.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-011",
+        "question": "合同审核标准中，逾期违约金上限为合同总额的多少？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "14-保险合同审核标准",
+    "rel_path": "contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-014",
+        "question": "采购流程分为几个阶段？各阶段的核心任务是什么？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "procurement",
+    "type": "sop",
+    "title": "",
+    "name": "五阶段采购流程SOP",
+    "rel_path": "procurement\\01_基础库\\五阶段采购流程SOP.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-020",
+        "question": "供应商升降级规则中，什么情况会直接降为E级？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "procurement",
+    "type": "doc",
+    "title": "",
+    "name": "采购流程-制度法规桥接表-v1.0",
+    "rel_path": "procurement\\采购流程-制度法规桥接表-v1.0.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-023",
+        "question": "供应商报价行为库记录了哪些指标？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "procurement",
+    "type": "entity",
+    "title": "",
+    "name": "供应商报价行为库",
+    "rel_path": "procurement\\01_基础库\\供应商报价行为库.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-026",
+        "question": "供应商能力画像模板包含哪些字段？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "procurement",
+    "type": "template",
+    "title": "",
+    "name": "供应商能力画像模板",
+    "rel_path": "procurement\\01_基础库\\供应商能力画像模板.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-027",
+        "question": "投标流程分为几个阶段？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "bidding",
+    "type": "sop",
+    "title": "",
+    "name": "六阶段投标流程SOP",
+    "rel_path": "bidding\\01_基础库\\六阶段投标流程SOP.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 10.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-027",
+        "question": "投标流程分为几个阶段？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-037",
+        "question": "投标管理工作区的管理规则要求采用什么工作方法？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      4,
+      2
+    ],
+    "domain": "bidding",
+    "type": "doc",
+    "title": "",
+    "name": "投标管理工作区管理规则-v1.0",
+    "rel_path": "bidding\\01_基础库\\投标管理工作区管理规则-v1.0.md",
+    "dominance": 0.007692,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-042",
+        "question": "应收账款周转天数超过多少天会触发预警？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "finance",
+    "type": "rule",
+    "title": "",
+    "name": "异常数据阈值规则",
+    "rel_path": "finance\\02_规则库\\异常数据阈值规则.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-043",
+        "question": "报表模板体系包含哪些报表类型？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "procurement",
+    "type": "template",
+    "title": "",
+    "name": "采购需求表",
+    "rel_path": "procurement\\01_基础库\\采购需求表.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-044",
+        "question": "经营分析数据字典中核心指标的定义是什么？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "finance",
+    "type": "rule",
+    "title": "",
+    "name": "数据字典",
+    "rel_path": "finance\\01_基础库\\数据字典.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 10.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-046",
+        "question": "黄色预警的触发条件是什么？",
+        "rank": 1
+      }
+    ],
+    "ranks": [
+      1
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "价格异常波动预警规则",
+    "rel_path": "procurement\\02_规则库\\价格异常波动预警规则.md",
+    "dominance": 0.007692,
+    "avg_rank": 1.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 8.0,
+    "domains": [
+      "bidding",
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-001",
+        "question": "合同七阶段编制流程的六个评审节点分别是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-027",
+        "question": "投标流程分为几个阶段？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      4,
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "sop",
+    "title": "",
+    "name": "合同使用说明",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\合同使用说明.md",
+    "dominance": 0.006154,
+    "avg_rank": 3.5,
+    "cross_domain": 2
+  },
+  {
+    "hits": 4,
+    "weighted_sum": 8.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-005",
+        "question": "合同台账中'合同状态'字段的取值范围有哪些？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-006",
+        "question": "物资采购合同（制式版）中，逾期付款违约金的计算标准是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-007",
+        "question": "设备采购合同的附件包含哪些文件？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-013",
+        "question": "制式合同编制工作手册的内容适用于哪些合同类型？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      5,
+      4,
+      5,
+      4
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "⑯综合采购框架合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\⑯综合采购框架合同（制式版）.md",
+    "dominance": 0.006154,
+    "avg_rank": 4.5,
+    "cross_domain": 1
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 8.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-018",
+        "question": "采购管理办法中，采购管理职能部门是哪个部门？",
+        "rank": 2
+      },
+      {
+        "qid": "eval-025",
+        "question": "采购领导小组的成员构成和主要职责是什么？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      2,
+      5
+    ],
+    "domain": "procurement",
+    "type": "reg",
+    "title": "",
+    "name": "公司_采购评审专家和评审专家库管理规定",
+    "rel_path": "procurement\\05_制度法规\\公司_采购评审专家和评审专家库管理规定.md",
+    "dominance": 0.006154,
+    "avg_rank": 3.5,
+    "cross_domain": 1
+  },
+  {
+    "hits": 4,
+    "weighted_sum": 8.0,
+    "domains": [
+      "procurement",
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-020",
+        "question": "供应商升降级规则中，什么情况会直接降为E级？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-031",
+        "question": "废标条款中，法律禁止项包含哪些违法行为？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-034",
+        "question": "投标工作中，★号技术条款如何处理？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-038",
+        "question": "投标报价中如何处理暂列金和暂估价？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5,
+      5,
+      3,
+      5
+    ],
+    "domain": "procurement",
+    "type": "reg",
+    "title": "",
+    "name": "中华人民共和国招标投标法",
+    "rel_path": "procurement\\05_制度法规\\4.法规\\中华人民共和国招标投标法.md",
+    "dominance": 0.006154,
+    "avg_rank": 4.5,
+    "cross_domain": 2
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 8.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-043",
+        "question": "报表模板体系包含哪些报表类型？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-045",
+        "question": "红色预警的触发条件和响应措施是什么？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      4,
+      3
+    ],
+    "domain": "finance",
+    "type": "template",
+    "title": "",
+    "name": "报表模板库",
+    "rel_path": "finance\\01_基础库\\报表模板库.md",
+    "dominance": 0.006154,
+    "avg_rank": 3.5,
+    "cross_domain": 1
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 8.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-048",
+        "question": "经营分析的维度有哪些？各维度的分析频率是多少？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-049",
+        "question": "人均产值的计算公式是什么？警戒线是多少？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      4,
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "模板",
+    "title": "",
+    "name": "⑬技术服务合同（示例版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\⑬技术服务合同（示例版）.md",
+    "dominance": 0.006154,
+    "avg_rank": 3.5,
+    "cross_domain": 1
+  },
+  {
+    "hits": 3,
+    "weighted_sum": 7.0,
+    "domains": [
+      "contract_mgmt",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-002",
+        "question": "合同编码采用什么格式？各字段代表什么含义？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-004",
+        "question": "公司共编制了多少类制式合同模板？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-040",
+        "question": "毛利率的警戒线是多少？低于该值触发什么级别的预警？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      3,
+      5,
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "⑥运输服务合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\⑥运输服务合同（制式版）.md",
+    "dominance": 0.005385,
+    "avg_rank": 4.33,
+    "cross_domain": 2
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 7.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-005",
+        "question": "合同台账中'合同状态'字段的取值范围有哪些？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      2
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "采购台账字段规范",
+    "rel_path": "procurement\\02_规则库\\采购台账字段规范.md",
+    "dominance": 0.005385,
+    "avg_rank": 2.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 7.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-010",
+        "question": "KNOWLEDGE.md 文件的用途是什么？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      2
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "附件一-服务范围与需求说明书（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\附件一-服务范围与需求说明书（制式版）.md",
+    "dominance": 0.005385,
+    "avg_rank": 2.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 7.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-011",
+        "question": "合同审核标准中，逾期违约金上限为合同总额的多少？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      2
+    ],
+    "domain": "contract_mgmt",
+    "type": "template",
+    "title": "",
+    "name": "16-综合采购审核标准",
+    "rel_path": "contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md",
+    "dominance": 0.005385,
+    "avg_rank": 2.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 3,
+    "weighted_sum": 7.0,
+    "domains": [
+      "procurement",
+      "bidding",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-014",
+        "question": "采购流程分为几个阶段？各阶段的核心任务是什么？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-036",
+        "question": "废标条款清单中，响应性废标X05条款是什么？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-042",
+        "question": "应收账款周转天数超过多少天会触发预警？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      5,
+      4,
+      4
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "采购需求审核清单v3.0",
+    "rel_path": "procurement\\01_基础库\\采购需求审核清单v3.0.md",
+    "dominance": 0.005385,
+    "avg_rank": 4.33,
+    "cross_domain": 3
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 7.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-027",
+        "question": "投标流程分为几个阶段？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      2
+    ],
+    "domain": "bidding",
+    "type": "doc",
+    "title": "",
+    "name": "投标流程-制度法规桥接表-v1.0",
+    "rel_path": "bidding\\投标流程-制度法规桥接表-v1.0.md",
+    "dominance": 0.005385,
+    "avg_rank": 2.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 7.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-035",
+        "question": "投标管理涉及的四大核心品类是什么？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      2
+    ],
+    "domain": "bidding",
+    "type": "rule",
+    "title": "",
+    "name": "商机品类匹配",
+    "rel_path": "bidding\\01_基础库\\商机品类匹配.md",
+    "dominance": 0.005385,
+    "avg_rank": 2.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 7.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-043",
+        "question": "报表模板体系包含哪些报表类型？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      2
+    ],
+    "domain": "procurement",
+    "type": "reg",
+    "title": "",
+    "name": "采购需求表",
+    "rel_path": "procurement\\05_制度法规\\2.招标管理规定\\1.采购需求文件\\1.招标\\1.公开招标\\采购需求表.md",
+    "dominance": 0.005385,
+    "avg_rank": 2.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 7.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-044",
+        "question": "经营分析数据字典中核心指标的定义是什么？",
+        "rank": 2
+      }
+    ],
+    "ranks": [
+      2
+    ],
+    "domain": "finance",
+    "type": "doc",
+    "title": "",
+    "name": "经营分析知识图谱MOC-v1.0",
+    "rel_path": "finance\\经营分析知识图谱MOC-v1.0.md",
+    "dominance": 0.005385,
+    "avg_rank": 2.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 6.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-005",
+        "question": "合同台账中'合同状态'字段的取值范围有哪些？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-013",
+        "question": "制式合同编制工作手册的内容适用于哪些合同类型？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      3,
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "⑮专业服务合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\⑮专业服务合同（制式版）.md",
+    "dominance": 0.004615,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 6.0,
+    "domains": [
+      "bidding",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-035",
+        "question": "投标管理涉及的四大核心品类是什么？",
+        "rank": 3
+      },
+      {
+        "qid": "eval-039",
+        "question": "KPI核心指标中，营收达成率的警戒线是多少？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      3,
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "安全生产管理协议（通用版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\安全生产管理协议\\安全生产管理协议（通用版）.md",
+    "dominance": 0.004615,
+    "avg_rank": 4.0,
+    "cross_domain": 2
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 6.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-043",
+        "question": "报表模板体系包含哪些报表类型？",
+        "rank": 5
+      },
+      {
+        "qid": "eval-048",
+        "question": "经营分析的维度有哪些？各维度的分析频率是多少？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      5,
+      3
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "各类型采购需求要素清单",
+    "rel_path": "procurement\\01_基础库\\各类型采购需求要素清单.md",
+    "dominance": 0.004615,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-001",
+        "question": "合同七阶段编制流程的六个评审节点分别是什么？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "sop",
+    "title": "",
+    "name": "合同使用说明",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\合同使用说明.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-009",
+        "question": "哪些合同的示例版包含'标的物清单'附件？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "doc",
+    "title": "",
+    "name": "附件一-处置单价清单（示例版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件一-处置单价清单（示例版）.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-010",
+        "question": "KNOWLEDGE.md 文件的用途是什么？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "07-处置服务审核标准",
+    "rel_path": "contract_mgmt\\02_规则库\\审核标准\\07-处置服务审核标准.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-016",
+        "question": "供应商分级体系中，E级供应商是什么意思？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "⑫物业服务合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-021",
+        "question": "供应商分级维度的权重是如何分配的？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "供应商绩效考核细则",
+    "rel_path": "procurement\\02_规则库\\供应商绩效考核细则.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-026",
+        "question": "供应商能力画像模板包含哪些字段？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "采购需求审查引擎v3.0",
+    "rel_path": "procurement\\01_基础库\\采购需求审查引擎v3.0.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-028",
+        "question": "废标条款清单中，F01条款是什么？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "bidding",
+    "type": "rule",
+    "title": "",
+    "name": "标书提交前全面检查清单模板",
+    "rel_path": "bidding\\02_规则库\\标书提交前全面检查清单模板.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-033",
+        "question": "雄安京水公司历史上中标了几个项目？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "bidding",
+    "type": "rule",
+    "title": "",
+    "name": "历史中标价格趋势模型",
+    "rel_path": "bidding\\02_规则库\\历史中标价格趋势模型.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-036",
+        "question": "废标条款清单中，响应性废标X05条款是什么？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "致命红线清单",
+    "rel_path": "contract_mgmt\\02_规则库\\审核标准\\致命红线清单.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-039",
+        "question": "KPI核心指标中，营收达成率的警戒线是多少？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "finance",
+    "type": "rule",
+    "title": "",
+    "name": "营收预测模型",
+    "rel_path": "finance\\02_规则库\\营收预测模型.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-041",
+        "question": "净利润率的计算方式和预警条件是什么？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "⑯综合采购框架合同（示例版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\⑯综合采购框架合同（示例版）.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 5.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-043",
+        "question": "报表模板体系包含哪些报表类型？",
+        "rank": 3
+      }
+    ],
+    "ranks": [
+      3
+    ],
+    "domain": "procurement",
+    "type": "doc",
+    "title": "",
+    "name": "采购需求表差距分析与改造建议",
+    "rel_path": "procurement\\01_基础库\\采购需求表差距分析与改造建议.md",
+    "dominance": 0.003846,
+    "avg_rank": 3.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 2,
+    "weighted_sum": 4.0,
+    "domains": [
+      "contract_mgmt",
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-005",
+        "question": "合同台账中'合同状态'字段的取值范围有哪些？",
+        "rank": 4
+      },
+      {
+        "qid": "eval-048",
+        "question": "经营分析的维度有哪些？各维度的分析频率是多少？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      4,
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "⑮专业服务合同（示例版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\⑮专业服务合同（示例版）.md",
+    "dominance": 0.003077,
+    "avg_rank": 4.5,
+    "cross_domain": 2
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 3.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-002",
+        "question": "合同编码采用什么格式？各字段代表什么含义？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "⑦处置服务合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\⑦处置服务合同（制式版）.md",
+    "dominance": 0.002308,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 3.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-010",
+        "question": "KNOWLEDGE.md 文件的用途是什么？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "10-房屋土地租赁审核标准",
+    "rel_path": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+    "dominance": 0.002308,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 3.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-011",
+        "question": "合同审核标准中，逾期违约金上限为合同总额的多少？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "02-设备采购审核标准",
+    "rel_path": "contract_mgmt\\02_规则库\\审核标准\\02-设备采购审核标准.md",
+    "dominance": 0.002308,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 3.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-014",
+        "question": "采购流程分为几个阶段？各阶段的核心任务是什么？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "采购合同风险矩阵",
+    "rel_path": "procurement\\02_规则库\\采购合同风险矩阵.md",
+    "dominance": 0.002308,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 3.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-016",
+        "question": "供应商分级体系中，E级供应商是什么意思？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "⑫物业服务合同（示例版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\⑫物业服务合同（示例版）.md",
+    "dominance": 0.002308,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 3.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-019",
+        "question": "公司采购管理原则包含哪些内容？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4
+    ],
+    "domain": "contract_mgmt",
+    "type": "sop",
+    "title": "",
+    "name": "公司内部管理办法",
+    "rel_path": "contract_mgmt\\02_规则库\\法规库\\公司内部管理办法.md",
+    "dominance": 0.002308,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 3.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-030",
+        "question": "投标报价废标的B01条款是什么？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "废标无效响应模式库",
+    "rel_path": "procurement\\02_规则库\\废标无效响应模式库.md",
+    "dominance": 0.002308,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 3.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-033",
+        "question": "雄安京水公司历史上中标了几个项目？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4
+    ],
+    "domain": "bidding",
+    "type": "rule",
+    "title": "",
+    "name": "投标报价决策模型",
+    "rel_path": "bidding\\02_规则库\\投标报价决策模型.md",
+    "dominance": 0.002308,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 3.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-046",
+        "question": "黄色预警的触发条件是什么？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4
+    ],
+    "domain": "finance",
+    "type": "case",
+    "title": "",
+    "name": "异常案例库",
+    "rel_path": "finance\\03_经验库\\异常案例库.md",
+    "dominance": 0.002308,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 3.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-047",
+        "question": "单一客户占比超过多少触发预警？该指标反映什么风险？",
+        "rank": 4
+      }
+    ],
+    "ranks": [
+      4
+    ],
+    "domain": "bidding",
+    "type": "case",
+    "title": "",
+    "name": "失标教训库",
+    "rel_path": "bidding\\03_经验库\\失标教训库.md",
+    "dominance": 0.002308,
+    "avg_rank": 4.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-001",
+        "question": "合同七阶段编制流程的六个评审节点分别是什么？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "合同法律风险防范手册",
+    "rel_path": "contract_mgmt\\02_规则库\\法规库\\合同法律风险防范手册.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-002",
+        "question": "合同编码采用什么格式？各字段代表什么含义？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "⑧劳务服务合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\⑧劳务服务合同（制式版）.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-009",
+        "question": "哪些合同的示例版包含'标的物清单'附件？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "doc",
+    "title": "",
+    "name": "附件一-标的物清单（示例版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件一-标的物清单（示例版）.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-010",
+        "question": "KNOWLEDGE.md 文件的用途是什么？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "11-车辆设备租赁审核标准",
+    "rel_path": "contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "contract_mgmt"
+    ],
+    "questions": [
+      {
+        "qid": "eval-011",
+        "question": "合同审核标准中，逾期违约金上限为合同总额的多少？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "rule",
+    "title": "",
+    "name": "03-设备维修审核标准",
+    "rel_path": "contract_mgmt\\02_规则库\\审核标准\\03-设备维修审核标准.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-015",
+        "question": "供应商分级体系中，A级供应商的标准是什么？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "供应商评价标准",
+    "rel_path": "procurement\\02_规则库\\供应商评价标准.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-016",
+        "question": "供应商分级体系中，E级供应商是什么意思？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "reg",
+    "title": "",
+    "name": "⑬技术服务合同（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\⑬技术服务合同（制式版）.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "procurement"
+    ],
+    "questions": [
+      {
+        "qid": "eval-021",
+        "question": "供应商分级维度的权重是如何分配的？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "procurement",
+    "type": "rule",
+    "title": "",
+    "name": "供应商评估标准",
+    "rel_path": "procurement\\02_规则库\\供应商评估标准.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "bidding"
+    ],
+    "questions": [
+      {
+        "qid": "eval-027",
+        "question": "投标流程分为几个阶段？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "sop",
+    "title": "",
+    "name": "附件三-验收标准及流程（制式版）",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-041",
+        "question": "净利润率的计算方式和预警条件是什么？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "contract_mgmt",
+    "type": "sop",
+    "title": "",
+    "name": "合同使用说明",
+    "rel_path": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\合同使用说明.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  },
+  {
+    "hits": 1,
+    "weighted_sum": 1.0,
+    "domains": [
+      "finance"
+    ],
+    "questions": [
+      {
+        "qid": "eval-042",
+        "question": "应收账款周转天数超过多少天会触发预警？",
+        "rank": 5
+      }
+    ],
+    "ranks": [
+      5
+    ],
+    "domain": "finance",
+    "type": "rule",
+    "title": "",
+    "name": "数据纠错与清洗规则",
+    "rel_path": "finance\\02_规则库\\数据纠错与清洗规则.md",
+    "dominance": 0.000769,
+    "avg_rank": 5.0,
+    "cross_domain": 1
+  }
+]

@@ -1,19 +1,22 @@
 # WinClaw Vault .gitignore
-
-# Memory logs (auto-generated daily)
-memory/
-
-# Runtime logs and metrics
-_metrics/logs/
-_metrics/conflicts/
-
-# Auto-generated outputs
-outputs/
+# v1.4 — Phase 3a
 
 # OS files
 Thumbs.db
 .DS_Store
+*.swp
 
-# Python cache
+# Python
 __pycache__/
 *.pyc
+
+# Large auto-generated directories
+memory/
+_metrics/logs/
+_metrics/conflicts/_raw/
+outputs/*.html
+outputs/gen/
+
+# Obsidian workspace files
+*.obsidian/workspace.json
+*.obsidian/workspace
