@@ -6168,3 +6168,202 @@
 [2026-07-26 12:00:02] [INFO] ========== SOP Enforcer Complete ==========
 [2026-07-26 12:00:02] [INFO] Root violations: 0
 [2026-07-26 12:00:02] [INFO] Quarantined files: 0
+[2026-07-26 12:55:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 12:55:02] [INFO] Mode: EXECUTE
+[2026-07-26 12:55:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 12:55:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 12:55:02] [INFO] Root scan complete: scanned 11, whitelisted 10, violations 1
+[2026-07-26 12:55:02] [WARNING] Violation: CHANGELOG.md (1799 bytes)
+[2026-07-26 12:55:02] [ACTION] Moved: CHANGELOG.md -> C:\WinClaw_Vault\_archive\L0_graveyard\CHANGELOG.md
+[2026-07-26 12:55:02] [CHECK] === Check quarantine files ===
+[2026-07-26 12:55:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 12:55:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 12:55:02] [INFO] Root violations: 1
+[2026-07-26 12:55:02] [INFO] Quarantined files: 0
+[2026-07-26 13:00:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:00:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:00:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:00:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:00:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:00:02] [OK] No violating files in root directory
+[2026-07-26 13:00:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:00:03] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:00:03] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:00:03] [INFO] Root violations: 0
+[2026-07-26 13:00:03] [INFO] Quarantined files: 0
+[2026-07-26 13:05:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:05:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:05:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:05:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:05:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:05:02] [OK] No violating files in root directory
+[2026-07-26 13:05:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:05:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:05:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:05:02] [INFO] Root violations: 0
+[2026-07-26 13:05:02] [INFO] Quarantined files: 0
+[2026-07-26 13:10:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:10:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:10:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:10:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:10:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:10:02] [OK] No violating files in root directory
+[2026-07-26 13:10:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:10:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:10:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:10:02] [INFO] Root violations: 0
+[2026-07-26 13:10:02] [INFO] Quarantined files: 0
+[2026-07-26 13:15:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:15:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:15:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:15:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:15:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:15:02] [OK] No violating files in root directory
+[2026-07-26 13:15:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:15:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:15:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:15:02] [INFO] Root violations: 0
+[2026-07-26 13:15:02] [INFO] Quarantined files: 0
+[2026-07-26 13:20:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:20:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:20:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:20:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:20:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:20:02] [OK] No violating files in root directory
+[2026-07-26 13:20:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:20:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:20:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:20:02] [INFO] Root violations: 0
+[2026-07-26 13:20:02] [INFO] Quarantined files: 0
+[2026-07-26 13:25:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:25:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:25:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:25:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:25:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:25:02] [OK] No violating files in root directory
+[2026-07-26 13:25:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:25:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:25:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:25:02] [INFO] Root violations: 0
+[2026-07-26 13:25:02] [INFO] Quarantined files: 0
+[2026-07-26 13:30:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:30:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:30:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:30:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:30:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:30:02] [OK] No violating files in root directory
+[2026-07-26 13:30:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:30:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:30:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:30:02] [INFO] Root violations: 0
+[2026-07-26 13:30:02] [INFO] Quarantined files: 0
+[2026-07-26 13:35:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:35:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:35:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:35:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:35:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:35:02] [OK] No violating files in root directory
+[2026-07-26 13:35:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:35:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:35:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:35:02] [INFO] Root violations: 0
+[2026-07-26 13:35:02] [INFO] Quarantined files: 0
+[2026-07-26 13:40:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:40:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:40:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:40:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:40:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:40:02] [OK] No violating files in root directory
+[2026-07-26 13:40:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:40:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:40:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:40:02] [INFO] Root violations: 0
+[2026-07-26 13:40:02] [INFO] Quarantined files: 0
+[2026-07-26 13:45:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:45:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:45:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:45:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:45:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:45:02] [OK] No violating files in root directory
+[2026-07-26 13:45:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:45:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:45:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:45:02] [INFO] Root violations: 0
+[2026-07-26 13:45:02] [INFO] Quarantined files: 0
+[2026-07-26 13:50:02] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:50:02] [INFO] Mode: EXECUTE
+[2026-07-26 13:50:02] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:50:02] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:50:02] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:50:02] [OK] No violating files in root directory
+[2026-07-26 13:50:02] [CHECK] === Check quarantine files ===
+[2026-07-26 13:50:02] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:50:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:50:02] [INFO] Root violations: 0
+[2026-07-26 13:50:02] [INFO] Quarantined files: 0
+[2026-07-26 13:55:01] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 13:55:01] [INFO] Mode: EXECUTE
+[2026-07-26 13:55:01] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 13:55:01] [CHECK] === Check root directory for violating files ===
+[2026-07-26 13:55:01] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 13:55:01] [OK] No violating files in root directory
+[2026-07-26 13:55:01] [CHECK] === Check quarantine files ===
+[2026-07-26 13:55:01] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 13:55:01] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 13:55:01] [INFO] Root violations: 0
+[2026-07-26 13:55:01] [INFO] Quarantined files: 0
+[2026-07-26 14:00:01] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 14:00:01] [INFO] Mode: EXECUTE
+[2026-07-26 14:00:01] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 14:00:01] [CHECK] === Check root directory for violating files ===
+[2026-07-26 14:00:01] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 14:00:01] [OK] No violating files in root directory
+[2026-07-26 14:00:01] [CHECK] === Check quarantine files ===
+[2026-07-26 14:00:01] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 14:00:01] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 14:00:01] [INFO] Root violations: 0
+[2026-07-26 14:00:01] [INFO] Quarantined files: 0
+[2026-07-26 14:05:01] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 14:05:01] [INFO] Mode: EXECUTE
+[2026-07-26 14:05:01] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 14:05:01] [CHECK] === Check root directory for violating files ===
+[2026-07-26 14:05:01] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 14:05:01] [OK] No violating files in root directory
+[2026-07-26 14:05:01] [CHECK] === Check quarantine files ===
+[2026-07-26 14:05:01] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 14:05:01] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 14:05:01] [INFO] Root violations: 0
+[2026-07-26 14:05:01] [INFO] Quarantined files: 0
+[2026-07-26 14:10:01] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 14:10:01] [INFO] Mode: EXECUTE
+[2026-07-26 14:10:01] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 14:10:01] [CHECK] === Check root directory for violating files ===
+[2026-07-26 14:10:01] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 14:10:01] [OK] No violating files in root directory
+[2026-07-26 14:10:01] [CHECK] === Check quarantine files ===
+[2026-07-26 14:10:01] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 14:10:01] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 14:10:01] [INFO] Root violations: 0
+[2026-07-26 14:10:01] [INFO] Quarantined files: 0
+[2026-07-26 14:15:01] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 14:15:01] [INFO] Mode: EXECUTE
+[2026-07-26 14:15:01] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 14:15:01] [CHECK] === Check root directory for violating files ===
+[2026-07-26 14:15:01] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 14:15:01] [OK] No violating files in root directory
+[2026-07-26 14:15:01] [CHECK] === Check quarantine files ===
+[2026-07-26 14:15:01] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 14:15:01] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 14:15:01] [INFO] Root violations: 0
+[2026-07-26 14:15:01] [INFO] Quarantined files: 0
+[2026-07-26 14:20:01] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 14:20:01] [INFO] Mode: EXECUTE
+[2026-07-26 14:20:01] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 14:20:01] [CHECK] === Check root directory for violating files ===
+[2026-07-26 14:20:01] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 14:20:01] [OK] No violating files in root directory
+[2026-07-26 14:20:01] [CHECK] === Check quarantine files ===
+[2026-07-26 14:20:01] [INFO] Quarantine check complete: checked 652, quarantined 0
+[2026-07-26 14:20:01] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 14:20:01] [INFO] Root violations: 0
+[2026-07-26 14:20:01] [INFO] Quarantined files: 0

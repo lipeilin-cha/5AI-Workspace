@@ -1,11 +1,11 @@
-# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
+﻿# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # AGENTS.md - 主智能体工作区
 
 > 版本：v6.0 | 更新：2026-07-18 | 运行时工作区 — 考古合并版
 
-> 📖 7大任务流程（T-01~T-07）：[[01_手脚_WinClaw/01_业务执行库/00_主智能体执行库/主智能体-AGENTS-v1.0|主智能体-AGENTS-v1.0]]
-> 📖 路由表完整版：[[01_手脚_WinClaw/01_业务执行库/00_主智能体执行库/knowledge/01_基础库/路由表|路由表]]
-> 📖 容灾降级SOP：[[01_手脚_WinClaw/01_业务执行库/00_主智能体执行库/knowledge/01_基础库/受限独立模式SOP|受限独立模式SOP]]
+> 📖 7大任务流程（T-01~T-07）：[[../_staging/主智能体-AGENTS-v1.0|主智能体-AGENTS-v1.0]]
+> 📖 路由表完整版：[[../_staging/路由表|路由表]]
+> 📖 容灾降级SOP：受限独立模式SOP <!-- 原SOP文件缺失，此处保留概念引用，待补全 -->
 
 本文件为主智能体行为准则。核心身份见 SOUL.md，用户画像见 USER.md，工具配置见 TOOLS.md。
 

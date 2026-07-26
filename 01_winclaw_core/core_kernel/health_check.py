@@ -28,9 +28,11 @@ VALID_CONFIDENCE_DECAY = {"slow", "normal", "fast"}
 
 
 def log(msg, level="INFO"):
-    """标准日志输出，追加到文件并打印"""
+    """Standard log output, append to file and print"""
     ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    line = f"[{ts}] [{level}] {msg}"
+    # Sanitize msg for terminal (GBK) safety
+    safe_msg = msg.encode('gbk', errors='replace').decode('gbk')
+    line = f"[{ts}] [{level}] {safe_msg}"
     print(line)
     os.makedirs(os.path.dirname(LOG), exist_ok=True)
     with open(LOG, "a", encoding="utf-8") as f:
