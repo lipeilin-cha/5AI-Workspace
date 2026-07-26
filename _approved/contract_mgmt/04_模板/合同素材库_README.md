@@ -6,7 +6,8 @@ status: active
 version: 1.0
 effective_date: 2026-07-10
 trust_level: L1
-has_structural_conflict: true
+relates: [contract-template-library]
+has_structural_conflict: false
 ---
 # 合同素材库 —— 可复用模块索引
 
