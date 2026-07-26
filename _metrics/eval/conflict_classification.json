@@ -1,0 +1,538 @@
+{
+  "generated_at": "2026-07-26 09:49:33",
+  "classification": {
+    "contract_mgmt\\03_合同模板\\制式合同编制工作手册.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 70,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\①物资采购合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 65,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\①物资采购合同（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 65,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\②设备采购合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 65,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\②设备采购合同（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 65,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\③设备维修合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 49.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\⑯综合采购框架合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 43.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\⑥运输服务合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 42.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 38.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 33.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\⑮专业服务合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 31.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件一-标的物清单（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 30.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 30.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\⑮专业服务合同（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 29.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\⑦处置服务合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 28.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\⑫物业服务合同（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 28.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 26.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 25.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\⑯综合采购框架合同（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 25.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\⑧劳务服务合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 21.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\⑬技术服务合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 21.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件一-标的物清单（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 21.0,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\KNOWLEDGE.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "bidding\\01_基础库\\资质证书_标准清单.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "bidding",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "bidding\\01_基础库\\资质证书库.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "bidding",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\04_模板\\C03_常见合同风险条款库.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\⑤检测技术服务合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\⑤检测技术服务合同（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\⑦处置服务合同（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\⑧劳务服务合同（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\⑨劳务派遣合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\⑭保险合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 20,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "bidding\\01_基础库\\资质证书管理.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "bidding",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "bidding\\01_基础库\\资质证书自动预警系统.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "bidding",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\04_模板\\合同素材库_README.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件五-安全生产管理协议（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件三-安全生产管理协议（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 18,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\04_模板\\C02_审核意见标准模板.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件五-安全生产管理协议（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件六-结算确认单（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件六-结算确认单（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件六-结算确认单（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件六-结算确认单（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件六-结算确认单（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件六-结算确认单（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件五-安全生产管理协议（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\⑩房屋土地租赁合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\⑪车辆设备租赁合同（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件三-安全生产管理协议（制式版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\⑪车辆设备租赁合同（示例版）.md": {
+      "category": "B",
+      "arb_mode": "version",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    },
+    "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\合同使用说明.md": {
+      "category": "C",
+      "arb_mode": "merge",
+      "domain": "contract_mgmt",
+      "score": 15,
+      "A_peers": [],
+      "C_peers": []
+    }
+  },
+  "stats": {
+    "A": 0,
+    "B": 41,
+    "C": 25
+  }
+}

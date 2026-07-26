@@ -1,0 +1,79 @@
+```mermaid
+graph LR
+
+    n①物资采购合同制式版["n①物资采购合同制式版: contract_mgmt"]
+    style n①物资采购合同制式版 fill:#ff6666,stroke:#333
+    n13技术服务审核标准["n13技术服务审核标准: contract_mgmt"]
+    style n13技术服务审核标准 fill:#aaddff,stroke:#333
+    n12物业服务审核标准["n12物业服务审核标准: contract_mgmt"]
+    style n12物业服务审核标准 fill:#aaddff,stroke:#333
+    n15专业服务审核标准["n15专业服务审核标准: contract_mgmt"]
+    style n15专业服务审核标准 fill:#aaddff,stroke:#333
+    附件一服务水平协议SLA制式版["附件一服务水平协议SLA制式版: contract_mgmt"]
+    style 附件一服务水平协议SLA制式版 fill:#aaddff,stroke:#333
+    附件四知识产权及数据安全条款制式版["附件四知识产权及数据安全条款制式版: contract_mgmt"]
+    style 附件四知识产权及数据安全条款制式版 fill:#aaddff,stroke:#333
+    n11车辆设备租赁审核标准["n11车辆设备租赁审核标准: contract_mgmt"]
+    style n11车辆设备租赁审核标准 fill:#aaddff,stroke:#333
+    n16综合采购审核标准["n16综合采购审核标准: contract_mgmt"]
+    style n16综合采购审核标准 fill:#aaddff,stroke:#333
+    公司信息["公司信息: bidding"]
+    style 公司信息 fill:#aaddff,stroke:#333
+    附件三验收标准及流程示例版["附件三验收标准及流程示例版: contract_mgmt"]
+    style 附件三验收标准及流程示例版 fill:#aaddff,stroke:#333
+    附件三验收标准及流程制式版["附件三验收标准及流程制式版: contract_mgmt"]
+    style 附件三验收标准及流程制式版 fill:#aaddff,stroke:#333
+    附件五安全生产管理协议制式版["附件五安全生产管理协议制式版: contract_mgmt"]
+    style 附件五安全生产管理协议制式版 fill:#ff6666,stroke:#333
+    附件一服务水平协议SLA示例版["附件一服务水平协议SLA示例版: contract_mgmt"]
+    style 附件一服务水平协议SLA示例版 fill:#aaddff,stroke:#333
+    FAQ["FAQ: finance"]
+    style FAQ fill:#aaddff,stroke:#333
+    公司信息["公司信息: finance"]
+    style 公司信息 fill:#aaddff,stroke:#333
+    FAQ["FAQ: bidding"]
+    style FAQ fill:#aaddff,stroke:#333
+    n14保险合同审核标准["n14保险合同审核标准: contract_mgmt"]
+    style n14保险合同审核标准 fill:#aaddff,stroke:#333
+    公司信息["公司信息: procurement"]
+    style 公司信息 fill:#aaddff,stroke:#333
+    附件四知识产权及数据安全条款示例版["附件四知识产权及数据安全条款示例版: contract_mgmt"]
+    style 附件四知识产权及数据安全条款示例版 fill:#aaddff,stroke:#333
+    公司信息["公司信息: contract_mgmt"]
+    style 公司信息 fill:#aaddff,stroke:#333
+    公司信息 -->|1.00| 公司信息
+    linkStyle 0 stroke:#33cc33,stroke-width:2
+    公司信息 -->|1.00| 公司信息
+    linkStyle 1 stroke:#33cc33,stroke-width:2
+    公司信息 -->|1.00| 公司信息
+    linkStyle 2 stroke:#33cc33,stroke-width:2
+    FAQ -->|0.94| FAQ
+    linkStyle 3 stroke:#33cc33,stroke-width:2
+    公司信息 -->|1.00| 公司信息
+    linkStyle 4 stroke:#33cc33,stroke-width:2
+    公司信息 -->|1.00| 公司信息
+    linkStyle 5 stroke:#33cc33,stroke-width:2
+    n11车辆设备租赁审核标准 -->|0.86| n13技术服务审核标准
+    n11车辆设备租赁审核标准 -->|0.86| n15专业服务审核标准
+    n11车辆设备租赁审核标准 -->|0.85| n12物业服务审核标准
+    n11车辆设备租赁审核标准 -->|0.85| n16综合采购审核标准
+    n11车辆设备租赁审核标准 -->|0.85| n14保险合同审核标准
+    n12物业服务审核标准 -->|0.88| n15专业服务审核标准
+    n12物业服务审核标准 -->|0.88| n13技术服务审核标准
+    n12物业服务审核标准 -->|0.86| n16综合采购审核标准
+    n12物业服务审核标准 -->|0.85| n14保险合同审核标准
+    n13技术服务审核标准 -->|0.88| n15专业服务审核标准
+    n13技术服务审核标准 -->|0.86| n16综合采购审核标准
+    n13技术服务审核标准 -->|0.85| n14保险合同审核标准
+    n14保险合同审核标准 -->|0.85| n15专业服务审核标准
+    n14保险合同审核标准 -->|0.84| n16综合采购审核标准
+    n15专业服务审核标准 -->|0.86| n16综合采购审核标准
+    附件一服务水平协议SLA制式版 -->|0.71| 附件三验收标准及流程制式版
+    附件一服务水平协议SLA制式版 -->|0.67| 附件四知识产权及数据安全条款制式版
+    附件三验收标准及流程制式版 -->|0.71| 附件四知识产权及数据安全条款制式版
+    附件一服务水平协议SLA示例版 -->|0.73| 附件三验收标准及流程示例版
+    附件一服务水平协议SLA示例版 -->|0.68| 附件四知识产权及数据安全条款示例版
+    附件三验收标准及流程示例版 -->|0.72| 附件四知识产权及数据安全条款示例版
+    公司信息 -->|1.00| 公司信息
+    linkStyle 27 stroke:#33cc33,stroke-width:2
+```
