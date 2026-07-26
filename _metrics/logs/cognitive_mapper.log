@@ -1,0 +1,21 @@
+[09:21:33] [LOAD] 271 个文档, 271 个文本
+[09:21:34] [VECTORIZE] 词汇量: 113990, 矩阵: (271, 113990)
+[09:21:37] [GRAPH] 271 节点, 82 边
+[09:21:37] [WRITE_GRAPHML] C:\WinClaw_Vault\wiki\maps\knowledge_topology.graphml
+[09:22:12] [LOAD] 271 个文档, 271 个文本
+[09:22:12] [VECTORIZE] 词汇量: 113990, 矩阵: (271, 113990)
+[09:22:15] [GRAPH] 271 节点, 82 边
+[09:22:15] [WRITE_GRAPHML] C:\WinClaw_Vault\wiki\maps\knowledge_topology.graphml
+[09:22:54] [LOAD] 271 个文档
+[09:22:55] [VECTORIZE] 词汇量: 115470, 矩阵: (271, 115470)
+[09:22:58] [GRAPH] 271 节点, 82 边
+[09:22:58] [WRITE_GRAPHML] C:\WinClaw_Vault\wiki\maps\knowledge_topology.graphml
+[09:22:58] [WRITE_JSON] C:\WinClaw_Vault\_metrics\eval\cognitive_map_20260726_092258.json
+[09:22:58] [WRITE_REPORT] C:\WinClaw_Vault\_metrics\eval\cognitive_report_20260726_092258.md
+[09:23:04] [LOAD] 462 个文档
+[09:23:05] [VECTORIZE] 词汇量: 205468, 矩阵: (462, 205468)
+[09:23:57] [COMPARE] Legacy: 18299 关联 | v1.5: 2883 关联
+[09:24:05] [GRAPH] 462 节点, 115 边
+[09:24:05] [WRITE_GRAPHML] C:\WinClaw_Vault\wiki\maps\knowledge_topology.graphml
+[09:24:05] [WRITE_JSON] C:\WinClaw_Vault\_metrics\eval\cognitive_map_20260726_092405.json
+[09:24:05] [WRITE_REPORT] C:\WinClaw_Vault\_metrics\eval\cognitive_report_20260726_092405.md

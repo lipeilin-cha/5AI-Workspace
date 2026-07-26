@@ -5790,3 +5790,26 @@
 [2026-07-26 09:10:02] [INFO] ========== SOP Enforcer Complete ==========
 [2026-07-26 09:10:02] [INFO] Root violations: 0
 [2026-07-26 09:10:02] [INFO] Quarantined files: 0
+[2026-07-26 09:15:01] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 09:15:01] [INFO] Mode: EXECUTE
+[2026-07-26 09:15:01] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 09:15:01] [CHECK] === Check root directory for violating files ===
+[2026-07-26 09:15:01] [INFO] Root scan complete: scanned 11, whitelisted 10, violations 1
+[2026-07-26 09:15:01] [WARNING] Violation: .gitignore (301 bytes)
+[2026-07-26 09:15:01] [ACTION] Moved: .gitignore -> C:\WinClaw_Vault\_archive\L0_graveyard\.gitignore
+[2026-07-26 09:15:01] [CHECK] === Check quarantine files ===
+[2026-07-26 09:15:02] [INFO] Quarantine check complete: checked 583, quarantined 0
+[2026-07-26 09:15:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 09:15:02] [INFO] Root violations: 1
+[2026-07-26 09:15:02] [INFO] Quarantined files: 0
+[2026-07-26 09:20:01] [INFO] ========== SOP Enforcer Start ==========
+[2026-07-26 09:20:01] [INFO] Mode: EXECUTE
+[2026-07-26 09:20:01] [INFO] Vault Root: C:\WinClaw_Vault
+[2026-07-26 09:20:01] [CHECK] === Check root directory for violating files ===
+[2026-07-26 09:20:01] [INFO] Root scan complete: scanned 10, whitelisted 10, violations 0
+[2026-07-26 09:20:01] [OK] No violating files in root directory
+[2026-07-26 09:20:01] [CHECK] === Check quarantine files ===
+[2026-07-26 09:20:02] [INFO] Quarantine check complete: checked 583, quarantined 0
+[2026-07-26 09:20:02] [INFO] ========== SOP Enforcer Complete ==========
+[2026-07-26 09:20:02] [INFO] Root violations: 0
+[2026-07-26 09:20:02] [INFO] Quarantined files: 0

@@ -1,0 +1,14 @@
+{
+  "nodes": 271,
+  "edges": 46,
+  "domains": {
+    "contract_mgmt": {
+      "files": 271,
+      "relations": 46
+    }
+  },
+  "top_relations": [
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件四-检测报告异议处理流程（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件四-检测报告异议处理流程（示例版）.md",
+      "cosine": 

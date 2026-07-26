@@ -1,0 +1,4086 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d9" for="edge" attr.name="recall" attr.type="double"/>
+<key id="d8" for="edge" attr.name="precision" attr.type="double"/>
+<key id="d7" for="edge" attr.name="f1" attr.type="double"/>
+<key id="d6" for="edge" attr.name="cosine_similarity" attr.type="double"/>
+<key id="d5" for="node" attr.name="size" attr.type="long"/>
+<key id="d4" for="node" attr.name="has_conflict" attr.type="string"/>
+<key id="d3" for="node" attr.name="trust_level" attr.type="string"/>
+<key id="d2" for="node" attr.name="title" attr.type="string"/>
+<key id="d1" for="node" attr.name="doctype" attr.type="string"/>
+<key id="d0" for="node" attr.name="domain" attr.type="string"/>
+<graph edgedefault="undirected"><node id="bidding\投标流程-制度法规桥接表-v1.0.md">
+  <data key="d0">bidding</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8250</data>
+</node>
+<node id="bidding\投标管理知识图谱MOC-v1.0.md">
+  <data key="d0">bidding</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3458</data>
+</node>
+<node id="contract_mgmt\KNOWLEDGE.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">4707</data>
+</node>
+<node id="contract_mgmt\合同审核-制度法规桥接表-v1.0.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7637</data>
+</node>
+<node id="contract_mgmt\合同管理知识图谱MOC-v1.0.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4556</data>
+</node>
+<node id="finance\经营分析知识图谱MOC-v1.0.md">
+  <data key="d0">finance</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2151</data>
+</node>
+<node id="procurement\KNOWLEDGE.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4005</data>
+</node>
+<node id="procurement\采购价格基准库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">22200</data>
+</node>
+<node id="procurement\采购助手-KNOWLEDGE_MOC-v1.0.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3570</data>
+</node>
+<node id="procurement\采购流程-制度法规桥接表-v1.0.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">9161</data>
+</node>
+<node id="procurement\采购管理知识图谱MOC-v1.0.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5274</data>
+</node>
+<node id="bidding\01_基础库\公司信息.md">
+  <data key="d0">bidding</data>
+  <data key="d1">entity</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2649</data>
+</node>
+<node id="bidding\01_基础库\六阶段投标流程SOP.md">
+  <data key="d0">bidding</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2230</data>
+</node>
+<node id="bidding\01_基础库\历史投标索引.md">
+  <data key="d0">bidding</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3840</data>
+</node>
+<node id="bidding\01_基础库\商机品类匹配.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7262</data>
+</node>
+<node id="bidding\01_基础库\投标管理工作区管理规则-v1.0.md">
+  <data key="d0">bidding</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8149</data>
+</node>
+<node id="bidding\01_基础库\投标能力矩阵.md">
+  <data key="d0">bidding</data>
+  <data key="d1">entity</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2025</data>
+</node>
+<node id="bidding\01_基础库\投标逃生舱手册.md">
+  <data key="d0">bidding</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3535</data>
+</node>
+<node id="bidding\01_基础库\招标信息源清单.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2772</data>
+</node>
+<node id="bidding\01_基础库\术语与定义.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1254</data>
+</node>
+<node id="bidding\01_基础库\资质证书_标准清单.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">2102</data>
+</node>
+<node id="bidding\01_基础库\资质证书库.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">775</data>
+</node>
+<node id="bidding\01_基础库\资质证书管理.md">
+  <data key="d0">bidding</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">1266</data>
+</node>
+<node id="bidding\01_基础库\资质证书自动预警系统.md">
+  <data key="d0">bidding</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">1112</data>
+</node>
+<node id="bidding\02_规则库\中标概率评估模型.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1696</data>
+</node>
+<node id="bidding\02_规则库\中标趋势预测模型.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1282</data>
+</node>
+<node id="bidding\02_规则库\历史中标价格趋势模型.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4160</data>
+</node>
+<node id="bidding\02_规则库\围标检测规则与案例.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6223</data>
+</node>
+<node id="bidding\02_规则库\废标条款清单.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">9405</data>
+</node>
+<node id="bidding\02_规则库\投标决策树.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1460</data>
+</node>
+<node id="bidding\02_规则库\投标决策模型.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2544</data>
+</node>
+<node id="bidding\02_规则库\投标报价决策模型.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7725</data>
+</node>
+<node id="bidding\02_规则库\投标风险评估模型.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">9815</data>
+</node>
+<node id="bidding\02_规则库\招标投标法律要点速查.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4782</data>
+</node>
+<node id="bidding\02_规则库\招标文件解析-智能综合结论模板.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3155</data>
+</node>
+<node id="bidding\02_规则库\招标文件解析-老板核验清单模板.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3089</data>
+</node>
+<node id="bidding\02_规则库\智能标书辅助系统.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1276</data>
+</node>
+<node id="bidding\02_规则库\标书交叉校验规则库.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3901</data>
+</node>
+<node id="bidding\02_规则库\标书提交前全面检查清单模板.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5042</data>
+</node>
+<node id="bidding\02_规则库\标书提交前合规审查引擎.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5825</data>
+</node>
+<node id="bidding\02_规则库\标书编制标准.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1827</data>
+</node>
+<node id="bidding\02_规则库\标书自我检查与风险防控引擎.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">28749</data>
+</node>
+<node id="bidding\02_规则库\标前评分与策略分析引擎.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6302</data>
+</node>
+<node id="bidding\02_规则库\河北省双盲评审规则.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4024</data>
+</node>
+<node id="bidding\02_规则库\竞争对手情报分析模板.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2016</data>
+</node>
+<node id="bidding\02_规则库\竞争对手自动监测系统.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1183</data>
+</node>
+<node id="bidding\02_规则库\评标办法解析.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2185</data>
+</node>
+<node id="bidding\02_规则库\资质证书管理.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1384</data>
+</node>
+<node id="bidding\02_规则库\资质证书自动预警系统.md">
+  <data key="d0">bidding</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1230</data>
+</node>
+<node id="bidding\03_经验库\FAQ.md">
+  <data key="d0">bidding</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1571</data>
+</node>
+<node id="bidding\03_经验库\中标分析库.md">
+  <data key="d0">bidding</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1095</data>
+</node>
+<node id="bidding\03_经验库\中标数据分析库.md">
+  <data key="d0">bidding</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">11587</data>
+</node>
+<node id="bidding\03_经验库\失标教训库.md">
+  <data key="d0">bidding</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">11856</data>
+</node>
+<node id="bidding\03_经验库\废标真实案例库.md">
+  <data key="d0">bidding</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1222</data>
+</node>
+<node id="bidding\03_经验库\投标复盘模板.md">
+  <data key="d0">bidding</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1926</data>
+</node>
+<node id="bidding\03_经验库\投标常见问题与对策.md">
+  <data key="d0">bidding</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1768</data>
+</node>
+<node id="bidding\03_经验库\投标急救措施库.md">
+  <data key="d0">bidding</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2618</data>
+</node>
+<node id="bidding\03_经验库\投标案例库.md">
+  <data key="d0">bidding</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">831</data>
+</node>
+<node id="bidding\03_经验库\招标文件陷阱识别库.md">
+  <data key="d0">bidding</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2006</data>
+</node>
+<node id="bidding\04_模板\商务偏离表模板.md">
+  <data key="d0">bidding</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1231</data>
+</node>
+<node id="bidding\04_模板\技术方案框架模板.md">
+  <data key="d0">bidding</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1591</data>
+</node>
+<node id="bidding\04_模板\标书封面与目录模板.md">
+  <data key="d0">bidding</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1458</data>
+</node>
+<node id="bidding\05_制度法规\中华人民共和国招标投标法.md">
+  <data key="d0">bidding</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">23187</data>
+</node>
+<node id="contract_mgmt\01_基础库\七阶段流程SOP.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3908</data>
+</node>
+<node id="contract_mgmt\01_基础库\公司信息.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2608</data>
+</node>
+<node id="contract_mgmt\01_基础库\合同分类与模板映射.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3367</data>
+</node>
+<node id="contract_mgmt\01_基础库\合同台账字段定义.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2799</data>
+</node>
+<node id="contract_mgmt\01_基础库\合同编码体系.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2034</data>
+</node>
+<node id="contract_mgmt\01_基础库\术语与定义.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2558</data>
+</node>
+<node id="contract_mgmt\02_规则库\合同审核合规审查引擎.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4969</data>
+</node>
+<node id="contract_mgmt\02_规则库\合同风险评估模型.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3914</data>
+</node>
+<node id="contract_mgmt\02_规则库\风险矩阵.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2975</data>
+</node>
+<node id="contract_mgmt\03_合同模板\制式合同编制工作手册.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">24307</data>
+</node>
+<node id="contract_mgmt\03_经验库\FAQ.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3469</data>
+</node>
+<node id="contract_mgmt\03_经验库\供应商评级与知识图谱方案.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7274</data>
+</node>
+<node id="contract_mgmt\03_经验库\历史合同特征分析.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4932</data>
+</node>
+<node id="contract_mgmt\03_经验库\合同争议处理指南.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7009</data>
+</node>
+<node id="contract_mgmt\03_经验库\合同变更管理指南.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6094</data>
+</node>
+<node id="contract_mgmt\03_经验库\合同履行监控指南.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6466</data>
+</node>
+<node id="contract_mgmt\03_经验库\合同谈判要点.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1123</data>
+</node>
+<node id="contract_mgmt\03_经验库\审核案例库.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1015</data>
+</node>
+<node id="contract_mgmt\03_经验库\审核清单更新流程.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2770</data>
+</node>
+<node id="contract_mgmt\03_经验库\常见漏洞与对策.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4982</data>
+</node>
+<node id="contract_mgmt\04_模板\C02_审核意见标准模板.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">1170</data>
+</node>
+<node id="contract_mgmt\04_模板\C03_常见合同风险条款库.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">3134</data>
+</node>
+<node id="contract_mgmt\04_模板\合同素材库_README.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">1202</data>
+</node>
+<node id="contract_mgmt\04_模板\合同编制信息收集卡.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4542</data>
+</node>
+<node id="contract_mgmt\05_制度法规\北京排水集团_合同法律风险防范手册-2025.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2">北京排水集团合同法律风险防范手册（2025版）</data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2950</data>
+</node>
+<node id="contract_mgmt\05_制度法规\合同法律风险防范培训_第一期.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2">合同法律风险防范培训（第一期）</data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1276</data>
+</node>
+<node id="contract_mgmt\05_制度法规\合同法律风险防范培训_第二期.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2">合同法律风险防范培训（第二期）</data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">724</data>
+</node>
+<node id="contract_mgmt\05_制度法规\雄安京水_合同管理办法-2025.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2">河北雄安京水环境科技有限公司合同管理办法</data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">15169</data>
+</node>
+<node id="contract_mgmt\05_制度法规\雄安北排_合同管理办法-2025.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2">河北雄安北排水环境科技有限公司合同管理办法</data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">17173</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8830</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\02-设备采购审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8828</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\03-设备维修审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8519</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\04-零星工程维修审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8814</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\05-检测技术服务审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8019</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\06-运输服务审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8279</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\07-处置服务审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8914</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\08-劳务服务审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8999</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7692</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\10-房屋土地租赁审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7754</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8832</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8763</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8571</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8630</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8680</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8628</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\17-安全生产管理协议审核标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6975</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\合同法律定性对照表.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2892</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\审核要点总览.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5376</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\致命红线清单.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">51744</data>
+</node>
+<node id="contract_mgmt\02_规则库\审核标准\附件完整性检查清单.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5788</data>
+</node>
+<node id="contract_mgmt\02_规则库\法规库\公司内部管理办法.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3423</data>
+</node>
+<node id="contract_mgmt\02_规则库\法规库\合同法律风险防范手册.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7205</data>
+</node>
+<node id="contract_mgmt\02_规则库\法规库\核心法规要点.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">47277</data>
+</node>
+<node id="contract_mgmt\02_规则库\法规库\法规索引.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3174</data>
+</node>
+<node id="contract_mgmt\03_合同模板\安全生产管理协议\安全生产管理协议（通用版·示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5825</data>
+</node>
+<node id="contract_mgmt\03_合同模板\安全生产管理协议\安全生产管理协议（通用版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">19865</data>
+</node>
+<node id="contract_mgmt\03_合同模板\安全生产管理协议\安全生产管理协议（通用版）使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3874</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\制式版\①物资采购合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">35131</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">12493</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件一-标的物清单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2051</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件三-任务单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1879</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件二-结算单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1401</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件四-验收单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2225</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\示例版\①物资采购合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">35441</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件一-标的物清单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">2548</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件三-任务单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2140</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件二-结算单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1754</data>
+</node>
+<node id="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件四-验收单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2583</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\制式版\②设备采购合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">45053</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">8377</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件一-设备清单及报价（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1467</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件三-备品备件清单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1406</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件二-设备技术规格书（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2531</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件五-设备验收单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4175</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件六-培训计划与售后服务承诺书（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3076</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件四-安装调试方案（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2841</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\示例版\②设备采购合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">45873</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件一-设备清单及报价（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1795</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件三-备品备件清单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1580</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件二-设备技术规格书（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3163</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件五-设备验收单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4699</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件六-培训计划与售后服务承诺书（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3303</data>
+</node>
+<node id="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件四-安装调试方案（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3896</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\制式版\③设备维修合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">39629</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">5947</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\制式版\附件一-维修设备清单（含备件报价）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3231</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\制式版\附件七-巡检计划表与故障响应矩阵.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7732</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\制式版\附件三-维修进度计划.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2979</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\制式版\附件二-维修范围与技术标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3905</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\制式版\附件五-安全生产管理协议.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5231</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\制式版\附件八-维修验收单.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3489</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\制式版\附件六-有限空间作业方案.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5887</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\制式版\附件四-验收标准.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4238</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\示例版\③设备维修合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">11973</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件一-维修设备清单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3924</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件七-巡检计划表与故障响应矩阵（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4514</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件三-维修进度计划（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2185</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件二-维修范围与技术标准（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2893</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件五-安全生产管理协议（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">2327</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件八-维修验收单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1343</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件六-有限空间作业方案（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6061</data>
+</node>
+<node id="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件四-验收标准（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2136</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\④零星工程维修合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">39308</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">7951</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\附件一-维修工程清单及单价（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7597</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\附件七-有限空间作业专项方案（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7873</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\附件三-安全文明施工协议（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">9079</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\附件二-技术标准与验收规范（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6855</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\附件五-施工任务单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3820</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\附件六-工程量确认单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4401</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\附件四-工程质量保修书（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4298</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\示例版\④零星工程维修合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4249</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\示例版\附件一-维修工程清单及单价（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5557</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\示例版\附件七-有限空间作业专项方案（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6381</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\示例版\附件三-安全文明施工协议（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2494</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\示例版\附件二-技术标准与验收规范（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3989</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\示例版\附件五-施工任务单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4324</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\示例版\附件六-工程量确认单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3755</data>
+</node>
+<node id="contract_mgmt\03_合同模板\④零星工程维修合同\示例版\附件四-工程质量保修书（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1564</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\⑤检测技术服务合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">21511</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">7885</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件一-检测项目清单及单价（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1673</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件三-检测报告模板（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3174</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件二-检测标准与方法（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1229</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件五-在线监测设备清单及运维要求（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2562</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件六-结算确认单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">2256</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件四-检测报告异议处理流程（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6072</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\⑤检测技术服务合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">20731</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件一-检测项目清单及单价（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1721</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件三-检测报告模板（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3436</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件二-检测标准与方法（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1728</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件五-在线监测设备清单及运维要求（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3270</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件六-结算确认单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">2472</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件四-检测报告异议处理流程（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6070</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\⑥运输服务合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">21182</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">7156</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件一-运输范围与路线（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">954</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件三-运输交接单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1352</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1160</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件五-运输质量检查表（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1329</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件六-结算确认单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">1219</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件四-安全生产管理协议（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">1112</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\⑥运输服务合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">16354</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件一-运输范围与路线（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1107</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件三-运输交接单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1078</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件二-运输单价及费用说明（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1089</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件五-运输质量检查表（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1124</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件六-结算确认单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">1152</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件四-安全生产管理协议（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">956</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\⑦处置服务合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">22638</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">6517</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件一-处置单价清单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1921</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件七-处置方资质清单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2483</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件三-处置物交接单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1760</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件二-技术标准与验收规范（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3485</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件五-有限空间作业方案（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2982</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件六-结算确认单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">2491</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件四-安全生产管理协议（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">3271</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\⑦处置服务合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">21639</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件一-处置单价清单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1955</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件七-处置方资质清单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3072</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件三-处置物交接单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2101</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件二-技术标准与验收规范（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3371</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件五-有限空间作业方案（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3162</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件六-结算确认单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">3733</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件四-安全生产管理协议（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">3454</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\⑧劳务服务合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">20090</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">4961</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件一-甲方技术规范（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">954</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件三-工作条件与现场配合（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1072</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件二-劳务服务单价明细表（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1087</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件五-安全生产管理协议（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">1062</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件六-工作成果验收单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1025</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件四-特种作业人员证书清单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1021</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\⑧劳务服务合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">18916</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件一-甲方技术规范（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1047</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件三-工作条件与现场配合（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1154</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件二-劳务服务单价明细表（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">912</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件五-安全生产管理协议（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">985</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件六-工作成果验收单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">809</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件四-特种作业人员证书清单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">884</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\⑨劳务派遣合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">10465</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">4439</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\附件一-派遣岗位说明书（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1189</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\附件二-派遣人员名册（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1057</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑨劳务派遣合同\示例版\⑨劳务派遣合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">10957</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑨劳务派遣合同\示例版\附件一-派遣岗位说明书（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1140</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑨劳务派遣合同\示例版\附件二-派遣人员名册（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1215</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\⑩房屋土地租赁合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">19411</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">6714</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\附件一-租赁物交割清单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1375</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\附件三-产权证明文件（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1124</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\附件二-租赁物平面图（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">934</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\示例版\⑩房屋土地租赁合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">15332</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\示例版\附件一-租赁物交割清单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1212</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\示例版\附件三-产权证明文件（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">712</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\示例版\附件二-租赁物平面图（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">700</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\⑪车辆设备租赁合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">20317</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">5361</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件一-租赁物进退场签认单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1018</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件三-安全生产管理协议（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">1012</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件二-租赁物台班确认单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1113</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表一-租赁物丢失损坏赔偿标准（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1051</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表二-租赁物维修标准（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1091</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\⑪车辆设备租赁合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">17874</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附件一-租赁物进退场签认单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">791</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附件三-安全生产管理协议（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">864</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附件二-租赁物台班确认单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">876</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附表一-租赁物丢失损坏赔偿标准（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">964</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附表二-租赁物维修标准（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">938</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\⑫物业服务合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">11586</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">5235</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件一-物业服务标准及质量要求（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1379</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件三-服务质量考核评分表（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1439</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件二-食堂餐饮服务细则（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1370</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件四-安全及保险要求（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1099</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\⑫物业服务合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">12513</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件一-物业服务标准及质量要求（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1788</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件三-服务质量考核评分表（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1547</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件二-食堂餐饮服务细则（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1450</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件四-安全及保险要求（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1084</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\⑬技术服务合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">12356</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">5393</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件一-服务水平协议SLA（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1521</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1153</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件二-技术需求说明书（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1044</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件四-知识产权及数据安全条款（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1466</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\⑬技术服务合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">14106</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件一-服务水平协议SLA（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1586</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件三-验收标准及流程（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1374</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件二-技术需求说明书（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1584</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件四-知识产权及数据安全条款（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1236</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\制式版\⑭保险合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">13741</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">5438</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件一-保险条款（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">631</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件三-投保单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">970</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件二-保险单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">810</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件四-特别约定事项（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">667</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\示例版\⑭保险合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">13889</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件一-保险条款（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1127</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件三-投保单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">985</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件二-保险单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">758</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件四-特别约定事项（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1008</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\⑮专业服务合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">31236</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">10986</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\附件一-服务范围与需求说明书（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7808</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\附件三-服务进度与付款计划表（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5256</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\附件二-项目团队配置表（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4538</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\附件五-授权委托书（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2980</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\附件四-履约评价表（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4227</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\⑮专业服务合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">25496</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\附件一-服务范围与需求说明书（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4536</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\附件三-服务进度与付款计划表（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">模板</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3804</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\附件二-项目团队配置表（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3877</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\附件五-授权委托书（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1263</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\附件四-履约评价表（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4041</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\⑯综合采购框架合同（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">36861</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\合同使用说明.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">7306</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\综合采购框架合同（阶段四修改）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">37306</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件一-标的物清单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2386</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件三-任务单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2450</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件二-结算单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2090</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件四-验收单（制式版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2493</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\⑯综合采购框架合同（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">13250</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件一-标的物清单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">True</data>
+  <data key="d5">2117</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件三-任务单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1846</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件二-结算单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2022</data>
+</node>
+<node id="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件四-验收单（示例版）.md">
+  <data key="d0">contract_mgmt</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1994</data>
+</node>
+<node id="finance\01_基础库\KPI指标体系.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2035</data>
+</node>
+<node id="finance\01_基础库\KPI指标说明.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">957</data>
+</node>
+<node id="finance\01_基础库\公司信息.md">
+  <data key="d0">finance</data>
+  <data key="d1">entity</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2645</data>
+</node>
+<node id="finance\01_基础库\报表模板库.md">
+  <data key="d0">finance</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">19185</data>
+</node>
+<node id="finance\01_基础库\数据字典.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2132</data>
+</node>
+<node id="finance\01_基础库\数据源说明.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">638</data>
+</node>
+<node id="finance\01_基础库\术语与定义.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1043</data>
+</node>
+<node id="finance\01_基础库\经营分析工作流SOP.md">
+  <data key="d0">finance</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1062</data>
+</node>
+<node id="finance\01_基础库\经营管理工作区管理规则-v1.0.md">
+  <data key="d0">finance</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6770</data>
+</node>
+<node id="finance\01_基础库\经营逃生舱手册.md">
+  <data key="d0">finance</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1231</data>
+</node>
+<node id="finance\02_规则库\KPI动态仪表盘.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1096</data>
+</node>
+<node id="finance\02_规则库\可视化标准.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1070</data>
+</node>
+<node id="finance\02_规则库\异常数据阈值规则.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1989</data>
+</node>
+<node id="finance\02_规则库\成本结构分析模型.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">12436</data>
+</node>
+<node id="finance\02_规则库\战略决策模拟.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1494</data>
+</node>
+<node id="finance\02_规则库\数据纠错与清洗规则.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">15148</data>
+</node>
+<node id="finance\02_规则库\智能报告生成器.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1341</data>
+</node>
+<node id="finance\02_规则库\经营健康度模型.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2322</data>
+</node>
+<node id="finance\02_规则库\经营异常根因分析.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1387</data>
+</node>
+<node id="finance\02_规则库\营收预测模型.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">12165</data>
+</node>
+<node id="finance\02_规则库\财务分析模型.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1059</data>
+</node>
+<node id="finance\02_规则库\预警分级响应机制.md">
+  <data key="d0">finance</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2220</data>
+</node>
+<node id="finance\03_经验库\FAQ.md">
+  <data key="d0">finance</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1631</data>
+</node>
+<node id="finance\03_经验库\历史报告索引.md">
+  <data key="d0">finance</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">669</data>
+</node>
+<node id="finance\03_经验库\异常案例库.md">
+  <data key="d0">finance</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">781</data>
+</node>
+<node id="finance\03_经验库\现金流预警案例.md">
+  <data key="d0">finance</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1570</data>
+</node>
+<node id="finance\03_经验库\经营分析常见问题.md">
+  <data key="d0">finance</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1631</data>
+</node>
+<node id="finance\03_经验库\经营改善案例.md">
+  <data key="d0">finance</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1864</data>
+</node>
+<node id="finance\03_经验库\行业对标数据.md">
+  <data key="d0">finance</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">892</data>
+</node>
+<node id="procurement\01_基础库\五阶段采购流程SOP.md">
+  <data key="d0">procurement</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1884</data>
+</node>
+<node id="procurement\01_基础库\供应商分级体系.md">
+  <data key="d0">procurement</data>
+  <data key="d1">entity</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1731</data>
+</node>
+<node id="procurement\01_基础库\供应商报价行为库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">entity</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1336</data>
+</node>
+<node id="procurement\01_基础库\供应商能力画像模板.md">
+  <data key="d0">procurement</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1541</data>
+</node>
+<node id="procurement\01_基础库\公司信息.md">
+  <data key="d0">procurement</data>
+  <data key="d1">entity</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2669</data>
+</node>
+<node id="procurement\01_基础库\公司资质与许可清单.md">
+  <data key="d0">procurement</data>
+  <data key="d1">entity</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1269</data>
+</node>
+<node id="procurement\01_基础库\历史采购价格索引.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1316</data>
+</node>
+<node id="procurement\01_基础库\原材料价格指数API配置.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1259</data>
+</node>
+<node id="procurement\01_基础库\参数逻辑校验库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1957</data>
+</node>
+<node id="procurement\01_基础库\各类型采购需求要素清单.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">13298</data>
+</node>
+<node id="procurement\01_基础库\国产替代品牌库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">entity</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1641</data>
+</node>
+<node id="procurement\01_基础库\成本构成模板库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1359</data>
+</node>
+<node id="procurement\01_基础库\招标信息源清单.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1702</data>
+</node>
+<node id="procurement\01_基础库\整改跟踪记录.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">936</data>
+</node>
+<node id="procurement\01_基础库\术语与定义.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1220</data>
+</node>
+<node id="procurement\01_基础库\联合体伙伴库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">entity</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">824</data>
+</node>
+<node id="procurement\01_基础库\采购品类编码.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1595</data>
+</node>
+<node id="procurement\01_基础库\采购管理工作区管理规则-v2.0.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6981</data>
+</node>
+<node id="procurement\01_基础库\采购逃生舱手册.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3358</data>
+</node>
+<node id="procurement\01_基础库\采购需求完整性检查清单.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2527</data>
+</node>
+<node id="procurement\01_基础库\采购需求审查引擎v2.0.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">9712</data>
+</node>
+<node id="procurement\01_基础库\采购需求审查引擎v3.0.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">15091</data>
+</node>
+<node id="procurement\01_基础库\采购需求审查能力增强方案.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8553</data>
+</node>
+<node id="procurement\01_基础库\采购需求审核清单v3.0.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">30474</data>
+</node>
+<node id="procurement\01_基础库\采购需求提报与AI预审工作流.md">
+  <data key="d0">procurement</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7633</data>
+</node>
+<node id="procurement\01_基础库\采购需求表.md">
+  <data key="d0">procurement</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">49260</data>
+</node>
+<node id="procurement\01_基础库\采购需求表差距分析与改造建议.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5704</data>
+</node>
+<node id="procurement\02_规则库\五大采购方式完整对比.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7156</data>
+</node>
+<node id="procurement\02_规则库\价格异常波动预警规则.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2359</data>
+</node>
+<node id="procurement\02_规则库\供应商绩效考核细则.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2182</data>
+</node>
+<node id="procurement\02_规则库\供应商能力评估矩阵.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">8603</data>
+</node>
+<node id="procurement\02_规则库\供应商评价标准.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3237</data>
+</node>
+<node id="procurement\02_规则库\供应商评估标准.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1558</data>
+</node>
+<node id="procurement\02_规则库\动态比价权重模型.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2414</data>
+</node>
+<node id="procurement\02_规则库\参数冲突解决方案库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1589</data>
+</node>
+<node id="procurement\02_规则库\围标检测规则与案例.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6228</data>
+</node>
+<node id="procurement\02_规则库\地区特殊资质要求库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1664</data>
+</node>
+<node id="procurement\02_规则库\市场行情数据源.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3607</data>
+</node>
+<node id="procurement\02_规则库\废标无效响应模式库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1069</data>
+</node>
+<node id="procurement\02_规则库\投标人资质要求对照表.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">18240</data>
+</node>
+<node id="procurement\02_规则库\控制价计算模型.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1028</data>
+</node>
+<node id="procurement\02_规则库\智能供应商推荐引擎.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">948</data>
+</node>
+<node id="procurement\02_规则库\比价标准.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2128</data>
+</node>
+<node id="procurement\02_规则库\直接采购唯一性论证模板.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1044</data>
+</node>
+<node id="procurement\02_规则库\知识库与制度法规一致性检查报告.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5323</data>
+</node>
+<node id="procurement\02_规则库\紧急采购条款模板.md">
+  <data key="d0">procurement</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">835</data>
+</node>
+<node id="procurement\02_规则库\评分标准模板库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3678</data>
+</node>
+<node id="procurement\02_规则库\评分标准解析模板.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2017</data>
+</node>
+<node id="procurement\02_规则库\评审专家抽取与回避规则.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">888</data>
+</node>
+<node id="procurement\02_规则库\资质关联推理库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2595</data>
+</node>
+<node id="procurement\02_规则库\资质标准库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2411</data>
+</node>
+<node id="procurement\02_规则库\邀请招标供应商核查清单.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">794</data>
+</node>
+<node id="procurement\02_规则库\采购台账字段规范.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3132</data>
+</node>
+<node id="procurement\02_规则库\采购合同风险条款库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1928</data>
+</node>
+<node id="procurement\02_规则库\采购合同风险矩阵.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">16334</data>
+</node>
+<node id="procurement\02_规则库\采购合规审查引擎.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4037</data>
+</node>
+<node id="procurement\02_规则库\采购合规审查清单.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4741</data>
+</node>
+<node id="procurement\02_规则库\采购商机监控配置.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1319</data>
+</node>
+<node id="procurement\02_规则库\采购文件模板索引.md">
+  <data key="d0">procurement</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">7660</data>
+</node>
+<node id="procurement\02_规则库\采购方式决策树.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1855</data>
+</node>
+<node id="procurement\02_规则库\采购管理制度精要.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6303</data>
+</node>
+<node id="procurement\02_规则库\采购谈判策略库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1897</data>
+</node>
+<node id="procurement\02_规则库\采购趋势预测模型.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1020</data>
+</node>
+<node id="procurement\02_规则库\采购风险预警体系.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1074</data>
+</node>
+<node id="procurement\02_规则库\金额阈值与审批路径.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4211</data>
+</node>
+<node id="procurement\02_规则库\非招标方式采购规则.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5039</data>
+</node>
+<node id="procurement\03_经验库\FAQ.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1708</data>
+</node>
+<node id="procurement\03_经验库\价格谈判策略库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">13972</data>
+</node>
+<node id="procurement\03_经验库\供应商档案管理流程.md">
+  <data key="d0">procurement</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4229</data>
+</node>
+<node id="procurement\03_经验库\供应商知识图谱数据模型.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">904</data>
+</node>
+<node id="procurement\03_经验库\供应商风险事件库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">1876</data>
+</node>
+<node id="procurement\03_经验库\市场调研流程.md">
+  <data key="d0">procurement</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4166</data>
+</node>
+<node id="procurement\03_经验库\比价案例库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">940</data>
+</node>
+<node id="procurement\03_经验库\用户偏好记忆库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">879</data>
+</node>
+<node id="procurement\03_经验库\知识库变更日志.md">
+  <data key="d0">procurement</data>
+  <data key="d1">doc</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">558</data>
+</node>
+<node id="procurement\03_经验库\行业对标基准库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">874</data>
+</node>
+<node id="procurement\03_经验库\资质争议处理库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2739</data>
+</node>
+<node id="procurement\03_经验库\采购价格基准库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">rule</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">22421</data>
+</node>
+<node id="procurement\03_经验库\采购合规审查流程.md">
+  <data key="d0">procurement</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">6118</data>
+</node>
+<node id="procurement\03_经验库\采购失败案例库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">804</data>
+</node>
+<node id="procurement\03_经验库\采购常见问题与对策.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2097</data>
+</node>
+<node id="procurement\03_经验库\采购文件常见错误库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4789</data>
+</node>
+<node id="procurement\03_经验库\采购文件编制流程.md">
+  <data key="d0">procurement</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4133</data>
+</node>
+<node id="procurement\03_经验库\采购谈判案例库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">939</data>
+</node>
+<node id="procurement\03_经验库\采购降本案例库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">12336</data>
+</node>
+<node id="procurement\03_经验库\采购需求审查案例库.md">
+  <data key="d0">procurement</data>
+  <data key="d1">case</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2743</data>
+</node>
+<node id="procurement\03_经验库\采购需求审查流程.md">
+  <data key="d0">procurement</data>
+  <data key="d1">sop</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4010</data>
+</node>
+<node id="procurement\04_模板\公开招标采购需求表模板.md">
+  <data key="d0">procurement</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">3714</data>
+</node>
+<node id="procurement\04_模板\评审报告标准模板.md">
+  <data key="d0">procurement</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4613</data>
+</node>
+<node id="procurement\04_模板\谈判文件标准结构.md">
+  <data key="d0">procurement</data>
+  <data key="d1">template</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4437</data>
+</node>
+<node id="procurement\05_制度法规\公司_采购评审专家和评审专家库管理规定.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">20778</data>
+</node>
+<node id="procurement\05_制度法规\雄安北排公司_招标采购管理规定.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">43450</data>
+</node>
+<node id="procurement\05_制度法规\雄安北排公司_采购管理办法.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">23941</data>
+</node>
+<node id="procurement\05_制度法规\雄安北排公司_非招标方式采购管理规定.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">23077</data>
+</node>
+<node id="procurement\02_规则库\法规库\法规索引.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4279</data>
+</node>
+<node id="procurement\02_规则库\法规库\采购合规红线手册.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">5586</data>
+</node>
+<node id="procurement\05_制度法规\1.采购管理办法\供应商年度评价分数汇总表.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">4922</data>
+</node>
+<node id="procurement\05_制度法规\4.法规\中华人民共和国招标投标法.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">24203</data>
+</node>
+<node id="procurement\05_制度法规\4.法规\中华人民共和国招标投标法实施条例.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">36980</data>
+</node>
+<node id="procurement\05_制度法规\4.法规\河北省实施《中华人民共和国招标投标法》办法.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">22936</data>
+</node>
+<node id="procurement\05_制度法规\2.招标管理规定\1.采购需求文件\1.招标\1.公开招标\采购需求变更函.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">2276</data>
+</node>
+<node id="procurement\05_制度法规\2.招标管理规定\1.采购需求文件\1.招标\1.公开招标\采购需求表.md">
+  <data key="d0">procurement</data>
+  <data key="d1">reg</data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">49250</data>
+</node>
+<edge source="procurement\采购价格基准库.md" target="procurement\03_经验库\采购价格基准库.md">
+  <data key="d6">0.9977</data>
+  <data key="d7">0.9953</data>
+  <data key="d8">0.9928</data>
+  <data key="d9">0.9978</data>
+</edge>
+<edge source="bidding\01_基础库\公司信息.md" target="contract_mgmt\01_基础库\公司信息.md">
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1.0</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="bidding\01_基础库\公司信息.md" target="finance\01_基础库\公司信息.md">
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1.0</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="bidding\01_基础库\公司信息.md" target="procurement\01_基础库\公司信息.md">
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1.0</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="bidding\01_基础库\资质证书管理.md" target="bidding\02_规则库\资质证书管理.md">
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1.0</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="bidding\01_基础库\资质证书自动预警系统.md" target="bidding\02_规则库\资质证书自动预警系统.md">
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1.0</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="bidding\02_规则库\围标检测规则与案例.md" target="procurement\02_规则库\围标检测规则与案例.md">
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1.0</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="bidding\03_经验库\FAQ.md" target="procurement\03_经验库\FAQ.md">
+  <data key="d6">0.9569</data>
+  <data key="d7">0.9513</data>
+  <data key="d8">0.9513</data>
+  <data key="d9">0.9512</data>
+</edge>
+<edge source="bidding\03_经验库\FAQ.md" target="finance\03_经验库\FAQ.md">
+  <data key="d6">0.9369</data>
+  <data key="d7">0.9163</data>
+  <data key="d8">0.9018</data>
+  <data key="d9">0.9313</data>
+</edge>
+<edge source="bidding\05_制度法规\中华人民共和国招标投标法.md" target="procurement\05_制度法规\4.法规\中华人民共和国招标投标法.md">
+  <data key="d6">0.758</data>
+  <data key="d7">0.8831</data>
+  <data key="d8">0.982</data>
+  <data key="d9">0.8023</data>
+</edge>
+<edge source="contract_mgmt\01_基础库\公司信息.md" target="finance\01_基础库\公司信息.md">
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1.0</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="contract_mgmt\01_基础库\公司信息.md" target="procurement\01_基础库\公司信息.md">
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1.0</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="contract_mgmt\05_制度法规\雄安京水_合同管理办法-2025.md" target="contract_mgmt\05_制度法规\雄安北排_合同管理办法-2025.md">
+  <data key="d6">0.9582</data>
+  <data key="d7">0.9463</data>
+  <data key="d8">0.9317</data>
+  <data key="d9">0.9612</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md">
+  <data key="d6">0.8568</data>
+  <data key="d7">0.8783</data>
+  <data key="d8">0.8727</data>
+  <data key="d9">0.8839</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
+  <data key="d6">0.8557</data>
+  <data key="d7">0.8736</data>
+  <data key="d8">0.8641</data>
+  <data key="d9">0.8832</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md">
+  <data key="d6">0.8539</data>
+  <data key="d7">0.8739</data>
+  <data key="d8">0.8662</data>
+  <data key="d9">0.8818</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
+  <data key="d6">0.8513</data>
+  <data key="d7">0.8691</data>
+  <data key="d8">0.8589</data>
+  <data key="d9">0.8795</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md">
+  <data key="d6">0.8462</data>
+  <data key="d7">0.8695</data>
+  <data key="d8">0.8642</data>
+  <data key="d9">0.8748</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
+  <data key="d6">0.8847</data>
+  <data key="d7">0.8955</data>
+  <data key="d8">0.8937</data>
+  <data key="d9">0.8973</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md">
+  <data key="d6">0.875</data>
+  <data key="d7">0.8914</data>
+  <data key="d8">0.8936</data>
+  <data key="d9">0.8891</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
+  <data key="d6">0.8562</data>
+  <data key="d7">0.8652</data>
+  <data key="d8">0.8626</data>
+  <data key="d9">0.8677</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md">
+  <data key="d6">0.8488</data>
+  <data key="d7">0.8626</data>
+  <data key="d8">0.865</data>
+  <data key="d9">0.8602</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
+  <data key="d6">0.8838</data>
+  <data key="d7">0.8951</data>
+  <data key="d8">0.891</data>
+  <data key="d9">0.8992</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
+  <data key="d6">0.8552</data>
+  <data key="d7">0.8636</data>
+  <data key="d8">0.8589</data>
+  <data key="d9">0.8684</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md">
+  <data key="d6">0.8547</data>
+  <data key="d7">0.8681</data>
+  <data key="d8">0.8684</data>
+  <data key="d9">0.8679</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
+  <data key="d6">0.8482</data>
+  <data key="d7">0.8632</data>
+  <data key="d8">0.859</data>
+  <data key="d9">0.8674</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
+  <data key="d6">0.8437</data>
+  <data key="d7">0.8574</data>
+  <data key="d8">0.8525</data>
+  <data key="d9">0.8624</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
+  <data key="d6">0.8558</data>
+  <data key="d7">0.8635</data>
+  <data key="d8">0.8627</data>
+  <data key="d9">0.8643</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\①物资采购合同（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\制式版\②设备采购合同（制式版）.md">
+  <data key="d6">0.6556</data>
+  <data key="d7">0.7105</data>
+  <data key="d8">0.7546</data>
+  <data key="d9">0.6712</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\①物资采购合同（制式版）.md" target="contract_mgmt\03_合同模板\①物资采购合同\示例版\①物资采购合同（示例版）.md">
+  <data key="d6">0.5949</data>
+  <data key="d7">0.7277</data>
+  <data key="d8">0.7915</data>
+  <data key="d9">0.6734</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件三-任务单（制式版）.md" target="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件三-任务单（制式版）.md">
+  <data key="d6">0.7019</data>
+  <data key="d7">0.7125</data>
+  <data key="d8">0.7216</data>
+  <data key="d9">0.7035</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件五-设备验收单（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件五-设备验收单（示例版）.md">
+  <data key="d6">0.6677</data>
+  <data key="d7">0.76</data>
+  <data key="d8">0.8201</data>
+  <data key="d9">0.7081</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件六-培训计划与售后服务承诺书（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件六-培训计划与售后服务承诺书（示例版）.md">
+  <data key="d6">0.8348</data>
+  <data key="d7">0.8329</data>
+  <data key="d8">0.8005</data>
+  <data key="d9">0.8681</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件四-安装调试方案（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件四-安装调试方案（示例版）.md">
+  <data key="d6">0.5818</data>
+  <data key="d7">0.704</data>
+  <data key="d8">0.8434</data>
+  <data key="d9">0.6041</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\⑤检测技术服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\⑤检测技术服务合同（示例版）.md">
+  <data key="d6">0.8783</data>
+  <data key="d7">0.9018</data>
+  <data key="d8">0.8902</data>
+  <data key="d9">0.9136</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件一-检测项目清单及单价（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件一-检测项目清单及单价（示例版）.md">
+  <data key="d6">0.4737</data>
+  <data key="d7">0.7044</data>
+  <data key="d8">0.8465</data>
+  <data key="d9">0.6032</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件三-检测报告模板（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件三-检测报告模板（示例版）.md">
+  <data key="d6">0.6241</data>
+  <data key="d7">0.7517</data>
+  <data key="d8">0.8343</data>
+  <data key="d9">0.684</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件二-检测标准与方法（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件二-检测标准与方法（示例版）.md">
+  <data key="d6">0.4087</data>
+  <data key="d7">0.7132</data>
+  <data key="d8">0.8726</data>
+  <data key="d9">0.6031</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件五-在线监测设备清单及运维要求（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件五-在线监测设备清单及运维要求（示例版）.md">
+  <data key="d6">0.7619</data>
+  <data key="d7">0.7458</data>
+  <data key="d8">0.7099</data>
+  <data key="d9">0.7854</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件六-结算确认单（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件六-结算确认单（示例版）.md">
+  <data key="d6">0.7366</data>
+  <data key="d7">0.7474</data>
+  <data key="d8">0.7228</data>
+  <data key="d9">0.7738</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件四-检测报告异议处理流程（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件四-检测报告异议处理流程（示例版）.md">
+  <data key="d6">0.9945</data>
+  <data key="d7">0.9898</data>
+  <data key="d8">0.9893</data>
+  <data key="d9">0.9904</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件四-安全生产管理协议（制式版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件五-安全生产管理协议（制式版）.md">
+  <data key="d6">0.8072</data>
+  <data key="d7">0.8123</data>
+  <data key="d8">0.8153</data>
+  <data key="d9">0.8092</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件四-安全生产管理协议（示例版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件五-安全生产管理协议（示例版）.md">
+  <data key="d6">0.8332</data>
+  <data key="d7">0.8283</data>
+  <data key="d8">0.8204</data>
+  <data key="d9">0.8362</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件二-技术标准与验收规范（制式版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件二-技术标准与验收规范（示例版）.md">
+  <data key="d6">0.7473</data>
+  <data key="d7">0.7917</data>
+  <data key="d8">0.7615</data>
+  <data key="d9">0.8244</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件一-甲方技术规范（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件二-技术需求说明书（制式版）.md">
+  <data key="d6">0.7086</data>
+  <data key="d7">0.7481</data>
+  <data key="d8">0.744</data>
+  <data key="d9">0.7524</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件五-安全生产管理协议（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件三-安全生产管理协议（制式版）.md">
+  <data key="d6">0.6868</data>
+  <data key="d7">0.7213</data>
+  <data key="d8">0.7451</data>
+  <data key="d9">0.6989</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\⑨劳务派遣合同（制式版）.md" target="contract_mgmt\03_合同模板\⑨劳务派遣合同\示例版\⑨劳务派遣合同（示例版）.md">
+  <data key="d6">0.8862</data>
+  <data key="d7">0.8967</data>
+  <data key="d8">0.8871</data>
+  <data key="d9">0.9064</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\⑩房屋土地租赁合同（制式版）.md" target="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\示例版\⑩房屋土地租赁合同（示例版）.md">
+  <data key="d6">0.7222</data>
+  <data key="d7">0.74</data>
+  <data key="d8">0.7567</data>
+  <data key="d9">0.7239</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\⑪车辆设备租赁合同（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\⑪车辆设备租赁合同（示例版）.md">
+  <data key="d6">0.7063</data>
+  <data key="d7">0.7366</data>
+  <data key="d8">0.7502</data>
+  <data key="d9">0.7234</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表一-租赁物丢失损坏赔偿标准（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表二-租赁物维修标准（制式版）.md">
+  <data key="d6">0.7638</data>
+  <data key="d7">0.8276</data>
+  <data key="d8">0.8445</data>
+  <data key="d9">0.8113</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\⑫物业服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\⑫物业服务合同（示例版）.md">
+  <data key="d6">0.8998</data>
+  <data key="d7">0.9173</data>
+  <data key="d8">0.9123</data>
+  <data key="d9">0.9224</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\⑬技术服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\⑬技术服务合同（示例版）.md">
+  <data key="d6">0.8174</data>
+  <data key="d7">0.8158</data>
+  <data key="d8">0.7909</data>
+  <data key="d9">0.8423</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件一-服务水平协议SLA（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d6">0.7115</data>
+  <data key="d7">0.768</data>
+  <data key="d8">0.7835</data>
+  <data key="d9">0.753</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件一-服务水平协议SLA（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件四-知识产权及数据安全条款（制式版）.md">
+  <data key="d6">0.6674</data>
+  <data key="d7">0.706</data>
+  <data key="d8">0.7057</data>
+  <data key="d9">0.7063</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件四-知识产权及数据安全条款（制式版）.md">
+  <data key="d6">0.7123</data>
+  <data key="d7">0.72</data>
+  <data key="d8">0.7057</data>
+  <data key="d9">0.7349</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件一-服务水平协议SLA（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件三-验收标准及流程（示例版）.md">
+  <data key="d6">0.7284</data>
+  <data key="d7">0.791</data>
+  <data key="d8">0.8053</data>
+  <data key="d9">0.7772</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件一-服务水平协议SLA（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件四-知识产权及数据安全条款（示例版）.md">
+  <data key="d6">0.6816</data>
+  <data key="d7">0.7286</data>
+  <data key="d8">0.73</data>
+  <data key="d9">0.7272</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件三-验收标准及流程（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件四-知识产权及数据安全条款（示例版）.md">
+  <data key="d6">0.7218</data>
+  <data key="d7">0.7416</data>
+  <data key="d8">0.73</data>
+  <data key="d9">0.7535</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑭保险合同\制式版\⑭保险合同（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\⑭保险合同（示例版）.md">
+  <data key="d6">0.6952</data>
+  <data key="d7">0.7163</data>
+  <data key="d8">0.7279</data>
+  <data key="d9">0.705</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\⑮专业服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\⑮专业服务合同（示例版）.md">
+  <data key="d6">0.7198</data>
+  <data key="d7">0.7188</data>
+  <data key="d8">0.7113</data>
+  <data key="d9">0.7266</data>
+</edge>
+<edge source="finance\01_基础库\公司信息.md" target="procurement\01_基础库\公司信息.md">
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1.0</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="finance\03_经验库\FAQ.md" target="procurement\03_经验库\FAQ.md">
+  <data key="d6">0.9374</data>
+  <data key="d7">0.9359</data>
+  <data key="d8">0.9513</data>
+  <data key="d9">0.921</data>
+</edge>
+<edge source="procurement\01_基础库\采购需求表.md" target="procurement\05_制度法规\2.招标管理规定\1.采购需求文件\1.招标\1.公开招标\采购需求表.md">
+  <data key="d6">1.0</data>
+  <data key="d7">1.0</data>
+  <data key="d8">1.0</data>
+  <data key="d9">1.0</data>
+</edge>
+</graph></graphml>
