@@ -37,9 +37,9 @@
 
 | 数据源 | 路径 | 状态 |
 |--------|------|:--:|
-| 合同台账 | `D:\5AI-Workspace\03_共享中枢\contract_ledger.jsonl` | ✅ 530条 |
-| 采购台账 | `D:\5AI-Workspace\03_共享中枢\procurement_ledger.jsonl` | ✅ 183条 |
-| 投标台账 | `D:\5AI-Workspace\03_共享中枢\bid_ledger.jsonl` | ✅ 5条 |
+| 合同台账 | `C:\WinClaw_Vault\03_共享中枢\contract_ledger.jsonl` | ✅ 530条 |
+| 采购台账 | `C:\WinClaw_Vault\03_共享中枢\procurement_ledger.jsonl` | ✅ 183条 |
+| 投标台账 | `C:\WinClaw_Vault\03_共享中枢\bid_ledger.jsonl` | ✅ 5条 |
 | 历史合同 | 417份合同全文+索引 | ✅ 可用 |
 | 经营报表 | 各部门月度/季度经营数据 | ⚠️ 由老板提供 |
 

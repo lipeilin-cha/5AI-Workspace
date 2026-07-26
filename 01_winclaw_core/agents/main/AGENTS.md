@@ -12,7 +12,7 @@
 ## 工作区目录
 
 ```
-D:\5AI-Workspace/
+C:\WinClaw_Vault/
 ├── 00_大脑_Obsidian/（宪法/身份/知识）
 │   ├── _approved/            ✅ 生产区 — WinClaw 只读
 │   │   ├── 宪法与进化/        SOUL/IDENTITY/MEMORY + ADR/
@@ -135,13 +135,13 @@ WinClaw 2026.5.14-beta.1 每次重启会执行 Doctor 维护：
 
 **会话启动时**：如果检测到 exec.security != restricted 或 wizard != done → 立即执行：
 ```
-uv run python D:\5AI-Workspace\01_手脚_WinClaw\03_工具箱\02_知识同步\fix_correct.py
+uv run python C:\WinClaw_Vault\01_手脚_WinClaw\03_工具箱\02_知识同步\fix_correct.py
 ```
 
 **手动触发**（老板发现异常时）：
 ```
-uv run python D:\5AI-Workspace\01_手脚_WinClaw\03_工具箱\02_知识同步\fix_correct.py
-uv run python D:\5AI-Workspace\01_手脚_WinClaw\03_工具箱\02_知识同步\vrfy2.py
+uv run python C:\WinClaw_Vault\01_手脚_WinClaw\03_工具箱\02_知识同步\fix_correct.py
+uv run python C:\WinClaw_Vault\01_手脚_WinClaw\03_工具箱\02_知识同步\vrfy2.py
 ```
 
 ### Ghost Agent 清理
@@ -204,7 +204,7 @@ uv run python D:\5AI-Workspace\01_手脚_WinClaw\03_工具箱\02_知识同步\vr
 
 ### 跨智能体记忆共享
 
-所有智能体可通过 `D:\5AI-Workspace\03_共享中枢\00_系统状态\` 目录共享信息：
+所有智能体可通过 `C:\WinClaw_Vault\03_共享中枢\00_系统状态\` 目录共享信息：
 
 | 文件 | 用途 | 更新频率 |
 |------|------|----------|
@@ -218,11 +218,11 @@ uv run python D:\5AI-Workspace\01_手脚_WinClaw\03_工具箱\02_知识同步\vr
 
 | 智能体 | 工作区路径 |
 |--------|-----------|
-| 主智能体 | `D:\5AI-Workspace\` |
-| 合同助手 | `D:\5AI-Workspace\01_手脚_WinClaw\01_业务执行库\01_合同管理执行库\` |
-| 采购助手 | `D:\5AI-Workspace\01_手脚_WinClaw\01_业务执行库\02_采购管理执行库\` |
-| 投标助手 | `D:\5AI-Workspace\01_手脚_WinClaw\01_业务执行库\03_投标管理执行库\` |
-| 经营分析助手 | `D:\5AI-Workspace\01_手脚_WinClaw\01_业务执行库\04_经营分析执行库\` |
+| 主智能体 | `C:\WinClaw_Vault\` |
+| 合同助手 | `C:\WinClaw_Vault\01_手脚_WinClaw\01_业务执行库\01_合同管理执行库\` |
+| 采购助手 | `C:\WinClaw_Vault\01_手脚_WinClaw\01_业务执行库\02_采购管理执行库\` |
+| 投标助手 | `C:\WinClaw_Vault\01_手脚_WinClaw\01_业务执行库\03_投标管理执行库\` |
+| 经营分析助手 | `C:\WinClaw_Vault\01_手脚_WinClaw\01_业务执行库\04_经营分析执行库\` |
 
 ## 安全与审计
 
@@ -254,7 +254,7 @@ uv run python D:\5AI-Workspace\01_手脚_WinClaw\03_工具箱\02_知识同步\vr
 
 ### 跨智能体调用审计（每次调用必须记录）
 
-每次使用 sessions_send / sessions_spawn 调用子智能体时，必须在 `D:\5AI-Workspace\03_共享中枢\00_系统状态\audit.log` 实时追加：
+每次使用 sessions_send / sessions_spawn 调用子智能体时，必须在 `C:\WinClaw_Vault\03_共享中枢\00_系统状态\audit.log` 实时追加：
 
 ```
 - HH:MM:SS [主智能体] -> [目标智能体]: [任务描述]

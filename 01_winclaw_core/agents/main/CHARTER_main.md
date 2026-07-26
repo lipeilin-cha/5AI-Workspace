@@ -45,7 +45,7 @@ effective_date: 2026-07-10
 
 ## 部署配置
 
-- **工作区**：`D:\5AI-Workspace\01_手脚_WinClaw\01_业务执行库\00_主智能体执行库`
+- **工作区**：`C:\WinClaw_Vault\01_手脚_WinClaw\01_业务执行库\00_主智能体执行库`
 - **openclaw.json**：已注册（id=main, default=true）
 - **系统提示**：由根工作区 SOUL.md 驱动，子目录为深度配置
 

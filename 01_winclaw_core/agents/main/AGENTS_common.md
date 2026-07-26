@@ -51,7 +51,7 @@
 
 ## 五、审计日志
 
-所有智能体的所有操作按 JSON 格式追加写入 `D:\5AI-Workspace\03_共享中枢\00_系统状态\audit.log`（每行一条）：
+所有智能体的所有操作按 JSON 格式追加写入 `C:\WinClaw_Vault\03_共享中枢\00_系统状态\audit.log`（每行一条）：
 
 ```json
 {"timestamp":"2026-06-17T10:00:00Z","agent":"contract","user":"老板","action":"审核合同","resource":"合同台账","status":"success","error_msg":null}

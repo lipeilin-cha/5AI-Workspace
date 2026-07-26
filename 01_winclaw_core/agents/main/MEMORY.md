@@ -7,10 +7,10 @@
 
 ## 系统身份
 
-- **工作区**：`D:\5AI-Workspace` | **端口**：`14918`
+- **工作区**：`C:\WinClaw_Vault` | **端口**：`14918`
 - **配置**：`%APPDATA%\winclaw\.openclaw\openclaw.json`
-- **Golden**：`D:\5AI-Workspace\_备份恢复\openclaw.golden.json`
-- **Obsidian**：`D:\5AI-Workspace\00_大脑_Obsidian\`
+- **Golden**：`C:\WinClaw_Vault\_备份恢复\openclaw.golden.json`
+- **Obsidian**：`C:\WinClaw_Vault\00_大脑_Obsidian\`
 
 ## 智能体（5个核心 + 5个辅助）全部验收
 

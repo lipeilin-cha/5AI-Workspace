@@ -27,8 +27,8 @@ system-guardian 每 5 分钟检测主智能体心跳状态，15 分钟无响应�
 
 | 异常 | 动作 |
 |------|------|
-| 配置被清洗（非标字段丢失） | 运行 `D:\5AI-Workspace\01_手脚_WinClaw\03_工具箱\02_知识同步\fix_correct.py` |
-| 配置严重损坏 | 从 `D:\5AI-Workspace\_备份恢复\openclaw.golden.json` 手动还原 |
+| 配置被清洗（非标字段丢失） | 运行 `C:\WinClaw_Vault\01_手脚_WinClaw\03_工具箱\02_知识同步\fix_correct.py` |
+| 配置严重损坏 | 从 `C:\WinClaw_Vault\_备份恢复\openclaw.golden.json` 手动还原 |
 | Gateway 离线 | 通知老板，等待手动重启 |
 
 恢复后必须重新验证配置完整性，记录到 `03_共享中枢/00_系统状态/audit.log`。

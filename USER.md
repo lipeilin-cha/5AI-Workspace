@@ -1,4 +1,4 @@
-# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
+﻿# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # USER.md —— 关于老板
 
 - **名字**：李培林
@@ -47,7 +47,8 @@
 
 ## 当前重点
 
-1. 完成 AI 工作区重构（`D:\4bendiku` → `D:\5AI-Workspace`）
+1. 完成 AI 工作区重构（`D:\4bendiku` → `D:\5AI-Workspace`，后迁移至 `C:\WinClaw_Vault`）
 2. 激活全部智能体并导入业务数据
 3. 建立 Obsidian→Git→WinClaw 知识闭环
 4. 实现零边际成本模型路由（降本 90%+）
+
