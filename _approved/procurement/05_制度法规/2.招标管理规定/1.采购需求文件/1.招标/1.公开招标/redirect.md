@@ -1,0 +1,4 @@
+﻿# 本文档已归档
+本文档已归档至 _archive/duplicates_20260726/procurement/05_制度法规/2.招标管理规定/1.采购需求文件/1.招标/1.公开招标/采购需求表.md
+保留版本：[采购需求表（基础库）](_approved/procurement/01_基础库/采购需求表.md)
+superseded_by: _approved/procurement/01_基础库/采购需求表.md

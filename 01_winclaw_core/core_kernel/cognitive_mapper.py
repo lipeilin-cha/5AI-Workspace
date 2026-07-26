@@ -38,9 +38,12 @@ LOG_DIR = Path(r"C:\WinClaw_Vault\_metrics\logs")
 FM_RE = re.compile(r'^---\s*\n(.*?)\n---', re.DOTALL | re.MULTILINE)
 
 # 评估阈值
-F1_THRESHOLD = 0.7       # F1 过滤阈值
+F1_THRESHOLD = 0.7       # 强关联 F1 阈值
+WEAK_F1_THRESHOLD = 0.4  # 弱关联 F1 下限（0.4 ≤ F1 < 0.7 为弱关联）
 MIN_SIMILARITY = 0.1     # 最低余弦相似度
-TOP_K_PER_DOC = 5        # 每文档最多保留的边
+TOP_K_PER_DOC = 5        # 每文档最多保留的边（强关联+弱关联合计）
+TOP_K_STRONG = 5         # 强关联上限
+TOP_K_WEAK = 3            # 弱关联上限（每文档）
 
 
 def log_result(step, msg):
@@ -173,10 +176,16 @@ def compute_f1_from_vector(vec_a_idx, vec_b_idx, matrix):
     return precision, recall, f1
 
 
-def build_knowledge_graph(ids, metas, matrix, threshold=F1_THRESHOLD):
-    """构建知识拓扑图。仅保留 F1 >= threshold 的边。"""
+def build_knowledge_graph(ids, metas, matrix, strong_threshold=F1_THRESHOLD):
+    """构建知识拓扑图——分层写入。
+    
+    - F1 >= strong_threshold → 强关联，strength='strong'
+    - WEAK_F1_THRESHOLD <= F1 < strong_threshold → 弱关联，strength='weak'
+    - F1 < WEAK_F1_THRESHOLD → 过滤
+    """
     G = nx.Graph()
     n = len(ids)
+    weak_threshold = WEAK_F1_THRESHOLD
 
     # 加节点
     for i, doc_id in enumerate(ids):
@@ -193,9 +202,12 @@ def build_knowledge_graph(ids, metas, matrix, threshold=F1_THRESHOLD):
     # 余弦相似度矩阵
     sim_matrix = cosine_similarity(matrix)
 
-    edge_count = 0
+    edge_count_strong = 0
+    edge_count_weak = 0
+
     for i in range(n):
-        scores = []
+        strong_scores = []
+        weak_scores = []
         for j in range(n):
             if i == j:
                 continue
@@ -203,20 +215,39 @@ def build_knowledge_graph(ids, metas, matrix, threshold=F1_THRESHOLD):
             if cos_sim < MIN_SIMILARITY:
                 continue
             prec, rec, f1 = compute_f1_from_vector(i, j, matrix)
-            if f1 >= threshold:
-                scores.append((cos_sim, f1, prec, rec, j))
+            if f1 >= strong_threshold:
+                strong_scores.append((cos_sim, f1, prec, rec, j))
+            elif f1 >= weak_threshold:
+                weak_scores.append((cos_sim, f1, prec, rec, j))
 
-        scores.sort(key=lambda x: (-x[0], -x[1]))
-        for cos_sim, f1, prec, rec, j in scores[:TOP_K_PER_DOC]:
+        # 强关联（排序后取 TOP_K_STRONG）
+        strong_scores.sort(key=lambda x: (-x[0], -x[1]))
+        for cos_sim, f1, prec, rec, j in strong_scores[:TOP_K_STRONG]:
             G.add_edge(ids[i], ids[j],
                        cosine_similarity=round(cos_sim, 4),
                        f1=round(f1, 4),
                        precision=round(prec, 4),
                        recall=round(rec, 4),
+                       strength="strong",
                        )
-            edge_count += 1
+            edge_count_strong += 1
 
-    return G, edge_count
+        # 弱关联（排序后取 TOP_K_WEAK）
+        weak_scores.sort(key=lambda x: (-x[0], -x[1]))
+        for cos_sim, f1, prec, rec, j in weak_scores[:TOP_K_WEAK]:
+            # 避免重复边（同一对已有强边则跳过弱边）
+            if G.has_edge(ids[i], ids[j]):
+                continue
+            G.add_edge(ids[i], ids[j],
+                       cosine_similarity=round(cos_sim, 4),
+                       f1=round(f1, 4),
+                       precision=round(prec, 4),
+                       recall=round(rec, 4),
+                       strength="weak",
+                       )
+            edge_count_weak += 1
+
+    return G, edge_count_strong + edge_count_weak, edge_count_strong, edge_count_weak
 
 
 def write_graphml(G, path):
@@ -423,8 +454,10 @@ def main():
         log_result("COMPARE", f"Legacy: {old_c} 关联 | v1.5: {new_c} 关联")
 
     print(f"[cognitive_mapper] 构建知识拓扑图 (F1阈值={args.threshold})...")
-    G, edge_count = build_knowledge_graph(ids, metas, matrix, threshold=args.threshold)
-    log_result("GRAPH", f"{len(G.nodes)} 节点, {edge_count} 边")
+    G, edge_count_total, edge_count_strong, edge_count_weak = build_knowledge_graph(
+        ids, metas, matrix, strong_threshold=args.threshold
+    )
+    log_result("GRAPH", f"{len(G.nodes)} 节点, {edge_count_total} 边 (强={edge_count_strong}, 弱={edge_count_weak})")
 
     # GraphML 输出
     graphml_path = WIKI_MAPS / "knowledge_topology.graphml"
@@ -438,7 +471,7 @@ def main():
     log_result("WRITE_JSON", str(json_path))
 
     # Markdown 报告
-    report = generate_report(G, ids, metas, edge_count, args.threshold,
+    report = generate_report(G, ids, metas, edge_count_total, args.threshold,
                              old_c, new_c, old_a, new_a)
     if compare_report:
         report += "\n\n" + compare_report
@@ -448,7 +481,7 @@ def main():
 
     print(f"\n[cognitive_mapper] OK")
     print(f"  文档: {len(ids)} -> 词汇量: {vocab_size}")
-    print(f"  图: {len(G.nodes)} 节点, {edge_count} 边")
+    print(f"  图: {len(G.nodes)} 节点, {edge_count_total} 边 (强={edge_count_strong}, 弱={edge_count_weak})")
     print(f"  拓扑: {graphml_path}")
     if args.compare:
         print(f"  Legacy Jaccard: {old_c} 条 | v1.5 Cosine+F1: {new_c} 条")

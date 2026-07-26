@@ -1,0 +1,1968 @@
+{
+  "nodes": 462,
+  "edges": 243,
+  "domains": {
+    "bidding": {
+      "files": 54,
+      "relations": 15
+    },
+    "contract_mgmt": {
+      "files": 271,
+      "relations": 221
+    },
+    "finance": {
+      "files": 30,
+      "relations": 2
+    },
+    "procurement": {
+      "files": 107,
+      "relations": 5
+    }
+  },
+  "top_relations": [
+    {
+      "source": "bidding\\01_基础库\\公司信息.md",
+      "target": "contract_mgmt\\01_基础库\\公司信息.md",
+      "cosine": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "source": "bidding\\01_基础库\\公司信息.md",
+      "target": "finance\\01_基础库\\公司信息.md",
+      "cosine": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "source": "bidding\\01_基础库\\公司信息.md",
+      "target": "procurement\\01_基础库\\公司信息.md",
+      "cosine": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "source": "bidding\\01_基础库\\资质证书管理.md",
+      "target": "bidding\\02_规则库\\资质证书管理.md",
+      "cosine": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "source": "bidding\\01_基础库\\资质证书自动预警系统.md",
+      "target": "bidding\\02_规则库\\资质证书自动预警系统.md",
+      "cosine": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "source": "bidding\\02_规则库\\围标检测规则与案例.md",
+      "target": "procurement\\02_规则库\\围标检测规则与案例.md",
+      "cosine": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "source": "contract_mgmt\\01_基础库\\公司信息.md",
+      "target": "finance\\01_基础库\\公司信息.md",
+      "cosine": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "source": "contract_mgmt\\01_基础库\\公司信息.md",
+      "target": "procurement\\01_基础库\\公司信息.md",
+      "cosine": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "source": "finance\\01_基础库\\公司信息.md",
+      "target": "procurement\\01_基础库\\公司信息.md",
+      "cosine": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件四-检测报告异议处理流程（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件四-检测报告异议处理流程（示例版）.md",
+      "cosine": 0.9945,
+      "f1": 0.9899,
+      "precision": 0.9894,
+      "recall": 0.9904
+    },
+    {
+      "source": "bidding\\03_经验库\\FAQ.md",
+      "target": "procurement\\03_经验库\\FAQ.md",
+      "cosine": 0.9568,
+      "f1": 0.9512,
+      "precision": 0.9512,
+      "recall": 0.9511
+    },
+    {
+      "source": "contract_mgmt\\05_制度法规\\雄安京水_合同管理办法-2025.md",
+      "target": "contract_mgmt\\05_制度法规\\雄安北排_合同管理办法-2025.md",
+      "cosine": 0.9582,
+      "f1": 0.9463,
+      "precision": 0.9318,
+      "recall": 0.9613
+    },
+    {
+      "source": "finance\\03_经验库\\FAQ.md",
+      "target": "procurement\\03_经验库\\FAQ.md",
+      "cosine": 0.9374,
+      "f1": 0.9359,
+      "precision": 0.9512,
+      "recall": 0.921
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\⑫物业服务合同（示例版）.md",
+      "cosine": 0.9003,
+      "f1": 0.9174,
+      "precision": 0.9124,
+      "recall": 0.9225
+    },
+    {
+      "source": "bidding\\03_经验库\\FAQ.md",
+      "target": "finance\\03_经验库\\FAQ.md",
+      "cosine": 0.9369,
+      "f1": 0.9163,
+      "precision": 0.9018,
+      "recall": 0.9313
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\⑤检测技术服务合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\⑤检测技术服务合同（示例版）.md",
+      "cosine": 0.8785,
+      "f1": 0.902,
+      "precision": 0.8903,
+      "recall": 0.9139
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\⑨劳务派遣合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\示例版\\⑨劳务派遣合同（示例版）.md",
+      "cosine": 0.8865,
+      "f1": 0.8966,
+      "precision": 0.887,
+      "recall": 0.9064
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\12-物业服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\15-专业服务审核标准.md",
+      "cosine": 0.8845,
+      "f1": 0.8954,
+      "precision": 0.8935,
+      "recall": 0.8972
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\13-技术服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\15-专业服务审核标准.md",
+      "cosine": 0.883,
+      "f1": 0.895,
+      "precision": 0.8909,
+      "recall": 0.8991
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\12-物业服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\13-技术服务审核标准.md",
+      "cosine": 0.8742,
+      "f1": 0.8909,
+      "precision": 0.8932,
+      "recall": 0.8885
+    },
+    {
+      "source": "bidding\\05_制度法规\\中华人民共和国招标投标法.md",
+      "target": "procurement\\05_制度法规\\4.法规\\中华人民共和国招标投标法.md",
+      "cosine": 0.7583,
+      "f1": 0.883,
+      "precision": 0.982,
+      "recall": 0.8022
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\13-技术服务审核标准.md",
+      "cosine": 0.856,
+      "f1": 0.8777,
+      "precision": 0.8721,
+      "recall": 0.8832
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\12-物业服务审核标准.md",
+      "cosine": 0.8535,
+      "f1": 0.8737,
+      "precision": 0.8659,
+      "recall": 0.8815
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\15-专业服务审核标准.md",
+      "cosine": 0.8553,
+      "f1": 0.8733,
+      "precision": 0.8638,
+      "recall": 0.883
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md",
+      "cosine": 0.846,
+      "f1": 0.8693,
+      "precision": 0.864,
+      "recall": 0.8747
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md",
+      "cosine": 0.851,
+      "f1": 0.8689,
+      "precision": 0.8587,
+      "recall": 0.8794
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\13-技术服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md",
+      "cosine": 0.8539,
+      "f1": 0.868,
+      "precision": 0.8682,
+      "recall": 0.8679
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\12-物业服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md",
+      "cosine": 0.8557,
+      "f1": 0.865,
+      "precision": 0.8624,
+      "recall": 0.8675
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\13-技术服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md",
+      "cosine": 0.8544,
+      "f1": 0.8634,
+      "precision": 0.8587,
+      "recall": 0.8683
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\15-专业服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md",
+      "cosine": 0.8553,
+      "f1": 0.8632,
+      "precision": 0.8624,
+      "recall": 0.8641
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\15-专业服务审核标准.md",
+      "cosine": 0.8478,
+      "f1": 0.8629,
+      "precision": 0.8588,
+      "recall": 0.8671
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\12-物业服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md",
+      "cosine": 0.8484,
+      "f1": 0.8625,
+      "precision": 0.8649,
+      "recall": 0.8601
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md",
+      "cosine": 0.8433,
+      "f1": 0.8572,
+      "precision": 0.8522,
+      "recall": 0.8621
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件六-培训计划与售后服务承诺书（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件六-培训计划与售后服务承诺书（示例版）.md",
+      "cosine": 0.8352,
+      "f1": 0.833,
+      "precision": 0.8006,
+      "recall": 0.8682
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+      "cosine": 0.8332,
+      "f1": 0.8281,
+      "precision": 0.8203,
+      "recall": 0.8361
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附表一-租赁物丢失损坏赔偿标准（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附表二-租赁物维修标准（制式版）.md",
+      "cosine": 0.764,
+      "f1": 0.8278,
+      "precision": 0.8447,
+      "recall": 0.8116
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\⑬技术服务合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\⑬技术服务合同（示例版）.md",
+      "cosine": 0.8181,
+      "f1": 0.8161,
+      "precision": 0.7911,
+      "recall": 0.8426
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件五-安全生产管理协议（制式版）.md",
+      "cosine": 0.8078,
+      "f1": 0.8126,
+      "precision": 0.8157,
+      "recall": 0.8095
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件二-技术标准与验收规范（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件二-技术标准与验收规范（示例版）.md",
+      "cosine": 0.7474,
+      "f1": 0.7914,
+      "precision": 0.7612,
+      "recall": 0.824
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件一-服务水平协议SLA（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件三-验收标准及流程（示例版）.md",
+      "cosine": 0.7285,
+      "f1": 0.7908,
+      "precision": 0.8051,
+      "recall": 0.777
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件一-服务水平协议SLA（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "cosine": 0.711,
+      "f1": 0.7674,
+      "precision": 0.783,
+      "recall": 0.7525
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件五-设备验收单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件五-设备验收单（示例版）.md",
+      "cosine": 0.6683,
+      "f1": 0.7602,
+      "precision": 0.8204,
+      "recall": 0.7083
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件三-检测报告模板（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件三-检测报告模板（示例版）.md",
+      "cosine": 0.6242,
+      "f1": 0.752,
+      "precision": 0.8345,
+      "recall": 0.6843
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件一-甲方技术规范（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件二-技术需求说明书（制式版）.md",
+      "cosine": 0.7088,
+      "f1": 0.748,
+      "precision": 0.7439,
+      "recall": 0.7523
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+      "cosine": 0.7372,
+      "f1": 0.7478,
+      "precision": 0.7232,
+      "recall": 0.7742
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件五-在线监测设备清单及运维要求（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件五-在线监测设备清单及运维要求（示例版）.md",
+      "cosine": 0.7626,
+      "f1": 0.7462,
+      "precision": 0.7103,
+      "recall": 0.7859
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件三-验收标准及流程（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件四-知识产权及数据安全条款（示例版）.md",
+      "cosine": 0.7216,
+      "f1": 0.7416,
+      "precision": 0.73,
+      "recall": 0.7535
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\⑩房屋土地租赁合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\示例版\\⑩房屋土地租赁合同（示例版）.md",
+      "cosine": 0.7227,
+      "f1": 0.7403,
+      "precision": 0.7571,
+      "recall": 0.7243
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\⑪车辆设备租赁合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\⑪车辆设备租赁合同（示例版）.md",
+      "cosine": 0.7066,
+      "f1": 0.7369,
+      "precision": 0.7505,
+      "recall": 0.7238
+    },
+    {
+      "source": "procurement\\redirect.md",
+      "target": "procurement\\05_制度法规\\2.招标管理规定\\1.采购需求文件\\1.招标\\1.公开招标\\redirect.md",
+      "cosine": 0.7488,
+      "f1": 0.7328,
+      "precision": 0.6955,
+      "recall": 0.7744
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件一-服务水平协议SLA（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件四-知识产权及数据安全条款（示例版）.md",
+      "cosine": 0.6818,
+      "f1": 0.7286,
+      "precision": 0.73,
+      "recall": 0.7272
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\①物资采购合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\①物资采购合同（示例版）.md",
+      "cosine": 0.5999,
+      "f1": 0.7285,
+      "precision": 0.7925,
+      "recall": 0.6741
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件五-安全生产管理协议（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件三-安全生产管理协议（制式版）.md",
+      "cosine": 0.6867,
+      "f1": 0.7208,
+      "precision": 0.7447,
+      "recall": 0.6985
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\⑮专业服务合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\⑮专业服务合同（示例版）.md",
+      "cosine": 0.7222,
+      "f1": 0.7204,
+      "precision": 0.7128,
+      "recall": 0.7282
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件四-知识产权及数据安全条款（制式版）.md",
+      "cosine": 0.7115,
+      "f1": 0.7197,
+      "precision": 0.7054,
+      "recall": 0.7346
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\⑭保险合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\⑭保险合同（示例版）.md",
+      "cosine": 0.695,
+      "f1": 0.7161,
+      "precision": 0.7277,
+      "recall": 0.7048
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件二-检测标准与方法（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件二-检测标准与方法（示例版）.md",
+      "cosine": 0.4091,
+      "f1": 0.7135,
+      "precision": 0.8729,
+      "recall": 0.6033
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件三-任务单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\附件三-任务单（制式版）.md",
+      "cosine": 0.7018,
+      "f1": 0.7126,
+      "precision": 0.7218,
+      "recall": 0.7037
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\①物资采购合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\②设备采购合同（制式版）.md",
+      "cosine": 0.6556,
+      "f1": 0.7087,
+      "precision": 0.7527,
+      "recall": 0.6695
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件一-服务水平协议SLA（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件四-知识产权及数据安全条款（制式版）.md",
+      "cosine": 0.667,
+      "f1": 0.7057,
+      "precision": 0.7054,
+      "recall": 0.7059
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\制式版\\附件一-检测项目清单及单价（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑤检测技术服务合同\\示例版\\附件一-检测项目清单及单价（示例版）.md",
+      "cosine": 0.4733,
+      "f1": 0.7046,
+      "precision": 0.8468,
+      "recall": 0.6033
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件四-安装调试方案（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件四-安装调试方案（示例版）.md",
+      "cosine": 0.582,
+      "f1": 0.7042,
+      "precision": 0.8436,
+      "recall": 0.6044
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件四-验收单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件四-验收单（示例版）.md",
+      "cosine": 0.5657,
+      "f1": 0.6942,
+      "precision": 0.782,
+      "recall": 0.6241
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件三-备品备件清单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件三-备品备件清单（示例版）.md",
+      "cosine": 0.5093,
+      "f1": 0.6781,
+      "precision": 0.8013,
+      "recall": 0.5877
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件三-服务质量考核评分表（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件三-服务质量考核评分表（示例版）.md",
+      "cosine": 0.6055,
+      "f1": 0.6588,
+      "precision": 0.7133,
+      "recall": 0.612
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\附件二-设备技术规格书（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\附件二-设备技术规格书（示例版）.md",
+      "cosine": 0.5149,
+      "f1": 0.6564,
+      "precision": 0.783,
+      "recall": 0.5651
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\06-运输服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\07-处置服务审核标准.md",
+      "cosine": 0.5987,
+      "f1": 0.6557,
+      "precision": 0.6743,
+      "recall": 0.638
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+      "cosine": 0.6028,
+      "f1": 0.6539,
+      "precision": 0.6627,
+      "recall": 0.6454
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\03-设备维修审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\04-零星工程维修审核标准.md",
+      "cosine": 0.6149,
+      "f1": 0.6497,
+      "precision": 0.6547,
+      "recall": 0.6448
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件四-安全及保险要求（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件四-安全及保险要求（示例版）.md",
+      "cosine": 0.6921,
+      "f1": 0.6461,
+      "precision": 0.636,
+      "recall": 0.6566
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件二-食堂餐饮服务细则（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件三-验收标准及流程（示例版）.md",
+      "cosine": 0.5606,
+      "f1": 0.645,
+      "precision": 0.6405,
+      "recall": 0.6495
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "cosine": 0.6118,
+      "f1": 0.641,
+      "precision": 0.6354,
+      "recall": 0.6467
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件一-物业服务标准及质量要求（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件三-验收标准及流程（示例版）.md",
+      "cosine": 0.5007,
+      "f1": 0.6407,
+      "precision": 0.6684,
+      "recall": 0.6153
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件二-食堂餐饮服务细则（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件一-服务水平协议SLA（示例版）.md",
+      "cosine": 0.5317,
+      "f1": 0.6381,
+      "precision": 0.645,
+      "recall": 0.6312
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件二-食堂餐饮服务细则（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件四-知识产权及数据安全条款（示例版）.md",
+      "cosine": 0.5246,
+      "f1": 0.6348,
+      "precision": 0.6405,
+      "recall": 0.6292
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件二-技术需求说明书（制式版）.md",
+      "cosine": 0.5579,
+      "f1": 0.6348,
+      "precision": 0.6687,
+      "recall": 0.6042
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\05-检测技术服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\07-处置服务审核标准.md",
+      "cosine": 0.5858,
+      "f1": 0.6342,
+      "precision": 0.6407,
+      "recall": 0.6278
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件七-处置方资质清单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件七-处置方资质清单（示例版）.md",
+      "cosine": 0.551,
+      "f1": 0.6304,
+      "precision": 0.7285,
+      "recall": 0.5556
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件一-服务水平协议SLA（制式版）.md",
+      "cosine": 0.5737,
+      "f1": 0.6284,
+      "precision": 0.6354,
+      "recall": 0.6215
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件四-知识产权及数据安全条款（制式版）.md",
+      "cosine": 0.5739,
+      "f1": 0.6281,
+      "precision": 0.6354,
+      "recall": 0.621
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件二-结算单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件二-结算单（示例版）.md",
+      "cosine": 0.5117,
+      "f1": 0.626,
+      "precision": 0.7763,
+      "recall": 0.5244
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件一-物业服务标准及质量要求（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "cosine": 0.5724,
+      "f1": 0.6222,
+      "precision": 0.6245,
+      "recall": 0.6199
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\04-零星工程维修审核标准.md",
+      "cosine": 0.5989,
+      "f1": 0.6218,
+      "precision": 0.614,
+      "recall": 0.6299
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\05-检测技术服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\06-运输服务审核标准.md",
+      "cosine": 0.5758,
+      "f1": 0.6201,
+      "precision": 0.6094,
+      "recall": 0.6311
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\02-设备采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\03-设备维修审核标准.md",
+      "cosine": 0.5968,
+      "f1": 0.6196,
+      "precision": 0.6103,
+      "recall": 0.6291
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\①物资采购合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\③设备维修合同（制式版）.md",
+      "cosine": 0.503,
+      "f1": 0.6192,
+      "precision": 0.6858,
+      "recall": 0.5644
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件三-处置物交接单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件三-处置物交接单（示例版）.md",
+      "cosine": 0.5302,
+      "f1": 0.6191,
+      "precision": 0.7326,
+      "recall": 0.5361
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件二-结算单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\附件二-结算单（制式版）.md",
+      "cosine": 0.575,
+      "f1": 0.6188,
+      "precision": 0.6889,
+      "recall": 0.5616
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\附件一-派遣岗位说明书（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件二-技术需求说明书（制式版）.md",
+      "cosine": 0.5418,
+      "f1": 0.6177,
+      "precision": 0.6457,
+      "recall": 0.592
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件一-物业服务标准及质量要求（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件二-食堂餐饮服务细则（示例版）.md",
+      "cosine": 0.464,
+      "f1": 0.6176,
+      "precision": 0.649,
+      "recall": 0.5892
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\04-零星工程维修审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+      "cosine": 0.5734,
+      "f1": 0.617,
+      "precision": 0.6335,
+      "recall": 0.6014
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\08-劳务服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "cosine": 0.6007,
+      "f1": 0.6154,
+      "precision": 0.5935,
+      "recall": 0.639
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件三-安全生产管理协议（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件三-安全生产管理协议（示例版）.md",
+      "cosine": 0.569,
+      "f1": 0.615,
+      "precision": 0.6655,
+      "recall": 0.5716
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\附件三-服务进度与付款计划表（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\附件三-服务进度与付款计划表（示例版）.md",
+      "cosine": 0.6167,
+      "f1": 0.6142,
+      "precision": 0.6143,
+      "recall": 0.6141
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "cosine": 0.5923,
+      "f1": 0.6105,
+      "precision": 0.5804,
+      "recall": 0.644
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\06-运输服务审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "cosine": 0.5764,
+      "f1": 0.6078,
+      "precision": 0.5958,
+      "recall": 0.6203
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\04-零星工程维修审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "cosine": 0.5831,
+      "f1": 0.6067,
+      "precision": 0.5838,
+      "recall": 0.6314
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+      "cosine": 0.5861,
+      "f1": 0.6065,
+      "precision": 0.5839,
+      "recall": 0.6309
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\⑯综合采购框架合同（制式版）.md",
+      "target": "procurement\\01_基础库\\采购需求表.md",
+      "cosine": 0.4987,
+      "f1": 0.6061,
+      "precision": 0.6904,
+      "recall": 0.5402
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\02-设备采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\04-零星工程维修审核标准.md",
+      "cosine": 0.579,
+      "f1": 0.604,
+      "precision": 0.5994,
+      "recall": 0.6086
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\附件二-租赁物平面图（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附表二-租赁物维修标准（制式版）.md",
+      "cosine": 0.5581,
+      "f1": 0.6034,
+      "precision": 0.5934,
+      "recall": 0.6138
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\⑬技术服务合同（制式版）.md",
+      "cosine": 0.5465,
+      "f1": 0.6009,
+      "precision": 0.6074,
+      "recall": 0.5946
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件二-食堂餐饮服务细则（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件二-技术需求说明书（示例版）.md",
+      "cosine": 0.4331,
+      "f1": 0.6007,
+      "precision": 0.6279,
+      "recall": 0.5758
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\06-运输服务审核标准.md",
+      "cosine": 0.5797,
+      "f1": 0.6005,
+      "precision": 0.6203,
+      "recall": 0.582
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件一-处置单价清单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件一-处置单价清单（示例版）.md",
+      "cosine": 0.5314,
+      "f1": 0.5994,
+      "precision": 0.6586,
+      "recall": 0.55
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md",
+      "cosine": 0.5675,
+      "f1": 0.5988,
+      "precision": 0.6186,
+      "recall": 0.5801
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件三-安全生产管理协议（示例版）.md",
+      "cosine": 0.5904,
+      "f1": 0.5988,
+      "precision": 0.5855,
+      "recall": 0.6128
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\03-设备维修审核标准.md",
+      "cosine": 0.5766,
+      "f1": 0.5986,
+      "precision": 0.6111,
+      "recall": 0.5867
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件三-安全生产管理协议（示例版）.md",
+      "cosine": 0.5933,
+      "f1": 0.5963,
+      "precision": 0.5776,
+      "recall": 0.6162
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\05-检测技术服务审核标准.md",
+      "cosine": 0.5783,
+      "f1": 0.5951,
+      "precision": 0.6038,
+      "recall": 0.5866
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\02-设备采购审核标准.md",
+      "cosine": 0.5843,
+      "f1": 0.5944,
+      "precision": 0.5976,
+      "recall": 0.5913
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件一-物业服务标准及质量要求（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件一-服务水平协议SLA（制式版）.md",
+      "cosine": 0.5172,
+      "f1": 0.5939,
+      "precision": 0.6082,
+      "recall": 0.5802
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件三-验收标准及流程（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件二-技术需求说明书（示例版）.md",
+      "cosine": 0.4331,
+      "f1": 0.5925,
+      "precision": 0.6148,
+      "recall": 0.5717
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件三-安全生产管理协议（制式版）.md",
+      "cosine": 0.5718,
+      "f1": 0.5915,
+      "precision": 0.6086,
+      "recall": 0.5752
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\②设备采购合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\③设备维修合同（制式版）.md",
+      "cosine": 0.5098,
+      "f1": 0.5913,
+      "precision": 0.6152,
+      "recall": 0.5692
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件一-物业服务标准及质量要求（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件二-技术需求说明书（示例版）.md",
+      "cosine": 0.4879,
+      "f1": 0.5902,
+      "precision": 0.5932,
+      "recall": 0.5872
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件三-任务单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件三-任务单（示例版）.md",
+      "cosine": 0.4755,
+      "f1": 0.5901,
+      "precision": 0.6588,
+      "recall": 0.5344
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\附件六-有限空间作业方案.md",
+      "target": "contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件六-有限空间作业方案（示例版）.md",
+      "cosine": 0.5534,
+      "f1": 0.5897,
+      "precision": 0.6194,
+      "recall": 0.5627
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\附件四-验收单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件四-验收单（示例版）.md",
+      "cosine": 0.5295,
+      "f1": 0.5889,
+      "precision": 0.6126,
+      "recall": 0.567
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件一-物业服务标准及质量要求（制式版）.md",
+      "cosine": 0.5159,
+      "f1": 0.5863,
+      "precision": 0.5937,
+      "recall": 0.579
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件一-服务水平协议SLA（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件二-技术需求说明书（制式版）.md",
+      "cosine": 0.5233,
+      "f1": 0.5857,
+      "precision": 0.6044,
+      "recall": 0.5682
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\附件二-租赁物平面图（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件四-知识产权及数据安全条款（制式版）.md",
+      "cosine": 0.5124,
+      "f1": 0.5825,
+      "precision": 0.586,
+      "recall": 0.579
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\附件二-技术标准与验收规范（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\④零星工程维修合同\\示例版\\附件二-技术标准与验收规范（示例版）.md",
+      "cosine": 0.6155,
+      "f1": 0.5821,
+      "precision": 0.5834,
+      "recall": 0.5808
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\03-设备维修审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\08-劳务服务审核标准.md",
+      "cosine": 0.5493,
+      "f1": 0.5774,
+      "precision": 0.5743,
+      "recall": 0.5806
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件三-验收标准及流程（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件四-特别约定事项（示例版）.md",
+      "cosine": 0.4489,
+      "f1": 0.5716,
+      "precision": 0.5749,
+      "recall": 0.5683
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\07-处置服务审核标准.md",
+      "cosine": 0.5628,
+      "f1": 0.5714,
+      "precision": 0.5739,
+      "recall": 0.569
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\12-物业服务审核标准.md",
+      "cosine": 0.5432,
+      "f1": 0.5712,
+      "precision": 0.592,
+      "recall": 0.5519
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\13-技术服务审核标准.md",
+      "cosine": 0.54,
+      "f1": 0.5694,
+      "precision": 0.5916,
+      "recall": 0.5487
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\15-专业服务审核标准.md",
+      "cosine": 0.5406,
+      "f1": 0.5676,
+      "precision": 0.587,
+      "recall": 0.5494
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md",
+      "cosine": 0.5328,
+      "f1": 0.5663,
+      "precision": 0.5924,
+      "recall": 0.5425
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\08-劳务服务审核标准.md",
+      "cosine": 0.5502,
+      "f1": 0.5642,
+      "precision": 0.5728,
+      "recall": 0.5558
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件一-运输范围与路线（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件一-甲方技术规范（制式版）.md",
+      "cosine": 0.5068,
+      "f1": 0.5638,
+      "precision": 0.5649,
+      "recall": 0.5627
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md",
+      "cosine": 0.5312,
+      "f1": 0.5637,
+      "precision": 0.5858,
+      "recall": 0.5431
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\附件二-租赁物平面图（制式版）.md",
+      "cosine": 0.5296,
+      "f1": 0.5626,
+      "precision": 0.5529,
+      "recall": 0.5726
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件五-运输质量检查表（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件五-运输质量检查表（示例版）.md",
+      "cosine": 0.5415,
+      "f1": 0.5592,
+      "precision": 0.524,
+      "recall": 0.5996
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md",
+      "cosine": 0.5192,
+      "f1": 0.5579,
+      "precision": 0.5608,
+      "recall": 0.555
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附表二-租赁物维修标准（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "cosine": 0.545,
+      "f1": 0.5576,
+      "precision": 0.5525,
+      "recall": 0.5629
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\附件三-任务单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件三-任务单（示例版）.md",
+      "cosine": 0.5071,
+      "f1": 0.557,
+      "precision": 0.6118,
+      "recall": 0.5113
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件一-甲方技术规范（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\附件一-派遣岗位说明书（制式版）.md",
+      "cosine": 0.4919,
+      "f1": 0.5559,
+      "precision": 0.5356,
+      "recall": 0.5777
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\附件二-租赁物平面图（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "cosine": 0.5461,
+      "f1": 0.5542,
+      "precision": 0.54,
+      "recall": 0.5692
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件二-技术需求说明书（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件四-知识产权及数据安全条款（制式版）.md",
+      "cosine": 0.5234,
+      "f1": 0.5542,
+      "precision": 0.5378,
+      "recall": 0.5716
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\附件二-租赁物平面图（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附表一-租赁物丢失损坏赔偿标准（制式版）.md",
+      "cosine": 0.5011,
+      "f1": 0.5535,
+      "precision": 0.5518,
+      "recall": 0.5552
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\附件四-履约评价表（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\附件四-履约评价表（示例版）.md",
+      "cosine": 0.4928,
+      "f1": 0.5529,
+      "precision": 0.5782,
+      "recall": 0.5297
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\综合采购框架合同（阶段四修改）.md",
+      "target": "procurement\\01_基础库\\采购需求表.md",
+      "cosine": 0.4096,
+      "f1": 0.5526,
+      "precision": 0.7468,
+      "recall": 0.4385
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件一-运输范围与路线（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件二-技术需求说明书（制式版）.md",
+      "cosine": 0.5003,
+      "f1": 0.5507,
+      "precision": 0.5549,
+      "recall": 0.5466
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件一-甲方技术规范（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件二-劳务服务单价明细表（制式版）.md",
+      "cosine": 0.4884,
+      "f1": 0.5501,
+      "precision": 0.5451,
+      "recall": 0.5551
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附表二-租赁物维修标准（制式版）.md",
+      "cosine": 0.5181,
+      "f1": 0.5487,
+      "precision": 0.5484,
+      "recall": 0.549
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\⑫物业服务合同（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\⑬技术服务合同（示例版）.md",
+      "cosine": 0.4432,
+      "f1": 0.5479,
+      "precision": 0.5687,
+      "recall": 0.5285
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\⑫物业服务合同（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\⑬技术服务合同（制式版）.md",
+      "cosine": 0.4789,
+      "f1": 0.5463,
+      "precision": 0.5491,
+      "recall": 0.5435
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\⑬技术服务合同（示例版）.md",
+      "cosine": 0.4427,
+      "f1": 0.5445,
+      "precision": 0.5685,
+      "recall": 0.5225
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件二-劳务服务单价明细表（制式版）.md",
+      "cosine": 0.5062,
+      "f1": 0.5442,
+      "precision": 0.5298,
+      "recall": 0.5594
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md",
+      "cosine": 0.5053,
+      "f1": 0.5428,
+      "precision": 0.5353,
+      "recall": 0.5506
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件四-知识产权及数据安全条款（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件四-特别约定事项（示例版）.md",
+      "cosine": 0.4304,
+      "f1": 0.5404,
+      "precision": 0.535,
+      "recall": 0.546
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\15-专业服务审核标准.md",
+      "cosine": 0.5035,
+      "f1": 0.539,
+      "precision": 0.5289,
+      "recall": 0.5494
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\12-物业服务审核标准.md",
+      "cosine": 0.5025,
+      "f1": 0.5387,
+      "precision": 0.5297,
+      "recall": 0.5479
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\13-技术服务审核标准.md",
+      "cosine": 0.5019,
+      "f1": 0.5385,
+      "precision": 0.5309,
+      "recall": 0.5464
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\13-技术服务审核标准.md",
+      "cosine": 0.4986,
+      "f1": 0.5385,
+      "precision": 0.5379,
+      "recall": 0.5391
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md",
+      "cosine": 0.4987,
+      "f1": 0.5373,
+      "precision": 0.533,
+      "recall": 0.5416
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件五-有限空间作业方案（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件五-有限空间作业方案（示例版）.md",
+      "cosine": 0.5073,
+      "f1": 0.5366,
+      "precision": 0.5413,
+      "recall": 0.532
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件三-工作条件与现场配合（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件二-劳务服务单价明细表（制式版）.md",
+      "cosine": 0.4732,
+      "f1": 0.5364,
+      "precision": 0.5398,
+      "recall": 0.5331
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\15-专业服务审核标准.md",
+      "cosine": 0.4981,
+      "f1": 0.536,
+      "precision": 0.5329,
+      "recall": 0.539
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\12-物业服务审核标准.md",
+      "cosine": 0.496,
+      "f1": 0.5355,
+      "precision": 0.5335,
+      "recall": 0.5375
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件一-标的物清单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件一-标的物清单（示例版）.md",
+      "cosine": 0.4607,
+      "f1": 0.5341,
+      "precision": 0.6017,
+      "recall": 0.4802
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md",
+      "cosine": 0.4916,
+      "f1": 0.534,
+      "precision": 0.5335,
+      "recall": 0.5345
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件四-知识产权及数据安全条款（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件四-特别约定事项（制式版）.md",
+      "cosine": 0.4947,
+      "f1": 0.5335,
+      "precision": 0.5342,
+      "recall": 0.5327
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md",
+      "cosine": 0.4978,
+      "f1": 0.531,
+      "precision": 0.5206,
+      "recall": 0.5417
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件一-服务水平协议SLA（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件四-特别约定事项（示例版）.md",
+      "cosine": 0.4241,
+      "f1": 0.5305,
+      "precision": 0.5242,
+      "recall": 0.537
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+      "target": "contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md",
+      "cosine": 0.492,
+      "f1": 0.5296,
+      "precision": 0.5261,
+      "recall": 0.5332
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\②设备采购合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\②设备采购合同\\示例版\\②设备采购合同（示例版）.md",
+      "cosine": 0.4827,
+      "f1": 0.5288,
+      "precision": 0.4891,
+      "recall": 0.5755
+    },
+    {
+      "source": "contract_mgmt\\02_规则库\\合同审核合规审查引擎.md",
+      "target": "procurement\\02_规则库\\采购合规审查引擎.md",
+      "cosine": 0.4972,
+      "f1": 0.5274,
+      "precision": 0.5428,
+      "recall": 0.5129
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件二-劳务服务单价明细表（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "cosine": 0.5153,
+      "f1": 0.5264,
+      "precision": 0.5081,
+      "recall": 0.5461
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件四-特别约定事项（制式版）.md",
+      "cosine": 0.5147,
+      "f1": 0.5257,
+      "precision": 0.516,
+      "recall": 0.5358
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件三-投保单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件三-投保单（示例版）.md",
+      "cosine": 0.5258,
+      "f1": 0.5253,
+      "precision": 0.5554,
+      "recall": 0.4982
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件一-物业服务标准及质量要求（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件一-服务水平协议SLA（示例版）.md",
+      "cosine": 0.4495,
+      "f1": 0.5249,
+      "precision": 0.4956,
+      "recall": 0.5578
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件二-食堂餐饮服务细则（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件四-特别约定事项（示例版）.md",
+      "cosine": 0.4383,
+      "f1": 0.5246,
+      "precision": 0.5253,
+      "recall": 0.524
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件七-处置方资质清单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+      "cosine": 0.4986,
+      "f1": 0.5245,
+      "precision": 0.5486,
+      "recall": 0.5023
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件四-特别约定事项（制式版）.md",
+      "cosine": 0.4907,
+      "f1": 0.5211,
+      "precision": 0.516,
+      "recall": 0.5264
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\附件二-派遣人员名册（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\示例版\\附件二-派遣人员名册（示例版）.md",
+      "cosine": 0.3703,
+      "f1": 0.5182,
+      "precision": 0.5209,
+      "recall": 0.5156
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件一-处置单价清单（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件七-处置方资质清单（示例版）.md",
+      "cosine": 0.2712,
+      "f1": 0.5164,
+      "precision": 0.7256,
+      "recall": 0.4009
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\安全生产管理协议\\安全生产管理协议（通用版·示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\安全生产管理协议\\安全生产管理协议（通用版）.md",
+      "cosine": 0.403,
+      "f1": 0.5161,
+      "precision": 0.7262,
+      "recall": 0.4004
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件一-运输范围与路线（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "cosine": 0.4954,
+      "f1": 0.516,
+      "precision": 0.4989,
+      "recall": 0.5343
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件三-投保单（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件二-保险单（示例版）.md",
+      "cosine": 0.4792,
+      "f1": 0.5152,
+      "precision": 0.4964,
+      "recall": 0.5356
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附表一-租赁物丢失损坏赔偿标准（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "cosine": 0.5135,
+      "f1": 0.5148,
+      "precision": 0.5001,
+      "recall": 0.5304
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\附件一-派遣岗位说明书（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "cosine": 0.4793,
+      "f1": 0.5146,
+      "precision": 0.5108,
+      "recall": 0.5184
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件一-物业服务标准及质量要求（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件二-食堂餐饮服务细则（制式版）.md",
+      "cosine": 0.5021,
+      "f1": 0.5115,
+      "precision": 0.4825,
+      "recall": 0.5442
+    },
+    {
+      "source": "contract_mgmt\\05_制度法规\\合同法律风险防范培训_第一期.md",
+      "target": "contract_mgmt\\05_制度法规\\合同法律风险防范培训_第二期.md",
+      "cosine": 0.4842,
+      "f1": 0.5098,
+      "precision": 0.6492,
+      "recall": 0.4197
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件一-甲方技术规范（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件三-工作条件与现场配合（制式版）.md",
+      "cosine": 0.4572,
+      "f1": 0.5096,
+      "precision": 0.5176,
+      "recall": 0.5019
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+      "cosine": 0.3562,
+      "f1": 0.5078,
+      "precision": 0.6079,
+      "recall": 0.4361
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附表一-租赁物丢失损坏赔偿标准（制式版）.md",
+      "cosine": 0.4881,
+      "f1": 0.5067,
+      "precision": 0.4964,
+      "recall": 0.5173
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\附件一-物业服务标准及质量要求（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\示例版\\附件四-知识产权及数据安全条款（示例版）.md",
+      "cosine": 0.432,
+      "f1": 0.5037,
+      "precision": 0.4764,
+      "recall": 0.5342
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\示例版\\⑨劳务派遣合同（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\⑭保险合同（示例版）.md",
+      "cosine": 0.4285,
+      "f1": 0.4934,
+      "precision": 0.5032,
+      "recall": 0.4839
+    },
+    {
+      "source": "procurement\\01_基础库\\各类型采购需求要素清单.md",
+      "target": "procurement\\01_基础库\\采购需求审核清单v3.0.md",
+      "cosine": 0.3861,
+      "f1": 0.4869,
+      "precision": 0.6107,
+      "recall": 0.4048
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件五-安全生产管理协议（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+      "cosine": 0.4482,
+      "f1": 0.4862,
+      "precision": 0.565,
+      "recall": 0.4267
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件三-任务单（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件二-结算单（示例版）.md",
+      "cosine": 0.4516,
+      "f1": 0.4833,
+      "precision": 0.4657,
+      "recall": 0.5023
+    },
+    {
+      "source": "bidding\\03_经验库\\投标案例库.md",
+      "target": "procurement\\03_经验库\\比价案例库.md",
+      "cosine": 0.4052,
+      "f1": 0.4822,
+      "precision": 0.5054,
+      "recall": 0.461
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\⑨劳务派遣合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md",
+      "cosine": 0.4434,
+      "f1": 0.4806,
+      "precision": 0.4755,
+      "recall": 0.4857
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件七-处置方资质清单（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\示例版\\附件三-处置物交接单（示例版）.md",
+      "cosine": 0.3025,
+      "f1": 0.4795,
+      "precision": 0.6766,
+      "recall": 0.3713
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\附件一-服务范围与需求说明书（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\附件一-服务范围与需求说明书（示例版）.md",
+      "cosine": 0.3691,
+      "f1": 0.4789,
+      "precision": 0.588,
+      "recall": 0.404
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件一-保险条款（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件一-保险条款（示例版）.md",
+      "cosine": 0.3802,
+      "f1": 0.4787,
+      "precision": 0.6108,
+      "recall": 0.3936
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件三-工作条件与现场配合（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "cosine": 0.448,
+      "f1": 0.4773,
+      "precision": 0.4635,
+      "recall": 0.4919
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+      "cosine": 0.4412,
+      "f1": 0.4767,
+      "precision": 0.5457,
+      "recall": 0.4232
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\附件三-任务单（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件三-任务单（示例版）.md",
+      "cosine": 0.4481,
+      "f1": 0.4766,
+      "precision": 0.4756,
+      "recall": 0.4777
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件一-租赁物进退场签认单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件一-租赁物进退场签认单（示例版）.md",
+      "cosine": 0.4749,
+      "f1": 0.4737,
+      "precision": 0.4946,
+      "recall": 0.4545
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件二-租赁物台班确认单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件二-租赁物台班确认单（示例版）.md",
+      "cosine": 0.4249,
+      "f1": 0.4733,
+      "precision": 0.5076,
+      "recall": 0.4434
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\③设备维修合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\③设备维修合同（示例版）.md",
+      "cosine": 0.3481,
+      "f1": 0.4706,
+      "precision": 0.5477,
+      "recall": 0.4125
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件二-食堂餐饮服务细则（制式版）.md",
+      "cosine": 0.4463,
+      "f1": 0.4691,
+      "precision": 0.4477,
+      "recall": 0.4925
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\示例版\\⑨劳务派遣合同（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\⑫物业服务合同（示例版）.md",
+      "cosine": 0.4292,
+      "f1": 0.4678,
+      "precision": 0.4604,
+      "recall": 0.4753
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件一-租赁物进退场签认单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\制式版\\附件二-租赁物台班确认单（制式版）.md",
+      "cosine": 0.3756,
+      "f1": 0.4674,
+      "precision": 0.4894,
+      "recall": 0.4473
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件二-保险单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\附件二-保险单（示例版）.md",
+      "cosine": 0.455,
+      "f1": 0.464,
+      "precision": 0.5013,
+      "recall": 0.4318
+    },
+    {
+      "source": "procurement\\05_制度法规\\雄安北排公司_招标采购管理规定.md",
+      "target": "procurement\\05_制度法规\\雄安北排公司_非招标方式采购管理规定.md",
+      "cosine": 0.42,
+      "f1": 0.4636,
+      "precision": 0.5714,
+      "recall": 0.39
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件二-食堂餐饮服务细则（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+      "cosine": 0.4602,
+      "f1": 0.4621,
+      "precision": 0.4374,
+      "recall": 0.4897
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\④零星工程维修合同\\制式版\\附件一-维修工程清单及单价（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\④零星工程维修合同\\示例版\\附件一-维修工程清单及单价（示例版）.md",
+      "cosine": 0.519,
+      "f1": 0.4609,
+      "precision": 0.4344,
+      "recall": 0.4908
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\⑬技术服务合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\⑭保险合同（制式版）.md",
+      "cosine": 0.4019,
+      "f1": 0.4601,
+      "precision": 0.4668,
+      "recall": 0.4535
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\附件二-结算单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件二-结算单（示例版）.md",
+      "cosine": 0.3706,
+      "f1": 0.4546,
+      "precision": 0.5268,
+      "recall": 0.3998
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件一-租赁物进退场签认单（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑪车辆设备租赁合同\\示例版\\附件二-租赁物台班确认单（示例版）.md",
+      "cosine": 0.3561,
+      "f1": 0.4493,
+      "precision": 0.4832,
+      "recall": 0.4198
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\制式版\\附件二-项目团队配置表（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑮专业服务合同\\示例版\\附件二-项目团队配置表（示例版）.md",
+      "cosine": 0.415,
+      "f1": 0.4488,
+      "precision": 0.4836,
+      "recall": 0.4187
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件四-特种作业人员证书清单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件四-特种作业人员证书清单（示例版）.md",
+      "cosine": 0.3244,
+      "f1": 0.4483,
+      "precision": 0.5174,
+      "recall": 0.3955
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\⑨劳务派遣合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑬技术服务合同\\制式版\\⑬技术服务合同（制式版）.md",
+      "cosine": 0.4017,
+      "f1": 0.4411,
+      "precision": 0.441,
+      "recall": 0.4411
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\⑨劳务派遣合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\示例版\\⑫物业服务合同（示例版）.md",
+      "cosine": 0.3919,
+      "f1": 0.4373,
+      "precision": 0.4351,
+      "recall": 0.4396
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\制式版\\附件一-租赁物交割清单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑩房屋土地租赁合同\\示例版\\附件一-租赁物交割清单（示例版）.md",
+      "cosine": 0.4211,
+      "f1": 0.4373,
+      "precision": 0.4776,
+      "recall": 0.4033
+    },
+    {
+      "source": "procurement\\01_基础库\\成本构成模板库.md",
+      "target": "procurement\\03_经验库\\行业对标基准库.md",
+      "cosine": 0.372,
+      "f1": 0.437,
+      "precision": 0.4675,
+      "recall": 0.4103
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\①物资采购合同（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\②设备采购合同\\制式版\\②设备采购合同（制式版）.md",
+      "cosine": 0.387,
+      "f1": 0.4359,
+      "precision": 0.4264,
+      "recall": 0.4459
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\制式版\\⑨劳务派遣合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\示例版\\⑭保险合同（示例版）.md",
+      "cosine": 0.3917,
+      "f1": 0.4314,
+      "precision": 0.4187,
+      "recall": 0.4449
+    },
+    {
+      "source": "bidding\\05_制度法规\\中华人民共和国招标投标法.md",
+      "target": "procurement\\05_制度法规\\4.法规\\中华人民共和国招标投标法实施条例.md",
+      "cosine": 0.4472,
+      "f1": 0.4304,
+      "precision": 0.444,
+      "recall": 0.4175
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件三-投保单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\附件二-保险单（制式版）.md",
+      "cosine": 0.4719,
+      "f1": 0.4304,
+      "precision": 0.4067,
+      "recall": 0.457
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\⑥运输服务合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\⑦处置服务合同（制式版）.md",
+      "cosine": 0.4118,
+      "f1": 0.4286,
+      "precision": 0.4264,
+      "recall": 0.4308
+    },
+    {
+      "source": "bidding\\01_基础库\\投标逃生舱手册.md",
+      "target": "procurement\\01_基础库\\采购逃生舱手册.md",
+      "cosine": 0.4522,
+      "f1": 0.4267,
+      "precision": 0.4211,
+      "recall": 0.4325
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\示例版\\①物资采购合同（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\③设备维修合同\\制式版\\③设备维修合同（制式版）.md",
+      "cosine": 0.3239,
+      "f1": 0.425,
+      "precision": 0.4321,
+      "recall": 0.4181
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑨劳务派遣合同\\示例版\\⑨劳务派遣合同（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md",
+      "cosine": 0.3871,
+      "f1": 0.4248,
+      "precision": 0.4158,
+      "recall": 0.4341
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件四-验收单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\制式版\\附件四-验收单（制式版）.md",
+      "cosine": 0.3957,
+      "f1": 0.4242,
+      "precision": 0.4281,
+      "recall": 0.4203
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\①物资采购合同\\制式版\\附件三-任务单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件三-任务单（示例版）.md",
+      "cosine": 0.3697,
+      "f1": 0.4183,
+      "precision": 0.4658,
+      "recall": 0.3795
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\⑫物业服务合同（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑭保险合同\\制式版\\⑭保险合同（制式版）.md",
+      "cosine": 0.3938,
+      "f1": 0.4179,
+      "precision": 0.4076,
+      "recall": 0.4286
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+      "cosine": 0.3245,
+      "f1": 0.4177,
+      "precision": 0.4663,
+      "recall": 0.3783
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件七-处置方资质清单（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑦处置服务合同\\制式版\\附件三-处置物交接单（制式版）.md",
+      "cosine": 0.3481,
+      "f1": 0.4177,
+      "precision": 0.574,
+      "recall": 0.3283
+    },
+    {
+      "source": "bidding\\01_基础库\\招标信息源清单.md",
+      "target": "procurement\\01_基础库\\招标信息源清单.md",
+      "cosine": 0.4807,
+      "f1": 0.4162,
+      "precision": 0.4477,
+      "recall": 0.3889
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\制式版\\附件五-安全生产管理协议（制式版）.md",
+      "cosine": 0.3904,
+      "f1": 0.4138,
+      "precision": 0.4757,
+      "recall": 0.3661
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件三-任务单（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑯综合采购框架合同\\示例版\\附件二-结算单（示例版）.md",
+      "cosine": 0.3617,
+      "f1": 0.4115,
+      "precision": 0.4149,
+      "recall": 0.4081
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑥运输服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑧劳务服务合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+      "cosine": 0.3896,
+      "f1": 0.4103,
+      "precision": 0.4748,
+      "recall": 0.3613
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件一-物业服务标准及质量要求（制式版）.md",
+      "target": "contract_mgmt\\03_合同模板\\⑫物业服务合同\\制式版\\附件四-安全及保险要求（制式版）.md",
+      "cosine": 0.4585,
+      "f1": 0.4094,
+      "precision": 0.3555,
+      "recall": 0.4827
+    },
+    {
+      "source": "contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件二-维修范围与技术标准（示例版）.md",
+      "target": "contract_mgmt\\03_合同模板\\③设备维修合同\\示例版\\附件四-验收标准（示例版）.md",
+      "cosine": 0.3705,
+      "f1": 0.4037,
+      "precision": 0.3678,
+      "recall": 0.4473
+    },
+    {
+      "source": "procurement\\05_制度法规\\4.法规\\中华人民共和国招标投标法.md",
+      "target": "procurement\\05_制度法规\\4.法规\\中华人民共和国招标投标法实施条例.md",
+      "cosine": 0.3774,
+      "f1": 0.4027,
+      "precision": 0.4635,
+      "recall": 0.356
+    },
+    {
+      "source": "bidding\\投标流程-制度法规桥接表-v1.0.md",
+      "target": "bidding\\投标管理知识图谱MOC-v1.0.md",
+      "cosine": 0.3828,
+      "f1": 0.4012,
+      "precision": 0.4418,
+      "recall": 0.3675
+    },
+    {
+      "source": "bidding\\05_制度法规\\中华人民共和国招标投标法.md",
+      "target": "procurement\\05_制度法规\\4.法规\\河北省实施《中华人民共和国招标投标法》办法.md",
+      "cosine": 0.4575,
+      "f1": 0.4005,
+      "precision": 0.3635,
+      "recall": 0.4458
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# Phase 4.2 Dedup Log
+**Generated**: 2026-07-26 11:36:40
+
+## Cross-domain: 公司信息.md
+
+| Domain | Action | Notes |
+|--------|--------|-------|
+| procurement/01_基础库 | ✅ KEEPER (master) | Added relates: [entity-company-info] |
+| bidding/01_基础库 | ✅ Archived → redirect.md | Body identical to master |
+| contract_mgmt/01_基础库 | ✅ Archived → redirect.md | Body identical to master |
+| finance/01_基础库 | ✅ Archived → redirect.md | Body identical to master |
+
+## Domain-internal: 资质证书管理.md
+
+| Location | Action | Notes |
+|----------|--------|-------|
+| bidding/01_基础库 | ✅ KEEPER | Primary location |
+| bidding/02_规则库 | ✅ Archived → redirect.md | Body identical to 01_基础库 (616B) |
+
+## Domain-internal: 资质证书自动预警系统.md
+
+| Location | Action | Notes |
+|----------|--------|-------|
+| bidding/01_基础库 | ✅ KEEPER | Primary location |
+| bidding/02_规则库 | ✅ Archived → redirect_预警系统.md | Body identical to 01_基础库 (543B) |
+
+## Intentional retention: 附件四-检测报告异议处理流程
+
+| Version | Action | Reason |
+|---------|--------|--------|
+| 制式版 | ✅ Retained | Template with blank (______日) |
+| 示例版 | ✅ Retained | Example with filled value (30日) |
+| Note | Cannot merge | Template ≠ Filled example — different purpose |
+
+## Summary
+- Files processed: 3 groups (8 files total)
+- Archived to `_archive/duplicates_20260726/`: 7 files
+- Kept in place: 4 files (masters + 附件四 both)
+- Content integrity: ✅ All data preserved — only copies/duplicates redirected

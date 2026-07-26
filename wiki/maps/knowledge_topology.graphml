@@ -1,5 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d9" for="edge" attr.name="recall" attr.type="double"/>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d10" for="edge" attr.name="strength" attr.type="string"/>
+<key id="d9" for="edge" attr.name="recall" attr.type="double"/>
 <key id="d8" for="edge" attr.name="precision" attr.type="double"/>
 <key id="d7" for="edge" attr.name="f1" attr.type="double"/>
 <key id="d6" for="edge" attr.name="cosine_similarity" attr.type="double"/>
@@ -65,13 +66,13 @@
   <data key="d4">False</data>
   <data key="d5">4005</data>
 </node>
-<node id="procurement\采购价格基准库.md">
+<node id="procurement\redirect.md">
   <data key="d0">procurement</data>
-  <data key="d1">doc</data>
+  <data key="d1"></data>
   <data key="d2"></data>
   <data key="d3">L1</data>
   <data key="d4">False</data>
-  <data key="d5">22200</data>
+  <data key="d5">303</data>
 </node>
 <node id="procurement\采购助手-KNOWLEDGE_MOC-v1.0.md">
   <data key="d0">procurement</data>
@@ -3689,6 +3690,14 @@
   <data key="d4">False</data>
   <data key="d5">22936</data>
 </node>
+<node id="procurement\05_制度法规\2.招标管理规定\1.采购需求文件\1.招标\1.公开招标\redirect.md">
+  <data key="d0">procurement</data>
+  <data key="d1"></data>
+  <data key="d2"></data>
+  <data key="d3">L1</data>
+  <data key="d4">False</data>
+  <data key="d5">361</data>
+</node>
 <node id="procurement\05_制度法规\2.招标管理规定\1.采购需求文件\1.招标\1.公开招标\采购需求变更函.md">
   <data key="d0">procurement</data>
   <data key="d1">reg</data>
@@ -3697,390 +3706,1705 @@
   <data key="d4">False</data>
   <data key="d5">2276</data>
 </node>
-<node id="procurement\05_制度法规\2.招标管理规定\1.采购需求文件\1.招标\1.公开招标\采购需求表.md">
-  <data key="d0">procurement</data>
-  <data key="d1">reg</data>
-  <data key="d2"></data>
-  <data key="d3">L1</data>
-  <data key="d4">False</data>
-  <data key="d5">49250</data>
-</node>
-<edge source="procurement\采购价格基准库.md" target="procurement\03_经验库\采购价格基准库.md">
-  <data key="d6">0.9977</data>
-  <data key="d7">0.9953</data>
-  <data key="d8">0.9928</data>
-  <data key="d9">0.9978</data>
+<edge source="bidding\投标流程-制度法规桥接表-v1.0.md" target="bidding\投标管理知识图谱MOC-v1.0.md">
+  <data key="d6">0.3828</data>
+  <data key="d7">0.4012</data>
+  <data key="d8">0.4418</data>
+  <data key="d9">0.3675</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="procurement\redirect.md" target="procurement\05_制度法规\2.招标管理规定\1.采购需求文件\1.招标\1.公开招标\redirect.md">
+  <data key="d6">0.7488</data>
+  <data key="d7">0.7328</data>
+  <data key="d8">0.6955</data>
+  <data key="d9">0.7744</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="bidding\01_基础库\公司信息.md" target="contract_mgmt\01_基础库\公司信息.md">
   <data key="d6">1.0</data>
   <data key="d7">1.0</data>
   <data key="d8">1.0</data>
   <data key="d9">1.0</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="bidding\01_基础库\公司信息.md" target="finance\01_基础库\公司信息.md">
   <data key="d6">1.0</data>
   <data key="d7">1.0</data>
   <data key="d8">1.0</data>
   <data key="d9">1.0</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="bidding\01_基础库\公司信息.md" target="procurement\01_基础库\公司信息.md">
   <data key="d6">1.0</data>
   <data key="d7">1.0</data>
   <data key="d8">1.0</data>
   <data key="d9">1.0</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="bidding\01_基础库\投标逃生舱手册.md" target="procurement\01_基础库\采购逃生舱手册.md">
+  <data key="d6">0.4522</data>
+  <data key="d7">0.4267</data>
+  <data key="d8">0.4211</data>
+  <data key="d9">0.4325</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="bidding\01_基础库\招标信息源清单.md" target="procurement\01_基础库\招标信息源清单.md">
+  <data key="d6">0.4807</data>
+  <data key="d7">0.4162</data>
+  <data key="d8">0.4477</data>
+  <data key="d9">0.3889</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="bidding\01_基础库\资质证书管理.md" target="bidding\02_规则库\资质证书管理.md">
   <data key="d6">1.0</data>
   <data key="d7">1.0</data>
   <data key="d8">1.0</data>
   <data key="d9">1.0</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="bidding\01_基础库\资质证书自动预警系统.md" target="bidding\02_规则库\资质证书自动预警系统.md">
   <data key="d6">1.0</data>
   <data key="d7">1.0</data>
   <data key="d8">1.0</data>
   <data key="d9">1.0</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="bidding\02_规则库\围标检测规则与案例.md" target="procurement\02_规则库\围标检测规则与案例.md">
   <data key="d6">1.0</data>
   <data key="d7">1.0</data>
   <data key="d8">1.0</data>
   <data key="d9">1.0</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="bidding\03_经验库\FAQ.md" target="procurement\03_经验库\FAQ.md">
-  <data key="d6">0.9569</data>
-  <data key="d7">0.9513</data>
-  <data key="d8">0.9513</data>
-  <data key="d9">0.9512</data>
+  <data key="d6">0.9568</data>
+  <data key="d7">0.9512</data>
+  <data key="d8">0.9512</data>
+  <data key="d9">0.9511</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="bidding\03_经验库\FAQ.md" target="finance\03_经验库\FAQ.md">
   <data key="d6">0.9369</data>
   <data key="d7">0.9163</data>
   <data key="d8">0.9018</data>
   <data key="d9">0.9313</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="bidding\03_经验库\投标案例库.md" target="procurement\03_经验库\比价案例库.md">
+  <data key="d6">0.4052</data>
+  <data key="d7">0.4822</data>
+  <data key="d8">0.5054</data>
+  <data key="d9">0.461</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="bidding\05_制度法规\中华人民共和国招标投标法.md" target="procurement\05_制度法规\4.法规\中华人民共和国招标投标法.md">
-  <data key="d6">0.758</data>
-  <data key="d7">0.8831</data>
+  <data key="d6">0.7583</data>
+  <data key="d7">0.883</data>
   <data key="d8">0.982</data>
-  <data key="d9">0.8023</data>
+  <data key="d9">0.8022</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="bidding\05_制度法规\中华人民共和国招标投标法.md" target="procurement\05_制度法规\4.法规\河北省实施《中华人民共和国招标投标法》办法.md">
+  <data key="d6">0.4575</data>
+  <data key="d7">0.4005</data>
+  <data key="d8">0.3635</data>
+  <data key="d9">0.4458</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="bidding\05_制度法规\中华人民共和国招标投标法.md" target="procurement\05_制度法规\4.法规\中华人民共和国招标投标法实施条例.md">
+  <data key="d6">0.4472</data>
+  <data key="d7">0.4304</data>
+  <data key="d8">0.444</data>
+  <data key="d9">0.4175</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\01_基础库\公司信息.md" target="finance\01_基础库\公司信息.md">
   <data key="d6">1.0</data>
   <data key="d7">1.0</data>
   <data key="d8">1.0</data>
   <data key="d9">1.0</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\01_基础库\公司信息.md" target="procurement\01_基础库\公司信息.md">
   <data key="d6">1.0</data>
   <data key="d7">1.0</data>
   <data key="d8">1.0</data>
   <data key="d9">1.0</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\合同审核合规审查引擎.md" target="procurement\02_规则库\采购合规审查引擎.md">
+  <data key="d6">0.4972</data>
+  <data key="d7">0.5274</data>
+  <data key="d8">0.5428</data>
+  <data key="d9">0.5129</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\05_制度法规\合同法律风险防范培训_第一期.md" target="contract_mgmt\05_制度法规\合同法律风险防范培训_第二期.md">
+  <data key="d6">0.4842</data>
+  <data key="d7">0.5098</data>
+  <data key="d8">0.6492</data>
+  <data key="d9">0.4197</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\05_制度法规\雄安京水_合同管理办法-2025.md" target="contract_mgmt\05_制度法规\雄安北排_合同管理办法-2025.md">
   <data key="d6">0.9582</data>
   <data key="d7">0.9463</data>
-  <data key="d8">0.9317</data>
-  <data key="d9">0.9612</data>
+  <data key="d8">0.9318</data>
+  <data key="d9">0.9613</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\04-零星工程维修审核标准.md">
+  <data key="d6">0.5989</data>
+  <data key="d7">0.6218</data>
+  <data key="d8">0.614</data>
+  <data key="d9">0.6299</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md">
+  <data key="d6">0.5923</data>
+  <data key="d7">0.6105</data>
+  <data key="d8">0.5804</data>
+  <data key="d9">0.644</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\10-房屋土地租赁审核标准.md">
+  <data key="d6">0.5861</data>
+  <data key="d7">0.6065</data>
+  <data key="d8">0.5839</data>
+  <data key="d9">0.6309</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\02-设备采购审核标准.md">
+  <data key="d6">0.5843</data>
+  <data key="d7">0.5944</data>
+  <data key="d8">0.5976</data>
+  <data key="d9">0.5913</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\03-设备维修审核标准.md">
+  <data key="d6">0.5766</data>
+  <data key="d7">0.5986</data>
+  <data key="d8">0.6111</data>
+  <data key="d9">0.5867</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\05-检测技术服务审核标准.md">
+  <data key="d6">0.5783</data>
+  <data key="d7">0.5951</data>
+  <data key="d8">0.6038</data>
+  <data key="d9">0.5866</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\06-运输服务审核标准.md">
+  <data key="d6">0.5797</data>
+  <data key="d7">0.6005</data>
+  <data key="d8">0.6203</data>
+  <data key="d9">0.582</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\07-处置服务审核标准.md">
+  <data key="d6">0.5628</data>
+  <data key="d7">0.5714</data>
+  <data key="d8">0.5739</data>
+  <data key="d9">0.569</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\08-劳务服务审核标准.md">
+  <data key="d6">0.5502</data>
+  <data key="d7">0.5642</data>
+  <data key="d8">0.5728</data>
+  <data key="d9">0.5558</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md">
+  <data key="d6">0.5328</data>
+  <data key="d7">0.5663</data>
+  <data key="d8">0.5924</data>
+  <data key="d9">0.5425</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md">
+  <data key="d6">0.5432</data>
+  <data key="d7">0.5712</data>
+  <data key="d8">0.592</data>
+  <data key="d9">0.5519</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md">
+  <data key="d6">0.54</data>
+  <data key="d7">0.5694</data>
+  <data key="d8">0.5916</data>
+  <data key="d9">0.5487</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md">
+  <data key="d6">0.5312</data>
+  <data key="d7">0.5637</data>
+  <data key="d8">0.5858</data>
+  <data key="d9">0.5431</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
+  <data key="d6">0.5406</data>
+  <data key="d7">0.5676</data>
+  <data key="d8">0.587</data>
+  <data key="d9">0.5494</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\01-物资采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
+  <data key="d6">0.5675</data>
+  <data key="d7">0.5988</data>
+  <data key="d8">0.6186</data>
+  <data key="d9">0.5801</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\02-设备采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\03-设备维修审核标准.md">
+  <data key="d6">0.5968</data>
+  <data key="d7">0.6196</data>
+  <data key="d8">0.6103</data>
+  <data key="d9">0.6291</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\02-设备采购审核标准.md" target="contract_mgmt\02_规则库\审核标准\04-零星工程维修审核标准.md">
+  <data key="d6">0.579</data>
+  <data key="d7">0.604</data>
+  <data key="d8">0.5994</data>
+  <data key="d9">0.6086</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\03-设备维修审核标准.md" target="contract_mgmt\02_规则库\审核标准\04-零星工程维修审核标准.md">
+  <data key="d6">0.6149</data>
+  <data key="d7">0.6497</data>
+  <data key="d8">0.6547</data>
+  <data key="d9">0.6448</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\03-设备维修审核标准.md" target="contract_mgmt\02_规则库\审核标准\08-劳务服务审核标准.md">
+  <data key="d6">0.5493</data>
+  <data key="d7">0.5774</data>
+  <data key="d8">0.5743</data>
+  <data key="d9">0.5806</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\04-零星工程维修审核标准.md" target="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md">
+  <data key="d6">0.5831</data>
+  <data key="d7">0.6067</data>
+  <data key="d8">0.5838</data>
+  <data key="d9">0.6314</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\04-零星工程维修审核标准.md" target="contract_mgmt\02_规则库\审核标准\10-房屋土地租赁审核标准.md">
+  <data key="d6">0.5734</data>
+  <data key="d7">0.617</data>
+  <data key="d8">0.6335</data>
+  <data key="d9">0.6014</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\05-检测技术服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\07-处置服务审核标准.md">
+  <data key="d6">0.5858</data>
+  <data key="d7">0.6342</data>
+  <data key="d8">0.6407</data>
+  <data key="d9">0.6278</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\05-检测技术服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\06-运输服务审核标准.md">
+  <data key="d6">0.5758</data>
+  <data key="d7">0.6201</data>
+  <data key="d8">0.6094</data>
+  <data key="d9">0.6311</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\06-运输服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\07-处置服务审核标准.md">
+  <data key="d6">0.5987</data>
+  <data key="d7">0.6557</data>
+  <data key="d8">0.6743</data>
+  <data key="d9">0.638</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\06-运输服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md">
+  <data key="d6">0.5764</data>
+  <data key="d7">0.6078</data>
+  <data key="d8">0.5958</data>
+  <data key="d9">0.6203</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\08-劳务服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md">
+  <data key="d6">0.6007</data>
+  <data key="d7">0.6154</data>
+  <data key="d8">0.5935</data>
+  <data key="d9">0.639</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md" target="contract_mgmt\02_规则库\审核标准\10-房屋土地租赁审核标准.md">
+  <data key="d6">0.6028</data>
+  <data key="d7">0.6539</data>
+  <data key="d8">0.6627</data>
+  <data key="d9">0.6454</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md" target="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md">
+  <data key="d6">0.4987</data>
+  <data key="d7">0.5373</data>
+  <data key="d8">0.533</data>
+  <data key="d9">0.5416</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md" target="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md">
+  <data key="d6">0.5025</data>
+  <data key="d7">0.5387</data>
+  <data key="d8">0.5297</data>
+  <data key="d9">0.5479</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md" target="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md">
+  <data key="d6">0.5019</data>
+  <data key="d7">0.5385</data>
+  <data key="d8">0.5309</data>
+  <data key="d9">0.5464</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md" target="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md">
+  <data key="d6">0.5053</data>
+  <data key="d7">0.5428</data>
+  <data key="d8">0.5353</data>
+  <data key="d9">0.5506</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
+  <data key="d6">0.5035</data>
+  <data key="d7">0.539</data>
+  <data key="d8">0.5289</data>
+  <data key="d9">0.5494</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\09-劳务派遣审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
+  <data key="d6">0.4978</data>
+  <data key="d7">0.531</data>
+  <data key="d8">0.5206</data>
+  <data key="d9">0.5417</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\10-房屋土地租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md">
+  <data key="d6">0.5192</data>
+  <data key="d7">0.5579</data>
+  <data key="d8">0.5608</data>
+  <data key="d9">0.555</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\10-房屋土地租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md">
+  <data key="d6">0.496</data>
+  <data key="d7">0.5355</data>
+  <data key="d8">0.5335</data>
+  <data key="d9">0.5375</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\10-房屋土地租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md">
+  <data key="d6">0.4986</data>
+  <data key="d7">0.5385</data>
+  <data key="d8">0.5379</data>
+  <data key="d9">0.5391</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\10-房屋土地租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md">
+  <data key="d6">0.4916</data>
+  <data key="d7">0.534</data>
+  <data key="d8">0.5335</data>
+  <data key="d9">0.5345</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\10-房屋土地租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
+  <data key="d6">0.4981</data>
+  <data key="d7">0.536</data>
+  <data key="d8">0.5329</data>
+  <data key="d9">0.539</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\02_规则库\审核标准\10-房屋土地租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
+  <data key="d6">0.492</data>
+  <data key="d7">0.5296</data>
+  <data key="d8">0.5261</data>
+  <data key="d9">0.5332</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md">
-  <data key="d6">0.8568</data>
-  <data key="d7">0.8783</data>
-  <data key="d8">0.8727</data>
-  <data key="d9">0.8839</data>
+  <data key="d6">0.856</data>
+  <data key="d7">0.8777</data>
+  <data key="d8">0.8721</data>
+  <data key="d9">0.8832</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
-  <data key="d6">0.8557</data>
-  <data key="d7">0.8736</data>
-  <data key="d8">0.8641</data>
-  <data key="d9">0.8832</data>
+  <data key="d6">0.8553</data>
+  <data key="d7">0.8733</data>
+  <data key="d8">0.8638</data>
+  <data key="d9">0.883</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md">
-  <data key="d6">0.8539</data>
-  <data key="d7">0.8739</data>
-  <data key="d8">0.8662</data>
-  <data key="d9">0.8818</data>
+  <data key="d6">0.8535</data>
+  <data key="d7">0.8737</data>
+  <data key="d8">0.8659</data>
+  <data key="d9">0.8815</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
-  <data key="d6">0.8513</data>
-  <data key="d7">0.8691</data>
-  <data key="d8">0.8589</data>
-  <data key="d9">0.8795</data>
+  <data key="d6">0.851</data>
+  <data key="d7">0.8689</data>
+  <data key="d8">0.8587</data>
+  <data key="d9">0.8794</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\11-车辆设备租赁审核标准.md" target="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md">
-  <data key="d6">0.8462</data>
-  <data key="d7">0.8695</data>
-  <data key="d8">0.8642</data>
-  <data key="d9">0.8748</data>
+  <data key="d6">0.846</data>
+  <data key="d7">0.8693</data>
+  <data key="d8">0.864</data>
+  <data key="d9">0.8747</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
-  <data key="d6">0.8847</data>
-  <data key="d7">0.8955</data>
-  <data key="d8">0.8937</data>
-  <data key="d9">0.8973</data>
+  <data key="d6">0.8845</data>
+  <data key="d7">0.8954</data>
+  <data key="d8">0.8935</data>
+  <data key="d9">0.8972</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md">
-  <data key="d6">0.875</data>
-  <data key="d7">0.8914</data>
-  <data key="d8">0.8936</data>
-  <data key="d9">0.8891</data>
+  <data key="d6">0.8742</data>
+  <data key="d7">0.8909</data>
+  <data key="d8">0.8932</data>
+  <data key="d9">0.8885</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
-  <data key="d6">0.8562</data>
-  <data key="d7">0.8652</data>
-  <data key="d8">0.8626</data>
-  <data key="d9">0.8677</data>
+  <data key="d6">0.8557</data>
+  <data key="d7">0.865</data>
+  <data key="d8">0.8624</data>
+  <data key="d9">0.8675</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\12-物业服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md">
-  <data key="d6">0.8488</data>
-  <data key="d7">0.8626</data>
-  <data key="d8">0.865</data>
-  <data key="d9">0.8602</data>
+  <data key="d6">0.8484</data>
+  <data key="d7">0.8625</data>
+  <data key="d8">0.8649</data>
+  <data key="d9">0.8601</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
-  <data key="d6">0.8838</data>
-  <data key="d7">0.8951</data>
-  <data key="d8">0.891</data>
-  <data key="d9">0.8992</data>
+  <data key="d6">0.883</data>
+  <data key="d7">0.895</data>
+  <data key="d8">0.8909</data>
+  <data key="d9">0.8991</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
-  <data key="d6">0.8552</data>
-  <data key="d7">0.8636</data>
-  <data key="d8">0.8589</data>
-  <data key="d9">0.8684</data>
+  <data key="d6">0.8544</data>
+  <data key="d7">0.8634</data>
+  <data key="d8">0.8587</data>
+  <data key="d9">0.8683</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\13-技术服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md">
-  <data key="d6">0.8547</data>
-  <data key="d7">0.8681</data>
-  <data key="d8">0.8684</data>
+  <data key="d6">0.8539</data>
+  <data key="d7">0.868</data>
+  <data key="d8">0.8682</data>
   <data key="d9">0.8679</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md" target="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md">
-  <data key="d6">0.8482</data>
-  <data key="d7">0.8632</data>
-  <data key="d8">0.859</data>
-  <data key="d9">0.8674</data>
+  <data key="d6">0.8478</data>
+  <data key="d7">0.8629</data>
+  <data key="d8">0.8588</data>
+  <data key="d9">0.8671</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\14-保险合同审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
-  <data key="d6">0.8437</data>
-  <data key="d7">0.8574</data>
-  <data key="d8">0.8525</data>
-  <data key="d9">0.8624</data>
+  <data key="d6">0.8433</data>
+  <data key="d7">0.8572</data>
+  <data key="d8">0.8522</data>
+  <data key="d9">0.8621</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\02_规则库\审核标准\15-专业服务审核标准.md" target="contract_mgmt\02_规则库\审核标准\16-综合采购审核标准.md">
-  <data key="d6">0.8558</data>
-  <data key="d7">0.8635</data>
-  <data key="d8">0.8627</data>
-  <data key="d9">0.8643</data>
+  <data key="d6">0.8553</data>
+  <data key="d7">0.8632</data>
+  <data key="d8">0.8624</data>
+  <data key="d9">0.8641</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\安全生产管理协议\安全生产管理协议（通用版·示例版）.md" target="contract_mgmt\03_合同模板\安全生产管理协议\安全生产管理协议（通用版）.md">
+  <data key="d6">0.403</data>
+  <data key="d7">0.5161</data>
+  <data key="d8">0.7262</data>
+  <data key="d9">0.4004</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\①物资采购合同（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\制式版\②设备采购合同（制式版）.md">
   <data key="d6">0.6556</data>
-  <data key="d7">0.7105</data>
-  <data key="d8">0.7546</data>
-  <data key="d9">0.6712</data>
+  <data key="d7">0.7087</data>
+  <data key="d8">0.7527</data>
+  <data key="d9">0.6695</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\①物资采购合同（制式版）.md" target="contract_mgmt\03_合同模板\①物资采购合同\示例版\①物资采购合同（示例版）.md">
-  <data key="d6">0.5949</data>
-  <data key="d7">0.7277</data>
-  <data key="d8">0.7915</data>
-  <data key="d9">0.6734</data>
+  <data key="d6">0.5999</data>
+  <data key="d7">0.7285</data>
+  <data key="d8">0.7925</data>
+  <data key="d9">0.6741</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\①物资采购合同（制式版）.md" target="contract_mgmt\03_合同模板\③设备维修合同\制式版\③设备维修合同（制式版）.md">
+  <data key="d6">0.503</data>
+  <data key="d7">0.6192</data>
+  <data key="d8">0.6858</data>
+  <data key="d9">0.5644</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件一-标的物清单（制式版）.md" target="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件一-标的物清单（示例版）.md">
+  <data key="d6">0.4607</data>
+  <data key="d7">0.5341</data>
+  <data key="d8">0.6017</data>
+  <data key="d9">0.4802</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件三-任务单（制式版）.md" target="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件三-任务单（制式版）.md">
-  <data key="d6">0.7019</data>
-  <data key="d7">0.7125</data>
-  <data key="d8">0.7216</data>
-  <data key="d9">0.7035</data>
+  <data key="d6">0.7018</data>
+  <data key="d7">0.7126</data>
+  <data key="d8">0.7218</data>
+  <data key="d9">0.7037</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件三-任务单（制式版）.md" target="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件三-任务单（示例版）.md">
+  <data key="d6">0.4755</data>
+  <data key="d7">0.5901</data>
+  <data key="d8">0.6588</data>
+  <data key="d9">0.5344</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件三-任务单（制式版）.md" target="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件三-任务单（示例版）.md">
+  <data key="d6">0.3697</data>
+  <data key="d7">0.4183</data>
+  <data key="d8">0.4658</data>
+  <data key="d9">0.3795</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件二-结算单（制式版）.md" target="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件二-结算单（制式版）.md">
+  <data key="d6">0.575</data>
+  <data key="d7">0.6188</data>
+  <data key="d8">0.6889</data>
+  <data key="d9">0.5616</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件二-结算单（制式版）.md" target="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件二-结算单（示例版）.md">
+  <data key="d6">0.5117</data>
+  <data key="d7">0.626</data>
+  <data key="d8">0.7763</data>
+  <data key="d9">0.5244</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件四-验收单（制式版）.md" target="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件四-验收单（示例版）.md">
+  <data key="d6">0.5657</data>
+  <data key="d7">0.6942</data>
+  <data key="d8">0.782</data>
+  <data key="d9">0.6241</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\制式版\附件四-验收单（制式版）.md" target="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件四-验收单（制式版）.md">
+  <data key="d6">0.3957</data>
+  <data key="d7">0.4242</data>
+  <data key="d8">0.4281</data>
+  <data key="d9">0.4203</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\示例版\①物资采购合同（示例版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\制式版\②设备采购合同（制式版）.md">
+  <data key="d6">0.387</data>
+  <data key="d7">0.4359</data>
+  <data key="d8">0.4264</data>
+  <data key="d9">0.4459</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\示例版\①物资采购合同（示例版）.md" target="contract_mgmt\03_合同模板\③设备维修合同\制式版\③设备维修合同（制式版）.md">
+  <data key="d6">0.3239</data>
+  <data key="d7">0.425</data>
+  <data key="d8">0.4321</data>
+  <data key="d9">0.4181</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件三-任务单（示例版）.md" target="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件二-结算单（示例版）.md">
+  <data key="d6">0.4516</data>
+  <data key="d7">0.4833</data>
+  <data key="d8">0.4657</data>
+  <data key="d9">0.5023</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\①物资采购合同\示例版\附件三-任务单（示例版）.md" target="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件三-任务单（示例版）.md">
+  <data key="d6">0.4481</data>
+  <data key="d7">0.4766</data>
+  <data key="d8">0.4756</data>
+  <data key="d9">0.4777</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\②设备采购合同\制式版\②设备采购合同（制式版）.md" target="contract_mgmt\03_合同模板\③设备维修合同\制式版\③设备维修合同（制式版）.md">
+  <data key="d6">0.5098</data>
+  <data key="d7">0.5913</data>
+  <data key="d8">0.6152</data>
+  <data key="d9">0.5692</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\②设备采购合同\制式版\②设备采购合同（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\示例版\②设备采购合同（示例版）.md">
+  <data key="d6">0.4827</data>
+  <data key="d7">0.5288</data>
+  <data key="d8">0.4891</data>
+  <data key="d9">0.5755</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件三-备品备件清单（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件三-备品备件清单（示例版）.md">
+  <data key="d6">0.5093</data>
+  <data key="d7">0.6781</data>
+  <data key="d8">0.8013</data>
+  <data key="d9">0.5877</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件二-设备技术规格书（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件二-设备技术规格书（示例版）.md">
+  <data key="d6">0.5149</data>
+  <data key="d7">0.6564</data>
+  <data key="d8">0.783</data>
+  <data key="d9">0.5651</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件五-设备验收单（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件五-设备验收单（示例版）.md">
-  <data key="d6">0.6677</data>
-  <data key="d7">0.76</data>
-  <data key="d8">0.8201</data>
-  <data key="d9">0.7081</data>
+  <data key="d6">0.6683</data>
+  <data key="d7">0.7602</data>
+  <data key="d8">0.8204</data>
+  <data key="d9">0.7083</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件六-培训计划与售后服务承诺书（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件六-培训计划与售后服务承诺书（示例版）.md">
-  <data key="d6">0.8348</data>
-  <data key="d7">0.8329</data>
-  <data key="d8">0.8005</data>
-  <data key="d9">0.8681</data>
+  <data key="d6">0.8352</data>
+  <data key="d7">0.833</data>
+  <data key="d8">0.8006</data>
+  <data key="d9">0.8682</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\②设备采购合同\制式版\附件四-安装调试方案（制式版）.md" target="contract_mgmt\03_合同模板\②设备采购合同\示例版\附件四-安装调试方案（示例版）.md">
-  <data key="d6">0.5818</data>
-  <data key="d7">0.704</data>
-  <data key="d8">0.8434</data>
-  <data key="d9">0.6041</data>
+  <data key="d6">0.582</data>
+  <data key="d7">0.7042</data>
+  <data key="d8">0.8436</data>
+  <data key="d9">0.6044</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\③设备维修合同\制式版\③设备维修合同（制式版）.md" target="contract_mgmt\03_合同模板\③设备维修合同\示例版\③设备维修合同（示例版）.md">
+  <data key="d6">0.3481</data>
+  <data key="d7">0.4706</data>
+  <data key="d8">0.5477</data>
+  <data key="d9">0.4125</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\③设备维修合同\制式版\附件六-有限空间作业方案.md" target="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件六-有限空间作业方案（示例版）.md">
+  <data key="d6">0.5534</data>
+  <data key="d7">0.5897</data>
+  <data key="d8">0.6194</data>
+  <data key="d9">0.5627</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件二-维修范围与技术标准（示例版）.md" target="contract_mgmt\03_合同模板\③设备维修合同\示例版\附件四-验收标准（示例版）.md">
+  <data key="d6">0.3705</data>
+  <data key="d7">0.4037</data>
+  <data key="d8">0.3678</data>
+  <data key="d9">0.4473</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\附件一-维修工程清单及单价（制式版）.md" target="contract_mgmt\03_合同模板\④零星工程维修合同\示例版\附件一-维修工程清单及单价（示例版）.md">
+  <data key="d6">0.519</data>
+  <data key="d7">0.4609</data>
+  <data key="d8">0.4344</data>
+  <data key="d9">0.4908</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\④零星工程维修合同\制式版\附件二-技术标准与验收规范（制式版）.md" target="contract_mgmt\03_合同模板\④零星工程维修合同\示例版\附件二-技术标准与验收规范（示例版）.md">
+  <data key="d6">0.6155</data>
+  <data key="d7">0.5821</data>
+  <data key="d8">0.5834</data>
+  <data key="d9">0.5808</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\⑤检测技术服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\⑤检测技术服务合同（示例版）.md">
-  <data key="d6">0.8783</data>
-  <data key="d7">0.9018</data>
-  <data key="d8">0.8902</data>
-  <data key="d9">0.9136</data>
+  <data key="d6">0.8785</data>
+  <data key="d7">0.902</data>
+  <data key="d8">0.8903</data>
+  <data key="d9">0.9139</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件一-检测项目清单及单价（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件一-检测项目清单及单价（示例版）.md">
-  <data key="d6">0.4737</data>
-  <data key="d7">0.7044</data>
-  <data key="d8">0.8465</data>
-  <data key="d9">0.6032</data>
+  <data key="d6">0.4733</data>
+  <data key="d7">0.7046</data>
+  <data key="d8">0.8468</data>
+  <data key="d9">0.6033</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件三-检测报告模板（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件三-检测报告模板（示例版）.md">
-  <data key="d6">0.6241</data>
-  <data key="d7">0.7517</data>
-  <data key="d8">0.8343</data>
-  <data key="d9">0.684</data>
+  <data key="d6">0.6242</data>
+  <data key="d7">0.752</data>
+  <data key="d8">0.8345</data>
+  <data key="d9">0.6843</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件二-检测标准与方法（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件二-检测标准与方法（示例版）.md">
-  <data key="d6">0.4087</data>
-  <data key="d7">0.7132</data>
-  <data key="d8">0.8726</data>
-  <data key="d9">0.6031</data>
+  <data key="d6">0.4091</data>
+  <data key="d7">0.7135</data>
+  <data key="d8">0.8729</data>
+  <data key="d9">0.6033</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件五-在线监测设备清单及运维要求（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件五-在线监测设备清单及运维要求（示例版）.md">
-  <data key="d6">0.7619</data>
-  <data key="d7">0.7458</data>
-  <data key="d8">0.7099</data>
-  <data key="d9">0.7854</data>
+  <data key="d6">0.7626</data>
+  <data key="d7">0.7462</data>
+  <data key="d8">0.7103</data>
+  <data key="d9">0.7859</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件六-结算确认单（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件六-结算确认单（示例版）.md">
-  <data key="d6">0.7366</data>
-  <data key="d7">0.7474</data>
-  <data key="d8">0.7228</data>
-  <data key="d9">0.7738</data>
+  <data key="d6">0.7372</data>
+  <data key="d7">0.7478</data>
+  <data key="d8">0.7232</data>
+  <data key="d9">0.7742</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑤检测技术服务合同\制式版\附件四-检测报告异议处理流程（制式版）.md" target="contract_mgmt\03_合同模板\⑤检测技术服务合同\示例版\附件四-检测报告异议处理流程（示例版）.md">
   <data key="d6">0.9945</data>
-  <data key="d7">0.9898</data>
-  <data key="d8">0.9893</data>
+  <data key="d7">0.9899</data>
+  <data key="d8">0.9894</data>
   <data key="d9">0.9904</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\⑥运输服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\⑦处置服务合同（制式版）.md">
+  <data key="d6">0.4118</data>
+  <data key="d7">0.4286</data>
+  <data key="d8">0.4264</data>
+  <data key="d9">0.4308</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件一-运输范围与路线（制式版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件一-甲方技术规范（制式版）.md">
+  <data key="d6">0.5068</data>
+  <data key="d7">0.5638</data>
+  <data key="d8">0.5649</data>
+  <data key="d9">0.5627</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件一-运输范围与路线（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件二-技术需求说明书（制式版）.md">
+  <data key="d6">0.5003</data>
+  <data key="d7">0.5507</data>
+  <data key="d8">0.5549</data>
+  <data key="d9">0.5466</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件一-运输范围与路线（制式版）.md" target="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md">
+  <data key="d6">0.4954</data>
+  <data key="d7">0.516</data>
+  <data key="d8">0.4989</data>
+  <data key="d9">0.5343</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d6">0.6118</data>
+  <data key="d7">0.641</data>
+  <data key="d8">0.6354</data>
+  <data key="d9">0.6467</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件四-知识产权及数据安全条款（制式版）.md">
+  <data key="d6">0.5739</data>
+  <data key="d7">0.6281</data>
+  <data key="d8">0.6354</data>
+  <data key="d9">0.621</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件一-服务水平协议SLA（制式版）.md">
+  <data key="d6">0.5737</data>
+  <data key="d7">0.6284</data>
+  <data key="d8">0.6354</data>
+  <data key="d9">0.6215</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件二-劳务服务单价明细表（制式版）.md">
+  <data key="d6">0.5062</data>
+  <data key="d7">0.5442</data>
+  <data key="d8">0.5298</data>
+  <data key="d9">0.5594</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md" target="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\附件二-租赁物平面图（制式版）.md">
+  <data key="d6">0.5296</data>
+  <data key="d7">0.5626</data>
+  <data key="d8">0.5529</data>
+  <data key="d9">0.5726</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表一-租赁物丢失损坏赔偿标准（制式版）.md">
+  <data key="d6">0.4881</data>
+  <data key="d7">0.5067</data>
+  <data key="d8">0.4964</data>
+  <data key="d9">0.5173</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表二-租赁物维修标准（制式版）.md">
+  <data key="d6">0.5181</data>
+  <data key="d7">0.5487</data>
+  <data key="d8">0.5484</data>
+  <data key="d9">0.549</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件一-物业服务标准及质量要求（制式版）.md">
+  <data key="d6">0.5159</data>
+  <data key="d7">0.5863</data>
+  <data key="d8">0.5937</data>
+  <data key="d9">0.579</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件二-食堂餐饮服务细则（制式版）.md">
+  <data key="d6">0.4463</data>
+  <data key="d7">0.4691</data>
+  <data key="d8">0.4477</data>
+  <data key="d9">0.4925</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件二-运输单价及费用说明（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件四-特别约定事项（制式版）.md">
+  <data key="d6">0.4907</data>
+  <data key="d7">0.5211</data>
+  <data key="d8">0.516</data>
+  <data key="d9">0.5264</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件五-运输质量检查表（制式版）.md" target="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件五-运输质量检查表（示例版）.md">
+  <data key="d6">0.5415</data>
+  <data key="d7">0.5592</data>
+  <data key="d8">0.524</data>
+  <data key="d9">0.5996</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件六-结算确认单（制式版）.md" target="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件六-结算确认单（示例版）.md">
+  <data key="d6">0.3245</data>
+  <data key="d7">0.4177</data>
+  <data key="d8">0.4663</data>
+  <data key="d9">0.3783</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件四-安全生产管理协议（制式版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件五-安全生产管理协议（制式版）.md">
-  <data key="d6">0.8072</data>
-  <data key="d7">0.8123</data>
-  <data key="d8">0.8153</data>
-  <data key="d9">0.8092</data>
+  <data key="d6">0.8078</data>
+  <data key="d7">0.8126</data>
+  <data key="d8">0.8157</data>
+  <data key="d9">0.8095</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件四-安全生产管理协议（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件三-安全生产管理协议（制式版）.md">
+  <data key="d6">0.5718</data>
+  <data key="d7">0.5915</data>
+  <data key="d8">0.6086</data>
+  <data key="d9">0.5752</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件四-安全生产管理协议（制式版）.md" target="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件四-安全生产管理协议（示例版）.md">
+  <data key="d6">0.4412</data>
+  <data key="d7">0.4767</data>
+  <data key="d8">0.5457</data>
+  <data key="d9">0.4232</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\制式版\附件四-安全生产管理协议（制式版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件五-安全生产管理协议（示例版）.md">
+  <data key="d6">0.3896</data>
+  <data key="d7">0.4103</data>
+  <data key="d8">0.4748</data>
+  <data key="d9">0.3613</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件四-安全生产管理协议（示例版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件五-安全生产管理协议（示例版）.md">
   <data key="d6">0.8332</data>
-  <data key="d7">0.8283</data>
-  <data key="d8">0.8204</data>
-  <data key="d9">0.8362</data>
+  <data key="d7">0.8281</data>
+  <data key="d8">0.8203</data>
+  <data key="d9">0.8361</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件四-安全生产管理协议（示例版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附件三-安全生产管理协议（示例版）.md">
+  <data key="d6">0.5904</data>
+  <data key="d7">0.5988</data>
+  <data key="d8">0.5855</data>
+  <data key="d9">0.6128</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑥运输服务合同\示例版\附件四-安全生产管理协议（示例版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件五-安全生产管理协议（制式版）.md">
+  <data key="d6">0.3904</data>
+  <data key="d7">0.4138</data>
+  <data key="d8">0.4757</data>
+  <data key="d9">0.3661</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件一-处置单价清单（制式版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件一-处置单价清单（示例版）.md">
+  <data key="d6">0.5314</data>
+  <data key="d7">0.5994</data>
+  <data key="d8">0.6586</data>
+  <data key="d9">0.55</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件七-处置方资质清单（制式版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件七-处置方资质清单（示例版）.md">
+  <data key="d6">0.551</data>
+  <data key="d7">0.6304</data>
+  <data key="d8">0.7285</data>
+  <data key="d9">0.5556</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件七-处置方资质清单（制式版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件四-安全生产管理协议（制式版）.md">
+  <data key="d6">0.4986</data>
+  <data key="d7">0.5245</data>
+  <data key="d8">0.5486</data>
+  <data key="d9">0.5023</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件七-处置方资质清单（制式版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件三-处置物交接单（制式版）.md">
+  <data key="d6">0.3481</data>
+  <data key="d7">0.4177</data>
+  <data key="d8">0.574</data>
+  <data key="d9">0.3283</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件三-处置物交接单（制式版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件三-处置物交接单（示例版）.md">
+  <data key="d6">0.5302</data>
+  <data key="d7">0.6191</data>
+  <data key="d8">0.7326</data>
+  <data key="d9">0.5361</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件二-技术标准与验收规范（制式版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件二-技术标准与验收规范（示例版）.md">
-  <data key="d6">0.7473</data>
-  <data key="d7">0.7917</data>
-  <data key="d8">0.7615</data>
-  <data key="d9">0.8244</data>
+  <data key="d6">0.7474</data>
+  <data key="d7">0.7914</data>
+  <data key="d8">0.7612</data>
+  <data key="d9">0.824</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件五-有限空间作业方案（制式版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件五-有限空间作业方案（示例版）.md">
+  <data key="d6">0.5073</data>
+  <data key="d7">0.5366</data>
+  <data key="d8">0.5413</data>
+  <data key="d9">0.532</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑦处置服务合同\制式版\附件六-结算确认单（制式版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件六-结算确认单（示例版）.md">
+  <data key="d6">0.3562</data>
+  <data key="d7">0.5078</data>
+  <data key="d8">0.6079</data>
+  <data key="d9">0.4361</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件一-处置单价清单（示例版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件七-处置方资质清单（示例版）.md">
+  <data key="d6">0.2712</data>
+  <data key="d7">0.5164</data>
+  <data key="d8">0.7256</data>
+  <data key="d9">0.4009</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件七-处置方资质清单（示例版）.md" target="contract_mgmt\03_合同模板\⑦处置服务合同\示例版\附件三-处置物交接单（示例版）.md">
+  <data key="d6">0.3025</data>
+  <data key="d7">0.4795</data>
+  <data key="d8">0.6766</data>
+  <data key="d9">0.3713</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件一-甲方技术规范（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件二-技术需求说明书（制式版）.md">
-  <data key="d6">0.7086</data>
-  <data key="d7">0.7481</data>
-  <data key="d8">0.744</data>
-  <data key="d9">0.7524</data>
+  <data key="d6">0.7088</data>
+  <data key="d7">0.748</data>
+  <data key="d8">0.7439</data>
+  <data key="d9">0.7523</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件一-甲方技术规范（制式版）.md" target="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\附件一-派遣岗位说明书（制式版）.md">
+  <data key="d6">0.4919</data>
+  <data key="d7">0.5559</data>
+  <data key="d8">0.5356</data>
+  <data key="d9">0.5777</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件一-甲方技术规范（制式版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件二-劳务服务单价明细表（制式版）.md">
+  <data key="d6">0.4884</data>
+  <data key="d7">0.5501</data>
+  <data key="d8">0.5451</data>
+  <data key="d9">0.5551</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件一-甲方技术规范（制式版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件三-工作条件与现场配合（制式版）.md">
+  <data key="d6">0.4572</data>
+  <data key="d7">0.5096</data>
+  <data key="d8">0.5176</data>
+  <data key="d9">0.5019</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件三-工作条件与现场配合（制式版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件二-劳务服务单价明细表（制式版）.md">
+  <data key="d6">0.4732</data>
+  <data key="d7">0.5364</data>
+  <data key="d8">0.5398</data>
+  <data key="d9">0.5331</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件三-工作条件与现场配合（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d6">0.448</data>
+  <data key="d7">0.4773</data>
+  <data key="d8">0.4635</data>
+  <data key="d9">0.4919</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件二-劳务服务单价明细表（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d6">0.5153</data>
+  <data key="d7">0.5264</data>
+  <data key="d8">0.5081</data>
+  <data key="d9">0.5461</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件五-安全生产管理协议（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件三-安全生产管理协议（制式版）.md">
-  <data key="d6">0.6868</data>
-  <data key="d7">0.7213</data>
-  <data key="d8">0.7451</data>
-  <data key="d9">0.6989</data>
+  <data key="d6">0.6867</data>
+  <data key="d7">0.7208</data>
+  <data key="d8">0.7447</data>
+  <data key="d9">0.6985</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件五-安全生产管理协议（制式版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件五-安全生产管理协议（示例版）.md">
+  <data key="d6">0.4482</data>
+  <data key="d7">0.4862</data>
+  <data key="d8">0.565</data>
+  <data key="d9">0.4267</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\制式版\附件四-特种作业人员证书清单（制式版）.md" target="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件四-特种作业人员证书清单（示例版）.md">
+  <data key="d6">0.3244</data>
+  <data key="d7">0.4483</data>
+  <data key="d8">0.5174</data>
+  <data key="d9">0.3955</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑧劳务服务合同\示例版\附件五-安全生产管理协议（示例版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附件三-安全生产管理协议（示例版）.md">
+  <data key="d6">0.5933</data>
+  <data key="d7">0.5963</data>
+  <data key="d8">0.5776</data>
+  <data key="d9">0.6162</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\⑨劳务派遣合同（制式版）.md" target="contract_mgmt\03_合同模板\⑨劳务派遣合同\示例版\⑨劳务派遣合同（示例版）.md">
-  <data key="d6">0.8862</data>
-  <data key="d7">0.8967</data>
-  <data key="d8">0.8871</data>
+  <data key="d6">0.8865</data>
+  <data key="d7">0.8966</data>
+  <data key="d8">0.887</data>
   <data key="d9">0.9064</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\⑨劳务派遣合同（制式版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\⑫物业服务合同（制式版）.md">
+  <data key="d6">0.4434</data>
+  <data key="d7">0.4806</data>
+  <data key="d8">0.4755</data>
+  <data key="d9">0.4857</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\⑨劳务派遣合同（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\⑬技术服务合同（制式版）.md">
+  <data key="d6">0.4017</data>
+  <data key="d7">0.4411</data>
+  <data key="d8">0.441</data>
+  <data key="d9">0.4411</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\⑨劳务派遣合同（制式版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\⑫物业服务合同（示例版）.md">
+  <data key="d6">0.3919</data>
+  <data key="d7">0.4373</data>
+  <data key="d8">0.4351</data>
+  <data key="d9">0.4396</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\⑨劳务派遣合同（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\⑭保险合同（示例版）.md">
+  <data key="d6">0.3917</data>
+  <data key="d7">0.4314</data>
+  <data key="d8">0.4187</data>
+  <data key="d9">0.4449</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\附件一-派遣岗位说明书（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件二-技术需求说明书（制式版）.md">
+  <data key="d6">0.5418</data>
+  <data key="d7">0.6177</data>
+  <data key="d8">0.6457</data>
+  <data key="d9">0.592</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\附件一-派遣岗位说明书（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d6">0.4793</data>
+  <data key="d7">0.5146</data>
+  <data key="d8">0.5108</data>
+  <data key="d9">0.5184</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\制式版\附件二-派遣人员名册（制式版）.md" target="contract_mgmt\03_合同模板\⑨劳务派遣合同\示例版\附件二-派遣人员名册（示例版）.md">
+  <data key="d6">0.3703</data>
+  <data key="d7">0.5182</data>
+  <data key="d8">0.5209</data>
+  <data key="d9">0.5156</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\示例版\⑨劳务派遣合同（示例版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\⑫物业服务合同（示例版）.md">
+  <data key="d6">0.4292</data>
+  <data key="d7">0.4678</data>
+  <data key="d8">0.4604</data>
+  <data key="d9">0.4753</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\示例版\⑨劳务派遣合同（示例版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\⑭保险合同（示例版）.md">
+  <data key="d6">0.4285</data>
+  <data key="d7">0.4934</data>
+  <data key="d8">0.5032</data>
+  <data key="d9">0.4839</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑨劳务派遣合同\示例版\⑨劳务派遣合同（示例版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\⑫物业服务合同（制式版）.md">
+  <data key="d6">0.3871</data>
+  <data key="d7">0.4248</data>
+  <data key="d8">0.4158</data>
+  <data key="d9">0.4341</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\⑩房屋土地租赁合同（制式版）.md" target="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\示例版\⑩房屋土地租赁合同（示例版）.md">
-  <data key="d6">0.7222</data>
-  <data key="d7">0.74</data>
-  <data key="d8">0.7567</data>
-  <data key="d9">0.7239</data>
+  <data key="d6">0.7227</data>
+  <data key="d7">0.7403</data>
+  <data key="d8">0.7571</data>
+  <data key="d9">0.7243</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\附件一-租赁物交割清单（制式版）.md" target="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\示例版\附件一-租赁物交割清单（示例版）.md">
+  <data key="d6">0.4211</data>
+  <data key="d7">0.4373</data>
+  <data key="d8">0.4776</data>
+  <data key="d9">0.4033</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\附件二-租赁物平面图（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表二-租赁物维修标准（制式版）.md">
+  <data key="d6">0.5581</data>
+  <data key="d7">0.6034</data>
+  <data key="d8">0.5934</data>
+  <data key="d9">0.6138</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\附件二-租赁物平面图（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d6">0.5461</data>
+  <data key="d7">0.5542</data>
+  <data key="d8">0.54</data>
+  <data key="d9">0.5692</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\附件二-租赁物平面图（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表一-租赁物丢失损坏赔偿标准（制式版）.md">
+  <data key="d6">0.5011</data>
+  <data key="d7">0.5535</data>
+  <data key="d8">0.5518</data>
+  <data key="d9">0.5552</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑩房屋土地租赁合同\制式版\附件二-租赁物平面图（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件四-知识产权及数据安全条款（制式版）.md">
+  <data key="d6">0.5124</data>
+  <data key="d7">0.5825</data>
+  <data key="d8">0.586</data>
+  <data key="d9">0.579</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\⑪车辆设备租赁合同（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\⑪车辆设备租赁合同（示例版）.md">
-  <data key="d6">0.7063</data>
-  <data key="d7">0.7366</data>
-  <data key="d8">0.7502</data>
-  <data key="d9">0.7234</data>
+  <data key="d6">0.7066</data>
+  <data key="d7">0.7369</data>
+  <data key="d8">0.7505</data>
+  <data key="d9">0.7238</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件一-租赁物进退场签认单（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附件一-租赁物进退场签认单（示例版）.md">
+  <data key="d6">0.4749</data>
+  <data key="d7">0.4737</data>
+  <data key="d8">0.4946</data>
+  <data key="d9">0.4545</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件一-租赁物进退场签认单（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件二-租赁物台班确认单（制式版）.md">
+  <data key="d6">0.3756</data>
+  <data key="d7">0.4674</data>
+  <data key="d8">0.4894</data>
+  <data key="d9">0.4473</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件三-安全生产管理协议（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附件三-安全生产管理协议（示例版）.md">
+  <data key="d6">0.569</data>
+  <data key="d7">0.615</data>
+  <data key="d8">0.6655</data>
+  <data key="d9">0.5716</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附件二-租赁物台班确认单（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附件二-租赁物台班确认单（示例版）.md">
+  <data key="d6">0.4249</data>
+  <data key="d7">0.4733</data>
+  <data key="d8">0.5076</data>
+  <data key="d9">0.4434</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表一-租赁物丢失损坏赔偿标准（制式版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表二-租赁物维修标准（制式版）.md">
-  <data key="d6">0.7638</data>
-  <data key="d7">0.8276</data>
-  <data key="d8">0.8445</data>
-  <data key="d9">0.8113</data>
+  <data key="d6">0.764</data>
+  <data key="d7">0.8278</data>
+  <data key="d8">0.8447</data>
+  <data key="d9">0.8116</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表一-租赁物丢失损坏赔偿标准（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d6">0.5135</data>
+  <data key="d7">0.5148</data>
+  <data key="d8">0.5001</data>
+  <data key="d9">0.5304</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\制式版\附表二-租赁物维修标准（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d6">0.545</data>
+  <data key="d7">0.5576</data>
+  <data key="d8">0.5525</data>
+  <data key="d9">0.5629</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附件一-租赁物进退场签认单（示例版）.md" target="contract_mgmt\03_合同模板\⑪车辆设备租赁合同\示例版\附件二-租赁物台班确认单（示例版）.md">
+  <data key="d6">0.3561</data>
+  <data key="d7">0.4493</data>
+  <data key="d8">0.4832</data>
+  <data key="d9">0.4198</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\⑫物业服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\⑫物业服务合同（示例版）.md">
-  <data key="d6">0.8998</data>
-  <data key="d7">0.9173</data>
-  <data key="d8">0.9123</data>
-  <data key="d9">0.9224</data>
+  <data key="d6">0.9003</data>
+  <data key="d7">0.9174</data>
+  <data key="d8">0.9124</data>
+  <data key="d9">0.9225</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\⑫物业服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\⑬技术服务合同（制式版）.md">
+  <data key="d6">0.5465</data>
+  <data key="d7">0.6009</data>
+  <data key="d8">0.6074</data>
+  <data key="d9">0.5946</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\⑫物业服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\⑬技术服务合同（示例版）.md">
+  <data key="d6">0.4427</data>
+  <data key="d7">0.5445</data>
+  <data key="d8">0.5685</data>
+  <data key="d9">0.5225</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\⑫物业服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\制式版\⑭保险合同（制式版）.md">
+  <data key="d6">0.3938</data>
+  <data key="d7">0.4179</data>
+  <data key="d8">0.4076</data>
+  <data key="d9">0.4286</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件一-物业服务标准及质量要求（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d6">0.5724</data>
+  <data key="d7">0.6222</data>
+  <data key="d8">0.6245</data>
+  <data key="d9">0.6199</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件一-物业服务标准及质量要求（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件一-服务水平协议SLA（制式版）.md">
+  <data key="d6">0.5172</data>
+  <data key="d7">0.5939</data>
+  <data key="d8">0.6082</data>
+  <data key="d9">0.5802</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件一-物业服务标准及质量要求（制式版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件二-食堂餐饮服务细则（制式版）.md">
+  <data key="d6">0.5021</data>
+  <data key="d7">0.5115</data>
+  <data key="d8">0.4825</data>
+  <data key="d9">0.5442</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件一-物业服务标准及质量要求（制式版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件四-安全及保险要求（制式版）.md">
+  <data key="d6">0.4585</data>
+  <data key="d7">0.4094</data>
+  <data key="d8">0.3555</data>
+  <data key="d9">0.4827</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件三-服务质量考核评分表（制式版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件三-服务质量考核评分表（示例版）.md">
+  <data key="d6">0.6055</data>
+  <data key="d7">0.6588</data>
+  <data key="d8">0.7133</data>
+  <data key="d9">0.612</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件二-食堂餐饮服务细则（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
+  <data key="d6">0.4602</data>
+  <data key="d7">0.4621</data>
+  <data key="d8">0.4374</data>
+  <data key="d9">0.4897</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\制式版\附件四-安全及保险要求（制式版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件四-安全及保险要求（示例版）.md">
+  <data key="d6">0.6921</data>
+  <data key="d7">0.6461</data>
+  <data key="d8">0.636</data>
+  <data key="d9">0.6566</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\⑫物业服务合同（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\⑬技术服务合同（制式版）.md">
+  <data key="d6">0.4789</data>
+  <data key="d7">0.5463</data>
+  <data key="d8">0.5491</data>
+  <data key="d9">0.5435</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\⑫物业服务合同（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\⑬技术服务合同（示例版）.md">
+  <data key="d6">0.4432</data>
+  <data key="d7">0.5479</data>
+  <data key="d8">0.5687</data>
+  <data key="d9">0.5285</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件一-物业服务标准及质量要求（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件三-验收标准及流程（示例版）.md">
+  <data key="d6">0.5007</data>
+  <data key="d7">0.6407</data>
+  <data key="d8">0.6684</data>
+  <data key="d9">0.6153</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件一-物业服务标准及质量要求（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件二-技术需求说明书（示例版）.md">
+  <data key="d6">0.4879</data>
+  <data key="d7">0.5902</data>
+  <data key="d8">0.5932</data>
+  <data key="d9">0.5872</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件一-物业服务标准及质量要求（示例版）.md" target="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件二-食堂餐饮服务细则（示例版）.md">
+  <data key="d6">0.464</data>
+  <data key="d7">0.6176</data>
+  <data key="d8">0.649</data>
+  <data key="d9">0.5892</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件一-物业服务标准及质量要求（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件一-服务水平协议SLA（示例版）.md">
+  <data key="d6">0.4495</data>
+  <data key="d7">0.5249</data>
+  <data key="d8">0.4956</data>
+  <data key="d9">0.5578</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件一-物业服务标准及质量要求（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件四-知识产权及数据安全条款（示例版）.md">
+  <data key="d6">0.432</data>
+  <data key="d7">0.5037</data>
+  <data key="d8">0.4764</data>
+  <data key="d9">0.5342</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件二-食堂餐饮服务细则（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件三-验收标准及流程（示例版）.md">
+  <data key="d6">0.5606</data>
+  <data key="d7">0.645</data>
+  <data key="d8">0.6405</data>
+  <data key="d9">0.6495</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件二-食堂餐饮服务细则（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件一-服务水平协议SLA（示例版）.md">
+  <data key="d6">0.5317</data>
+  <data key="d7">0.6381</data>
+  <data key="d8">0.645</data>
+  <data key="d9">0.6312</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件二-食堂餐饮服务细则（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件四-知识产权及数据安全条款（示例版）.md">
+  <data key="d6">0.5246</data>
+  <data key="d7">0.6348</data>
+  <data key="d8">0.6405</data>
+  <data key="d9">0.6292</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件二-食堂餐饮服务细则（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件二-技术需求说明书（示例版）.md">
+  <data key="d6">0.4331</data>
+  <data key="d7">0.6007</data>
+  <data key="d8">0.6279</data>
+  <data key="d9">0.5758</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑫物业服务合同\示例版\附件二-食堂餐饮服务细则（示例版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件四-特别约定事项（示例版）.md">
+  <data key="d6">0.4383</data>
+  <data key="d7">0.5246</data>
+  <data key="d8">0.5253</data>
+  <data key="d9">0.524</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\⑬技术服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\⑬技术服务合同（示例版）.md">
-  <data key="d6">0.8174</data>
-  <data key="d7">0.8158</data>
-  <data key="d8">0.7909</data>
-  <data key="d9">0.8423</data>
+  <data key="d6">0.8181</data>
+  <data key="d7">0.8161</data>
+  <data key="d8">0.7911</data>
+  <data key="d9">0.8426</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\⑬技术服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\制式版\⑭保险合同（制式版）.md">
+  <data key="d6">0.4019</data>
+  <data key="d7">0.4601</data>
+  <data key="d8">0.4668</data>
+  <data key="d9">0.4535</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件一-服务水平协议SLA（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md">
-  <data key="d6">0.7115</data>
-  <data key="d7">0.768</data>
-  <data key="d8">0.7835</data>
-  <data key="d9">0.753</data>
+  <data key="d6">0.711</data>
+  <data key="d7">0.7674</data>
+  <data key="d8">0.783</data>
+  <data key="d9">0.7525</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件一-服务水平协议SLA（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件四-知识产权及数据安全条款（制式版）.md">
-  <data key="d6">0.6674</data>
-  <data key="d7">0.706</data>
-  <data key="d8">0.7057</data>
-  <data key="d9">0.7063</data>
+  <data key="d6">0.667</data>
+  <data key="d7">0.7057</data>
+  <data key="d8">0.7054</data>
+  <data key="d9">0.7059</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件一-服务水平协议SLA（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件二-技术需求说明书（制式版）.md">
+  <data key="d6">0.5233</data>
+  <data key="d7">0.5857</data>
+  <data key="d8">0.6044</data>
+  <data key="d9">0.5682</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件四-知识产权及数据安全条款（制式版）.md">
-  <data key="d6">0.7123</data>
-  <data key="d7">0.72</data>
-  <data key="d8">0.7057</data>
-  <data key="d9">0.7349</data>
+  <data key="d6">0.7115</data>
+  <data key="d7">0.7197</data>
+  <data key="d8">0.7054</data>
+  <data key="d9">0.7346</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件二-技术需求说明书（制式版）.md">
+  <data key="d6">0.5579</data>
+  <data key="d7">0.6348</data>
+  <data key="d8">0.6687</data>
+  <data key="d9">0.6042</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件三-验收标准及流程（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件四-特别约定事项（制式版）.md">
+  <data key="d6">0.5147</data>
+  <data key="d7">0.5257</data>
+  <data key="d8">0.516</data>
+  <data key="d9">0.5358</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件二-技术需求说明书（制式版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件四-知识产权及数据安全条款（制式版）.md">
+  <data key="d6">0.5234</data>
+  <data key="d7">0.5542</data>
+  <data key="d8">0.5378</data>
+  <data key="d9">0.5716</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\制式版\附件四-知识产权及数据安全条款（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件四-特别约定事项（制式版）.md">
+  <data key="d6">0.4947</data>
+  <data key="d7">0.5335</data>
+  <data key="d8">0.5342</data>
+  <data key="d9">0.5327</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件一-服务水平协议SLA（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件三-验收标准及流程（示例版）.md">
-  <data key="d6">0.7284</data>
-  <data key="d7">0.791</data>
-  <data key="d8">0.8053</data>
-  <data key="d9">0.7772</data>
+  <data key="d6">0.7285</data>
+  <data key="d7">0.7908</data>
+  <data key="d8">0.8051</data>
+  <data key="d9">0.777</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件一-服务水平协议SLA（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件四-知识产权及数据安全条款（示例版）.md">
-  <data key="d6">0.6816</data>
+  <data key="d6">0.6818</data>
   <data key="d7">0.7286</data>
   <data key="d8">0.73</data>
   <data key="d9">0.7272</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件一-服务水平协议SLA（示例版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件四-特别约定事项（示例版）.md">
+  <data key="d6">0.4241</data>
+  <data key="d7">0.5305</data>
+  <data key="d8">0.5242</data>
+  <data key="d9">0.537</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件三-验收标准及流程（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件四-知识产权及数据安全条款（示例版）.md">
-  <data key="d6">0.7218</data>
+  <data key="d6">0.7216</data>
   <data key="d7">0.7416</data>
   <data key="d8">0.73</data>
   <data key="d9">0.7535</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件三-验收标准及流程（示例版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件四-特别约定事项（示例版）.md">
+  <data key="d6">0.4489</data>
+  <data key="d7">0.5716</data>
+  <data key="d8">0.5749</data>
+  <data key="d9">0.5683</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件三-验收标准及流程（示例版）.md" target="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件二-技术需求说明书（示例版）.md">
+  <data key="d6">0.4331</data>
+  <data key="d7">0.5925</data>
+  <data key="d8">0.6148</data>
+  <data key="d9">0.5717</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑬技术服务合同\示例版\附件四-知识产权及数据安全条款（示例版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件四-特别约定事项（示例版）.md">
+  <data key="d6">0.4304</data>
+  <data key="d7">0.5404</data>
+  <data key="d8">0.535</data>
+  <data key="d9">0.546</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑭保险合同\制式版\⑭保险合同（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\⑭保险合同（示例版）.md">
-  <data key="d6">0.6952</data>
-  <data key="d7">0.7163</data>
-  <data key="d8">0.7279</data>
-  <data key="d9">0.705</data>
+  <data key="d6">0.695</data>
+  <data key="d7">0.7161</data>
+  <data key="d8">0.7277</data>
+  <data key="d9">0.7048</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件一-保险条款（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件一-保险条款（示例版）.md">
+  <data key="d6">0.3802</data>
+  <data key="d7">0.4787</data>
+  <data key="d8">0.6108</data>
+  <data key="d9">0.3936</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件三-投保单（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件三-投保单（示例版）.md">
+  <data key="d6">0.5258</data>
+  <data key="d7">0.5253</data>
+  <data key="d8">0.5554</data>
+  <data key="d9">0.4982</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件三-投保单（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件二-保险单（制式版）.md">
+  <data key="d6">0.4719</data>
+  <data key="d7">0.4304</data>
+  <data key="d8">0.4067</data>
+  <data key="d9">0.457</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑭保险合同\制式版\附件二-保险单（制式版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件二-保险单（示例版）.md">
+  <data key="d6">0.455</data>
+  <data key="d7">0.464</data>
+  <data key="d8">0.5013</data>
+  <data key="d9">0.4318</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件三-投保单（示例版）.md" target="contract_mgmt\03_合同模板\⑭保险合同\示例版\附件二-保险单（示例版）.md">
+  <data key="d6">0.4792</data>
+  <data key="d7">0.5152</data>
+  <data key="d8">0.4964</data>
+  <data key="d9">0.5356</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\⑮专业服务合同（制式版）.md" target="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\⑮专业服务合同（示例版）.md">
-  <data key="d6">0.7198</data>
-  <data key="d7">0.7188</data>
-  <data key="d8">0.7113</data>
-  <data key="d9">0.7266</data>
+  <data key="d6">0.7222</data>
+  <data key="d7">0.7204</data>
+  <data key="d8">0.7128</data>
+  <data key="d9">0.7282</data>
+  <data key="d10">strong</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\附件一-服务范围与需求说明书（制式版）.md" target="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\附件一-服务范围与需求说明书（示例版）.md">
+  <data key="d6">0.3691</data>
+  <data key="d7">0.4789</data>
+  <data key="d8">0.588</data>
+  <data key="d9">0.404</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\附件三-服务进度与付款计划表（制式版）.md" target="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\附件三-服务进度与付款计划表（示例版）.md">
+  <data key="d6">0.6167</data>
+  <data key="d7">0.6142</data>
+  <data key="d8">0.6143</data>
+  <data key="d9">0.6141</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\附件二-项目团队配置表（制式版）.md" target="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\附件二-项目团队配置表（示例版）.md">
+  <data key="d6">0.415</data>
+  <data key="d7">0.4488</data>
+  <data key="d8">0.4836</data>
+  <data key="d9">0.4187</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑮专业服务合同\制式版\附件四-履约评价表（制式版）.md" target="contract_mgmt\03_合同模板\⑮专业服务合同\示例版\附件四-履约评价表（示例版）.md">
+  <data key="d6">0.4928</data>
+  <data key="d7">0.5529</data>
+  <data key="d8">0.5782</data>
+  <data key="d9">0.5297</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\⑯综合采购框架合同（制式版）.md" target="procurement\01_基础库\采购需求表.md">
+  <data key="d6">0.4987</data>
+  <data key="d7">0.6061</data>
+  <data key="d8">0.6904</data>
+  <data key="d9">0.5402</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\综合采购框架合同（阶段四修改）.md" target="procurement\01_基础库\采购需求表.md">
+  <data key="d6">0.4096</data>
+  <data key="d7">0.5526</data>
+  <data key="d8">0.7468</data>
+  <data key="d9">0.4385</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件三-任务单（制式版）.md" target="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件三-任务单（示例版）.md">
+  <data key="d6">0.5071</data>
+  <data key="d7">0.557</data>
+  <data key="d8">0.6118</data>
+  <data key="d9">0.5113</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件二-结算单（制式版）.md" target="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件二-结算单（示例版）.md">
+  <data key="d6">0.3706</data>
+  <data key="d7">0.4546</data>
+  <data key="d8">0.5268</data>
+  <data key="d9">0.3998</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑯综合采购框架合同\制式版\附件四-验收单（制式版）.md" target="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件四-验收单（示例版）.md">
+  <data key="d6">0.5295</data>
+  <data key="d7">0.5889</data>
+  <data key="d8">0.6126</data>
+  <data key="d9">0.567</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件三-任务单（示例版）.md" target="contract_mgmt\03_合同模板\⑯综合采购框架合同\示例版\附件二-结算单（示例版）.md">
+  <data key="d6">0.3617</data>
+  <data key="d7">0.4115</data>
+  <data key="d8">0.4149</data>
+  <data key="d9">0.4081</data>
+  <data key="d10">weak</data>
 </edge>
 <edge source="finance\01_基础库\公司信息.md" target="procurement\01_基础库\公司信息.md">
   <data key="d6">1.0</data>
   <data key="d7">1.0</data>
   <data key="d8">1.0</data>
   <data key="d9">1.0</data>
+  <data key="d10">strong</data>
 </edge>
 <edge source="finance\03_经验库\FAQ.md" target="procurement\03_经验库\FAQ.md">
   <data key="d6">0.9374</data>
   <data key="d7">0.9359</data>
-  <data key="d8">0.9513</data>
+  <data key="d8">0.9512</data>
   <data key="d9">0.921</data>
+  <data key="d10">strong</data>
 </edge>
-<edge source="procurement\01_基础库\采购需求表.md" target="procurement\05_制度法规\2.招标管理规定\1.采购需求文件\1.招标\1.公开招标\采购需求表.md">
-  <data key="d6">1.0</data>
-  <data key="d7">1.0</data>
-  <data key="d8">1.0</data>
-  <data key="d9">1.0</data>
+<edge source="procurement\01_基础库\各类型采购需求要素清单.md" target="procurement\01_基础库\采购需求审核清单v3.0.md">
+  <data key="d6">0.3861</data>
+  <data key="d7">0.4869</data>
+  <data key="d8">0.6107</data>
+  <data key="d9">0.4048</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="procurement\01_基础库\成本构成模板库.md" target="procurement\03_经验库\行业对标基准库.md">
+  <data key="d6">0.372</data>
+  <data key="d7">0.437</data>
+  <data key="d8">0.4675</data>
+  <data key="d9">0.4103</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="procurement\05_制度法规\雄安北排公司_招标采购管理规定.md" target="procurement\05_制度法规\雄安北排公司_非招标方式采购管理规定.md">
+  <data key="d6">0.42</data>
+  <data key="d7">0.4636</data>
+  <data key="d8">0.5714</data>
+  <data key="d9">0.39</data>
+  <data key="d10">weak</data>
+</edge>
+<edge source="procurement\05_制度法规\4.法规\中华人民共和国招标投标法.md" target="procurement\05_制度法规\4.法规\中华人民共和国招标投标法实施条例.md">
+  <data key="d6">0.3774</data>
+  <data key="d7">0.4027</data>
+  <data key="d8">0.4635</data>
+  <data key="d9">0.356</data>
+  <data key="d10">weak</data>
 </edge>
 </graph></graphml>

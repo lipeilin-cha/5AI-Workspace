@@ -19,3 +19,9 @@
 [09:24:05] [WRITE_GRAPHML] C:\WinClaw_Vault\wiki\maps\knowledge_topology.graphml
 [09:24:05] [WRITE_JSON] C:\WinClaw_Vault\_metrics\eval\cognitive_map_20260726_092405.json
 [09:24:05] [WRITE_REPORT] C:\WinClaw_Vault\_metrics\eval\cognitive_report_20260726_092405.md
+[11:34:36] [LOAD] 462 个文档
+[11:34:37] [VECTORIZE] 词汇量: 205518, 矩阵: (462, 205518)
+[11:34:45] [GRAPH] 462 节点, 295 边 (强=113, 弱=182)
+[11:34:45] [WRITE_GRAPHML] C:\WinClaw_Vault\wiki\maps\knowledge_topology.graphml
+[11:34:45] [WRITE_JSON] C:\WinClaw_Vault\_metrics\eval\cognitive_map_20260726_113445.json
+[11:34:45] [WRITE_REPORT] C:\WinClaw_Vault\_metrics\eval\cognitive_report_20260726_113445.md
