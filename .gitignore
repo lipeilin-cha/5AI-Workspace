@@ -30,3 +30,7 @@ desktop.ini
 .vscode/
 __pycache__/
 *.pyc
+
+# Evaluation snapshots (ephemeral)
+_metrics/eval/
+
