@@ -1,0 +1,35 @@
+# ===== WinClaw 核心安全规则（必须优先）=====
+# 环境变量/密钥（绝对不能提交）
+.env
+*.key
+*.pem
+*.pfx
+*.token
+
+# WinClaw 运行时临时目录（绝对不能提交）
+winclaw-sys-fs/
+_staging/prep/*
+!_staging/prep/.gitkeep
+_backup_*/
+WinClaw_Vault_backup_*/
+
+# 日志文件（仅保留目录结构，不提交内容）
+_metrics/logs/*
+!_metrics/logs/.gitkeep
+*.log
+
+# ===== 归档临时文件 =====
+*.docx
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
+
+# ===== Python 运行时垃圾 =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 编辑器配置（本地个性化，不提交）=====
+.vscode/
+.idea/
