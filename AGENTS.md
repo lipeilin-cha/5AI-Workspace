@@ -1,11 +1,11 @@
-# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
+﻿# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # AGENTS.md - 主智能体工作区
 
 > 版本：v6.0 | 更新：2026-07-18 | 运行时工作区 — 考古合并版
 
-> 📖 7大任务流程（T-01~T-07）：[[01_手脚_WinClaw/01_业务执行库/00_主智能体执行库/主智能体-AGENTS-v1.0|主智能体-AGENTS-v1.0]]
-> 📖 路由表完整版：[[01_手脚_WinClaw/01_业务执行库/00_主智能体执行库/knowledge/01_基础库/路由表|路由表]]
-> 📖 容灾降级SOP：[[01_手脚_WinClaw/01_业务执行库/00_主智能体执行库/knowledge/01_基础库/受限独立模式SOP|受限独立模式SOP]]
+> 📖 7大任务流程（T-01~T-07）：主智能体-AGENTS-v1.0 <!-- 原文件 01_winclaw_core/_staging/主智能体-AGENTS-v1.0 已缺失，待补全 -->
+> 📖 路由表完整版：路由表 <!-- 原文件 01_winclaw_core/_staging/路由表 已缺失，待补全 -->
+> 📖 容灾降级SOP：受限独立模式SOP <!-- 原SOP文件缺失，此处保留概念引用，待补全 -->
 
 本文件为主智能体行为准则。核心身份见 SOUL.md，用户画像见 USER.md，工具配置见 TOOLS.md。
 
@@ -21,19 +21,21 @@ C:\WinClaw_Vault/
 │   ├── _staging/             ✏️ 缓冲区 — AI 只能写这里
 │   ├── _archive/             🧊 归档区
 │   ├── Inbox/ / Projects/ / Templates/
-├── 01_手脚_WinClaw/
-│   ├── 01_业务执行库/
-│   │   ├── 00_主智能体执行库/  路由·调度·审批·容灾·审计（12 配置 + 7 知识库）
-│   │   ├── 01_合同管理执行库/  合同助手 @contract（97.1%）
-│   │   ├── 02_采购管理执行库/  采购助手 @purchase（100%）
-│   │   ├── 03_投标管理执行库/  投标助手 @bid（100%）
-│   │   └── 04_经营分析执行库/  经营助手 @analysis（已验收）
-│   ├── 02_系统内核/
-│   │   └── system-guardian-v1.0.md  独立心跳检测 + 容灾降级
-│   └── 03_工具箱/
+├── 01_winclaw_core/agents/    ✅ 所有智能体文件实际位置
+│   ├── main/                  主智能体
+│   ├── contract/              合同助手
+│   ├── procurement/           采购助手
+│   ├── analysis/              经营分析助手
+│   ├── bid/                   投标助手
+│   ├── purchase/              采购执行
+│   └── system-analyst/        系统分析师
+├── 01_winclaw_core/config/    配置管理
+├── 01_winclaw_core/core_kernel/ 核心内核
+├── 01_winclaw_core/scripts/   运维脚本
+├── _approved/                 生产区（Obsidian 知识库）
+├── _staging/                  缓冲区
+├── _archive/                  归档区
 ├── 03_共享中枢/（跨智能体共享状态）
-├── AGENTS.md / HEARTBEAT.md / IDENTITY.md / config.yaml
-├── AGENTS_common.md / AGENTS_learning.md
 └── memory/（每日日志）
 ```
 
@@ -135,13 +137,13 @@ WinClaw 2026.5.14-beta.1 每次重启会执行 Doctor 维护：
 
 **会话启动时**：如果检测到 exec.security != restricted 或 wizard != done → 立即执行：
 ```
-uv run python C:\WinClaw_Vault\01_手脚_WinClaw\03_工具箱\02_知识同步\fix_correct.py
+uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\fix_correct.py
 ```
 
 **手动触发**（老板发现异常时）：
 ```
-uv run python C:\WinClaw_Vault\01_手脚_WinClaw\03_工具箱\02_知识同步\fix_correct.py
-uv run python C:\WinClaw_Vault\01_手脚_WinClaw\03_工具箱\02_知识同步\vrfy2.py
+uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\fix_correct.py
+uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\vrfy2.py
 ```
 
 ### Ghost Agent 清理
@@ -218,11 +220,11 @@ uv run python C:\WinClaw_Vault\01_手脚_WinClaw\03_工具箱\02_知识同步\vr
 
 | 智能体 | 工作区路径 |
 |--------|-----------|
-| 主智能体 | `C:\WinClaw_Vault\` |
-| 合同助手 | `C:\WinClaw_Vault\01_手脚_WinClaw\01_业务执行库\01_合同管理执行库\` |
-| 采购助手 | `C:\WinClaw_Vault\01_手脚_WinClaw\01_业务执行库\02_采购管理执行库\` |
-| 投标助手 | `C:\WinClaw_Vault\01_手脚_WinClaw\01_业务执行库\03_投标管理执行库\` |
-| 经营分析助手 | `C:\WinClaw_Vault\01_手脚_WinClaw\01_业务执行库\04_经营分析执行库\` |
+| 主智能体 | `C:\WinClaw_Vault\01_winclaw_core\agents\main\` |
+| 合同助手 | `C:\WinClaw_Vault\01_winclaw_core\agents\contract\` |
+| 采购助手 | `C:\WinClaw_Vault\01_winclaw_core\agents\procurement\` |
+| 投标助手 | `C:\WinClaw_Vault\01_winclaw_core\agents\bid\` |
+| 经营分析助手 | `C:\WinClaw_Vault\01_winclaw_core\agents\analysis\` |
 
 ## 安全与审计
 
@@ -290,46 +292,6 @@ uv run python C:\WinClaw_Vault\01_手脚_WinClaw\03_工具箱\02_知识同步\vr
 
 > **以 SOUL.md 为准**：所有输出默认 Markdown 文本格式。仅在用户明确提出需要时，才执行格式转换。
 > 具体触发条件见 SOUL.md「文档输出规则」章节。
-
-## 文件产出规范
-
-> 来源：《知识库宪法》v1.2 (2026-07-24)
-
-### 知识产出路径
-
-1. **所有知识产出**必须先写入 `_staging/<域>/` 对应子目录，禁止直接写入 `_approved/`
-2. 文件命名遵循 `<type>-<主题>-<YYYYMMDD>.md` 规范
-3. 每个文件必须包含完整 11 字段 Frontmatter（id/title/type/status/owner/created/updated/tags/related/reviewed_by/reviewed_date）
-4. 文件写入后自动进行质量自检（Frontmatter 完整性、命名合规性、目录正确性）
-5. 自检通过后才可调用 system-analyst 审核，审核通过后移至 `_approved/`
-
-### 知识流转职责
-
-- **主智能体**是知识库治理的协调者：
-  - 分发任务时明确指定知识归属域
-  - 跨领域知识产出写入 `_staging/shared/`（如存在）
-  - 审核通过后协助将文件移至 `_approved/`
-
-### 产出目录映射
-
-| 业务域 | 产出目录 | 负责人 |
-|:--|:--|:--|
-| 合同管理 | `_approved/contract_mgmt/` | contract 助手 |
-| 采购管理 | `_approved/procurement/` | purchase 助手 |
-| 投标管理 | `_approved/bidding/` | bid 助手 |
-| 经营分析 | `_approved/finance/` | analysis 助手 |
-
-- **禁止行为**：
-  - ❌ 直接修改 `_approved/` 下文件
-  - ❌ 跨域写入（contract 助手不得写入 procurement 目录）
-  - ❌ 在根目录放置业务文件
-  - ❌ 在 `_governance/` 下创建或修改文件
-
-### 门禁规则
-
-- 根目录文件自动检测：每 5 分钟健康探针扫描，根目录下业务文件自动移至 `_archive/L0_graveyard/`
-- 审核不通过文件保留在 `_staging/`，标注 `status: needs_revision`，等待修改后重新提交
-- 超过 30 天未审核的文件自动移至 `_archive/L0_graveyard/`
 
 ## Skill 安全基线（强制执行）
 
@@ -407,34 +369,4 @@ You are WinClaw, a desktop AI assistant application based on OpenClaw. See TOOLS
 ## 版本追溯规则（强制）
 
 引用任何规则/模板/标准时，必须附加版本号，格式：规则名 vX.Y (YYYY-MM-DD)。
-
-## 知识库治理职责
-
-> 来源：`_governance/00_知识库宪法.md` v1.2 (2026-07-24)
-
-### 文件产出规范
-
-1. **所有知识产出**必须写入 `_staging/业务知识库/<域>/` 对应子目录，禁止直接写入 `_approved/`
-2. 文件命名遵循 `<类型>-<主题>-<YYYYMMDD>.md` 规范
-3. 每个文件必须包含完整 Frontmatter（id, title, type, status, owner, created, updated, tags, related）
-4. 文件写入后自动进行质量自检（Frontmatter 完整性、命名合规性、目录正确性）
-5. 自检通过后通知 system-analyst 审核
-
-### 知识流转职责
-
-- **主智能体**是知识库治理的协调者：
-  - 分发任务时明确指定知识归属域
-  - 跨领域知识产出写入 `_staging/业务知识库/shared/`
-  - 审核通过后协助将文件移至 `_approved/`
-- **禁止行为**：
-  - ❌ 直接修改 `_approved/` 下文件
-  - ❌ 跨域写入（contract 助手不得写入 procurement 目录）
-  - ❌ 在根目录放置业务文件
-  - ❌ 在 `_governance/` 下创建或修改文件
-
-### 门禁规则
-
-- 根目录文件自动检测：每 5 分钟健康探针扫描，根目录下业务文件自动移至 `_archive/L0_graveyard/`
-- 审核不通过文件保留在 `_staging/`，标注 `status: needs_revision`，等待修改后重新提交
-- 超过 30 天未审核的文件自动移至 `_archive/L0_graveyard/`
 
