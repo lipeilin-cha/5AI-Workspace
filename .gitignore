@@ -1,36 +1,25 @@
-# ===== WinClaw Security (CRITICAL) =====
+# WinClaw Runtime
+logs/
+cross_index/*.json
+cross_index/*.parquet
+backup_auto_fix/
+
+# Environment & Secrets
 .env
 *.key
 *.pem
 *.pfx
-*.token
 
-# ===== WinClaw Runtime =====
-winclaw-sys-fs/
-_staging/prep/*
-!_staging/prep/.gitkeep
-_backup_*/
-WinClaw_Vault_backup_*/
-
-# ===== Logs (ephemeral) =====
-_metrics/logs/*
-!_metrics/logs/.gitkeep
-*.log
-
-# ===== Archive temp files =====
-_archive/L0_graveyard/
-*.docx
-*.tmp
-~$*
-
-# ===== OS & Editor =====
-Thumbs.db
+# OS & IDE
 .DS_Store
-desktop.ini
+Thumbs.db
 .vscode/
+.idea/
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
 
-# Evaluation snapshots (ephemeral)
-_metrics/eval/
-
+# Archive (Large binary files)
+_archive/
