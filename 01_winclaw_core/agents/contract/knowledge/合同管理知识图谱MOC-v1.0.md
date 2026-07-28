@@ -1,18 +1,22 @@
 ---
-schema_version: "1.0"
-schema_type: "knowledge"
-created: "2026-07-10"
-updated: "2026-07-10"
-version: "v1.0"
-business_line: "合同管理"
-status: "staging"
-tags: ["MOC", "索引", "合同管理"]
-id: doc-contract-hetong-zhishi-tupu-moc-v1-20260723
-type: doc
-effective_date: 2026-07-23
-trust_level: L1
+type: moc
+domain: contract_mgmt
+title: 合同管理业务入口MOC-v1.0
+tags: [moc, contract_mgmt]
+status: "active"
+relates_core:
+  - "📜 治理中枢 MOC"
+  - "wiki/maps/合同管理知识图谱MOC.md"
+relates_core_strength: "strong"
+relates:
+  - "📜 治理中枢 MOC"
+  - "wiki/maps/合同管理知识图谱MOC.md"
+  - "00_知识库宪法"
 ---
-# 合同管理 — 知识图谱 MOC
+
+# 合同管理业务入口 MOC-v1.0
+
+> 📜 上位法：[[📜 治理中枢 MOC]] | 📊 运维看板：[[合同管理知识图谱MOC]]
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
 
@@ -69,7 +73,7 @@ trust_level: L1
 - [[14-保险合同审核标准]]
 - [[15-专业服务审核标准]]
 - [[16-综合采购审核标准]]
-- [[17-安全生产管理协议审核标准]]
+- [[安全生产管理协议审核标准]]
 
 ## 四、法规与合规（已桥接）
 

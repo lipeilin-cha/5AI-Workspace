@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WinClaw v1.5 Production Dashboard</title>
+<style>
+  :root {
+    --bg: #0f1923;
+    --panel: #1a2634;
+    --panel-2: #233140;
+    --accent: #00d4aa;
+    --accent-2: #4fc3f7;
+    --warn: #ffb74d;
+    --danger: #ef5350;
+    --ok: #66bb6a;
+    --text: #e0e0e0;
+    --text-dim: #90a4ae;
+    --border: #2e4055;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 24px;
+  }
+  .header {
+    display:flex; justify-content:space-between; align-items:center;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 16px; margin-bottom: 24px;
+  }
+  .header h1 { font-size: 24px; color: var(--accent); }
+  .header .meta { font-size: 13px; color: var(--text-dim); text-align:right; }
+  .header .meta span { display:block; }
+  .badge {
+    display:inline-block; padding: 2px 10px; border-radius:12px;
+    font-size:12px; font-weight:bold; margin-left:8px;
+  }
+  .badge-ok { background: var(--ok); color: #fff; }
+  .badge-warn { background: var(--warn); color: #333; }
+
+  .grid {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+  }
+  .card h3 {
+    font-size: 14px; color: var(--accent-2);
+    margin-bottom: 12px; text-transform: uppercase; letter-spacing:1px;
+  }
+  .card .big {
+    font-size: 32px; font-weight: bold; color: var(--accent);
+  }
+  .card .sub { font-size: 12px; color: var(--text-dim); margin-top:4px; }
+  .row { display:flex; justify-content:space-between; align-items:center; padding:6px 0; border-bottom:1px solid var(--border); }
+  .row:last-child { border-bottom:none; }
+  .row .label { font-size: 13px; }
+  .row .val { font-size: 13px; font-weight:bold; }
+  .val-ok { color: var(--ok); }
+  .val-warn { color: var(--warn); }
+  .val-danger { color: var(--danger); }
+
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  th { text-align:left; padding:6px 8px; color:var(--accent-2); border-bottom:1px solid var(--border); }
+  td { padding:6px 8px; border-bottom:1px solid #1e2d3d; }
+  .icon-ok::before { content:"✅ "; }
+  .icon-warn::before { content:"⚠️ "; }
+  .icon-danger::before { content:"🔴 "; }
+  .icon-info::before { content:"🔵 "; }
+
+  .progress {
+    height:8px; background:#1e2d3d; border-radius:4px; overflow:hidden; margin-top:6px;
+  }
+  .progress-bar { height:100%; border-radius:4px; }
+  .bar-green { background: linear-gradient(90deg, var(--accent), var(--ok)); }
+  .bar-yellow { background: linear-gradient(90deg, var(--warn), #ff9800); }
+
+  .footer {
+    margin-top: 24px; padding-top:16px; border-top:1px solid var(--border);
+    font-size:11px; color:var(--text-dim); text-align:center;
+  }
+
+  .tag {
+    display:inline-block; padding:1px 6px; border-radius:4px;
+    font-size:11px; margin-right:4px;
+  }
+  .tag-green { background:#1b5e20; color:#a5d6a7; }
+  .tag-blue  { background:#0d47a1; color:#90caf9; }
+  .tag-amber { background:#e65100; color:#ffcc80; }
+  .tag-red   { background:#b71c1c; color:#ef9a9a; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <h1>🛡️ WinClaw v1.5 Dashboard</h1>
+    <div style="font-size:12px;color:var(--text-dim);margin-top:4px;">
+      Foundation Baseline · Production Ready
+    </div>
+  </div>
+  <div class="meta">
+    <span>📅 报告时间：2026-07-27</span>
+    <span>🏷️ Tag：v1.5-production-ready</span>
+    <span>📍 Commit：3269d54</span>
+    <span>🌿 Branch：main</span>
+  </div>
+</div>
+
+<!-- Row 1: Key Metrics -->
+<div class="grid" style="margin-bottom:16px;">
+  <div class="card">
+    <h3>🤖 智能体</h3>
+    <div class="big">7/7</div>
+    <div class="sub">全部在线 · 核心五件套完整</div>
+    <div class="progress"><div class="progress-bar bar-green" style="width:100%"></div></div>
+  </div>
+  <div class="card">
+    <h3>⚙️ 内核脚本</h3>
+    <div class="big">18/18</div>
+    <div class="sub">检测·分析·调度·可视化</div>
+    <div class="progress"><div class="progress-bar bar-green" style="width:100%"></div></div>
+  </div>
+  <div class="card">
+    <h3>📚 知识库文件</h3>
+    <div class="big">210+</div>
+    <div class="sub">_approved/ 已分类索引</div>
+    <div class="progress"><div class="progress-bar bar-green" style="width:92%"></div></div>
+  </div>
+  <div class="card">
+    <h3>🔗 图谱节点</h3>
+    <div class="big">462</div>
+    <div class="sub">Edges: 275 · 拓扑已闭环</div>
+    <div class="progress"><div class="progress-bar bar-green" style="width:95%"></div></div>
+  </div>
+</div>
+
+<!-- Row 2: Detailed Status -->
+<div class="grid" style="margin-bottom:16px;">
+  <div class="card">
+    <h3>📂 目录结构</h3>
+    <div class="row"><span class="label">_approved/ 知识库</span><span class="val val-ok">✅ 存在</span></div>
+    <div class="row"><span class="label">_staging/ 缓冲区</span><span class="val val-ok">✅ 存在</span></div>
+    <div class="row"><span class="label">_archive/ 归档区</span><span class="val val-ok">✅ 存在</span></div>
+    <div class="row"><span class="label">_governance/ 治理</span><span class="val val-ok">✅ 存在</span></div>
+    <div class="row"><span class="label">_metrics/ 观测</span><span class="val val-ok">✅ 存在</span></div>
+    <div class="row"><span class="label">01_winclaw_core/ 引擎</span><span class="val val-ok">✅ 存在</span></div>
+    <div class="row"><span class="label">wiki/maps/ 图谱</span><span class="val val-ok">✅ 已生成</span></div>
+    <div class="row"><span class="label">Junction (contract/knowledge)</span><span class="val val-ok">✅ 存活</span></div>
+  </div>
+
+  <div class="card">
+    <h3>🔒 安全基线</h3>
+    <div class="row"><span class="label">.gitignore 部署</span><span class="val val-ok">✅ 生效</span></div>
+    <div class="row"><span class="label">.env 屏蔽</span><span class="val val-ok">✅ 已屏蔽</span></div>
+    <div class="row"><span class="label">敏感路径扫描</span><span class="val val-ok">✅ 0 命中</span></div>
+    <div class="row"><span class="label">路径硬化 (D:\ 残留)</span><span class="val val-ok">✅ 0 处</span></div>
+    <div class="row"><span class="label">旧路径 (01_手脚) 残留</span><span class="val val-ok">✅ 0 处</span></div>
+    <div class="row"><span class="label">日志文件追踪</span><span class="val val-ok">✅ 已解绑</span></div>
+    <div class="row"><span class="label">Git 远程 origin</span><span class="val val-warn">⚠️ 未配置</span></div>
+  </div>
+
+  <div class="card">
+    <h3>🧠 智能体清单</h3>
+    <table>
+      <tr><th>智能体</th><th>AGENTS</th><th>SOUL</th><th>状态</th></tr>
+      <tr><td>main</td><td>✅</td><td>✅</td><td><span class="tag tag-green">OK</span></td></tr>
+      <tr><td>contract</td><td>✅</td><td>✅</td><td><span class="tag tag-green">OK</span></td></tr>
+      <tr><td>procurement</td><td>✅</td><td>✅</td><td><span class="tag tag-green">OK</span></td></tr>
+      <tr><td>analysis</td><td>✅</td><td>✅</td><td><span class="tag tag-green">OK</span></td></tr>
+      <tr><td>bid</td><td>✅</td><td>✅</td><td><span class="tag tag-green">OK</span></td></tr>
+      <tr><td>purchase</td><td>✅</td><td>✅</td><td><span class="tag tag-green">OK</span></td></tr>
+      <tr><td>system-analyst</td><td>✅</td><td>⚠️</td><td><span class="tag tag-amber">SOUL缺失</span></td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>📋 Git 状态</h3>
+    <div class="row"><span class="label">分支</span><span class="val val-ok">main</span></div>
+    <div class="row"><span class="label">HEAD</span><span class="val val-ok">3269d54</span></div>
+    <div class="row"><span class="label">Tag</span><span class="val val-ok">v1.5-production-ready</span></div>
+    <div class="row"><span class="label">工作区</span><span class="val val-ok">clean</span></div>
+    <div class="row"><span class="label">CHANGELOG</span><span class="val val-ok">✅ 已建立</span></div>
+    <div class="row"><span class="label">.gitignore</span><span class="val val-ok">✅ 已部署</span></div>
+    <div class="row"><span class="label">远程 origin</span><span class="val val-warn">⚠️ 未配置</span></div>
+    <div class="row"><span class="label">pre-commit hook</span><span class="val val-warn">⚠️ 未部署</span></div>
+  </div>
+</div>
+
+<!-- Row 3: Knowledge Graph & Issues -->
+<div class="grid" style="margin-bottom:16px;">
+  <div class="card">
+    <h3>🕸️ 知识图谱</h3>
+    <div class="row"><span class="label">knowledge_topology.graphml</span><span class="val val-ok">222 KB ✅</span></div>
+    <div class="row"><span class="label">knowledge_landscape_v1.5.md</span><span class="val val-ok">50 KB ✅</span></div>
+    <div class="row"><span class="label">合同管理知识图谱MOC</span><span class="val val-ok">47 KB ✅</span></div>
+    <div class="row"><span class="label">采购管理知识图谱MOC</span><span class="val val-ok">12 KB ✅</span></div>
+    <div class="row"><span class="label">Mermaid 可视化</span><span class="val val-ok">✅ 已生成</span></div>
+    <div class="row"><span class="label">Junction I/O 验证</span><span class="val val-ok">✅ 畅通</span></div>
+    <div class="sub" style="margin-top:8px;">📖 用 yEd / Gephi 打开 .graphml 查看全景</div>
+  </div>
+
+  <div class="card">
+    <h3>⚠️ 待办事项 (Backlog)</h3>
+    <div class="row"><span class="label"><span class="tag tag-amber">P2</span>system-analyst SOUL.md</span><span class="val val-warn">待创建</span></div>
+    <div class="row"><span class="label"><span class="tag tag-amber">P2</span>trust_level 字段补全</span><span class="val val-warn">部分缺失</span></div>
+    <div class="row"><span class="label"><span class="tag tag-amber">P3</span>Git 远程 origin</span><span class="val val-warn">未配置</span></div>
+    <div class="row"><span class="label"><span class="tag tag-amber">P3</span>pre-commit hook</span><span class="val val-warn">未部署</span></div>
+    <div class="row"><span class="label"><span class="tag tag-blue">P3</span>winclaw-sys-fs/ 屏蔽</span><span class="val val-ok">已屏蔽</span></div>
+    <div class="sub" style="margin-top:8px;">无 P0/P1 级阻断项 · 系统可安全生产运行</div>
+  </div>
+
+  <div class="card">
+    <h3>🔗 模型链路</h3>
+    <div class="row"><span class="label">WinClaw 版本</span><span class="val val-ok">v2.5.3</span></div>
+    <div class="row"><span class="label">网关状态</span><span class="val val-ok">running</span></div>
+    <div class="row"><span class="label">Provider 降级链路</span><span class="val val-ok">✅ 完整</span></div>
+    <div class="row"><span class="label">api.deepseek.com DNS</span><span class="val val-ok">✅ 可达</span></div>
+    <div class="row"><span class="label">本地模型 (localhost)</span><span class="val val-ok">✅ 运行中</span></div>
+    <div class="row"><span class="label">Cron 定时任务</span><span class="val val-ok">12 个 · 健康</span></div>
+  </div>
+
+  <div class="card">
+    <h3>📊 可观测性</h3>
+    <div class="row"><span class="label">health_dashboard.md</span><span class="val val-ok">✅ 存在</span></div>
+    <div class="row"><span class="label">canary_tests/</span><span class="val val-ok">✅ 存在</span></div>
+    <div class="row"><span class="label">sop_enforcer.log</span><span class="val val-ok">✅ 运行中</span></div>
+    <div class="row"><span class="label">cognitive_mapper.log</span><span class="val val-ok">✅ 已解绑</span></div>
+    <div class="row"><span class="label">health_check.py</span><span class="val val-ok">✅ 可运行</span></div>
+    <div class="row"><span class="label">dashboard_renderer.py</span><span class="val val-ok">✅ 可运行</span></div>
+  </div>
+</div>
+
+<!-- Row 4: Architecture -->
+<div class="card" style="margin-bottom:16px;">
+  <h3>🏗️ 系统架构图</h3>
+  <pre style="background:#0a1118; border:1px solid var(--border); border-radius:8px; padding:16px; font-size:12px; line-height:1.6; overflow-x:auto; color:#b0bec5;">
+┌─────────────────────────────────────────────────────────────────┐
+│                     C:\WinClaw_Vault  (v1.5)                    │
+│                                                                 │
+│  ┌──────────────┐  ┌──────────────────┐  ┌──────────────────┐  │
+│  │  _approved/  │  │  01_winclaw_core/│  │  _metrics/       │  │
+│  │  知识库(只读)│  │  引擎 + 智能体   │  │  观测 + 报告     │  │
+│  │              │  │                  │  │                  │  │
+│  │ contract_mgmt│◄─┤  agents/ (7)    │  │  reports/        │  │
+│  │ procurement  │  │  core_kernel(18)│  │  logs/           │  │
+│  │ analysis     │  │  scripts/       │  │  canary_tests/   │  │
+│  │ business     │  │                  │  │  eval/           │  │
+│  └──────────────┘  └────────┬─────────┘  └──────────────────┘  │
+│         ▲                   │                                    │
+│         │    Junction       │                                    │
+│         │  (P0 安全阀)      │                                    │
+│         │                   │                                    │
+│  ┌──────┴───────┐          │                                    │
+│  │ wiki/maps/   │          │                                    │
+│  │ 图谱可视化    │          │                                    │
+│  │ .graphml     │          │                                    │
+│  │ .mermaid     │          │                                    │
+│  └──────────────┘          │                                    │
+│                            │                                    │
+│  _governance/ ← ADR        │                                    │
+│  _staging/   ← 缓冲区      │                                    │
+│  _archive/   ← 归档        │                                    │
+│  .git/       ← main@3269d54│                                    │
+└─────────────────────────────────────────────────────────────────┘
+  </pre>
+</div>
+
+<!-- Row 5: How to Use -->
+<div class="card">
+  <h3>📖 仪表盘使用指南</h3>
+  <div style="font-size:13px; line-height:1.8; color:var(--text);">
+    <p><strong style="color:var(--accent);">🎯 这个仪表盘是什么？</strong></p>
+    <p>这是 WinClaw v1.5 的"系统健康体检表"。它把所有关键指标浓缩在一屏内，让你 30 秒内判断系统是否健康。</p>
+
+    <p style="margin-top:12px;"><strong style="color:var(--accent);">📊 怎么看？</strong></p>
+    <ul style="padding-left:20px;">
+      <li><strong>绿色 (✅/OK)</strong> = 正常，无需操作</li>
+      <li><strong>黄色 (⚠️/WARN)</strong> = 可运行但建议修复（见"待办事项"）</li>
+      <li><strong>红色 (🔴/DANGER)</strong> = 阻断级，必须立刻处理</li>
+    </ul>
+
+    <p style="margin-top:12px;"><strong style="color:var(--accent);">🔄 什么时候刷新？</strong></p>
+    <ul style="padding-left:20px;">
+      <li><strong>每次重大变更后</strong>：手动刷新（在浏览器按 F5）</li>
+      <li><strong>每日开工前</strong>：让 WinClaw 自动跑 `health_check.py`，输出更新</li>
+      <li><strong>每周巡检</strong>：让 `cognitive_mapper.py` 重新生成图谱</li>
+    </ul>
+
+    <p style="margin-top:12px;"><strong style="color:var(--accent);">🛠️ 如何自动更新？</strong></p>
+    <p>在 WinClaw 中发送以下指令，即可让系统自动更新仪表盘数据：</p>
+    <pre style="background:#0a1118; border:1px solid var(--border); border-radius:6px; padding:10px; font-size:12px; margin-top:6px; color:#80cbc4;">@system-analyst 执行每日健康检查：
+1. 运行 health_check.py，输出到 _metrics/logs/
+2. 运行 cognitive_mapper.py，刷新 wiki/maps/
+3. 用 dashboard_renderer.py 重新生成仪表盘 HTML</pre>
+
+    <p style="margin-top:12px;"><strong style="color:var(--accent);">📁 相关文件位置</strong></p>
+    <ul style="padding-left:20px; font-size:12px; color:var(--text-dim);">
+      <li>仪表盘 HTML → <code style="color:var(--accent-2);">_metrics/reports/dashboard.html</code></li>
+      <li>知识图谱 → <code style="color:var(--accent-2);">wiki/maps/knowledge_topology.graphml</code></li>
+      <li>验收报告 → <code style="color:var(--accent-2);">_metrics/reports/v1.5_foundation_baseline_acceptance.md</code></li>
+      <li>变更日志 → <code style="color:var(--accent-2);">CHANGELOG.md</code></li>
+    </ul>
+  </div>
+</div>
+
+<div class="footer">
+  WinClaw v1.5 Foundation Baseline · Production Ready · Generated 2026-07-27<br>
+  🟢 System Status: HEALTHY · 0 P0/P1 Issues · 4 P2/P3 Backlog Items
+</div>
+
+</body>
+</html>

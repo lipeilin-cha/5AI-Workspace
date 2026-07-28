@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+WinClaw v1.5 - Watch Config (配置看门狗)
+功能：监控 openclaw.json 的哈希值，防止配置漂移。
+"""
+
+import hashlib
+import json
+import os
+import sys
+import shutil
+from datetime import datetime
+
+WINCLAW_HOME = os.environ.get("WINCLAW_HOME", "C:\\WinClaw_Vault")
+CONFIG_PATH = os.path.join(os.environ.get("APPDATA", ""), "winclaw", ".openclaw", "openclaw.json")
+HASH_DB_PATH = os.path.join(WINCLAW_HOME, "cross_index", "config_hash.json")
+BACKUP_DIR = os.path.join(WINCLAW_HOME, "backup_auto_fix")
+
+def calculate_hash(file_path):
+    """计算文件的 SHA256 哈希值"""
+    sha256 = hashlib.sha256()
+    try:
+        with open(file_path, "rb") as f:
+            for chunk in iter(lambda: f.read(4096), b""):
+                sha256.update(chunk)
+        return sha256.hexdigest()
+    except FileNotFoundError:
+        return None
+
+def load_expected_hash():
+    """从数据库加载预期的哈希值"""
+    try:
+        with open(HASH_DB_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data.get("expected_sha256")
+    except (FileNotFoundError, json.JSONDecodeError):
+        return None
+
+def save_expected_hash(new_hash):
+    """保存新的预期哈希值（用于初始化或更新基准）"""
+    os.makedirs(os.path.dirname(HASH_DB_PATH), exist_ok=True)
+    data = {
+        "expected_sha256": new_hash,
+        "last_updated": datetime.now().isoformat()
+    }
+    with open(HASH_DB_PATH, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2)
+
+def restore_from_backup():
+    """从备份恢复配置"""
+    print("[WATCHDOG] Attempting to restore from backup...")
+    # 这里简单实现为复制备份文件，复杂场景可调用 restore_golden.py
+    # 查找最新的备份
+    if not os.path.exists(BACKUP_DIR):
+        return False
+    backups = [f for f in os.listdir(BACKUP_DIR) if f.startswith("openclaw.json.backup")]
+    if not backups:
+        return False
+    
+    latest_backup = sorted(backups)[-1]
+    backup_path = os.path.join(BACKUP_DIR, latest_backup)
+    
+    try:
+        shutil.copy2(backup_path, CONFIG_PATH)
+        print(f"[WATCHDOG] Restored config from {latest_backup}")
+        return True
+    except Exception as e:
+        print(f"[WATCHDOG] Restore failed: {e}", file=sys.stderr)
+        return False
+
+def main():
+    if not os.path.exists(CONFIG_PATH):
+        print("[WATCHDOG] Config file not found!", file=sys.stderr)
+        sys.exit(1)
+
+    current_hash = calculate_hash(CONFIG_PATH)
+    expected_hash = load_expected_hash()
+
+    # 初始化模式：如果数据库中没有哈希，则以当前配置为基准
+    if expected_hash is None:
+        print("[WATCHDOG] Initialization mode: Setting current config as golden master.")
+        save_expected_hash(current_hash)
+        sys.exit(0)
+
+    # 验证模式：比较哈希
+    if current_hash != expected_hash:
+        print(f"[WATCHDOG] ALERT! Config drift detected!")
+        print(f"[WATCHDOG] Expected: {expected_hash}")
+        print(f"[WATCHDOG] Current:  {current_hash}")
+        
+        # 触发自动修复（L0）
+        if restore_from_backup():
+            print("[WATCHDOG] Auto-fix successful.")
+            # 更新哈希数据库以匹配恢复的备份
+            new_hash = calculate_hash(CONFIG_PATH)
+            save_expected_hash(new_hash)
+            sys.exit(0)  # 修复成功
+        else:
+            print("[WATCHDOG] Auto-fix failed. Manual intervention required.", file=sys.stderr)
+            sys.exit(2)  # 修复失败，需要人工介入
+    
+    # 一切正常
+    # print("[WATCHDOG] Config integrity verified.")
+    sys.exit(0)
+
+if __name__ == "__main__":
+    main()
