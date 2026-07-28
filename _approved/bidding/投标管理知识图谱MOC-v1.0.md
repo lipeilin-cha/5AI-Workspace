@@ -1,18 +1,21 @@
 ---
-schema_version: "1.0"
-schema_type: "knowledge"
-created: "2026-07-10"
-updated: "2026-07-10"
-version: "v1.0"
-business_line: "投标管理"
+type: moc
+domain: bidding
+title: 招投标业务入口MOC-v1.0
+tags: [moc, bidding]
 status: "staging"
-tags: ["MOC", "索引", "投标管理"]
-id: doc-bid-toubiao-zhishi-tupu-moc-v1-20260723
-type: doc
-effective_date: 2026-07-23
-trust_level: L1
+relates_core:
+  - "📜 治理中枢 MOC"
+  - "wiki/maps/招投标知识图谱运维MOC.md"
+relates_core_strength: "strong"
+relates:
+  - "📜 治理中枢 MOC"
+  - "wiki/maps/招投标知识图谱运维MOC.md"
+  - "00_知识库宪法"
 ---
-# 投标管理 — 知识图谱 MOC
+# 招投标业务入口 MOC-v1.0
+
+> 📜 上位法：[[📜 治理中枢 MOC]] | 📊 运维看板：[[招投标知识图谱运维MOC]]
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
 
@@ -100,3 +103,4 @@ trust_level: L1
 - [[投标逃生舱手册]] — 系统故障应急预案
 - [[投标风险评估模型]] — 风险评估
 - [[FAQ]] — 常见问答
+

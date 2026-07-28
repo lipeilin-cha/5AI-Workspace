@@ -1,18 +1,21 @@
 ---
-schema_version: "1.0"
-schema_type: "knowledge"
-created: "2026-07-10"
-updated: "2026-07-10"
-version: "v1.0"
-business_line: "经营分析"
+type: moc
+domain: business
+title: 经营管理业务入口MOC-v1.0
+tags: [moc, business]
 status: "staging"
-tags: ["MOC", "索引", "经营分析"]
-id: doc-finance-jingying-fenxi-tupu-moc-v1-20260723
-type: doc
-effective_date: 2026-07-23
-trust_level: L1
+relates_core:
+  - "📜 治理中枢 MOC"
+  - "wiki/maps/经营管理知识图谱运维MOC.md"
+relates_core_strength: "strong"
+relates:
+  - "📜 治理中枢 MOC"
+  - "wiki/maps/经营管理知识图谱运维MOC.md"
+  - "00_知识库宪法"
 ---
-# 经营分析 — 知识图谱 MOC
+# 经营管理业务入口 MOC-v1.0
+
+> 📜 上位法：[[📜 治理中枢 MOC]] | 📊 运维看板：[[经营管理知识图谱运维MOC]]
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
 
@@ -72,3 +75,4 @@ trust_level: L1
 
 - [[经营逃生舱手册]] — 故障应急预案
 - [[FAQ]] — 常见问答
+
