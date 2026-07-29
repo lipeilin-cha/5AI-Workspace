@@ -60,7 +60,7 @@ if ($p1) {
 if ($p1) { $blockerPass++ }
 
 # P.2
-$p2Content = Get-Content "$root\_governance\📜 治理中枢 MOC.md" -Raw -ErrorAction SilentlyContinue
+$p2Content = Get-Content "$root\_governance\治理中枢 MOC.md" -Raw -ErrorAction SilentlyContinue
 if ($p2Content -match "宪法修正案：WinClaw治理美学三原则") {
     Record "P.2" "治理中枢MOC挂载宪法" "PASS" "含宪法链接"
     $blockerPass++
@@ -89,7 +89,7 @@ Remove-Item $tempFile -Force -ErrorAction SilentlyContinue
 $p5Json = Get-Content "$root\cross_index\index.json" -Raw -ErrorAction SilentlyContinue
 if ($p5Json) {
     $p5Obj = $p5Json | ConvertFrom-Json
-    $idxCount = if ($p5Obj.nodes) { $p5Obj.nodes.PSObject.Properties.Count } else { 0 }
+    $idxCount = if ($p5Obj.PSObject.Properties) { ($p5Obj.PSObject.Properties).Count } else { 0 }
     $fileCount = (Get-ChildItem "$root\_approved" -Recurse -File -Filter "*.md" -ErrorAction SilentlyContinue).Count
     if ($idxCount -eq $fileCount) {
         Record "P.5" "索引一致性" "PASS" "索引 $idxCount = 文件 $fileCount"
