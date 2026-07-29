@@ -78,7 +78,8 @@ $tempFile = "$root\_approved\test_hook_block_$(Get-Random).md"
 "test" | Out-File -FilePath $tempFile -Encoding utf8 -ErrorAction SilentlyContinue
 git -C $root add $tempFile 2>&1 | Out-Null
 $p4Result = git -C $root commit -m "test: hook validation" 2>&1
-if ($p4Result -match "BLOCK") {
+$p4hasBlock = ($p4Result | Out-String -Stream | Select-String 'BLOCK' -Quiet)
+if ($p4hasBlock) {
     Record "P.4" "Pre-commit 钩子生效" "PASS" "Hook 拦截成功"
     $blockerPass++
 } else { Record "P.4" "Pre-commit 钩子生效" "FAIL" "Hook 未拦截测试提交" "门槛" "执行偏差" "检查 .git/hooks/pre-commit 是否指向 tools/pre-commit-hook.ps1" }
@@ -102,7 +103,7 @@ if (Test-Path $p5IndexPath) {
 $p6Files = Get-ChildItem "$root\_governance\WinClawAI_白皮书" -Recurse -Filter "*.md" -ErrorAction SilentlyContinue | Where-Object { $_.Name -match "卷" }
 $expectedVols = @("卷零","卷一","卷二","卷三","卷四","卷五","卷六","卷七")
 $missingVols = @()
-foreach ($v in $expectedVols) { if ($p6Files.Name -notmatch [regex]::Escape($v)) { $missingVols += $v } }
+foreach ($v in $expectedVols) { if (-not ($p6Files.Name -match [regex]::Escape($v))) { $missingVols += $v } }
 if ($missingVols.Count -eq 0) {
     Record "P.6" "白皮书文件齐全" "PASS" "八卷白皮书全部存在 ($($p6Files.Count) 个文件)"
     $blockerPass++
