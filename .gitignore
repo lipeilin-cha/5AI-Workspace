@@ -1,4 +1,4 @@
-# WinClaw Runtime
+ï»¿# WinClaw Runtime
 logs/
 cross_index/*.json
 cross_index/*.parquet
@@ -31,22 +31,22 @@ reference/
 winclaw-sys-fs/
 
 
-# === ¿ª·¢»·¾³ÓëÔËĞĞÊ±»íÃâ£¨Ref: ADR-2026-021£©===
-# Obsidian IDE ×´Ì¬ÎÄ¼ş£¨±¾µØ¸öĞÔ»¯£¬²»½ø¿â£©
+# === ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½ï¿½â£¨Ref: ADR-2026-021ï¿½ï¿½===
+# Obsidian IDE ×´Ì¬ï¿½Ä¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ø¸ï¿½ï¿½Ô»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½â£©
 .obsidian/workspace.json
 .obsidian/graph.json
-# Obsidian ÈÈ¼ü/»º´æ£¨²»½ø¿â£©
+# Obsidian ï¿½È¼ï¿½/ï¿½ï¿½ï¿½æ£¨ï¿½ï¿½ï¿½ï¿½ï¿½â£©
 .obsidian/hotkeys.json
 .obsidian/workspace-mobile.json
 
-# Agent ÔËĞĞÊ±±ğÃû/»º´æ£¨¶¯Ì¬Éú³É£¬²»½ø¿â£©
+# Agent ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½ï¿½ï¿½/ï¿½ï¿½ï¿½æ£¨ï¿½ï¿½Ì¬ï¿½ï¿½ï¿½É£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½â£©
 01_winclaw_core/agents/*/knowledge/*-v1.0.md
 01_winclaw_core/agents/*/knowledge/*-v2.0.md
 
-# ÁÙÊ±¿ª·¢ÇøÓò£¨²»½ø¿â£©
+# ï¿½ï¿½Ê±ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ò£¨²ï¿½ï¿½ï¿½ï¿½â£©
 _staging/dev_wip/
 
-# ±¾µØ»·¾³ÅäÖÃ
+# ï¿½ï¿½ï¿½Ø»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 *.local.yaml
 
 # Auto-generated acceptance reports (regenerated each run)
@@ -56,3 +56,40 @@ _metrics/reports/tech_hack_report*.md
 # Temporary fix scripts (auto-generated during validation)
 _fix_*.py
 _fix_*.ps1
+`n
+# ============================================================================
+# WinClaw å¼ºåˆ¶é”å®šè§„åˆ™ (P0-7.3 - 2026-07-29)
+# ä»¥ä¸‹è§„åˆ™ç”± ADR-2026-021 å¼ºåˆ¶å®šä¹‰ï¼Œä¸¥ç¦æ‰‹åŠ¨åˆ é™¤æˆ–ä¿®æ”¹ã€‚
+# ç›®çš„ï¼šéš”ç¦»å¼€å‘æ²™ç®±ä¸æ­£å¼èµ„äº§ã€‚
+# ============================================================================
+
+# --- 1. å¼€å‘æ²™ç®± (WIP) ---
+# ä¾æ®ï¼šP0-7.2 WIP ç®¡ç†è§„èŒƒ
+# ä¸¥ç¦å°† _staging/dev_wip/ ä¸‹çš„ä»»ä½•æ–‡ä»¶æäº¤è‡³ä»“åº“
+_staging/dev_wip/*
+!_staging/dev_wip/.wipignore
+
+# --- 2. ä¸´æ—¶ä¸ç¼“å­˜æ–‡ä»¶ ---
+# ä¸¥ç¦æäº¤ä¸´æ—¶æ„å»ºäº§ç‰©
+*.tmp
+*.bak
+*.log
+*.cache
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# --- 3. å†å²å½’æ¡£å¿«ç…§ ---
+# ä¾æ®ï¼šP0-1.3 Historical åˆ«åè¿ç§»
+# å†å²æ–‡ä»¶ä»…ä¾›æœ¬åœ°è¿½æº¯ï¼Œä¸å‚ä¸ç‰ˆæœ¬æµè½¬
+_archive/historical/*
+!_archive/historical/.keep
+
+# --- 4. è‡ªåŠ¨åŒ–æŠ¥å‘Š (å¯é€‰å…¥åº“ï¼Œæ’é™¤ä¸´æ—¶æŠ¥å‘Š) ---
+_metrics/reports/*_TEMP.md
+_metrics/reports/*_DEBUG.md
+
+# --- 5. ç¯å¢ƒé…ç½® ---
+.env
+.env.local
