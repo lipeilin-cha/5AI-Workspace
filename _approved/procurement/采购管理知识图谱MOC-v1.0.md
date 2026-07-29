@@ -1,21 +1,21 @@
----
+﻿---
 type: moc
 domain: procurement
 title: 采购管理业务入口MOC
 tags: [moc, procurement]
 status: "staging"
 relates_core:
-  - "📜 治理中枢 MOC"
+  - "治理中枢 MOC"
   - "wiki/maps/采购管理知识图谱MOC.md"
 relates_core_strength: "strong"
 relates:
-  - "📜 治理中枢 MOC"
+  - "治理中枢 MOC"
   - "wiki/maps/采购管理知识图谱MOC.md"
   - "00_知识库宪法"
 ---
 # 采购管理业务入口 MOC
 
-> 📜 上位法：[[📜 治理中枢 MOC]] | 📊 运维看板：[[采购管理知识图谱MOC]]
+> 📜 上位法：[[治理中枢 MOC]] | 📊 运维看板：[[采购管理知识图谱MOC]]
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
 
@@ -140,4 +140,5 @@ relates:
 - [[知识库与制度法规一致性检查报告]] — 一致性检查
 - [[知识库变更日志]] — 变更日志
 - [[FAQ]] — 常见问答
+
 

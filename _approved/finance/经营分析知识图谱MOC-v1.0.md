@@ -1,21 +1,21 @@
----
+﻿---
 type: moc
 domain: business
 title: 经营管理业务入口MOC-v1.0
 tags: [moc, business]
 status: "staging"
 relates_core:
-  - "📜 治理中枢 MOC"
+  - "治理中枢 MOC"
   - "wiki/maps/经营管理知识图谱运维MOC.md"
 relates_core_strength: "strong"
 relates:
-  - "📜 治理中枢 MOC"
+  - "治理中枢 MOC"
   - "wiki/maps/经营管理知识图谱运维MOC.md"
   - "00_知识库宪法"
 ---
 # 经营管理业务入口 MOC-v1.0
 
-> 📜 上位法：[[📜 治理中枢 MOC]] | 📊 运维看板：[[经营管理知识图谱运维MOC]]
+> 📜 上位法：[[治理中枢 MOC]] | 📊 运维看板：[[经营管理知识图谱运维MOC]]
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
 
@@ -75,4 +75,5 @@ relates:
 
 - [[经营逃生舱手册]] — 故障应急预案
 - [[FAQ]] — 常见问答
+
 
