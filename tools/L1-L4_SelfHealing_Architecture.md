@@ -42,4 +42,4 @@ L1 -> L2 -> L3 -> L4（低级脚本失败阻断高级脚本执行）
 - L1: [READY] 架构定义完成，骨架建立中
 - L2: [TODO]
 - L3: [TODO]
-- L4: [TODO]
+- L4: [IN PROGRESS] skeleton built
