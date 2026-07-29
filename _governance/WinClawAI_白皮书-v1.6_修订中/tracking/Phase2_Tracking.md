@@ -4,7 +4,7 @@
 |:---|:---:|:---:|:---|
 | ADR 三字段补全 | [INFO] 进行中 | 08-14 | Phase2_ADR_Compliance_Todo.md |
 | Pre-commit 钩子增强 | [PASS] 已完成 | 08-14 | tools/pre-commit-hook.ps1 |
-| 孤立节点转正 | [INFO] 进行中 | 08-21 | Phase2_Isolated_Nodes_Todo.md |
+| 孤立节点转正 (23/23) | [PASS] 已完成 | 08-21 | Phase2_Isolated_Nodes_Todo.md |
 | L1-L4 自愈脚本 | [INFO] 待启动 | 08-21 | tools/l1_l4_*_tests.py |
 
 ## 里程碑

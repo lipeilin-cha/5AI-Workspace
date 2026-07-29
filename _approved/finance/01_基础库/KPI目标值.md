@@ -1,22 +1,20 @@
 ---
-id: kpi
-type: document
+id: kpi目标值-086034
+type: database
 domain: finance
 title: "KPI目标值"
-status: active
-tags: []
+status: pending
+tags: [procurement, database, placeholder]
 created: 2026-07-29
 ---
 
-﻿---
-type: placeholder
-domain: business
-title: "KPI目标值"
-status: pending
-tags: [占位, 待补充]
-created: 2026-07-28
----
 # KPI目标值
 
-> ⚠️ 此文件为占位骨架，内容待人工补全。
-> 补全后请将 status 改为 ctive，并移除本警告。
+> [PENDING] 本文件为占位骨架，内容待填充。
+> 请参考 [[采购管理知识图谱MOC-v1.0]] 完善内容。
+
+## 用途说明
+（待补充）
+
+## 核心内容
+（待补充）

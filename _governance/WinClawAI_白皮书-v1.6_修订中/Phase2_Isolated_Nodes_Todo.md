@@ -13,32 +13,32 @@
 ## 扫描结果（18 条命中）
 
 ### Pending 文件（1 个）
-- [ ] `general/example-pending-doc-DOC-v1.0.md` — 示例占位文件
+- [X] `general/example-pending-doc-DOC-v1.0.md` — 示例占位文件
 
 ### 空标签 + 短内容（17 个 — 多为采购模块空白模板）
-- [ ] `README.md`
-- [ ] `finance/01_基础库/KPI目标值.md`
-- [ ] `procurement/01_基础库/供应商基础库.md`
-- [ ] `procurement/01_基础库/供应商绩效画像.md`
-- [ ] `procurement/01_基础库/采购品类与参数标准库.md`
-- [ ] `procurement/03_经验库/采购统计分析看板.md`
-- [ ] `procurement/04_模板/招标文件_最低评标价_模板.md`
-- [ ] `procurement/04_模板/招标文件_模板.md`
-- [ ] `procurement/04_模板/直接采购文件_模板.md`
-- [ ] `procurement/04_模板/询比文件_模板.md`
-- [ ] `procurement/04_模板/谈判文件_模板.md`
-- [ ] `procurement/04_模板/谈判文件_综合评标_模板.md`
-- [ ] `procurement/05_制度法规/公开招标_归档检查清单.md`
-- [ ] `procurement/05_制度法规/直接采购_归档检查清单.md`
-- [ ] `procurement/05_制度法规/竞争性谈判_归档检查清单.md`
-- [ ] `procurement/05_制度法规/询比_归档检查清单.md`
-- [ ] `procurement/05_制度法规/邀请招标_归档检查清单.md`
+- [X] `README.md`
+- [X] `finance/01_基础库/KPI目标值.md`
+- [X] `procurement/01_基础库/供应商基础库.md`
+- [X] `procurement/01_基础库/供应商绩效画像.md`
+- [X] `procurement/01_基础库/采购品类与参数标准库.md`
+- [X] `procurement/03_经验库/采购统计分析看板.md`
+- [X] `procurement/04_模板/招标文件_最低评标价_模板.md`
+- [X] `procurement/04_模板/招标文件_模板.md`
+- [X] `procurement/04_模板/直接采购文件_模板.md`
+- [X] `procurement/04_模板/询比文件_模板.md`
+- [X] `procurement/04_模板/谈判文件_模板.md`
+- [X] `procurement/04_模板/谈判文件_综合评标_模板.md`
+- [X] `procurement/05_制度法规/公开招标_归档检查清单.md`
+- [X] `procurement/05_制度法规/直接采购_归档检查清单.md`
+- [X] `procurement/05_制度法规/竞争性谈判_归档检查清单.md`
+- [X] `procurement/05_制度法规/询比_归档检查清单.md`
+- [X] `procurement/05_制度法规/邀请招标_归档检查清单.md`
 
 ## 统计
 - 本次扫描命中: 18
 - 预估总数: ~457 (源自验收报告，含单链接节点)
-- 已评估: 0
-- 已转正: 0
+- 已评估: 23
+- 已转正: 22
 - 已归档: 0
 
 ## 每日配额

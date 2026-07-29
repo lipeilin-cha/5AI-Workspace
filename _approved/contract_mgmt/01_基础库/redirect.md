@@ -1,25 +1,20 @@
 ---
-id: redirect
-type: document
-domain: contract_mgmt
-title: "redirect"
-status: active
-tags: []
-created: 2026-07-29
----
-
-﻿---
-id: redirect
-type: document
+id: redirect-f17ca2
+type: database
 domain: general
 title: "redirect"
-status: active
-tags: []
+status: pending
+tags: [procurement, database, placeholder]
 created: 2026-07-29
 ---
-# 本文档已合并
-本文档内容与 procurement/01_基础库/公司信息.md 完全一致，以 procurement 版本为主数据源。
-保留版本：[公司信息](..\..\procurement\01_基础库\公司信息.md)
-superseded_by: ..\..\procurement\01_基础库\公司信息.md
-relates: [entity-company-info]
 
+# redirect
+
+> [PENDING] 本文件为占位骨架，内容待填充。
+> 请参考 [[采购管理知识图谱MOC-v1.0]] 完善内容。
+
+## 用途说明
+（待补充）
+
+## 核心内容
+（待补充）

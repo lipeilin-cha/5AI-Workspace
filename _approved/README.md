@@ -1,21 +1,20 @@
 ---
-id: readme
+id: readme-c47c7c
 type: document
 domain: general
 title: "README"
-status: active
-tags: []
+status: pending
+tags: [procurement, placeholder]
 created: 2026-07-29
 ---
 
-﻿---
-id: readme
-type: document
-domain: general
-title: "README"
-status: active
-tags: []
-created: 2026-07-29
----
-鏈洰褰曚负涓存椂缂撳啿鍖猴紝浠呭瓨鏀惧緟瀹℃牳鐨勬柊澧炵煡璇嗚祫浜э紝绂佹瀛樻斁涓氬姟鍩熷畬鏁村壇鏈垨鍘嗗彶澶囦唤銆?
+# README
 
+> [PENDING] 本文件为占位骨架，内容待填充。
+> 请参考 [[采购管理知识图谱MOC-v1.0]] 完善内容。
+
+## 用途说明
+（待补充）
+
+## 核心内容
+（待补充）
