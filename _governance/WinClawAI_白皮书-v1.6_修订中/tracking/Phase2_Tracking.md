@@ -1,0 +1,14 @@
+﻿# Phase 2 追踪 (2026-07-29 ~ 2026-08-14)
+
+| 任务 | 状态 | 截止 | 产出文件 |
+|:---|:---:|:---:|:---|
+| ADR 三字段补全 | [INFO] 进行中 | 08-14 | Phase2_ADR_Compliance_Todo.md |
+| Pre-commit 钩子增强 | [PASS] 已完成 | 08-14 | tools/pre-commit-hook.ps1 |
+| 孤立节点转正 | [INFO] 进行中 | 08-21 | Phase2_Isolated_Nodes_Todo.md |
+| L1-L4 自愈脚本 | [INFO] 待启动 | 08-21 | tools/l1_l4_*_tests.py |
+
+## 里程碑
+- 08-07: Phase 1 规范冻结（已完成）
+- 08-14: Phase 2 Sprint 1 结束（合规修正）
+- 08-21: Phase 2 Sprint 2 结束（内容建设）
+- 08-28: 终验 (62/75)
