@@ -23,3 +23,10 @@ __pycache__/
 
 # Archive (Large binary files)
 _archive/
+
+# Ignore runtime artifacts
+agents/
+memory/
+reference/
+winclaw-sys-fs/
+

@@ -77,8 +77,12 @@ if (-not $p3) {
 $tempFile = "$root\_approved\test_hook_block_$(Get-Random).md"
 "test" | Out-File -FilePath $tempFile -Encoding utf8 -ErrorAction SilentlyContinue
 git -C $root add $tempFile 2>&1 | Out-Null
-$p4Result = git -C $root commit -m "test: hook validation" 2>&1
-$p4hasBlock = ($p4Result | Out-String -Stream | Select-String 'BLOCK' -Quiet)
+$savedEAP = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+$p4Result = & git -C $root commit -m "test: hook validation" 2>&1
+$ErrorActionPreference = $savedEAP
+$p4ResultStr = $p4Result | Out-String
+$p4hasBlock = $p4ResultStr.Contains('BLOCK')
 if ($p4hasBlock) {
     Record "P.4" "Pre-commit 钩子生效" "PASS" "Hook 拦截成功"
     $blockerPass++

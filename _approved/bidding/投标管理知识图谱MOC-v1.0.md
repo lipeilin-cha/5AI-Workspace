@@ -1,21 +1,21 @@
----
+﻿---
 type: moc
 domain: bidding
 title: 招投标业务入口MOC-v1.0
 tags: [moc, bidding]
 status: "staging"
 relates_core:
-  - "📜 治理中枢 MOC"
+  - "治理中枢 MOC"
   - "wiki/maps/招投标知识图谱运维MOC.md"
 relates_core_strength: "strong"
 relates:
-  - "📜 治理中枢 MOC"
+  - "治理中枢 MOC"
   - "wiki/maps/招投标知识图谱运维MOC.md"
   - "00_知识库宪法"
 ---
 # 招投标业务入口 MOC-v1.0
 
-> 📜 上位法：[[📜 治理中枢 MOC]] | 📊 运维看板：[[招投标知识图谱运维MOC]]
+> 📜 上位法：[[治理中枢 MOC]] | 📊 运维看板：[[招投标知识图谱运维MOC]]
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
 
@@ -103,4 +103,5 @@ relates:
 - [[投标逃生舱手册]] — 系统故障应急预案
 - [[投标风险评估模型]] — 风险评估
 - [[FAQ]] — 常见问答
+
 
