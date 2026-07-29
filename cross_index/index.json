@@ -1,2407 +1,2422 @@
 {
   "_approved\\README.md": {
-    "size": 430,
-    "mtime": "2026-07-29T11:25:46.453651",
-    "keywords": []
-  },
-  "_approved\\bidding\\投标流程-制度法规桥接表-v1.0.md": {
-    "size": 8267,
-    "mtime": "2026-07-29T11:25:46.454651",
-    "keywords": []
-  },
-  "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md": {
-    "size": 3743,
-    "mtime": "2026-07-29T11:25:46.454651",
-    "keywords": []
+    "title": "README",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\redirect.md": {
-    "size": 566,
-    "mtime": "2026-07-29T11:25:46.455644",
-    "keywords": []
+    "title": "redirect",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\六阶段投标流程SOP.md": {
-    "size": 2247,
-    "mtime": "2026-07-29T11:25:46.456651",
-    "keywords": []
+    "title": "六阶段投标流程SOP",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\历史投标索引.md": {
-    "size": 3857,
-    "mtime": "2026-07-29T11:25:46.456651",
-    "keywords": []
+    "title": "历史投标索引",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\商机品类匹配.md": {
-    "size": 7279,
-    "mtime": "2026-07-29T11:25:46.457651",
-    "keywords": []
+    "title": "商机品类匹配",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\投标管理工作区管理规则-v1.0.md": {
-    "size": 8255,
-    "mtime": "2026-07-29T11:25:46.458651",
-    "keywords": []
+    "title": "投标管理工作区管理规则-v1.0",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\投标能力矩阵.md": {
-    "size": 2042,
-    "mtime": "2026-07-29T11:25:46.458651",
-    "keywords": []
+    "title": "投标能力矩阵",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\投标逃生舱手册.md": {
-    "size": 3552,
-    "mtime": "2026-07-29T11:25:46.459652",
-    "keywords": []
+    "title": "投标逃生舱手册",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\招标信息源清单.md": {
-    "size": 2789,
-    "mtime": "2026-07-29T11:25:46.459652",
-    "keywords": []
+    "title": "招标信息源清单",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\术语与定义.md": {
-    "size": 1271,
-    "mtime": "2026-07-29T11:25:46.460651",
-    "keywords": []
+    "title": "术语与定义",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\资质证书_标准清单.md": {
-    "size": 2140,
-    "mtime": "2026-07-26T12:03:15.021082",
-    "keywords": []
+    "title": "资质证书_标准清单",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\资质证书库.md": {
-    "size": 813,
-    "mtime": "2026-07-26T12:03:15.022082",
-    "keywords": []
+    "title": "资质证书库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\资质证书管理.md": {
-    "size": 1304,
-    "mtime": "2026-07-26T12:03:15.023067",
-    "keywords": []
+    "title": "资质证书管理",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\01_基础库\\资质证书自动预警系统.md": {
-    "size": 1150,
-    "mtime": "2026-07-26T12:03:15.023067",
-    "keywords": []
+    "title": "资质证书自动预警系统",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\redirect.md": {
-    "size": 528,
-    "mtime": "2026-07-29T11:25:46.461651",
-    "keywords": []
+    "title": "redirect",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\redirect_预警系统.md": {
-    "size": 604,
-    "mtime": "2026-07-29T11:25:46.462651",
-    "keywords": []
+    "title": "redirect_预警系统",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\中标概率评估模型.md": {
-    "size": 1713,
-    "mtime": "2026-07-29T11:25:46.462651",
-    "keywords": []
+    "title": "中标概率评估模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\中标趋势预测模型.md": {
-    "size": 1299,
-    "mtime": "2026-07-29T11:25:46.463651",
-    "keywords": []
+    "title": "中标趋势预测模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\历史中标价格趋势模型.md": {
-    "size": 4177,
-    "mtime": "2026-07-29T11:25:46.463651",
-    "keywords": []
+    "title": "历史中标价格趋势模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\围标检测规则与案例.md": {
-    "size": 6240,
-    "mtime": "2026-07-29T11:25:46.464651",
-    "keywords": []
+    "title": "围标检测规则与案例",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\废标条款清单.md": {
-    "size": 9422,
-    "mtime": "2026-07-29T11:25:46.465644",
-    "keywords": []
+    "title": "废标条款清单",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\投标决策树.md": {
-    "size": 1477,
-    "mtime": "2026-07-29T11:25:46.465644",
-    "keywords": []
+    "title": "投标决策树",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\投标决策模型.md": {
-    "size": 2561,
-    "mtime": "2026-07-29T11:25:46.466644",
-    "keywords": []
+    "title": "投标决策模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\投标报价决策模型.md": {
-    "size": 7823,
-    "mtime": "2026-07-29T11:25:46.466644",
-    "keywords": []
+    "title": "投标报价决策模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\投标风险评估模型.md": {
-    "size": 9934,
-    "mtime": "2026-07-29T11:25:46.467651",
-    "keywords": []
+    "title": "投标风险评估模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\招标投标法律要点速查.md": {
-    "size": 4877,
-    "mtime": "2026-07-29T11:25:46.468651",
-    "keywords": []
+    "title": "招标投标法律要点速查",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\招标文件解析-智能综合结论模板.md": {
-    "size": 3278,
-    "mtime": "2026-07-29T11:25:46.468651",
-    "keywords": []
+    "title": "招标文件解析-智能综合结论模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\招标文件解析-老板核验清单模板.md": {
-    "size": 3106,
-    "mtime": "2026-07-29T11:25:46.469651",
-    "keywords": []
+    "title": "招标文件解析-老板核验清单模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\智能标书辅助系统.md": {
-    "size": 1293,
-    "mtime": "2026-07-29T11:25:46.469651",
-    "keywords": []
+    "title": "智能标书辅助系统",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\标书交叉校验规则库.md": {
-    "size": 3918,
-    "mtime": "2026-07-29T11:25:46.470651",
-    "keywords": []
+    "title": "标书交叉校验规则库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\标书提交前全面检查清单模板.md": {
-    "size": 5059,
-    "mtime": "2026-07-29T11:25:46.470651",
-    "keywords": []
+    "title": "标书提交前全面检查清单模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\标书提交前合规审查引擎.md": {
-    "size": 5842,
-    "mtime": "2026-07-29T11:25:46.471651",
-    "keywords": []
+    "title": "标书提交前合规审查引擎",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\标书编制标准.md": {
-    "size": 1844,
-    "mtime": "2026-07-29T11:25:46.472651",
-    "keywords": []
+    "title": "标书编制标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\标书自我检查与风险防控引擎.md": {
-    "size": 28847,
-    "mtime": "2026-07-29T11:25:46.472651",
-    "keywords": []
+    "title": "标书自我检查与风险防控引擎",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\标前评分与策略分析引擎.md": {
-    "size": 6319,
-    "mtime": "2026-07-29T11:25:46.473651",
-    "keywords": []
+    "title": "标前评分与策略分析引擎",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\河北省双盲评审规则.md": {
-    "size": 4041,
-    "mtime": "2026-07-29T11:25:46.474651",
-    "keywords": []
+    "title": "河北省双盲评审规则",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\竞争对手情报分析模板.md": {
-    "size": 2033,
-    "mtime": "2026-07-29T11:25:46.474651",
-    "keywords": []
+    "title": "竞争对手情报分析模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\竞争对手自动监测系统.md": {
-    "size": 1200,
-    "mtime": "2026-07-29T11:25:46.475651",
-    "keywords": []
+    "title": "竞争对手自动监测系统",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\02_规则库\\评标办法解析.md": {
-    "size": 2202,
-    "mtime": "2026-07-29T11:25:46.475651",
-    "keywords": []
+    "title": "评标办法解析",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\03_经验库\\FAQ.md": {
-    "size": 1588,
-    "mtime": "2026-07-29T11:25:46.476651",
-    "keywords": []
+    "title": "FAQ",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\03_经验库\\中标分析库.md": {
-    "size": 1112,
-    "mtime": "2026-07-29T11:25:46.477651",
-    "keywords": []
+    "title": "中标分析库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\03_经验库\\中标数据分析库.md": {
-    "size": 11685,
-    "mtime": "2026-07-29T11:25:46.477651",
-    "keywords": []
+    "title": "中标数据分析库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\03_经验库\\失标教训库.md": {
-    "size": 11957,
-    "mtime": "2026-07-29T11:25:46.478651",
-    "keywords": []
+    "title": "失标教训库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\03_经验库\\废标真实案例库.md": {
-    "size": 1239,
-    "mtime": "2026-07-29T11:25:46.478651",
-    "keywords": []
+    "title": "废标真实案例库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\03_经验库\\投标复盘模板.md": {
-    "size": 2021,
-    "mtime": "2026-07-29T11:25:46.479651",
-    "keywords": []
+    "title": "投标复盘模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\03_经验库\\投标常见问题与对策.md": {
-    "size": 1785,
-    "mtime": "2026-07-29T11:25:46.479651",
-    "keywords": []
+    "title": "投标常见问题与对策",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\03_经验库\\投标急救措施库.md": {
-    "size": 2635,
-    "mtime": "2026-07-29T11:25:46.480651",
-    "keywords": []
+    "title": "投标急救措施库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\03_经验库\\投标案例库.md": {
-    "size": 848,
-    "mtime": "2026-07-29T11:25:46.480651",
-    "keywords": []
+    "title": "投标案例库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\03_经验库\\招标文件陷阱识别库.md": {
-    "size": 2023,
-    "mtime": "2026-07-29T11:25:46.481644",
-    "keywords": []
+    "title": "招标文件陷阱识别库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\04_模板\\商务偏离表模板.md": {
-    "size": 1248,
-    "mtime": "2026-07-29T11:25:46.482644",
-    "keywords": []
+    "title": "商务偏离表模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\04_模板\\技术方案框架模板.md": {
-    "size": 1608,
-    "mtime": "2026-07-29T11:25:46.482644",
-    "keywords": []
+    "title": "技术方案框架模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\04_模板\\标书封面与目录模板.md": {
-    "size": 1475,
-    "mtime": "2026-07-29T11:25:46.483651",
-    "keywords": []
+    "title": "标书封面与目录模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\bidding\\05_制度法规\\中华人民共和国招标投标法.md": {
-    "size": 23204,
-    "mtime": "2026-07-29T11:25:46.484652",
-    "keywords": []
+    "title": "中华人民共和国招标投标法",
+    "type": "doc",
+    "status": "active"
   },
-  "_approved\\contract_mgmt\\KNOWLEDGE.md": {
-    "size": 4609,
-    "mtime": "2026-07-28T15:15:27.543895",
-    "keywords": []
+  "_approved\\bidding\\投标流程-制度法规桥接表-v1.0.md": {
+    "title": "投标流程-制度法规桥接表-v1.0",
+    "type": "doc",
+    "status": "active"
   },
-  "_approved\\contract_mgmt\\合同审核-制度法规桥接表-v1.0.md": {
-    "size": 7748,
-    "mtime": "2026-07-29T11:25:46.485651",
-    "keywords": []
-  },
-  "_approved\\contract_mgmt\\合同管理知识图谱MOC-v1.0.md": {
-    "size": 4717,
-    "mtime": "2026-07-29T11:25:46.485651",
-    "keywords": []
+  "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md": {
+    "title": "投标管理知识图谱MOC-v1.0",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\01_基础库\\redirect.md": {
-    "size": 572,
-    "mtime": "2026-07-29T11:25:46.486651",
-    "keywords": []
+    "title": "redirect",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\01_基础库\\七阶段流程SOP.md": {
-    "size": 3924,
-    "mtime": "2026-07-29T11:25:46.487651",
-    "keywords": []
+    "title": "七阶段流程SOP",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\01_基础库\\合同分类与模板映射.md": {
-    "size": 3383,
-    "mtime": "2026-07-29T11:25:46.487651",
-    "keywords": []
+    "title": "合同分类与模板映射",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\01_基础库\\合同台账字段定义.md": {
-    "size": 2815,
-    "mtime": "2026-07-29T11:25:46.488651",
-    "keywords": []
+    "title": "合同台账字段定义",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\01_基础库\\合同编码体系.md": {
-    "size": 2050,
-    "mtime": "2026-07-29T11:25:46.488651",
-    "keywords": []
+    "title": "合同编码体系",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\01_基础库\\术语与定义.md": {
-    "size": 2574,
-    "mtime": "2026-07-29T11:25:46.489651",
-    "keywords": []
+    "title": "术语与定义",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\合同审核合规审查引擎.md": {
-    "size": 4985,
-    "mtime": "2026-07-29T11:25:46.489651",
-    "keywords": []
+    "title": "合同审核合规审查引擎",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\合同风险评估模型.md": {
-    "size": 3930,
-    "mtime": "2026-07-29T11:25:46.490651",
-    "keywords": []
-  },
-  "_approved\\contract_mgmt\\02_规则库\\风险矩阵.md": {
-    "size": 2991,
-    "mtime": "2026-07-29T11:25:46.491651",
-    "keywords": []
+    "title": "合同风险评估模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md": {
-    "size": 8853,
-    "mtime": "2026-07-29T11:25:46.491651",
-    "keywords": []
+    "title": "01-物资采购审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\02-设备采购审核标准.md": {
-    "size": 8851,
-    "mtime": "2026-07-29T11:25:46.492651",
-    "keywords": []
+    "title": "02-设备采购审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\03-设备维修审核标准.md": {
-    "size": 8542,
-    "mtime": "2026-07-29T11:25:46.492651",
-    "keywords": []
+    "title": "03-设备维修审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\04-零星工程维修审核标准.md": {
-    "size": 8837,
-    "mtime": "2026-07-29T11:25:46.493651",
-    "keywords": []
+    "title": "04-零星工程维修审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\05-检测技术服务审核标准.md": {
-    "size": 8042,
-    "mtime": "2026-07-29T11:25:46.494651",
-    "keywords": []
+    "title": "05-检测技术服务审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\06-运输服务审核标准.md": {
-    "size": 8302,
-    "mtime": "2026-07-29T11:25:46.494651",
-    "keywords": []
+    "title": "06-运输服务审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\07-处置服务审核标准.md": {
-    "size": 8937,
-    "mtime": "2026-07-29T11:25:46.495651",
-    "keywords": []
+    "title": "07-处置服务审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\08-劳务服务审核标准.md": {
-    "size": 9022,
-    "mtime": "2026-07-29T11:25:46.495651",
-    "keywords": []
+    "title": "08-劳务服务审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md": {
-    "size": 7715,
-    "mtime": "2026-07-29T11:25:46.496651",
-    "keywords": []
+    "title": "09-劳务派遣审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md": {
-    "size": 7777,
-    "mtime": "2026-07-29T11:25:46.497644",
-    "keywords": []
+    "title": "10-房屋土地租赁审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md": {
-    "size": 8848,
-    "mtime": "2026-07-29T11:25:46.497644",
-    "keywords": []
+    "title": "11-车辆设备租赁审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\12-物业服务审核标准.md": {
-    "size": 8779,
-    "mtime": "2026-07-29T11:25:46.498643",
-    "keywords": []
+    "title": "12-物业服务审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\13-技术服务审核标准.md": {
-    "size": 8587,
-    "mtime": "2026-07-29T11:25:46.499647",
-    "keywords": []
+    "title": "13-技术服务审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md": {
-    "size": 8646,
-    "mtime": "2026-07-29T11:25:46.499647",
-    "keywords": []
+    "title": "14-保险合同审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\15-专业服务审核标准.md": {
-    "size": 8696,
-    "mtime": "2026-07-29T11:25:46.500644",
-    "keywords": []
+    "title": "15-专业服务审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md": {
-    "size": 8644,
-    "mtime": "2026-07-29T11:25:46.500644",
-    "keywords": []
+    "title": "16-综合采购审核标准",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\contract_mgmt\\02_规则库\\审核标准\\17-安全生产管理协议审核标准.md": {
+    "title": "17-安全生产管理协议审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\合同法律定性对照表.md": {
-    "size": 2908,
-    "mtime": "2026-07-29T11:25:46.501644",
-    "keywords": []
+    "title": "合同法律定性对照表",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\安全生产管理协议审核标准.md": {
-    "size": 6991,
-    "mtime": "2026-07-29T11:25:46.502643",
-    "keywords": []
+    "title": "安全生产管理协议审核标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\审核要点总览.md": {
-    "size": 4740,
-    "mtime": "2026-07-29T11:25:46.502643",
-    "keywords": []
+    "title": "审核要点总览",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\contract_mgmt\\02_规则库\\审核标准\\审核要点补充-制度对照与法律风险-v1.1.md": {
+    "title": "审核要点补充-制度对照与法律风险-v1.1",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\致命红线清单.md": {
-    "size": 51862,
-    "mtime": "2026-07-29T11:25:46.503644",
-    "keywords": []
+    "title": "致命红线清单",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\审核标准\\附件完整性检查清单.md": {
-    "size": 5804,
-    "mtime": "2026-07-29T11:25:46.504644",
-    "keywords": []
+    "title": "附件完整性检查清单",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\法规库\\公司内部管理办法.md": {
-    "size": 3439,
-    "mtime": "2026-07-29T11:25:46.505644",
-    "keywords": []
+    "title": "公司内部管理办法",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\法规库\\合同法律风险防范手册.md": {
-    "size": 7221,
-    "mtime": "2026-07-29T11:25:46.506644",
-    "keywords": []
+    "title": "合同法律风险防范手册",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\法规库\\核心法规要点.md": {
-    "size": 47386,
-    "mtime": "2026-07-29T11:25:46.507643",
-    "keywords": []
+    "title": "核心法规要点",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\02_规则库\\法规库\\法规索引.md": {
-    "size": 3190,
-    "mtime": "2026-07-29T11:25:46.507643",
-    "keywords": []
+    "title": "法规索引",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\contract_mgmt\\02_规则库\\风险矩阵.md": {
+    "title": "风险矩阵",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\00_合同编制工作台.md": {
-    "size": 39948,
-    "mtime": "2026-07-29T11:25:46.508644",
-    "keywords": []
-  },
-  "_approved\\contract_mgmt\\03_合同模板\\制式合同编制工作手册.md": {
-    "size": 24356,
-    "mtime": "2026-07-28T15:16:35.051234",
-    "keywords": []
+    "title": "00_合同编制工作台",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\01-物资采购合同（制式版）.md": {
-    "size": 36193,
-    "mtime": "2026-07-28T17:17:55.491793",
-    "keywords": []
+    "title": "01-物资采购合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\合同使用说明.md": {
-    "size": 12604,
-    "mtime": "2026-07-28T14:25:55.871063",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\附件一-标的物清单（制式版）.md": {
-    "size": 2051,
-    "mtime": "2026-07-26T14:32:13.023999",
-    "keywords": []
+    "title": "附件一-标的物清单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\附件三-任务单（制式版）.md": {
-    "size": 1879,
-    "mtime": "2026-07-26T14:32:13.024999",
-    "keywords": []
+    "title": "附件三-任务单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\附件二-结算单（制式版）.md": {
-    "size": 1401,
-    "mtime": "2026-07-26T14:32:13.024999",
-    "keywords": []
+    "title": "附件二-结算单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\附件四-验收单（制式版）.md": {
-    "size": 2225,
-    "mtime": "2026-07-26T14:32:13.026003",
-    "keywords": []
+    "title": "附件四-验收单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\示例版\\01-物资采购合同（示例版）.md": {
-    "size": 36395,
-    "mtime": "2026-07-28T17:17:55.493795",
-    "keywords": []
+    "title": "01-物资采购合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\示例版\\附件一-标的物清单（示例版）.md": {
-    "size": 2549,
-    "mtime": "2026-07-26T14:32:13.027003",
-    "keywords": []
+    "title": "附件一-标的物清单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\示例版\\附件三-任务单（示例版）.md": {
-    "size": 2140,
-    "mtime": "2026-07-26T14:32:13.028004",
-    "keywords": []
+    "title": "附件三-任务单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\示例版\\附件二-结算单（示例版）.md": {
-    "size": 1754,
-    "mtime": "2026-07-26T14:32:13.028004",
-    "keywords": []
+    "title": "附件二-结算单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\01-物资采购合同\\示例版\\附件四-验收单（示例版）.md": {
-    "size": 2583,
-    "mtime": "2026-07-26T14:32:13.029000",
-    "keywords": []
+    "title": "附件四-验收单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\02-设备采购合同（制式版）.md": {
-    "size": 45859,
-    "mtime": "2026-07-28T17:17:55.494796",
-    "keywords": []
+    "title": "02-设备采购合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\合同使用说明.md": {
-    "size": 8488,
-    "mtime": "2026-07-28T15:16:35.056234",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件一-设备清单及报价（制式版）.md": {
-    "size": 1437,
-    "mtime": "2026-07-28T14:33:18.616742",
-    "keywords": []
+    "title": "附件一-设备清单及报价（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件三-备品备件清单（制式版）.md": {
-    "size": 1374,
-    "mtime": "2026-07-28T14:33:18.617742",
-    "keywords": []
+    "title": "附件三-备品备件清单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件二-设备技术规格书（制式版）.md": {
-    "size": 2452,
-    "mtime": "2026-07-28T14:33:18.617742",
-    "keywords": []
+    "title": "附件二-设备技术规格书（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件五-设备验收单（制式版）.md": {
-    "size": 4059,
-    "mtime": "2026-07-28T14:33:18.618741",
-    "keywords": []
+    "title": "附件五-设备验收单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件六-培训计划与售后服务承诺书（制式版）.md": {
-    "size": 3007,
-    "mtime": "2026-07-28T14:33:18.619741",
-    "keywords": []
+    "title": "附件六-培训计划与售后服务承诺书（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件四-安装调试方案（制式版）.md": {
-    "size": 2770,
-    "mtime": "2026-07-28T14:33:18.620741",
-    "keywords": []
+    "title": "附件四-安装调试方案（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\02-设备采购合同（示例版）.md": {
-    "size": 46658,
-    "mtime": "2026-07-28T17:17:55.495795",
-    "keywords": []
+    "title": "02-设备采购合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件一-设备清单及报价（示例版）.md": {
-    "size": 1763,
-    "mtime": "2026-07-28T14:33:18.621741",
-    "keywords": []
+    "title": "附件一-设备清单及报价（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件三-备品备件清单（示例版）.md": {
-    "size": 1547,
-    "mtime": "2026-07-28T14:33:18.622741",
-    "keywords": []
+    "title": "附件三-备品备件清单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件二-设备技术规格书（示例版）.md": {
-    "size": 3080,
-    "mtime": "2026-07-28T14:33:18.622741",
-    "keywords": []
+    "title": "附件二-设备技术规格书（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件五-设备验收单（示例版）.md": {
-    "size": 4588,
-    "mtime": "2026-07-28T14:33:18.623741",
-    "keywords": []
+    "title": "附件五-设备验收单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件六-培训计划与售后服务承诺书（示例版）.md": {
-    "size": 3232,
-    "mtime": "2026-07-28T14:33:18.624741",
-    "keywords": []
+    "title": "附件六-培训计划与售后服务承诺书（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件四-安装调试方案（示例版）.md": {
-    "size": 3824,
-    "mtime": "2026-07-28T14:33:18.624741",
-    "keywords": []
+    "title": "附件四-安装调试方案（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\03-设备维修合同（制式版）.md": {
-    "size": 41410,
-    "mtime": "2026-07-28T17:17:55.497796",
-    "keywords": []
+    "title": "03-设备维修合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\合同使用说明.md": {
-    "size": 6058,
-    "mtime": "2026-07-28T14:25:55.879063",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件一-维修设备清单（含备件报价）.md": {
-    "size": 3231,
-    "mtime": "2026-07-26T14:32:13.041999",
-    "keywords": []
+    "title": "附件一-维修设备清单（含备件报价）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件七-巡检计划表与故障响应矩阵.md": {
-    "size": 7874,
-    "mtime": "2026-07-28T14:25:55.880063",
-    "keywords": []
+    "title": "附件七-巡检计划表与故障响应矩阵",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件三-维修进度计划.md": {
-    "size": 2979,
-    "mtime": "2026-07-26T14:32:13.042998",
-    "keywords": []
+    "title": "附件三-维修进度计划",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件二-维修范围与技术标准.md": {
-    "size": 3905,
-    "mtime": "2026-07-26T14:32:13.043998",
-    "keywords": []
+    "title": "附件二-维修范围与技术标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件五-安全生产管理协议.md": {
-    "size": 5231,
-    "mtime": "2026-07-26T14:32:13.043998",
-    "keywords": []
+    "title": "附件五-安全生产管理协议",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件八-维修验收单.md": {
-    "size": 3489,
-    "mtime": "2026-07-26T14:32:13.044997",
-    "keywords": []
+    "title": "附件八-维修验收单",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件六-有限空间作业方案.md": {
-    "size": 5887,
-    "mtime": "2026-07-26T14:32:13.044997",
-    "keywords": []
+    "title": "附件六-有限空间作业方案",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件四-验收标准.md": {
-    "size": 4124,
-    "mtime": "2026-07-28T17:15:56.185341",
-    "keywords": []
+    "title": "附件四-验收标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\03-设备维修合同（示例版）.md": {
-    "size": 13974,
-    "mtime": "2026-07-28T17:17:55.498795",
-    "keywords": []
+    "title": "03-设备维修合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件一-维修设备清单（示例版）.md": {
-    "size": 3924,
-    "mtime": "2026-07-26T14:32:13.048001",
-    "keywords": []
+    "title": "附件一-维修设备清单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件七-巡检计划表与故障响应矩阵（示例版）.md": {
-    "size": 4514,
-    "mtime": "2026-07-26T14:32:13.048001",
-    "keywords": []
+    "title": "附件七-巡检计划表与故障响应矩阵（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件三-维修进度计划（示例版）.md": {
-    "size": 2185,
-    "mtime": "2026-07-26T14:32:13.049048",
-    "keywords": []
+    "title": "附件三-维修进度计划（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件二-维修范围与技术标准（示例版）.md": {
-    "size": 2893,
-    "mtime": "2026-07-26T14:32:13.049048",
-    "keywords": []
+    "title": "附件二-维修范围与技术标准（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件五-安全生产管理协议（示例版）.md": {
-    "size": 2258,
-    "mtime": "2026-07-28T10:00:24.366205",
-    "keywords": []
+    "title": "附件五-安全生产管理协议（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件八-维修验收单（示例版）.md": {
-    "size": 1343,
-    "mtime": "2026-07-26T14:32:13.050000",
-    "keywords": []
+    "title": "附件八-维修验收单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件六-有限空间作业方案（示例版）.md": {
-    "size": 6061,
-    "mtime": "2026-07-28T14:25:55.884063",
-    "keywords": []
+    "title": "附件六-有限空间作业方案（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件四-验收标准（示例版）.md": {
-    "size": 2136,
-    "mtime": "2026-07-26T14:32:13.051000",
-    "keywords": []
+    "title": "附件四-验收标准（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\04-零星工程维修合同（制式版）.md": {
-    "size": 40284,
-    "mtime": "2026-07-28T17:17:55.499795",
-    "keywords": []
+    "title": "04-零星工程维修合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\合同使用说明.md": {
-    "size": 8074,
-    "mtime": "2026-07-28T15:16:35.066233",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件一-维修工程清单及单价（制式版）.md": {
-    "size": 7461,
-    "mtime": "2026-07-28T14:33:18.641741",
-    "keywords": []
+    "title": "附件一-维修工程清单及单价（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件七-有限空间作业专项方案（制式版）.md": {
-    "size": 8027,
-    "mtime": "2026-07-28T15:16:35.067234",
-    "keywords": []
+    "title": "附件七-有限空间作业专项方案（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件三-安全文明施工协议（制式版）.md": {
-    "size": 9233,
-    "mtime": "2026-07-28T15:16:35.068236",
-    "keywords": []
+    "title": "附件三-安全文明施工协议（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件二-技术标准与验收规范（制式版）.md": {
-    "size": 6678,
-    "mtime": "2026-07-28T14:33:18.643742",
-    "keywords": []
+    "title": "附件二-技术标准与验收规范（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件五-施工任务单（制式版）.md": {
-    "size": 3691,
-    "mtime": "2026-07-28T14:33:18.644742",
-    "keywords": []
+    "title": "附件五-施工任务单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件六-工程量确认单（制式版）.md": {
-    "size": 4264,
-    "mtime": "2026-07-28T14:33:18.645741",
-    "keywords": []
+    "title": "附件六-工程量确认单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件四-工程质量保修书（制式版）.md": {
-    "size": 4190,
-    "mtime": "2026-07-28T14:33:18.645741",
-    "keywords": []
+    "title": "附件四-工程质量保修书（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\04-零星工程维修合同（示例版）.md": {
-    "size": 5209,
-    "mtime": "2026-07-28T17:17:55.500795",
-    "keywords": []
+    "title": "04-零星工程维修合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件一-维修工程清单及单价（示例版）.md": {
-    "size": 5457,
-    "mtime": "2026-07-28T14:33:18.647741",
-    "keywords": []
+    "title": "附件一-维修工程清单及单价（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件七-有限空间作业专项方案（示例版）.md": {
-    "size": 6225,
-    "mtime": "2026-07-28T14:33:18.648741",
-    "keywords": []
+    "title": "附件七-有限空间作业专项方案（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件三-安全文明施工协议（示例版）.md": {
-    "size": 2419,
-    "mtime": "2026-07-28T14:33:18.648741",
-    "keywords": []
+    "title": "附件三-安全文明施工协议（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件二-技术标准与验收规范（示例版）.md": {
-    "size": 3893,
-    "mtime": "2026-07-28T14:33:18.649741",
-    "keywords": []
+    "title": "附件二-技术标准与验收规范（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件五-施工任务单（示例版）.md": {
-    "size": 4199,
-    "mtime": "2026-07-28T14:33:18.649741",
-    "keywords": []
+    "title": "附件五-施工任务单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件六-工程量确认单（示例版）.md": {
-    "size": 3642,
-    "mtime": "2026-07-28T14:33:18.650741",
-    "keywords": []
+    "title": "附件六-工程量确认单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件四-工程质量保修书（示例版）.md": {
-    "size": 1510,
-    "mtime": "2026-07-28T14:33:18.651742",
-    "keywords": []
+    "title": "附件四-工程质量保修书（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\05-检测技术服务合同（制式版）.md": {
-    "size": 22371,
-    "mtime": "2026-07-28T17:17:55.501793",
-    "keywords": []
+    "title": "05-检测技术服务合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\合同使用说明.md": {
-    "size": 8008,
-    "mtime": "2026-07-28T15:16:35.072246",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件一-检测项目清单及单价（制式版）.md": {
-    "size": 1639,
-    "mtime": "2026-07-28T14:33:18.653741",
-    "keywords": []
+    "title": "附件一-检测项目清单及单价（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件三-检测报告模板（制式版）.md": {
-    "size": 3174,
-    "mtime": "2026-07-28T15:16:35.073235",
-    "keywords": []
+    "title": "附件三-检测报告模板（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件二-检测标准与方法（制式版）.md": {
-    "size": 1195,
-    "mtime": "2026-07-28T14:33:18.654742",
-    "keywords": []
+    "title": "附件二-检测标准与方法（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件五-在线监测设备清单及运维要求（制式版）.md": {
-    "size": 2515,
-    "mtime": "2026-07-28T14:33:18.655741",
-    "keywords": []
+    "title": "附件五-在线监测设备清单及运维要求（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件六-结算确认单（制式版）.md": {
-    "size": 2204,
-    "mtime": "2026-07-28T14:33:18.656742",
-    "keywords": []
+    "title": "附件六-结算确认单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件四-检测报告异议处理流程（制式版）.md": {
-    "size": 6072,
-    "mtime": "2026-07-28T15:16:35.074234",
-    "keywords": []
+    "title": "附件四-检测报告异议处理流程（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\05-检测技术服务合同（示例版）.md": {
-    "size": 21570,
-    "mtime": "2026-07-28T17:17:55.501793",
-    "keywords": []
+    "title": "05-检测技术服务合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件一-检测项目清单及单价（示例版）.md": {
-    "size": 1687,
-    "mtime": "2026-07-28T14:33:18.658742",
-    "keywords": []
+    "title": "附件一-检测项目清单及单价（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件三-检测报告模板（示例版）.md": {
-    "size": 3436,
-    "mtime": "2026-07-28T15:16:35.076240",
-    "keywords": []
+    "title": "附件三-检测报告模板（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件二-检测标准与方法（示例版）.md": {
-    "size": 1694,
-    "mtime": "2026-07-28T14:33:18.659743",
-    "keywords": []
+    "title": "附件二-检测标准与方法（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件五-在线监测设备清单及运维要求（示例版）.md": {
-    "size": 3221,
-    "mtime": "2026-07-28T14:33:18.660742",
-    "keywords": []
+    "title": "附件五-在线监测设备清单及运维要求（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件六-结算确认单（示例版）.md": {
-    "size": 2418,
-    "mtime": "2026-07-28T14:33:18.661741",
-    "keywords": []
+    "title": "附件六-结算确认单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件四-检测报告异议处理流程（示例版）.md": {
-    "size": 6070,
-    "mtime": "2026-07-28T15:16:35.077240",
-    "keywords": []
+    "title": "附件四-检测报告异议处理流程（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\06-运输服务合同（制式版）.md": {
-    "size": 21976,
-    "mtime": "2026-07-28T17:17:55.502794",
-    "keywords": []
+    "title": "06-运输服务合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\合同使用说明.md": {
-    "size": 7267,
-    "mtime": "2026-07-28T15:16:35.079234",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件一-运输范围与路线（制式版）.md": {
-    "size": 954,
-    "mtime": "2026-07-28T15:16:35.080235",
-    "keywords": []
+    "title": "附件一-运输范围与路线（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件三-运输交接单（制式版）.md": {
-    "size": 1352,
-    "mtime": "2026-07-28T15:16:35.080235",
-    "keywords": []
+    "title": "附件三-运输交接单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md": {
-    "size": 1160,
-    "mtime": "2026-07-28T15:16:35.081234",
-    "keywords": []
+    "title": "附件二-运输单价及费用说明（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件五-运输质量检查表（制式版）.md": {
-    "size": 1329,
-    "mtime": "2026-07-28T15:16:35.082234",
-    "keywords": []
+    "title": "附件五-运输质量检查表（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件六-结算确认单（制式版）.md": {
-    "size": 1220,
-    "mtime": "2026-07-28T15:16:35.082234",
-    "keywords": []
+    "title": "附件六-结算确认单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md": {
-    "size": 1078,
-    "mtime": "2026-07-28T14:33:18.667741",
-    "keywords": []
+    "title": "附件四-安全生产管理协议（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\06-运输服务合同（示例版）.md": {
-    "size": 17158,
-    "mtime": "2026-07-28T17:17:55.503794",
-    "keywords": []
+    "title": "06-运输服务合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件一-运输范围与路线（示例版）.md": {
-    "size": 1077,
-    "mtime": "2026-07-28T14:33:18.669741",
-    "keywords": []
+    "title": "附件一-运输范围与路线（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件三-运输交接单（示例版）.md": {
-    "size": 1033,
-    "mtime": "2026-07-28T14:33:18.670741",
-    "keywords": []
+    "title": "附件三-运输交接单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件二-运输单价及费用说明（示例版）.md": {
-    "size": 1055,
-    "mtime": "2026-07-28T14:33:18.670741",
-    "keywords": []
+    "title": "附件二-运输单价及费用说明（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件五-运输质量检查表（示例版）.md": {
-    "size": 1091,
-    "mtime": "2026-07-28T14:33:18.671741",
-    "keywords": []
+    "title": "附件五-运输质量检查表（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件六-结算确认单（示例版）.md": {
-    "size": 1113,
-    "mtime": "2026-07-28T14:33:18.671741",
-    "keywords": []
+    "title": "附件六-结算确认单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md": {
-    "size": 927,
-    "mtime": "2026-07-28T14:33:18.672741",
-    "keywords": []
+    "title": "附件四-安全生产管理协议（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\07-处置服务合同（制式版）.md": {
-    "size": 23541,
-    "mtime": "2026-07-28T17:17:55.504794",
-    "keywords": []
+    "title": "07-处置服务合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\合同使用说明.md": {
-    "size": 6628,
-    "mtime": "2026-07-28T15:16:35.086234",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件一-处置单价清单（制式版）.md": {
-    "size": 1921,
-    "mtime": "2026-07-28T15:16:35.086234",
-    "keywords": []
+    "title": "附件一-处置单价清单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件七-处置方资质清单（制式版）.md": {
-    "size": 2483,
-    "mtime": "2026-07-28T15:16:35.087234",
-    "keywords": []
+    "title": "附件七-处置方资质清单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件三-处置物交接单（制式版）.md": {
-    "size": 1760,
-    "mtime": "2026-07-28T15:16:35.088235",
-    "keywords": []
+    "title": "附件三-处置物交接单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件二-技术标准与验收规范（制式版）.md": {
-    "size": 3485,
-    "mtime": "2026-07-28T15:16:35.088235",
-    "keywords": []
+    "title": "附件二-技术标准与验收规范（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件五-有限空间作业方案（制式版）.md": {
-    "size": 2982,
-    "mtime": "2026-07-28T15:16:35.089232",
-    "keywords": []
+    "title": "附件五-有限空间作业方案（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件六-结算确认单（制式版）.md": {
-    "size": 2492,
-    "mtime": "2026-07-28T15:16:35.089232",
-    "keywords": []
+    "title": "附件六-结算确认单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md": {
-    "size": 3272,
-    "mtime": "2026-07-28T15:16:35.090235",
-    "keywords": []
+    "title": "附件四-安全生产管理协议（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\07-处置服务合同（示例版）.md": {
-    "size": 22521,
-    "mtime": "2026-07-28T17:17:55.505794",
-    "keywords": []
+    "title": "07-处置服务合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件一-处置单价清单（示例版）.md": {
-    "size": 1955,
-    "mtime": "2026-07-28T15:16:35.091235",
-    "keywords": []
+    "title": "附件一-处置单价清单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件七-处置方资质清单（示例版）.md": {
-    "size": 3072,
-    "mtime": "2026-07-28T15:16:35.092234",
-    "keywords": []
+    "title": "附件七-处置方资质清单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件三-处置物交接单（示例版）.md": {
-    "size": 2101,
-    "mtime": "2026-07-28T15:16:35.093235",
-    "keywords": []
+    "title": "附件三-处置物交接单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件二-技术标准与验收规范（示例版）.md": {
-    "size": 3371,
-    "mtime": "2026-07-28T15:16:35.094234",
-    "keywords": []
+    "title": "附件二-技术标准与验收规范（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件五-有限空间作业方案（示例版）.md": {
-    "size": 3162,
-    "mtime": "2026-07-28T15:16:35.094234",
-    "keywords": []
+    "title": "附件五-有限空间作业方案（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件六-结算确认单（示例版）.md": {
-    "size": 3734,
-    "mtime": "2026-07-28T15:16:35.095234",
-    "keywords": []
+    "title": "附件六-结算确认单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md": {
-    "size": 3455,
-    "mtime": "2026-07-28T15:16:35.096235",
-    "keywords": []
+    "title": "附件四-安全生产管理协议（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\08-劳务服务合同（制式版）.md": {
-    "size": 20932,
-    "mtime": "2026-07-28T17:17:55.506794",
-    "keywords": []
+    "title": "08-劳务服务合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\合同使用说明.md": {
-    "size": 5072,
-    "mtime": "2026-07-28T15:16:35.097236",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件一-甲方技术规范（制式版）.md": {
-    "size": 954,
-    "mtime": "2026-07-28T15:16:35.098241",
-    "keywords": []
+    "title": "附件一-甲方技术规范（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件三-工作条件与现场配合（制式版）.md": {
-    "size": 1072,
-    "mtime": "2026-07-28T15:16:35.098241",
-    "keywords": []
+    "title": "附件三-工作条件与现场配合（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件二-劳务服务单价明细表（制式版）.md": {
-    "size": 1087,
-    "mtime": "2026-07-28T15:16:35.099239",
-    "keywords": []
+    "title": "附件二-劳务服务单价明细表（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件五-安全生产管理协议（制式版）.md": {
-    "size": 1029,
-    "mtime": "2026-07-28T14:33:18.688741",
-    "keywords": []
+    "title": "附件五-安全生产管理协议（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件六-工作成果验收单（制式版）.md": {
-    "size": 1025,
-    "mtime": "2026-07-28T15:16:35.100232",
-    "keywords": []
+    "title": "附件六-工作成果验收单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件四-特种作业人员证书清单（制式版）.md": {
-    "size": 1021,
-    "mtime": "2026-07-28T15:16:35.100232",
-    "keywords": []
+    "title": "附件四-特种作业人员证书清单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\08-劳务服务合同（示例版）.md": {
-    "size": 19737,
-    "mtime": "2026-07-28T17:17:55.506794",
-    "keywords": []
+    "title": "08-劳务服务合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件一-甲方技术规范（示例版）.md": {
-    "size": 1016,
-    "mtime": "2026-07-28T14:33:18.691741",
-    "keywords": []
+    "title": "附件一-甲方技术规范（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件三-工作条件与现场配合（示例版）.md": {
-    "size": 1119,
-    "mtime": "2026-07-28T14:33:18.692741",
-    "keywords": []
+    "title": "附件三-工作条件与现场配合（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件二-劳务服务单价明细表（示例版）.md": {
-    "size": 881,
-    "mtime": "2026-07-28T14:33:18.693741",
-    "keywords": []
+    "title": "附件二-劳务服务单价明细表（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件五-安全生产管理协议（示例版）.md": {
-    "size": 956,
-    "mtime": "2026-07-28T14:33:18.693741",
-    "keywords": []
+    "title": "附件五-安全生产管理协议（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件六-工作成果验收单（示例版）.md": {
-    "size": 776,
-    "mtime": "2026-07-28T14:33:18.694741",
-    "keywords": []
+    "title": "附件六-工作成果验收单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件四-特种作业人员证书清单（示例版）.md": {
-    "size": 859,
-    "mtime": "2026-07-28T14:33:18.695741",
-    "keywords": []
+    "title": "附件四-特种作业人员证书清单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\09-劳务派遣合同\\制式版\\09-劳务派遣合同（制式版）.md": {
-    "size": 10847,
-    "mtime": "2026-07-28T17:17:55.507794",
-    "keywords": []
+    "title": "09-劳务派遣合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\09-劳务派遣合同\\制式版\\合同使用说明.md": {
-    "size": 4550,
-    "mtime": "2026-07-28T15:16:35.103233",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\09-劳务派遣合同\\制式版\\附件一-派遣岗位说明书（制式版）.md": {
-    "size": 1189,
-    "mtime": "2026-07-28T15:16:35.104235",
-    "keywords": []
+    "title": "附件一-派遣岗位说明书（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\09-劳务派遣合同\\制式版\\附件二-派遣人员名册（制式版）.md": {
-    "size": 1057,
-    "mtime": "2026-07-28T15:16:35.104235",
-    "keywords": []
+    "title": "附件二-派遣人员名册（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\09-劳务派遣合同\\示例版\\09-劳务派遣合同（示例版）.md": {
-    "size": 11349,
-    "mtime": "2026-07-28T17:17:55.508797",
-    "keywords": []
+    "title": "09-劳务派遣合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\09-劳务派遣合同\\示例版\\附件一-派遣岗位说明书（示例版）.md": {
-    "size": 1096,
-    "mtime": "2026-07-28T14:33:18.699741",
-    "keywords": []
+    "title": "附件一-派遣岗位说明书（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\09-劳务派遣合同\\示例版\\附件二-派遣人员名册（示例版）.md": {
-    "size": 1187,
-    "mtime": "2026-07-28T14:33:18.699741",
-    "keywords": []
+    "title": "附件二-派遣人员名册（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\制式版\\10-房屋土地租赁合同（制式版）.md": {
-    "size": 20519,
-    "mtime": "2026-07-28T17:17:55.509796",
-    "keywords": []
+    "title": "10-房屋土地租赁合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\制式版\\合同使用说明.md": {
-    "size": 6837,
-    "mtime": "2026-07-28T14:25:55.922063",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\制式版\\附件一-租赁物交割清单（制式版）.md": {
-    "size": 1375,
-    "mtime": "2026-07-28T14:25:55.922063",
-    "keywords": []
+    "title": "附件一-租赁物交割清单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\制式版\\附件三-产权证明文件（制式版）.md": {
-    "size": 1124,
-    "mtime": "2026-07-28T14:25:55.923064",
-    "keywords": []
+    "title": "附件三-产权证明文件（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\制式版\\附件二-租赁物平面图（制式版）.md": {
-    "size": 934,
-    "mtime": "2026-07-28T14:25:55.924064",
-    "keywords": []
+    "title": "附件二-租赁物平面图（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\示例版\\10-房屋土地租赁合同（示例版）.md": {
-    "size": 16237,
-    "mtime": "2026-07-28T17:17:55.510798",
-    "keywords": []
+    "title": "10-房屋土地租赁合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\示例版\\附件一-租赁物交割清单（示例版）.md": {
-    "size": 1212,
-    "mtime": "2026-07-26T14:32:13.113998",
-    "keywords": []
+    "title": "附件一-租赁物交割清单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\示例版\\附件三-产权证明文件（示例版）.md": {
-    "size": 712,
-    "mtime": "2026-07-26T14:32:13.114998",
-    "keywords": []
+    "title": "附件三-产权证明文件（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\示例版\\附件二-租赁物平面图（示例版）.md": {
-    "size": 700,
-    "mtime": "2026-07-26T14:32:13.114998",
-    "keywords": []
+    "title": "附件二-租赁物平面图（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\11-车辆设备租赁合同（制式版）.md": {
-    "size": 21843,
-    "mtime": "2026-07-28T17:17:55.511795",
-    "keywords": []
+    "title": "11-车辆设备租赁合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\合同使用说明.md": {
-    "size": 5484,
-    "mtime": "2026-07-28T14:25:55.926064",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\附件一-租赁物进退场签认单（制式版）.md": {
-    "size": 1018,
-    "mtime": "2026-07-28T14:25:55.927064",
-    "keywords": []
+    "title": "附件一-租赁物进退场签认单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\附件三-安全生产管理协议（制式版）.md": {
-    "size": 1013,
-    "mtime": "2026-07-26T14:32:13.119000",
-    "keywords": []
+    "title": "附件三-安全生产管理协议（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\附件二-租赁物台班确认单（制式版）.md": {
-    "size": 1113,
-    "mtime": "2026-07-28T14:25:55.928063",
-    "keywords": []
+    "title": "附件二-租赁物台班确认单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\附表一-租赁物丢失损坏赔偿标准（制式版）.md": {
-    "size": 1051,
-    "mtime": "2026-07-28T14:25:55.928063",
-    "keywords": []
+    "title": "附表一-租赁物丢失损坏赔偿标准（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\附表二-租赁物维修标准（制式版）.md": {
-    "size": 1091,
-    "mtime": "2026-07-28T14:25:55.929066",
-    "keywords": []
+    "title": "附表二-租赁物维修标准（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\11-车辆设备租赁合同（示例版）.md": {
-    "size": 19286,
-    "mtime": "2026-07-28T17:17:55.512794",
-    "keywords": []
+    "title": "11-车辆设备租赁合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\附件一-租赁物进退场签认单（示例版）.md": {
-    "size": 791,
-    "mtime": "2026-07-26T14:32:13.121003",
-    "keywords": []
+    "title": "附件一-租赁物进退场签认单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\附件三-安全生产管理协议（示例版）.md": {
-    "size": 865,
-    "mtime": "2026-07-26T14:32:13.122002",
-    "keywords": []
+    "title": "附件三-安全生产管理协议（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\附件二-租赁物台班确认单（示例版）.md": {
-    "size": 876,
-    "mtime": "2026-07-26T14:32:13.122002",
-    "keywords": []
+    "title": "附件二-租赁物台班确认单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\附表一-租赁物丢失损坏赔偿标准（示例版）.md": {
-    "size": 964,
-    "mtime": "2026-07-26T14:32:13.123001",
-    "keywords": []
+    "title": "附表一-租赁物丢失损坏赔偿标准（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\附表二-租赁物维修标准（示例版）.md": {
-    "size": 938,
-    "mtime": "2026-07-26T14:32:13.124003",
-    "keywords": []
+    "title": "附表二-租赁物维修标准（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\12-物业服务合同（制式版）.md": {
-    "size": 12837,
-    "mtime": "2026-07-28T17:17:55.513794",
-    "keywords": []
+    "title": "12-物业服务合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\合同使用说明.md": {
-    "size": 5346,
-    "mtime": "2026-07-28T14:25:55.932064",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\附件一-物业服务标准及质量要求（制式版）.md": {
-    "size": 1379,
-    "mtime": "2026-07-28T14:25:55.932064",
-    "keywords": []
+    "title": "附件一-物业服务标准及质量要求（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\附件三-服务质量考核评分表（制式版）.md": {
-    "size": 1439,
-    "mtime": "2026-07-28T14:25:55.933065",
-    "keywords": []
+    "title": "附件三-服务质量考核评分表（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\附件二-食堂餐饮服务细则（制式版）.md": {
-    "size": 1370,
-    "mtime": "2026-07-28T14:25:55.933065",
-    "keywords": []
+    "title": "附件二-食堂餐饮服务细则（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\附件四-安全及保险要求（制式版）.md": {
-    "size": 1099,
-    "mtime": "2026-07-28T14:25:55.934064",
-    "keywords": []
+    "title": "附件四-安全及保险要求（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\示例版\\12-物业服务合同（示例版）.md": {
-    "size": 13656,
-    "mtime": "2026-07-28T17:17:55.514794",
-    "keywords": []
+    "title": "12-物业服务合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\示例版\\附件一-物业服务标准及质量要求（示例版）.md": {
-    "size": 1788,
-    "mtime": "2026-07-26T14:32:13.130997",
-    "keywords": []
+    "title": "附件一-物业服务标准及质量要求（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\示例版\\附件三-服务质量考核评分表（示例版）.md": {
-    "size": 1547,
-    "mtime": "2026-07-26T14:32:13.130997",
-    "keywords": []
+    "title": "附件三-服务质量考核评分表（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\示例版\\附件二-食堂餐饮服务细则（示例版）.md": {
-    "size": 1450,
-    "mtime": "2026-07-26T14:32:13.131997",
-    "keywords": []
+    "title": "附件二-食堂餐饮服务细则（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\12-物业服务合同\\示例版\\附件四-安全及保险要求（示例版）.md": {
-    "size": 1084,
-    "mtime": "2026-07-26T14:32:13.131997",
-    "keywords": []
+    "title": "附件四-安全及保险要求（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\13-技术服务合同（制式版）.md": {
-    "size": 13697,
-    "mtime": "2026-07-28T17:17:55.514794",
-    "keywords": []
+    "title": "13-技术服务合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\合同使用说明.md": {
-    "size": 5504,
-    "mtime": "2026-07-28T14:25:55.937064",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\附件一-服务水平协议SLA（制式版）.md": {
-    "size": 1521,
-    "mtime": "2026-07-28T14:25:55.937064",
-    "keywords": []
+    "title": "附件一-服务水平协议SLA（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md": {
-    "size": 1153,
-    "mtime": "2026-07-28T14:25:55.938063",
-    "keywords": []
+    "title": "附件三-验收标准及流程（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\附件二-技术需求说明书（制式版）.md": {
-    "size": 1044,
-    "mtime": "2026-07-28T14:25:55.939063",
-    "keywords": []
+    "title": "附件二-技术需求说明书（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\附件四-知识产权及数据安全条款（制式版）.md": {
-    "size": 1466,
-    "mtime": "2026-07-28T14:25:55.939063",
-    "keywords": []
+    "title": "附件四-知识产权及数据安全条款（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\示例版\\13-技术服务合同（示例版）.md": {
-    "size": 15253,
-    "mtime": "2026-07-28T17:17:55.515794",
-    "keywords": []
+    "title": "13-技术服务合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\示例版\\附件一-服务水平协议SLA（示例版）.md": {
-    "size": 1586,
-    "mtime": "2026-07-26T14:32:13.138002",
-    "keywords": []
+    "title": "附件一-服务水平协议SLA（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\示例版\\附件三-验收标准及流程（示例版）.md": {
-    "size": 1374,
-    "mtime": "2026-07-26T14:32:13.138002",
-    "keywords": []
+    "title": "附件三-验收标准及流程（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\示例版\\附件二-技术需求说明书（示例版）.md": {
-    "size": 1584,
-    "mtime": "2026-07-26T14:32:13.138998",
-    "keywords": []
+    "title": "附件二-技术需求说明书（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\13-技术服务合同\\示例版\\附件四-知识产权及数据安全条款（示例版）.md": {
-    "size": 1236,
-    "mtime": "2026-07-26T14:32:13.138998",
-    "keywords": []
+    "title": "附件四-知识产权及数据安全条款（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\14-保险合同（制式版）.md": {
-    "size": 14779,
-    "mtime": "2026-07-28T17:17:55.516793",
-    "keywords": []
+    "title": "14-保险合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\合同使用说明.md": {
-    "size": 5537,
-    "mtime": "2026-07-28T14:25:55.942063",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\附件一-保险条款（制式版）.md": {
-    "size": 631,
-    "mtime": "2026-07-26T14:32:13.142000",
-    "keywords": []
+    "title": "附件一-保险条款（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\附件三-投保单（制式版）.md": {
-    "size": 970,
-    "mtime": "2026-07-26T14:32:13.143000",
-    "keywords": []
+    "title": "附件三-投保单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\附件二-保险单（制式版）.md": {
-    "size": 810,
-    "mtime": "2026-07-26T14:32:13.144004",
-    "keywords": []
+    "title": "附件二-保险单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\附件四-特别约定事项（制式版）.md": {
-    "size": 667,
-    "mtime": "2026-07-28T14:25:55.943063",
-    "keywords": []
+    "title": "附件四-特别约定事项（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\示例版\\14-保险合同（示例版）.md": {
-    "size": 14856,
-    "mtime": "2026-07-28T17:17:55.517794",
-    "keywords": []
+    "title": "14-保险合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\示例版\\附件一-保险条款（示例版）.md": {
-    "size": 1127,
-    "mtime": "2026-07-26T14:32:13.145004",
-    "keywords": []
+    "title": "附件一-保险条款（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\示例版\\附件三-投保单（示例版）.md": {
-    "size": 985,
-    "mtime": "2026-07-26T14:32:13.146001",
-    "keywords": []
+    "title": "附件三-投保单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\示例版\\附件二-保险单（示例版）.md": {
-    "size": 758,
-    "mtime": "2026-07-26T14:32:13.147004",
-    "keywords": []
+    "title": "附件二-保险单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\14-保险合同\\示例版\\附件四-特别约定事项（示例版）.md": {
-    "size": 1008,
-    "mtime": "2026-07-26T14:32:13.147004",
-    "keywords": []
+    "title": "附件四-特别约定事项（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\15-专业服务合同（制式版）.md": {
-    "size": 32660,
-    "mtime": "2026-07-28T17:17:55.518794",
-    "keywords": []
+    "title": "15-专业服务合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\合同使用说明.md": {
-    "size": 11097,
-    "mtime": "2026-07-28T14:25:55.946927",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\附件一-服务范围与需求说明书（制式版）.md": {
-    "size": 7808,
-    "mtime": "2026-07-26T14:32:13.150000",
-    "keywords": []
+    "title": "附件一-服务范围与需求说明书（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\附件三-服务进度与付款计划表（制式版）.md": {
-    "size": 5256,
-    "mtime": "2026-07-26T14:32:13.150000",
-    "keywords": []
+    "title": "附件三-服务进度与付款计划表（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\附件二-项目团队配置表（制式版）.md": {
-    "size": 4538,
-    "mtime": "2026-07-26T14:32:13.150999",
-    "keywords": []
+    "title": "附件二-项目团队配置表（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\附件五-授权委托书（制式版）.md": {
-    "size": 2980,
-    "mtime": "2026-07-28T14:25:55.947927",
-    "keywords": []
+    "title": "附件五-授权委托书（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\附件四-履约评价表（制式版）.md": {
-    "size": 4227,
-    "mtime": "2026-07-26T14:32:13.151998",
-    "keywords": []
+    "title": "附件四-履约评价表（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\15-专业服务合同（示例版）.md": {
-    "size": 26812,
-    "mtime": "2026-07-28T17:17:55.519794",
-    "keywords": []
+    "title": "15-专业服务合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\附件一-服务范围与需求说明书（示例版）.md": {
-    "size": 4536,
-    "mtime": "2026-07-26T14:32:13.154000",
-    "keywords": []
+    "title": "附件一-服务范围与需求说明书（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\附件三-服务进度与付款计划表（示例版）.md": {
-    "size": 3804,
-    "mtime": "2026-07-26T14:32:13.154000",
-    "keywords": []
+    "title": "附件三-服务进度与付款计划表（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\附件二-项目团队配置表（示例版）.md": {
-    "size": 3877,
-    "mtime": "2026-07-26T14:32:13.155000",
-    "keywords": []
+    "title": "附件二-项目团队配置表（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\附件五-授权委托书（示例版）.md": {
-    "size": 1263,
-    "mtime": "2026-07-26T14:32:13.155000",
-    "keywords": []
+    "title": "附件五-授权委托书（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\附件四-履约评价表（示例版）.md": {
-    "size": 4041,
-    "mtime": "2026-07-26T14:32:13.156000",
-    "keywords": []
+    "title": "附件四-履约评价表（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\16-综合采购框架合同（制式版）.md": {
-    "size": 37660,
-    "mtime": "2026-07-28T14:25:55.952927",
-    "keywords": []
+    "title": "16-综合采购框架合同（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\合同使用说明.md": {
-    "size": 7429,
-    "mtime": "2026-07-28T14:25:55.953927",
-    "keywords": []
+    "title": "合同使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\综合采购框架合同（阶段四修改）.md": {
-    "size": 38525,
-    "mtime": "2026-07-28T17:17:55.520794",
-    "keywords": []
+    "title": "综合采购框架合同（阶段四修改）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\附件一-标的物清单（制式版）.md": {
-    "size": 2386,
-    "mtime": "2026-07-26T14:32:13.159000",
-    "keywords": []
+    "title": "附件一-标的物清单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\附件三-任务单（制式版）.md": {
-    "size": 2450,
-    "mtime": "2026-07-26T14:32:13.160000",
-    "keywords": []
+    "title": "附件三-任务单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\附件二-结算单（制式版）.md": {
-    "size": 2090,
-    "mtime": "2026-07-26T14:32:13.160000",
-    "keywords": []
+    "title": "附件二-结算单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\附件四-验收单（制式版）.md": {
-    "size": 2493,
-    "mtime": "2026-07-26T14:32:13.161000",
-    "keywords": []
+    "title": "附件四-验收单（制式版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\示例版\\16-综合采购框架合同（示例版）.md": {
-    "size": 14240,
-    "mtime": "2026-07-28T17:17:55.521795",
-    "keywords": []
+    "title": "16-综合采购框架合同（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\示例版\\附件一-标的物清单（示例版）.md": {
-    "size": 2118,
-    "mtime": "2026-07-26T14:32:13.163000",
-    "keywords": []
+    "title": "附件一-标的物清单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\示例版\\附件三-任务单（示例版）.md": {
-    "size": 1846,
-    "mtime": "2026-07-26T14:32:13.164001",
-    "keywords": []
+    "title": "附件三-任务单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\示例版\\附件二-结算单（示例版）.md": {
-    "size": 2022,
-    "mtime": "2026-07-26T14:32:13.164001",
-    "keywords": []
+    "title": "附件二-结算单（示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\16-综合采购框架合同\\示例版\\附件四-验收单（示例版）.md": {
-    "size": 1994,
-    "mtime": "2026-07-26T14:32:13.165000",
-    "keywords": []
+    "title": "附件四-验收单（示例版）",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\contract_mgmt\\03_合同模板\\制式合同编制工作手册.md": {
+    "title": "制式合同编制工作手册",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\安全生产管理协议\\安全生产管理协议（通用版·示例版）.md": {
-    "size": 5825,
-    "mtime": "2026-07-26T14:32:13.166998",
-    "keywords": []
+    "title": "安全生产管理协议（通用版·示例版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\安全生产管理协议\\安全生产管理协议（通用版）.md": {
-    "size": 19865,
-    "mtime": "2026-07-28T15:16:35.122233",
-    "keywords": []
+    "title": "安全生产管理协议（通用版）",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_合同模板\\安全生产管理协议\\安全生产管理协议（通用版）使用说明.md": {
-    "size": 3874,
-    "mtime": "2026-07-28T15:16:35.123234",
-    "keywords": []
+    "title": "安全生产管理协议（通用版）使用说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_经验库\\FAQ.md": {
-    "size": 3485,
-    "mtime": "2026-07-29T11:25:46.552454",
-    "keywords": []
+    "title": "FAQ",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_经验库\\供应商评级与知识图谱方案.md": {
-    "size": 7290,
-    "mtime": "2026-07-29T11:25:46.553454",
-    "keywords": []
+    "title": "供应商评级与知识图谱方案",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_经验库\\历史合同特征分析.md": {
-    "size": 4948,
-    "mtime": "2026-07-29T11:25:46.554455",
-    "keywords": []
+    "title": "历史合同特征分析",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_经验库\\合同争议处理指南.md": {
-    "size": 7025,
-    "mtime": "2026-07-29T11:25:46.554455",
-    "keywords": []
+    "title": "合同争议处理指南",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_经验库\\合同变更管理指南.md": {
-    "size": 6110,
-    "mtime": "2026-07-29T11:25:46.555454",
-    "keywords": []
+    "title": "合同变更管理指南",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_经验库\\合同履行监控指南.md": {
-    "size": 6482,
-    "mtime": "2026-07-29T11:25:46.555454",
-    "keywords": []
+    "title": "合同履行监控指南",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_经验库\\合同谈判要点.md": {
-    "size": 1139,
-    "mtime": "2026-07-29T11:25:46.556454",
-    "keywords": []
+    "title": "合同谈判要点",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_经验库\\审核案例库.md": {
-    "size": 1031,
-    "mtime": "2026-07-29T11:25:46.556454",
-    "keywords": []
+    "title": "审核案例库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_经验库\\审核清单更新流程.md": {
-    "size": 2786,
-    "mtime": "2026-07-29T11:25:46.557454",
-    "keywords": []
+    "title": "审核清单更新流程",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\03_经验库\\常见漏洞与对策.md": {
-    "size": 4998,
-    "mtime": "2026-07-29T11:25:46.557454",
-    "keywords": []
+    "title": "常见漏洞与对策",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\04_模板\\C02_审核意见标准模板.md": {
-    "size": 1208,
-    "mtime": "2026-07-26T14:32:13.175005",
-    "keywords": []
+    "title": "C02_审核意见标准模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\04_模板\\C03_常见合同风险条款库.md": {
-    "size": 3176,
-    "mtime": "2026-07-26T14:32:13.176000",
-    "keywords": []
+    "title": "C03_常见合同风险条款库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\04_模板\\合同素材库_README.md": {
-    "size": 1241,
-    "mtime": "2026-07-26T14:32:13.176000",
-    "keywords": []
+    "title": "合同素材库_README",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\04_模板\\合同编制信息收集卡.md": {
-    "size": 4542,
-    "mtime": "2026-07-26T14:32:13.177000",
-    "keywords": []
+    "title": "合同编制信息收集卡",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\05_制度法规\\北京排水集团_合同法律风险防范手册-2025.md": {
-    "size": 2989,
-    "mtime": "2026-07-29T11:25:46.558454",
-    "keywords": []
+    "title": "北京排水集团_合同法律风险防范手册-2025",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\05_制度法规\\合同法律风险防范培训_第一期.md": {
-    "size": 1315,
-    "mtime": "2026-07-29T11:25:46.559455",
-    "keywords": []
+    "title": "合同法律风险防范培训_第一期",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\05_制度法规\\合同法律风险防范培训_第二期.md": {
-    "size": 763,
-    "mtime": "2026-07-29T11:25:46.560455",
-    "keywords": []
+    "title": "合同法律风险防范培训_第二期",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\05_制度法规\\雄安京水_合同管理办法-2025.md": {
-    "size": 15208,
-    "mtime": "2026-07-29T11:25:46.560455",
-    "keywords": []
+    "title": "雄安京水_合同管理办法-2025",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\contract_mgmt\\05_制度法规\\雄安北排_合同管理办法-2025.md": {
-    "size": 17212,
-    "mtime": "2026-07-29T11:25:46.561455",
-    "keywords": []
+    "title": "雄安北排_合同管理办法-2025",
+    "type": "doc",
+    "status": "active"
   },
-  "_approved\\finance\\经营分析知识图谱MOC-v1.0.md": {
-    "size": 2449,
-    "mtime": "2026-07-29T11:25:46.562454",
-    "keywords": []
+  "_approved\\contract_mgmt\\KNOWLEDGE.md": {
+    "title": "KNOWLEDGE",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\contract_mgmt\\合同助手对标采购v8.0差距分析.md": {
+    "title": "合同助手对标采购v8.0差距分析",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\contract_mgmt\\合同审核-制度法规桥接表-v1.0.md": {
+    "title": "合同审核-制度法规桥接表-v1.0",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\contract_mgmt\\合同管理知识图谱MOC-v1.0.md": {
+    "title": "合同管理知识图谱MOC-v1.0",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\KPI指标体系.md": {
-    "size": 2052,
-    "mtime": "2026-07-29T11:25:46.562454",
-    "keywords": []
+    "title": "KPI指标体系",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\KPI指标说明.md": {
-    "size": 974,
-    "mtime": "2026-07-29T11:25:46.563454",
-    "keywords": []
+    "title": "KPI指标说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\KPI目标值.md": {
-    "size": 406,
-    "mtime": "2026-07-29T11:25:46.563454",
-    "keywords": []
+    "title": "KPI目标值",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\redirect.md": {
-    "size": 566,
-    "mtime": "2026-07-29T11:25:46.564455",
-    "keywords": []
+    "title": "redirect",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\报表模板库.md": {
-    "size": 19280,
-    "mtime": "2026-07-29T11:25:46.564455",
-    "keywords": []
+    "title": "报表模板库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\数据字典.md": {
-    "size": 2149,
-    "mtime": "2026-07-29T11:25:46.565454",
-    "keywords": []
+    "title": "数据字典",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\数据源说明.md": {
-    "size": 655,
-    "mtime": "2026-07-29T11:25:46.565454",
-    "keywords": []
+    "title": "数据源说明",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\术语与定义.md": {
-    "size": 1060,
-    "mtime": "2026-07-29T11:25:46.566454",
-    "keywords": []
+    "title": "术语与定义",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\经营分析工作流SOP.md": {
-    "size": 1079,
-    "mtime": "2026-07-29T11:25:46.567454",
-    "keywords": []
+    "title": "经营分析工作流SOP",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\经营管理工作区管理规则-v1.0.md": {
-    "size": 6787,
-    "mtime": "2026-07-29T11:25:46.567454",
-    "keywords": []
+    "title": "经营管理工作区管理规则-v1.0",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\01_基础库\\经营逃生舱手册.md": {
-    "size": 1248,
-    "mtime": "2026-07-29T11:25:46.568455",
-    "keywords": []
+    "title": "经营逃生舱手册",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\KPI动态仪表盘.md": {
-    "size": 1113,
-    "mtime": "2026-07-29T11:25:46.568455",
-    "keywords": []
+    "title": "KPI动态仪表盘",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\可视化标准.md": {
-    "size": 1087,
-    "mtime": "2026-07-29T11:25:46.569454",
-    "keywords": []
+    "title": "可视化标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\异常数据阈值规则.md": {
-    "size": 2006,
-    "mtime": "2026-07-29T11:25:46.569454",
-    "keywords": []
+    "title": "异常数据阈值规则",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\成本结构分析模型.md": {
-    "size": 12531,
-    "mtime": "2026-07-29T11:25:46.570454",
-    "keywords": []
+    "title": "成本结构分析模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\战略决策模拟.md": {
-    "size": 1511,
-    "mtime": "2026-07-29T11:25:46.571454",
-    "keywords": []
+    "title": "战略决策模拟",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\数据纠错与清洗规则.md": {
-    "size": 15240,
-    "mtime": "2026-07-29T11:25:46.571454",
-    "keywords": []
+    "title": "数据纠错与清洗规则",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\智能报告生成器.md": {
-    "size": 1358,
-    "mtime": "2026-07-29T11:25:46.572454",
-    "keywords": []
+    "title": "智能报告生成器",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\经营健康度模型.md": {
-    "size": 2339,
-    "mtime": "2026-07-29T11:25:46.572454",
-    "keywords": []
+    "title": "经营健康度模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\经营异常根因分析.md": {
-    "size": 1404,
-    "mtime": "2026-07-29T11:25:46.573454",
-    "keywords": []
+    "title": "经营异常根因分析",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\营收预测模型.md": {
-    "size": 12260,
-    "mtime": "2026-07-29T11:25:46.573454",
-    "keywords": []
+    "title": "营收预测模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\财务分析模型.md": {
-    "size": 1076,
-    "mtime": "2026-07-29T11:25:46.574454",
-    "keywords": []
+    "title": "财务分析模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\02_规则库\\预警分级响应机制.md": {
-    "size": 2237,
-    "mtime": "2026-07-29T11:25:46.574454",
-    "keywords": []
+    "title": "预警分级响应机制",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\03_经验库\\FAQ.md": {
-    "size": 1648,
-    "mtime": "2026-07-29T11:25:46.575455",
-    "keywords": []
+    "title": "FAQ",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\03_经验库\\历史报告索引.md": {
-    "size": 686,
-    "mtime": "2026-07-29T11:25:46.575455",
-    "keywords": []
+    "title": "历史报告索引",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\03_经验库\\异常案例库.md": {
-    "size": 798,
-    "mtime": "2026-07-29T11:25:46.576455",
-    "keywords": []
+    "title": "异常案例库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\03_经验库\\现金流预警案例.md": {
-    "size": 1587,
-    "mtime": "2026-07-29T11:25:46.576455",
-    "keywords": []
+    "title": "现金流预警案例",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\03_经验库\\经营分析常见问题.md": {
-    "size": 1648,
-    "mtime": "2026-07-29T11:25:46.577455",
-    "keywords": []
+    "title": "经营分析常见问题",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\03_经验库\\经营改善案例.md": {
-    "size": 1881,
-    "mtime": "2026-07-29T11:25:46.577455",
-    "keywords": []
+    "title": "经营改善案例",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\finance\\03_经验库\\行业对标数据.md": {
-    "size": 909,
-    "mtime": "2026-07-29T11:25:46.578454",
-    "keywords": []
+    "title": "行业对标数据",
+    "type": "doc",
+    "status": "active"
   },
-  "_approved\\procurement\\KNOWLEDGE.md": {
-    "size": 4026,
-    "mtime": "2026-07-29T11:25:46.579454",
-    "keywords": []
-  },
-  "_approved\\procurement\\redirect.md": {
-    "size": 560,
-    "mtime": "2026-07-29T11:25:46.579454",
-    "keywords": []
-  },
-  "_approved\\procurement\\采购助手-KNOWLEDGE_MOC-v1.0.md": {
-    "size": 3675,
-    "mtime": "2026-07-29T11:26:10.002238",
-    "keywords": []
-  },
-  "_approved\\procurement\\采购流程-制度法规桥接表-v1.0.md": {
-    "size": 9268,
-    "mtime": "2026-07-29T11:25:46.580454",
-    "keywords": []
-  },
-  "_approved\\procurement\\采购管理知识图谱MOC-v1.0.md": {
-    "size": 5554,
-    "mtime": "2026-07-29T11:25:46.581454",
-    "keywords": []
+  "_approved\\finance\\经营分析知识图谱MOC-v1.0.md": {
+    "title": "经营分析知识图谱MOC-v1.0",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\History_Contract_Price_Benchmark_v1.0.md": {
-    "size": 521,
-    "mtime": "2026-07-29T11:25:46.582454",
-    "keywords": []
+    "title": "History_Contract_Price_Benchmark_v1.0",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\五阶段采购流程SOP.md": {
-    "size": 1905,
-    "mtime": "2026-07-29T11:25:46.582454",
-    "keywords": []
+    "title": "五阶段采购流程SOP",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\供应商分级体系.md": {
-    "size": 1752,
-    "mtime": "2026-07-29T11:25:46.583455",
-    "keywords": []
+    "title": "供应商分级体系",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\供应商基础库.md": {
-    "size": 436,
-    "mtime": "2026-07-29T11:25:46.583455",
-    "keywords": []
+    "title": "供应商基础库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\供应商报价行为库.md": {
-    "size": 1357,
-    "mtime": "2026-07-29T11:25:46.584454",
-    "keywords": []
+    "title": "供应商报价行为库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\供应商绩效画像.md": {
-    "size": 445,
-    "mtime": "2026-07-29T11:25:46.584454",
-    "keywords": []
+    "title": "供应商绩效画像",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\供应商能力画像模板.md": {
-    "size": 1562,
-    "mtime": "2026-07-29T11:25:46.585454",
-    "keywords": []
+    "title": "供应商能力画像模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\公司信息.md": {
-    "size": 2722,
-    "mtime": "2026-07-29T11:25:46.586454",
-    "keywords": []
+    "title": "公司信息",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\公司资质与许可清单.md": {
-    "size": 1290,
-    "mtime": "2026-07-29T11:25:46.586454",
-    "keywords": []
+    "title": "公司资质与许可清单",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\历史采购价格索引.md": {
-    "size": 1347,
-    "mtime": "2026-07-29T11:25:46.587454",
-    "keywords": []
+    "title": "历史采购价格索引",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\原材料价格指数API配置.md": {
-    "size": 1280,
-    "mtime": "2026-07-29T11:25:46.587454",
-    "keywords": []
+    "title": "原材料价格指数API配置",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\参数逻辑校验库.md": {
-    "size": 1978,
-    "mtime": "2026-07-29T11:25:46.588454",
-    "keywords": []
+    "title": "参数逻辑校验库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\各类型采购需求要素清单.md": {
-    "size": 13319,
-    "mtime": "2026-07-29T11:25:46.588454",
-    "keywords": []
+    "title": "各类型采购需求要素清单",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\国产替代品牌库.md": {
-    "size": 1662,
-    "mtime": "2026-07-29T11:25:46.589454",
-    "keywords": []
+    "title": "国产替代品牌库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\成本构成模板库.md": {
-    "size": 1380,
-    "mtime": "2026-07-29T11:25:46.589454",
-    "keywords": []
+    "title": "成本构成模板库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\招标信息源清单.md": {
-    "size": 1723,
-    "mtime": "2026-07-29T11:25:46.590455",
-    "keywords": []
+    "title": "招标信息源清单",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\整改跟踪记录.md": {
-    "size": 957,
-    "mtime": "2026-07-29T11:25:46.590455",
-    "keywords": []
+    "title": "整改跟踪记录",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\术语与定义.md": {
-    "size": 1241,
-    "mtime": "2026-07-29T11:25:46.591454",
-    "keywords": []
+    "title": "术语与定义",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\联合体伙伴库.md": {
-    "size": 845,
-    "mtime": "2026-07-29T11:25:46.592454",
-    "keywords": []
+    "title": "联合体伙伴库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购品类与参数标准库.md": {
-    "size": 472,
-    "mtime": "2026-07-29T11:25:46.592454",
-    "keywords": []
+    "title": "采购品类与参数标准库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购品类编码.md": {
-    "size": 1616,
-    "mtime": "2026-07-29T11:25:46.593455",
-    "keywords": []
+    "title": "采购品类编码",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购管理工作区管理规则-v2.0.md": {
-    "size": 7133,
-    "mtime": "2026-07-29T11:25:46.593455",
-    "keywords": []
+    "title": "采购管理工作区管理规则-v2.0",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购逃生舱手册.md": {
-    "size": 3379,
-    "mtime": "2026-07-29T11:25:46.594454",
-    "keywords": []
+    "title": "采购逃生舱手册",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购需求完整性检查清单.md": {
-    "size": 2548,
-    "mtime": "2026-07-29T11:25:46.594454",
-    "keywords": []
+    "title": "采购需求完整性检查清单",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购需求审查引擎v2.0.md": {
-    "size": 9828,
-    "mtime": "2026-07-29T11:25:46.595454",
-    "keywords": []
+    "title": "采购需求审查引擎v2.0",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购需求审查引擎v3.0.md": {
-    "size": 15197,
-    "mtime": "2026-07-29T11:25:46.596454",
-    "keywords": []
+    "title": "采购需求审查引擎v3.0",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购需求审查能力增强方案.md": {
-    "size": 8669,
-    "mtime": "2026-07-29T11:25:46.596454",
-    "keywords": []
+    "title": "采购需求审查能力增强方案",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购需求审核清单v3.0.md": {
-    "size": 30489,
-    "mtime": "2026-07-29T11:25:46.597455",
-    "keywords": []
+    "title": "采购需求审核清单v3.0",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购需求提报与AI预审工作流.md": {
-    "size": 7654,
-    "mtime": "2026-07-29T11:25:46.598454",
-    "keywords": []
+    "title": "采购需求提报与AI预审工作流",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购需求表.md": {
-    "size": 49281,
-    "mtime": "2026-07-29T11:25:46.599454",
-    "keywords": []
+    "title": "采购需求表",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\01_基础库\\采购需求表差距分析与改造建议.md": {
-    "size": 5725,
-    "mtime": "2026-07-29T11:25:46.599454",
-    "keywords": []
+    "title": "采购需求表差距分析与改造建议",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\五大采购方式完整对比.md": {
-    "size": 7177,
-    "mtime": "2026-07-29T11:25:46.600454",
-    "keywords": []
+    "title": "五大采购方式完整对比",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\价格异常波动预警规则.md": {
-    "size": 2380,
-    "mtime": "2026-07-29T11:25:46.601454",
-    "keywords": []
+    "title": "价格异常波动预警规则",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\供应商绩效考核细则.md": {
-    "size": 2203,
-    "mtime": "2026-07-29T11:25:46.601454",
-    "keywords": []
+    "title": "供应商绩效考核细则",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\供应商能力评估矩阵.md": {
-    "size": 8714,
-    "mtime": "2026-07-29T11:25:46.602454",
-    "keywords": []
+    "title": "供应商能力评估矩阵",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\供应商评价标准.md": {
-    "size": 3258,
-    "mtime": "2026-07-29T11:25:46.602454",
-    "keywords": []
+    "title": "供应商评价标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\供应商评估标准.md": {
-    "size": 1579,
-    "mtime": "2026-07-29T11:25:46.603454",
-    "keywords": []
+    "title": "供应商评估标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\动态比价权重模型.md": {
-    "size": 2435,
-    "mtime": "2026-07-29T11:25:46.603454",
-    "keywords": []
+    "title": "动态比价权重模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\参数冲突解决方案库.md": {
-    "size": 1610,
-    "mtime": "2026-07-29T11:25:46.604455",
-    "keywords": []
+    "title": "参数冲突解决方案库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\围标检测规则与案例.md": {
-    "size": 6249,
-    "mtime": "2026-07-29T11:25:46.604455",
-    "keywords": []
+    "title": "围标检测规则与案例",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\地区特殊资质要求库.md": {
-    "size": 1685,
-    "mtime": "2026-07-29T11:25:46.605454",
-    "keywords": []
+    "title": "地区特殊资质要求库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\市场行情数据源.md": {
-    "size": 3643,
-    "mtime": "2026-07-29T11:25:46.605454",
-    "keywords": []
+    "title": "市场行情数据源",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\废标无效响应模式库.md": {
-    "size": 1090,
-    "mtime": "2026-07-29T11:25:46.606454",
-    "keywords": []
+    "title": "废标无效响应模式库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\投标人资质要求对照表.md": {
-    "size": 18345,
-    "mtime": "2026-07-29T11:25:46.607455",
-    "keywords": []
+    "title": "投标人资质要求对照表",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\控制价计算模型.md": {
-    "size": 1043,
-    "mtime": "2026-07-29T11:25:46.607455",
-    "keywords": []
+    "title": "控制价计算模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\智能供应商推荐引擎.md": {
-    "size": 969,
-    "mtime": "2026-07-29T11:25:46.608454",
-    "keywords": []
+    "title": "智能供应商推荐引擎",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\比价标准.md": {
-    "size": 2149,
-    "mtime": "2026-07-29T11:25:46.608454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\直接采购唯一性论证模板.md": {
-    "size": 1065,
-    "mtime": "2026-07-29T11:25:46.609455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\知识库与制度法规一致性检查报告.md": {
-    "size": 5344,
-    "mtime": "2026-07-29T11:25:46.610455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\紧急采购条款模板.md": {
-    "size": 856,
-    "mtime": "2026-07-29T11:25:46.610455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\评分标准模板库.md": {
-    "size": 3699,
-    "mtime": "2026-07-29T11:25:46.611455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\评分标准解析模板.md": {
-    "size": 2038,
-    "mtime": "2026-07-29T11:25:46.611455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\评审专家抽取与回避规则.md": {
-    "size": 909,
-    "mtime": "2026-07-29T11:25:46.612455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\资质关联推理库.md": {
-    "size": 2616,
-    "mtime": "2026-07-29T11:25:46.612455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\资质标准库.md": {
-    "size": 2426,
-    "mtime": "2026-07-29T11:25:46.613455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\邀请招标供应商核查清单.md": {
-    "size": 815,
-    "mtime": "2026-07-29T11:25:46.613455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购台账字段规范.md": {
-    "size": 3158,
-    "mtime": "2026-07-29T11:25:46.614455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购合同风险条款库.md": {
-    "size": 1949,
-    "mtime": "2026-07-29T11:25:46.614455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购合同风险矩阵.md": {
-    "size": 16454,
-    "mtime": "2026-07-29T11:25:46.615455",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购合规审查引擎.md": {
-    "size": 4058,
-    "mtime": "2026-07-29T11:25:46.616454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购合规审查清单.md": {
-    "size": 4762,
-    "mtime": "2026-07-29T11:25:46.617454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购商机监控配置.md": {
-    "size": 1340,
-    "mtime": "2026-07-29T11:25:46.617454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购文件模板索引.md": {
-    "size": 7767,
-    "mtime": "2026-07-29T11:25:46.618454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购方式决策树.md": {
-    "size": 1876,
-    "mtime": "2026-07-29T11:25:46.618454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购管理制度精要.md": {
-    "size": 6324,
-    "mtime": "2026-07-29T11:25:46.619454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购谈判策略库.md": {
-    "size": 1918,
-    "mtime": "2026-07-29T11:25:46.619454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购趋势预测模型.md": {
-    "size": 1041,
-    "mtime": "2026-07-29T11:25:46.620454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\采购风险预警体系.md": {
-    "size": 1086,
-    "mtime": "2026-07-29T11:25:46.621454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\金额阈值与审批路径.md": {
-    "size": 4232,
-    "mtime": "2026-07-29T11:25:46.621454",
-    "keywords": []
-  },
-  "_approved\\procurement\\02_规则库\\非招标方式采购规则.md": {
-    "size": 5060,
-    "mtime": "2026-07-29T11:25:46.622454",
-    "keywords": []
+    "title": "比价标准",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\法规库\\法规索引.md": {
-    "size": 4300,
-    "mtime": "2026-07-29T11:25:46.622454",
-    "keywords": []
+    "title": "法规索引",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\02_规则库\\法规库\\采购合规红线手册.md": {
-    "size": 5607,
-    "mtime": "2026-07-29T11:25:46.623455",
-    "keywords": []
+    "title": "采购合规红线手册",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\直接采购唯一性论证模板.md": {
+    "title": "直接采购唯一性论证模板",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\知识库与制度法规一致性检查报告.md": {
+    "title": "知识库与制度法规一致性检查报告",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\紧急采购条款模板.md": {
+    "title": "紧急采购条款模板",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\评分标准模板库.md": {
+    "title": "评分标准模板库",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\评分标准解析模板.md": {
+    "title": "评分标准解析模板",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\评审专家抽取与回避规则.md": {
+    "title": "评审专家抽取与回避规则",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\资质关联推理库.md": {
+    "title": "资质关联推理库",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\资质标准库.md": {
+    "title": "资质标准库",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\邀请招标供应商核查清单.md": {
+    "title": "邀请招标供应商核查清单",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购台账字段规范.md": {
+    "title": "采购台账字段规范",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购合同风险条款库.md": {
+    "title": "采购合同风险条款库",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购合同风险矩阵.md": {
+    "title": "采购合同风险矩阵",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购合规审查引擎.md": {
+    "title": "采购合规审查引擎",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购合规审查清单.md": {
+    "title": "采购合规审查清单",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购商机监控配置.md": {
+    "title": "采购商机监控配置",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购文件模板索引.md": {
+    "title": "采购文件模板索引",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购方式决策树.md": {
+    "title": "采购方式决策树",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购管理制度精要.md": {
+    "title": "采购管理制度精要",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购谈判策略库.md": {
+    "title": "采购谈判策略库",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购趋势预测模型.md": {
+    "title": "采购趋势预测模型",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\采购风险预警体系.md": {
+    "title": "采购风险预警体系",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\金额阈值与审批路径.md": {
+    "title": "金额阈值与审批路径",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\02_规则库\\非招标方式采购规则.md": {
+    "title": "非招标方式采购规则",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\FAQ.md": {
-    "size": 1729,
-    "mtime": "2026-07-29T11:25:46.624455",
-    "keywords": []
+    "title": "FAQ",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\价格谈判策略库.md": {
-    "size": 14081,
-    "mtime": "2026-07-29T11:25:46.624455",
-    "keywords": []
+    "title": "价格谈判策略库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\供应商档案管理流程.md": {
-    "size": 4250,
-    "mtime": "2026-07-29T11:25:46.625454",
-    "keywords": []
+    "title": "供应商档案管理流程",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\供应商知识图谱数据模型.md": {
-    "size": 925,
-    "mtime": "2026-07-29T11:25:46.625454",
-    "keywords": []
+    "title": "供应商知识图谱数据模型",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\供应商风险事件库.md": {
-    "size": 1897,
-    "mtime": "2026-07-29T11:25:46.626454",
-    "keywords": []
+    "title": "供应商风险事件库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\市场调研流程.md": {
-    "size": 4187,
-    "mtime": "2026-07-29T11:25:46.626454",
-    "keywords": []
+    "title": "市场调研流程",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\比价案例库.md": {
-    "size": 961,
-    "mtime": "2026-07-29T11:25:46.627454",
-    "keywords": []
+    "title": "比价案例库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\用户偏好记忆库.md": {
-    "size": 900,
-    "mtime": "2026-07-29T11:25:46.627454",
-    "keywords": []
+    "title": "用户偏好记忆库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\知识库变更日志.md": {
-    "size": 579,
-    "mtime": "2026-07-29T11:25:46.628454",
-    "keywords": []
+    "title": "知识库变更日志",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\行业对标基准库.md": {
-    "size": 895,
-    "mtime": "2026-07-29T11:25:46.628454",
-    "keywords": []
+    "title": "行业对标基准库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\资质争议处理库.md": {
-    "size": 2760,
-    "mtime": "2026-07-29T11:25:46.629454",
-    "keywords": []
+    "title": "资质争议处理库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购价格基准库.md": {
-    "size": 22527,
-    "mtime": "2026-07-29T11:25:46.630455",
-    "keywords": []
+    "title": "采购价格基准库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购合规审查流程.md": {
-    "size": 6139,
-    "mtime": "2026-07-29T11:25:46.630455",
-    "keywords": []
+    "title": "采购合规审查流程",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购失败案例库.md": {
-    "size": 825,
-    "mtime": "2026-07-29T11:25:46.631454",
-    "keywords": []
+    "title": "采购失败案例库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购常见问题与对策.md": {
-    "size": 2118,
-    "mtime": "2026-07-29T11:25:46.631454",
-    "keywords": []
+    "title": "采购常见问题与对策",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购文件常见错误库.md": {
-    "size": 4810,
-    "mtime": "2026-07-29T11:25:46.632454",
-    "keywords": []
+    "title": "采购文件常见错误库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购文件编制流程.md": {
-    "size": 4154,
-    "mtime": "2026-07-29T11:25:46.632454",
-    "keywords": []
+    "title": "采购文件编制流程",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购统计分析看板.md": {
-    "size": 454,
-    "mtime": "2026-07-29T11:25:46.633455",
-    "keywords": []
+    "title": "采购统计分析看板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购谈判案例库.md": {
-    "size": 960,
-    "mtime": "2026-07-29T11:25:46.633455",
-    "keywords": []
+    "title": "采购谈判案例库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购降本案例库.md": {
-    "size": 12445,
-    "mtime": "2026-07-29T11:25:46.634454",
-    "keywords": []
+    "title": "采购降本案例库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购需求审查案例库.md": {
-    "size": 2764,
-    "mtime": "2026-07-29T11:25:46.635454",
-    "keywords": []
+    "title": "采购需求审查案例库",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\03_经验库\\采购需求审查流程.md": {
-    "size": 4031,
-    "mtime": "2026-07-29T11:25:46.635454",
-    "keywords": []
+    "title": "采购需求审查流程",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\04_模板\\公开招标采购需求表模板.md": {
-    "size": 3735,
-    "mtime": "2026-07-29T11:25:46.636455",
-    "keywords": []
+    "title": "公开招标采购需求表模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\04_模板\\招标文件_最低评标价_模板.md": {
-    "size": 481,
-    "mtime": "2026-07-29T11:25:46.636455",
-    "keywords": []
+    "title": "招标文件_最低评标价_模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\04_模板\\招标文件_模板.md": {
-    "size": 432,
-    "mtime": "2026-07-29T11:25:46.637455",
-    "keywords": []
+    "title": "招标文件_模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\04_模板\\直接采购文件_模板.md": {
-    "size": 450,
-    "mtime": "2026-07-29T11:25:46.637455",
-    "keywords": []
+    "title": "直接采购文件_模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\04_模板\\评审报告标准模板.md": {
-    "size": 4634,
-    "mtime": "2026-07-29T11:25:46.638454",
-    "keywords": []
+    "title": "评审报告标准模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\04_模板\\询比文件_模板.md": {
-    "size": 432,
-    "mtime": "2026-07-29T11:25:46.638454",
-    "keywords": []
+    "title": "询比文件_模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\04_模板\\谈判文件_模板.md": {
-    "size": 432,
-    "mtime": "2026-07-29T11:25:46.639467",
-    "keywords": []
+    "title": "谈判文件_模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\04_模板\\谈判文件_综合评标_模板.md": {
-    "size": 472,
-    "mtime": "2026-07-29T11:25:46.640455",
-    "keywords": []
+    "title": "谈判文件_综合评标_模板",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\04_模板\\谈判文件标准结构.md": {
-    "size": 4458,
-    "mtime": "2026-07-29T11:25:46.640455",
-    "keywords": []
-  },
-  "_approved\\procurement\\05_制度法规\\公司_采购评审专家和评审专家库管理规定.md": {
-    "size": 20887,
-    "mtime": "2026-07-29T11:25:46.641454",
-    "keywords": []
-  },
-  "_approved\\procurement\\05_制度法规\\公开招标_归档检查清单.md": {
-    "size": 468,
-    "mtime": "2026-07-29T11:25:46.642455",
-    "keywords": []
-  },
-  "_approved\\procurement\\05_制度法规\\直接采购_归档检查清单.md": {
-    "size": 468,
-    "mtime": "2026-07-29T11:25:46.642455",
-    "keywords": []
-  },
-  "_approved\\procurement\\05_制度法规\\竞争性谈判_归档检查清单.md": {
-    "size": 477,
-    "mtime": "2026-07-29T11:25:46.643455",
-    "keywords": []
-  },
-  "_approved\\procurement\\05_制度法规\\询比_归档检查清单.md": {
-    "size": 450,
-    "mtime": "2026-07-29T11:25:46.643455",
-    "keywords": []
-  },
-  "_approved\\procurement\\05_制度法规\\邀请招标_归档检查清单.md": {
-    "size": 468,
-    "mtime": "2026-07-29T11:25:46.644455",
-    "keywords": []
-  },
-  "_approved\\procurement\\05_制度法规\\雄安北排公司_招标采购管理规定.md": {
-    "size": 43471,
-    "mtime": "2026-07-29T11:25:46.645454",
-    "keywords": []
-  },
-  "_approved\\procurement\\05_制度法规\\雄安北排公司_采购管理办法.md": {
-    "size": 24050,
-    "mtime": "2026-07-29T11:25:46.645454",
-    "keywords": []
-  },
-  "_approved\\procurement\\05_制度法规\\雄安北排公司_非招标方式采购管理规定.md": {
-    "size": 23098,
-    "mtime": "2026-07-29T11:25:46.646455",
-    "keywords": []
+    "title": "谈判文件标准结构",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\05_制度法规\\1.采购管理办法\\供应商年度评价分数汇总表.md": {
-    "size": 4943,
-    "mtime": "2026-07-29T11:25:46.647455",
-    "keywords": []
+    "title": "供应商年度评价分数汇总表",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\05_制度法规\\2.招标管理规定\\1.采购需求文件\\1.招标\\1.公开招标\\redirect.md": {
-    "size": 618,
-    "mtime": "2026-07-29T11:25:46.648454",
-    "keywords": []
+    "title": "redirect",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\05_制度法规\\2.招标管理规定\\1.采购需求文件\\1.招标\\1.公开招标\\采购需求变更函.md": {
-    "size": 2297,
-    "mtime": "2026-07-29T11:25:46.648454",
-    "keywords": []
+    "title": "采购需求变更函",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\05_制度法规\\4.法规\\中华人民共和国招标投标法.md": {
-    "size": 24224,
-    "mtime": "2026-07-29T11:25:46.649454",
-    "keywords": []
+    "title": "中华人民共和国招标投标法",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\05_制度法规\\4.法规\\中华人民共和国招标投标法实施条例.md": {
-    "size": 37001,
-    "mtime": "2026-07-29T11:25:46.650455",
-    "keywords": []
+    "title": "中华人民共和国招标投标法实施条例",
+    "type": "doc",
+    "status": "active"
   },
   "_approved\\procurement\\05_制度法规\\4.法规\\河北省实施《中华人民共和国招标投标法》办法.md": {
-    "size": 22957,
-    "mtime": "2026-07-29T11:25:46.651455",
-    "keywords": []
+    "title": "河北省实施《中华人民共和国招标投标法》办法",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\05_制度法规\\公司_采购评审专家和评审专家库管理规定.md": {
+    "title": "公司_采购评审专家和评审专家库管理规定",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\05_制度法规\\公开招标_归档检查清单.md": {
+    "title": "公开招标_归档检查清单",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\05_制度法规\\直接采购_归档检查清单.md": {
+    "title": "直接采购_归档检查清单",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\05_制度法规\\竞争性谈判_归档检查清单.md": {
+    "title": "竞争性谈判_归档检查清单",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\05_制度法规\\询比_归档检查清单.md": {
+    "title": "询比_归档检查清单",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\05_制度法规\\邀请招标_归档检查清单.md": {
+    "title": "邀请招标_归档检查清单",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\05_制度法规\\雄安北排公司_招标采购管理规定.md": {
+    "title": "雄安北排公司_招标采购管理规定",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\05_制度法规\\雄安北排公司_采购管理办法.md": {
+    "title": "雄安北排公司_采购管理办法",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\05_制度法规\\雄安北排公司_非招标方式采购管理规定.md": {
+    "title": "雄安北排公司_非招标方式采购管理规定",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\KNOWLEDGE.md": {
+    "title": "KNOWLEDGE",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\redirect.md": {
+    "title": "redirect",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\采购助手-KNOWLEDGE_MOC-v1.0.md": {
+    "title": "采购助手-KNOWLEDGE_MOC-v1.0",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\采购流程-制度法规桥接表-v1.0.md": {
+    "title": "采购流程-制度法规桥接表-v1.0",
+    "type": "doc",
+    "status": "active"
+  },
+  "_approved\\procurement\\采购管理知识图谱MOC-v1.0.md": {
+    "title": "采购管理知识图谱MOC-v1.0",
+    "type": "doc",
+    "status": "active"
   }
 }
