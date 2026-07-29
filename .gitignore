@@ -52,3 +52,7 @@ _staging/dev_wip/
 # Auto-generated acceptance reports (regenerated each run)
 _metrics/reports/acceptance_report_*.md
 _metrics/reports/tech_hack_report*.md
+
+# Temporary fix scripts (auto-generated during validation)
+_fix_*.py
+_fix_*.ps1
