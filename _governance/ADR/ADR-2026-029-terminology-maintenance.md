@@ -2,16 +2,18 @@
 id: ADR-2026-029
 type: adr
 domain: governance
-status: draft
+status: active
 title: "术语统一表维护机制"
-decision: "待补充"
+decision: '建立术语统一表维护机制：1.唯一真相源: _metrics/glossary/terminology_master.md；2.四域分类: 治理域/技术域/业务域/状态域；3.新增流程: 遇疑问先查表，若无则提交 ADR 或添加条目；4.季度审查: 每季度末运行 L4 扫描新术语，人工审核入库。'
 alternatives:
- - 待补充
+ - 不做术语管理: 否决，语言碎片化，降低检索效率。
+ - 嵌入 Pre-commit 钩子: 否决，术语检查太重，拖慢提交。
 consequences:
- - 待补充
+ - 正面: 知识库语言一致，AI 检索和人工阅读体验均提升，L4 Auto-Tag 质量提高。
+ - 负面: 需持续维护，术语表本身需要版本管理。
 tags: [adr, governance, terminology, glossary]
 created: 2026-07-29
-updated: 20260729_142616
+updated: 20260729_142712
 ---
 
 # ADR-2026-029：术语统一表维护机制
@@ -40,3 +42,4 @@ Phase 2 创建了术语统一表（治理/技术/业务/状态四域），但缺
 ## 关联
 - ADR-2026-022 (L1-L4 自修复体系)
 - Phase 3 Closure Summary
+

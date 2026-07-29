@@ -2,16 +2,18 @@
 id: ADR-2026-026
 type: adr
 domain: governance
-status: draft
+status: active
 title: "五件套文件规范"
-decision: "待补充"
+decision: '每个业务域必须包含五件套：1.入口文件 README.md/index.md；2.核心流程文档 *_flow.md；3.模板库 templates/ 目录；4.检查清单 *_checklist.md；5.术语表 *_glossary.md。四域 (contract_mgmt/procurement/bidding/finance) 全覆盖。'
 alternatives:
- - 待补充
+ - 三件套精简版: 否决，不足以覆盖复杂业务场景。
+ - 七件套扩展版: 否决，过度设计，增加维护负担。
 consequences:
- - 待补充
+ - 正面: 知识资产结构标准化，验收 4.7 项直接通过，新人上手快。
+ - 负面: 初始创建成本较高 (4域x5件=20文件)，部分文件初期内容较薄。
 tags: [adr, governance, five-piece, template]
 created: 2026-07-29
-updated: 20260729_142616
+updated: 20260729_142712
 ---
 
 # ADR-2026-026：五件套文件规范
@@ -38,3 +40,4 @@ updated: 20260729_142616
 ## 关联
 - ADR-2026-022 (L1-L4 自修复体系)
 - Phase 3 Closure Summary
+

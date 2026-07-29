@@ -2,16 +2,18 @@
 id: ADR-2026-025
 type: adr
 domain: governance
-status: draft
+status: active
 title: "L2 链接维护脚本架构"
-decision: "待补充"
+decision: 'L2 脚本采用读写分离架构：1. 默认 --dry-run 只读扫描；2. 相对路径优先解析，失败回退全库模糊匹配；3. Historical_* 前缀断链自动豁免(P0-5 白名单)；4. L2 只管链接存在性，内容质量交由 L3 负责。'
 alternatives:
- - 待补充
+ - L2 集成 L3 功能: 否决，违反单一职责，增加复杂度。
+ - 使用 Obsidian API: 否决，依赖运行时，无法在 CI/CD 中独立执行。
 consequences:
- - 待补充
+ - 正面: 脚本轻量、可独立运行、易于测试，3 条边界误报可逐步消除。
+ - 负面: 模糊匹配可能误判，需人工确认相似文件名。
 tags: [adr, governance, automation, l2]
 created: 2026-07-29
-updated: 20260729_142616
+updated: 20260729_142712
 ---
 
 # ADR-2026-025：L2 链接维护脚本架构
@@ -36,3 +38,4 @@ Phase 2 建立了 L2 链接维护脚本，成功扫描 995 个文件并锁定 20
 ## 关联
 - ADR-2026-022 (L1-L4 自修复体系总纲)
 - ADR-2026-024 (WikiLink 标准化)
+

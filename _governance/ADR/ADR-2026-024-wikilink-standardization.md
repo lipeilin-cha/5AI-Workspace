@@ -2,16 +2,18 @@
 id: ADR-2026-024
 type: adr
 domain: architecture
-status: draft
+status: active
 title: "WikiLink 标准化规范"
-decision: "待补充"
+decision: '统一 WikiLink 书写规范：1. 禁止 .md 后缀；2. 优先使用中文文件名作为链接文本；3. 别名仅在文件名含特殊字符时使用 [目标|显示文本] 格式；4. 中文文件名合法，但必须设置 Frontmatter 的 title 字段作为 fallback。'
 alternatives:
- - 待补充
+ - 强制英文文件名 + 别名: 否决，增加书写负担，降低可读性。
+ - 允许 .md 后缀兼容模式: 否决，新旧格式混用增加 L2 维护成本。
 consequences:
- - 待补充
+ - 正面: 链接格式统一，L2 脚本解析零歧义，人工书写有章可循。
+ - 负面: 初期可能有漏网之鱼，由 L2 脚本兜底检测。
 tags: [adr, architecture, wiki-links, obsidian]
 created: 2026-07-29
-updated: 20260729_142616
+updated: 20260729_142712
 ---
 
 # ADR-2026-024：WikiLink 标准化规范
@@ -36,3 +38,4 @@ Phase 3 修复了 21 条包含 .md 后缀的 WikiLink 断链，并发现大量�
 ## 关联
 - ADR-2026-023 (跨域引用规范)
 - L1-L4 Self-Healing Architecture
+

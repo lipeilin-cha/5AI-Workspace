@@ -2,16 +2,18 @@
 id: ADR-2026-027
 type: adr
 domain: governance
-status: draft
+status: active
 title: "自修复脚本测试体系"
-decision: "待补充"
+decision: '为 L1-L4 各建立端到端测试脚本：1.L1 测试: 制造缺 Frontmatter 文件→运行修复→验证；2.L2 测试: 创建临时断链→运行修复→验证；3.L3 测试: 创建不合规 ADR→运行检查→验证；4.L4 测试: 创建无标签文件→运行注入→验证。测试脚本独立于 Pre-commit 钩子，在 CI 中运行。'
 alternatives:
- - 待补充
+ - 依赖人工验证: 否决，不可重复、不可自动化。
+ - 集成到 Pre-commit 钩子: 否决，钩子应轻量快速，完整测试在 CI 运行。
 consequences:
- - 待补充
+ - 正面: 每次修改脚本后可自动验证，防止修复引入新 bug，验收 8.x 可达标。
+ - 负面: 测试脚本需维护，初期编写约 2-4 小时。
 tags: [adr, governance, testing, self-healing]
 created: 2026-07-29
-updated: 20260729_142616
+updated: 20260729_142712
 ---
 
 # ADR-2026-027：自修复脚本测试体系
@@ -37,3 +39,4 @@ updated: 20260729_142616
 ## 关联
 - ADR-2026-022 (L1-L4 体系总纲)
 - L1-L4 Self-Healing Architecture
+
