@@ -180,7 +180,7 @@ $s2 = 0; $t2 = 7
 $files21 = Get-ChildItem "$root\_approved" -Recurse -File -Filter "*.md" -ErrorAction SilentlyContinue | Select-Object -First 20
 $miss21 = 0
 foreach ($f in $files21) {
-    $c = Get-Content $f.FullName -Head 30 -Raw -ErrorAction SilentlyContinue
+    $c = Get-Content $f.FullName -TotalCount 30 -ErrorAction SilentlyContinue | Out-String
     if ($c -notmatch 'id:\s*\S+' -or $c -notmatch 'type:\s*\S+' -or $c -notmatch 'domain:\s*\S+' -or $c -notmatch 'status:\s*\S+') { $miss21++ }
 }
 if ($miss21 -eq 0) { Record "2.1" "Frontmatter 完整性（抽样20）" "PASS" "100% 含 id/type/domain/status"; $s2++ }
@@ -251,9 +251,9 @@ $s3 = 0; $t3 = 11
 # 3.1
 $rpt31 = Get-ChildItem "$root\_metrics\reports\link_validation_*.md" -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 1
 if ($rpt31) {
-    $rptContent = Get-Content $rpt31.FullName -Raw -ErrorAction SilentlyContinue
-    $validM = [regex]::Match($rptContent, '有效链接.*?(\d+)')
-    $deadM = [regex]::Match($rptContent, '死链.*?(\d+)')
+    $rptContent = Get-Content $rpt31.FullName -Raw -Encoding UTF8 -ErrorAction SilentlyContinue
+    $validM = [regex]::Match($rptContent, '有效链接[^\d]*(\d+)')
+    $deadM = [regex]::Match($rptContent, '断链[^\d]*(\d+)')
     $validN = if($validM.Success){[int]$validM.Groups[1].Value}else{0}
     $deadN = if($deadM.Success){[int]$deadM.Groups[1].Value}else{0}
     $total31 = $validN + $deadN
