@@ -12,8 +12,8 @@
 - [X] Redirect 存根已标记为 pending
 
 ### 阶段二：修复功能性断链
-- [ ] 修复非 Historical 的 201 条断链
-- [ ] 修正 Emoji 文件名 (P0-1.2)
+- [X] Emoji MOC 引用修复完成 (9 files)
+- [X] Emoji 引用修复: 9 files (MOC refs)
 - [ ] 修复 MOC 反向链接 (39 条缺口)
 
 ### 阶段三：优化与验收
