@@ -1,4 +1,4 @@
-# WinClaw Vault Pre-commit Hook
+﻿# WinClaw Vault Pre-commit Hook
 # Constitution Amendment "Three Principles" - Mechanism 1
 # BLOCK: circle numbers, _staging/, empty files, missing frontmatter
 # WARN: MOC changes, placeholder files
