@@ -42,7 +42,7 @@ foreach ($file in $stagedFiles) {
     $fullPath = Join-Path $vaultRoot $file
     $fileName = Split-Path $file -Leaf
 
-    # 1: circle numbers => BLOCK
+    # 1: circle numbers => BLOCK  # 圈号检查
     if (HasCircleNumber $fileName) {
         $blockErrors += "[BLOCK] $file -- filename contains circled number, violates No Redundancy"
         continue
@@ -54,7 +54,7 @@ foreach ($file in $stagedFiles) {
         continue
     }
 
-    # 3: empty file => BLOCK
+    # 3: empty file => BLOCK  # 空文件检查
     if (-not (Test-Path $fullPath) -or (Get-Item $fullPath).Length -eq 0) {
         $blockErrors += "[BLOCK] $file -- empty file (0 bytes), violates No Redundancy"
         continue

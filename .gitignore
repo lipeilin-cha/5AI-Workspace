@@ -30,3 +30,21 @@ memory/
 reference/
 winclaw-sys-fs/
 
+
+# === 开发环境与运行时豁免（Ref: ADR-2026-021）===
+# Obsidian IDE 状态文件（本地个性化，不进库）
+.obsidian/workspace.json
+.obsidian/graph.json
+# Obsidian 热键/缓存（不进库）
+.obsidian/hotkeys.json
+.obsidian/workspace-mobile.json
+
+# Agent 运行时别名/缓存（动态生成，不进库）
+01_winclaw_core/agents/*/knowledge/*-v1.0.md
+01_winclaw_core/agents/*/knowledge/*-v2.0.md
+
+# 临时开发区域（不进库）
+_staging/dev_wip/
+
+# 本地环境配置
+*.local.yaml
