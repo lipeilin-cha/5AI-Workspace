@@ -349,7 +349,7 @@ else { Record "4.1" "ADR 记录完整" "FAIL" "仅 $adrCount 条（目标≥22�
 $rpts42 = Get-ChildItem "$root\_metrics\reports" -Filter "*.md" -ErrorAction SilentlyContinue
 $rptTypes = @("link_validation","moc_audit","index_rebuild")
 $miss42 = @()
-foreach ($rt in $rptTypes) { if ($rpts42.Name -notmatch $rt) { $miss42 += $rt } }
+foreach ($rt in $rptTypes) { if (-not ($rpts42.Name -match $rt)) { $miss42 += $rt } }
 if ($miss42.Count -eq 0) { Record "4.2" "自检报告存在" "PASS" "含 $($rpts42.Count) 份报告"; $s4++ }
 else { Record "4.2" "自检报告存在" "FAIL" "缺失: $($miss42 -join ', ')" "治理运维" "执行偏差" "补跑缺失的检查项" }
 
