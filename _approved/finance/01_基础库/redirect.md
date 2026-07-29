@@ -1,3 +1,13 @@
+---
+id: redirect
+type: document
+domain: finance
+title: "redirect"
+status: active
+tags: []
+created: 2026-07-29
+---
+
 ﻿---
 id: redirect
 type: document

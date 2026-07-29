@@ -1,6 +1,7 @@
 ---
 id: sop-七阶段流程SOP
 type: sop
+status: active
 domain: 合同管理
 subdomain: 合同管理
 version: 1.0

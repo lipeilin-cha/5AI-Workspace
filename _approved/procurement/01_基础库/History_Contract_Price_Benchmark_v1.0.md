@@ -1,3 +1,13 @@
+---
+id: history_contract_price_benchmark_v10
+type: document
+domain: procurement
+title: "History_Contract_Price_Benchmark_v1.0"
+status: active
+tags: []
+created: 2026-07-29
+---
+
 ﻿---
 type: placeholder
 domain: procurement

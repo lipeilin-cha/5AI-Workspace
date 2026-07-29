@@ -9,6 +9,7 @@ status: "approved"
 tags: []
 id: sop-finance-jingying-fenxi-sop-20260723
 type: sop
+domain: finance
 effective_date: 2026-07-23
 trust_level: L1
 ---

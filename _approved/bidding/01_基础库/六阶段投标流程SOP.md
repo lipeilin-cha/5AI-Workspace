@@ -9,6 +9,7 @@ status: "approved"
 tags: ["投标"]
 id: sop-bid-liujieduan-toubiao-sop-20260723
 type: sop
+domain: bidding
 effective_date: 2026-07-23
 trust_level: L1
 ---

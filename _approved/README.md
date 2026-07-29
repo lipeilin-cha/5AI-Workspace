@@ -1,3 +1,13 @@
+---
+id: readme
+type: document
+domain: general
+title: "README"
+status: active
+tags: []
+created: 2026-07-29
+---
+
 ﻿---
 id: readme
 type: document

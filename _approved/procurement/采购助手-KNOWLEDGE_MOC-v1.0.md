@@ -9,8 +9,11 @@ status: "approved"
 tags: []
 id: doc-purchase-caigou-zhushou-moc-v1-20260723
 type: doc
+domain: procurement
 effective_date: 2026-07-23
 trust_level: L1
+relates: "采购管理知识图谱MOC-v1.0"
+relates_core: "📜 治理中枢 MOC"
 ---
 # 采购助手 — 知识图谱 MOC
 

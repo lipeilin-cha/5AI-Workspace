@@ -9,6 +9,7 @@ status: "approved"
 tags: []
 id: doc-purchase-knowledge-md-20260723
 type: doc
+domain: procurement
 effective_date: 2026-07-23
 trust_level: L1
 ---

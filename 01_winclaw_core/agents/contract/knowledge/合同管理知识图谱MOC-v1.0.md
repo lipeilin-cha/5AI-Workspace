@@ -1,5 +1,6 @@
 ---
 type: moc
+id: moc-v10
 domain: contract_mgmt
 title: 合同管理业务入口MOC-v1.0
 tags: [moc, contract_mgmt]

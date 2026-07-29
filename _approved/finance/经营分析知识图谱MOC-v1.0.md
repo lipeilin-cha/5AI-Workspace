@@ -1,3 +1,13 @@
+---
+id: moc-v10
+type: document
+domain: finance
+title: "经营分析知识图谱MOC-v1.0"
+status: active
+tags: []
+created: 2026-07-29
+---
+
 ﻿---
 type: moc
 domain: business

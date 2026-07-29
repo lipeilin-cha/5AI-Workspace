@@ -1,3 +1,13 @@
+---
+id: kpi
+type: document
+domain: finance
+title: "KPI目标值"
+status: active
+tags: []
+created: 2026-07-29
+---
+
 ﻿---
 type: placeholder
 domain: business
