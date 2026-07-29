@@ -35,10 +35,10 @@
 
 | 步骤 | 操作 | 状态 |
 |:---|:---|:---:|
-| Step 1 - 检查旧索引 | 识别旧数据（index.json 89KB、auto_fix_state.json、INFRASTRUCTURE_SURVEY_REPORT.md、selfcheck_evidence/） | ✅ |
-| Step 2 - 清理旧数据 | 保留 3 个核心状态文件，删除其余 4 项 | ✅ |
-| Step 3 - 重建索引 | tools/rebuild_cross_index.py --full-rebuild --source _approved | ✅ |
-| Step 4 - 验证完整性 | _approved.md 文件数 463 = 索引条目数 463 ✓ | ✅ |
+| Step 1 - 检查旧索引 | 识别旧数据（index.json 89KB、auto_fix_state.json、INFRASTRUCTURE_SURVEY_REPORT.md、selfcheck_evidence/） | [PASS] |
+| Step 2 - 清理旧数据 | 保留 3 个核心状态文件，删除其余 4 项 | [PASS] |
+| Step 3 - 重建索引 | tools/rebuild_cross_index.py --full-rebuild --source _approved | [PASS] |
+| Step 4 - 验证完整性 | _approved.md 文件数 463 = 索引条目数 463 ✓ | [PASS] |
 
 ## 状态
 
