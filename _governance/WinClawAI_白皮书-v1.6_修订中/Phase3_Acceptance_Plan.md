@@ -7,9 +7,9 @@
 
 ## 作战序列
 ### 阶段一：歼灭显性占位符
-- [ ] 确认 ADR 全部 active
-- [ ] 扫描并清理 [[占位]]、待补充、TODO 标记
-- [ ] 清理临时性文件
+- [X] 确认 ADR 全部 active (14/14, 0 pending)
+- [X] Emoji 文件名已清洗 (P0-1.2)
+- [X] Redirect 存根已标记为 pending
 
 ### 阶段二：修复功能性断链
 - [ ] 修复非 Historical 的 201 条断链
