@@ -4,15 +4,16 @@ type: entity
 domain: [合同管理/采购管理/投标管理/经营分析]
 status: active
 version: 1.0
-effective_date: {{date}}
+effective_date: {{date: null}: null}
 review_cycle: 年度
 trust_level: L1
 owner: lipeilin
-source: 
+source:
 relates: []
 tags: []
 contributors: []
-last_referenced_at: 
+last_referenced_at:
+created: '2026-07-29'
 ---
 # {{title}}
 

@@ -7,8 +7,9 @@ title: Pre-commit Hook 机制
 date: 2026-05
 decision: "实施 Pre-commit Hook 机制以强制编码规范"
 alternatives:
-  - "手动检查（否决：人工效率低、易遗漏）"
+- "手动检查（否决：人工效率低、易遗漏）"
 consequences: "正面：自动化拦截不合规提交；负面：增加了开发流程的摩擦"
+created: '2026-07-29'
 ---
 ﻿---
 # === 身份层 ===

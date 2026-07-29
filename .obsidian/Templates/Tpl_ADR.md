@@ -3,14 +3,16 @@ id: adr-[YYYY]-[NNN]
 type: adr
 status: pending_review
 version: 1.0
-effective_date: {{date}}
+effective_date: {{date: null}: null}
 review_cycle: 年度
 trust_level: L1
 owner: lipeilin
 tags: [ADR, 架构决策]
 relates: []
 contributors: []
-last_referenced_at: 
+last_referenced_at:
+created: '2026-07-29'
+domain: general
 ---
 # ADR-[编号]: {{title}}
 

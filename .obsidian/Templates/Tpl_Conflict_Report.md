@@ -3,15 +3,17 @@ id: conflict-[YYYYMMDD]-[简述]
 type: conflict_report
 status: pending_review
 version: 1.0
-effective_date: {{date}}
+effective_date: {{date: null}: null}
 review_cycle: 季度
 trust_level: L0
 owner: system-archivist
 tags: [冲突报告]
 relates: []
 contributors: []
-last_referenced_at: 
+last_referenced_at:
 false_alarm: false
+created: '2026-07-29'
+domain: general
 ---
 # 冲突报告：{{title}}
 

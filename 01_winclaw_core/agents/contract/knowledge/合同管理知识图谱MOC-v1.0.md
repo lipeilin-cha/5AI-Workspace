@@ -6,13 +6,14 @@ title: 合同管理业务入口MOC-v1.0
 tags: [moc, contract_mgmt]
 status: "active"
 relates_core:
-  - "📜 治理中枢 MOC"
-  - "wiki/maps/合同管理知识图谱MOC.md"
+- "📜 治理中枢 MOC"
+- "wiki/maps/合同管理知识图谱MOC.md"
 relates_core_strength: "strong"
 relates:
-  - "📜 治理中枢 MOC"
-  - "wiki/maps/合同管理知识图谱MOC.md"
-  - "00_知识库宪法"
+- "📜 治理中枢 MOC"
+- "wiki/maps/合同管理知识图谱MOC.md"
+- "00_知识库宪法"
+created: '2026-07-29'
 ---
 
 # 合同管理业务入口 MOC-v1.0

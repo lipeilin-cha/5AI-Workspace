@@ -10,14 +10,14 @@ review_cycle: 半年度
 
 # === 关系层 ===
 relates:
-  - type: "relates_to"
-    target: "[[tpl_adr]]"
-  - type: "relates_to"
-    target: "[[tpl_rule]]"
-  - type: "relates_to"
-    target: "[[tpl_entity]]"
-  - type: "relates_to"
-    target: "[[tpl_case]]"
+- type: "relates_to"
+  target: "[[tpl_adr]]"
+- type: "relates_to"
+  target: "[[tpl_rule]]"
+- type: "relates_to"
+  target: "[[tpl_entity]]"
+- type: "relates_to"
+  target: "[[tpl_case]]"
 
 # === 元数据 ===
 owner: 系统管理员
@@ -28,8 +28,9 @@ trust_level: L2
 automation_ready: false
 decision: "实施 ADR-YYYY-NNN：{标题}"
 alternatives:
-  - "维持现状（否决：无法满足当前治理需求）"
+- "维持现状（否决：无法满足当前治理需求）"
 consequences: "正面：治理标准化；负面：需要对齐现有工作流"
+created: '2026-07-29'
 ---
 
 # ADR-YYYY-NNN：{标题}

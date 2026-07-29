@@ -5,6 +5,7 @@ domain: 通用
 status: active
 version: 1.0
 effective_date: 2026-07-10
+created: '2026-07-29'
 ---
 
 # ADR 目录（架构决策记录）

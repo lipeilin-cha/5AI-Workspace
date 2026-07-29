@@ -3,15 +3,17 @@ id: tombstone-[原文件id]
 type: tombstone
 status: retired
 version: 1.0
-effective_date: {{date}}
+effective_date: {{date: null}: null}
 review_cycle: 年度
 trust_level: L2
 owner: system-archivist
 tags: [墓碑, 退役]
 relates: []
 contributors: []
-last_referenced_at: 
+last_referenced_at:
 revivable: false
+created: '2026-07-29'
+domain: general
 ---
 # 墓碑：{{title}}
 
