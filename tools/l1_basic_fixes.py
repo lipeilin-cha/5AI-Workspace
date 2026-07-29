@@ -20,7 +20,7 @@ except ImportError:
 VAULT_PATH = os.getcwd()
 TIMESTAMP = datetime.now().strftime("%Y-%m-%d")
 DRY_RUN = "--dry-run" in sys.argv
-SKIP_DIRS = {"_staging", ".git", "_archive", "tools", "__pycache__", "node_modules"}
+SKIP_DIRS = {"_staging", ".git", "_archive", "tools", "__pycache__", "node_modules", ".obsidian", "memory"}
 
 yaml_parser = YAML()
 yaml_parser.preserve_quotes = True

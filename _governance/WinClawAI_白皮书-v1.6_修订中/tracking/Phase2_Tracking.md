@@ -16,7 +16,7 @@
 
 ## L1-L4 自修复脚本开发进度 (更新于 2026-07-29)
 - L1 基础修复脚本: [IN PROGRESS] 架构定义完成，ruamel.yaml 骨架已建立
-- L2 链接维护: [TODO] 待启动
+- L2 链接维护: [IN PROGRESS] skeleton built 待启动
 - L3 内容合规: [TODO] 待启动
 - L4 智能治理: [TODO] 待启动
 - 关联 ADR: ADR-2026-022（占位已创建，待 Sprint 2 完成后补全）
