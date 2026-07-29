@@ -14,9 +14,13 @@
 - 08-28: 终验 (62/75)
 
 
+
 ## L1-L4 自修复脚本开发进度 (更新于 2026-07-29)
-- L1 基础修复脚本: [IN PROGRESS] 架构定义完成，ruamel.yaml 骨架已建立
-- L2 链接维护: [IN PROGRESS] skeleton built 待启动
-- L3 内容合规: [TODO] 待启动
+- L1 基础修复脚本: [READY] dry-run clean (0 fixes needed)
+- L2 链接维护: [IN PROGRESS] skeleton built (995 files, 207 broken links found)
+- L3 内容合规: [IN PROGRESS] script built + dry-run verified
+  - ADR: 12 compliant, 3 failed (ADR-模板 + ADR-022 placeholder)
+  - WARN: 282 (dominated by SENS-001 markers in agent knowledge dirs)
 - L4 智能治理: [TODO] 待启动
-- 关联 ADR: ADR-2026-022（占位已创建，待 Sprint 2 完成后补全）
+- 关联 ADR: ADR-2026-022（占位状态，待 Sprint 2 完成后补全）
+
