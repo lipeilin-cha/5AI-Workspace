@@ -48,3 +48,7 @@ _staging/dev_wip/
 
 # 本地环境配置
 *.local.yaml
+
+# Auto-generated acceptance reports (regenerated each run)
+_metrics/reports/acceptance_report_*.md
+_metrics/reports/tech_hack_report*.md
