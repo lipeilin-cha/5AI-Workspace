@@ -5,7 +5,11 @@ trust_level: L1
 created: 2026-07-26
 updated: 2026-07-28
 title: 合同管理知识图谱运维MOC
-tags: [moc, 运维, 知识图谱]
+tags:
+- moc
+- pending-review
+- 知识图谱
+- 运维
 relates_core:
 - "治理中枢 MOC"
 - "contract_mgmt/合同管理知识图谱MOC-v1.0"
@@ -15,7 +19,6 @@ relates:
 - "contract_mgmt/合同管理知识图谱MOC-v1.0"
 status: pending
 ---
-
 # 合同管理知识图谱运维MOC
 
 > 📜 上位法：[[治理中枢 MOC]] | 🚪 业务入口：[[合同管理知识图谱MOC-v1.0]]

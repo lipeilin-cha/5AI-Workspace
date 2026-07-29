@@ -9,6 +9,8 @@ trust_level: L1
 relates: [contract-knowledge-base]
 has_structural_conflict: false
 created: '2026-07-29'
+tags:
+- contract
 ---
 # 合同管理知识库索引
 

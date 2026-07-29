@@ -7,8 +7,11 @@ title: 白皮书 v1.6 修订决策记录
 date: 2026-07-29
 supersedes: ADR-2026-018 (白皮书 v1.5 基线)
 created: '2026-07-29'
+tags:
+- acceptance
+- adr
+- governance
 ---
-
 # ADR-2026-021：白皮书 v1.6 修订
 
 ## 背景

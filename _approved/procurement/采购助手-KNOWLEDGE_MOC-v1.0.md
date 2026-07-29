@@ -6,7 +6,9 @@ updated: "2026-07-08"
 version: "v1.0"
 business_line: "采购管理"
 status: "approved"
-tags: []
+tags:
+- moc
+- procurement
 id: doc-purchase-caigou-zhushou-moc-v1-20260723
 type: doc
 domain: procurement

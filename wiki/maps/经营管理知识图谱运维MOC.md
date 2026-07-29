@@ -5,7 +5,11 @@ trust_level: L1
 created: 2026-07-28
 updated: 2026-07-28
 title: 经营管理知识图谱运维MOC
-tags: [moc, 运维, 知识图谱]
+tags:
+- moc
+- pending-review
+- 知识图谱
+- 运维
 relates_core:
 - "治理中枢 MOC"
 - "finance/经营分析知识图谱MOC-v1.0"
@@ -15,7 +19,6 @@ relates:
 - "finance/经营分析知识图谱MOC-v1.0"
 status: pending
 ---
-
 # 经营管理知识图谱运维MOC
 
 > 📜 上位法：[[治理中枢 MOC]] | 🚪 业务入口：[[经营分析知识图谱MOC-v1.0]]

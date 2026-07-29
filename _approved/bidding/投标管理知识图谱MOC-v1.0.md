@@ -4,10 +4,10 @@ type: document
 domain: bidding
 title: "投标管理知识图谱MOC-v1.0"
 status: active
-tags: []
+tags:
+- moc
 created: 2026-07-29
 ---
-
 ﻿---
 type: moc
 domain: bidding

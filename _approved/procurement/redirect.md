@@ -4,10 +4,13 @@ type: document
 domain: procurement
 title: "redirect"
 status: pending
-tags: [procurement, placeholder]
+tags:
+- pending-review
+- placeholder
+- procurement
+- redirect
 created: 2026-07-29
 ---
-
 # redirect
 
 > [PENDING] 本文件为占位骨架，内容待填充。

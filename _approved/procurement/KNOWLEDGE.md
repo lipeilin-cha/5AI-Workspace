@@ -6,7 +6,8 @@ updated: "2026-06-25"
 version: "v1.0"
 business_line: "采购管理"
 status: "approved"
-tags: []
+tags:
+- procurement
 id: doc-purchase-knowledge-md-20260723
 type: doc
 domain: procurement

@@ -4,10 +4,13 @@ type: database
 domain: finance
 title: "KPI目标值"
 status: pending
-tags: [procurement, database, placeholder]
+tags:
+- database
+- pending-review
+- placeholder
+- procurement
 created: 2026-07-29
 ---
-
 # KPI目标值
 
 > [PENDING] 本文件为占位骨架，内容待填充。

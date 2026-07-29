@@ -4,10 +4,12 @@ type: document
 domain: general
 title: "README"
 status: pending
-tags: [procurement, placeholder]
+tags:
+- pending-review
+- placeholder
+- procurement
 created: 2026-07-29
 ---
-
 # README
 
 > [PENDING] 本文件为占位骨架，内容待填充。

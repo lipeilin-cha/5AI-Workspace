@@ -4,10 +4,12 @@ type: document
 domain: general
 title: "示例占位文件"
 status: pending
-tags: [placeholder, example]
+tags:
+- example
+- pending-review
+- placeholder
 created: 2026-07-29
 ---
-
 # 示例占位文件
 
 本文档处于 pending 状态。

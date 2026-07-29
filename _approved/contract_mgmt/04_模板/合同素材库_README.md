@@ -9,6 +9,9 @@ trust_level: L1
 relates: [contract-template-library]
 has_structural_conflict: false
 created: '2026-07-29'
+tags:
+- contract
+- template
 ---
 # 合同素材库 —— 可复用模块索引
 

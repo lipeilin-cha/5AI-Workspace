@@ -11,6 +11,9 @@ trust_level: L1
 automation_ready: false
 last_referenced_at:
 created: '2026-07-29'
+tags:
+- acceptance
+- contract
 ---
 # 七阶段合同编制 SOP
 

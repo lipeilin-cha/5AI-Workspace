@@ -4,10 +4,11 @@ type: document
 domain: procurement
 title: "采购管理知识图谱MOC-v1.0"
 status: active
-tags: []
+tags:
+- moc
+- procurement
 created: 2026-07-29
 ---
-
 ﻿---
 type: moc
 domain: procurement

@@ -11,6 +11,8 @@ trust_level: L1
 automation_ready: false
 last_referenced_at:
 created: '2026-07-29'
+tags:
+- contract
 ---
 # FAQ — 合同管理常见问题
 

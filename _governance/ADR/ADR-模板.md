@@ -21,7 +21,14 @@ relates:
 
 # === 元数据 ===
 owner: 系统管理员
-tags: [ADR, 模板, 架构决策, 参考]
+tags:
+- ADR
+- adr
+- governance
+- template
+- 参考
+- 架构决策
+- 模板
 
 # === AI信任与自动化标记 ===
 trust_level: L2
@@ -32,7 +39,6 @@ alternatives:
 consequences: "正面：治理标准化；负面：需要对齐现有工作流"
 created: '2026-07-29'
 ---
-
 # ADR-YYYY-NNN：{标题}
 
 ## 背景

@@ -6,8 +6,10 @@ status: active
 version: 1.0
 effective_date: 2026-07-10
 created: '2026-07-29'
+tags:
+- adr
+- governance
 ---
-
 # ADR 目录（架构决策记录）
 
 > 版本: 1.0 | 更新日期: 2026-07-07

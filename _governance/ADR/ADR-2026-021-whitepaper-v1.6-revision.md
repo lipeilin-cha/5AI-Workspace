@@ -11,8 +11,11 @@ alternatives:
 - "维持现状（否决：无法满足当前治理需求）"
 consequences: "正面：治理标准化；负面：需要对齐现有工作流"
 created: '2026-07-29'
+tags:
+- acceptance
+- adr
+- governance
 ---
-
 # ADR-2026-021：白皮书 v1.6 修订
 
 ## 背景

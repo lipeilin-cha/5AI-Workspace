@@ -5,12 +5,18 @@ domain: governance
 status: active
 title: "L1-L4 自修复脚本体系"
 date: 2026-07-29
-decision: "实施 L1-L4 四级自修复架构：L1 ruamel.yaml 结构化修复 (0 faults), L2 os.walk+索引预构建 全库链接扫描 (995 f, 207 broken), L3 ADM/采购/敏感词 三层审计 (282 WARN), L4 auto-tagging + stale detection + placeholder hunting (822 tags)"
+decision: "实施 L1-L4 四级自修复架构：L1 ruamel.yaml 结构化修复 (0 faults), L2 os.walk+索引预构建 全库链接扫描
+  (995 f, 207 broken), L3 ADM/采购/敏感词 三层审计 (282 WARN), L4 auto-tagging + stale detection
+  + placeholder hunting (822 tags)"
 alternatives:
-  - "维持手动修复（否决：人力不可持续，Phase 1 已暴露手动修复低效）"
-consequences: "正面：脚本化全部 L1-L4 治理能力，每日可自动扫描全库；负面：L2-L4 仍需运营投入消化 207 断链 + 282 敏感标记 + 822 标签建议"
+- "维持手动修复（否决：人力不可持续，Phase 1 已暴露手动修复低效）"
+consequences: "正面：脚本化全部 L1-L4 治理能力，每日可自动扫描全库；负面：L2-L4 仍需运营投入消化 207 断链 + 282 敏感标记 +
+  822 标签建议"
+tags:
+- acceptance
+- adr
+- governance
 ---
-
 # ADR-2026-022: L1-L4 自修复脚本体系
 
 ## 背景

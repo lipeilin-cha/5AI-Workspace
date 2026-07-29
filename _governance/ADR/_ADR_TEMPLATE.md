@@ -9,10 +9,12 @@ author: 姓名
 decision: "" # [强制] 一句话决策
 alternatives: [] # [强制] 备选方案列表
 consequences: "" # [强制] 后果与影响
-tags: []
+tags:
+- adr
+- governance
+- template
 created: '2026-07-29'
 ---
-
 # ADR-XXXX-XX：标题
 
 ## 背景

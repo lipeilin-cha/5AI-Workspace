@@ -3,7 +3,10 @@ type: moc
 id: moc-v10
 domain: contract_mgmt
 title: 合同管理业务入口MOC-v1.0
-tags: [moc, contract_mgmt]
+tags:
+- contract
+- contract_mgmt
+- moc
 status: "active"
 relates_core:
 - "治理中枢 MOC"
@@ -15,7 +18,6 @@ relates:
 - "00_知识库宪法"
 created: '2026-07-29'
 ---
-
 # 合同管理业务入口 MOC-v1.0
 
 > 📜 上位法：[[治理中枢 MOC]] | 📊 运维看板：[[合同管理知识图谱MOC]]

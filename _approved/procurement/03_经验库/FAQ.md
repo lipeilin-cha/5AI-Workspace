@@ -6,7 +6,9 @@ updated: "2026-06-26"
 version: "v1.0"
 business_line: "采购管理"
 status: "approved"
-tags: ["purchase/03_经验库"]
+tags:
+- procurement
+- "purchase/03_经验库"
 id: case-purchase-faq-20260723
 type: case
 domain: procurement

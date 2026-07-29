@@ -4,10 +4,14 @@ type: database
 domain: procurement
 title: "History_Contract_Price_Benchmark_v1.0"
 status: pending
-tags: [procurement, database, placeholder]
+tags:
+- contract
+- database
+- pending-review
+- placeholder
+- procurement
 created: 2026-07-29
 ---
-
 # History_Contract_Price_Benchmark_v1.0
 
 > [PENDING] 本文件为占位骨架，内容待填充。
