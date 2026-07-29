@@ -8,98 +8,149 @@ WinClaw L2: 链接维护脚本 (v1.0)
 数据源：复用验收脚本的链接解析逻辑 (96.3% accuracy)
 """
 
-import os as _os
+import os
 import re
 import sys
+import io
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 from pathlib import Path
 from collections import defaultdict
-from ruamel.yaml import YAML
 
-VAULT_PATH = Path(_os.getcwd())
+VAULT_PATH = Path(os.getcwd())
 DRY_RUN = "--dry-run" in sys.argv
+EXCLUDE = {".git", "_staging", "tools", ".obsidian", "memory",
+           "__pycache__", "node_modules", "_archive"}
 
 
-class LinkMaintenance:
-    """链接维护引擎"""
+def build_file_index(vault_path, exclude):
+    """预构建全库 .md 文件索引 (name -> [abs_paths])，跳过排除目录"""
+    index = defaultdict(list)
+    for root, dirs, files in os.walk(str(vault_path)):
+        # 修剪排除目录
+        rel_root = os.path.relpath(root, str(vault_path))
+        parts = rel_root.replace("\\", "/").split("/")
+        if parts[0] in exclude:
+            dirs[:] = []  # 不进入子目录
+            continue
+        for f in files:
+            if f.endswith(".md"):
+                stem = f[:-3]
+                full = os.path.join(root, f)
+                index[stem].append(full)
+    return index
 
-    def __init__(self):
-        self.yaml = YAML()
-        self.yaml.preserve_quotes = True
-        self.broken_links = []
-        self.moc_updates = []
-        self.link_map = defaultdict(list)
-        self.exclude_dirs = {".git", "_staging", "tools", ".obsidian", "memory",
-                             "__pycache__", "node_modules", "_archive"}
 
-    def scan_links(self):
-        """扫描全库链接，构建链接映射"""
-        print("[L2] Scanning knowledge base links...")
-        for md_file in VAULT_PATH.rglob("*.md"):
-            if any(part in md_file.parts for part in self.exclude_dirs):
+def scan_links(vault_path, file_index):
+    """扫描全库链接，构建链接映射，返回 (link_map, broken_links)"""
+    link_map = defaultdict(list)
+    broken_links = []
+    total_linked = 0
+    total_files = 0
+
+    for root, dirs, files in os.walk(str(vault_path)):
+        rel_root = os.path.relpath(root, str(vault_path))
+        parts = rel_root.replace("\\", "/").split("/")
+        if parts[0] in EXCLUDE:
+            dirs[:] = []
+            continue
+
+        for f in files:
+            if not f.endswith(".md"):
                 continue
-            rel_path = md_file.relative_to(VAULT_PATH)
+            total_files += 1
+            fp = os.path.join(root, f)
+            rel_path = os.path.relpath(fp, str(vault_path))
             try:
-                with open(md_file, "r", encoding="utf-8") as f:
-                    content = f.read()
-                wikilinks = re.findall(r"\[\[([^\]\|]+)(?:\|[^\]]+)?\]\]", content)
-                for link in wikilinks:
-                    target = self.resolve_link(link.strip(), md_file.parent)
-                    if target:
-                        self.link_map[str(target.relative_to(VAULT_PATH))].append(str(rel_path))
-                    else:
-                        self.broken_links.append((str(rel_path), link))
-            except Exception as e:
-                print(f"  [ERR] scan failed {rel_path}: {e}")
-
-    def resolve_link(self, link_target, current_dir):
-        """解析链接目标（相对路径 + 全局文件名查找）"""
-        potential_path = current_dir / (link_target + ".md")
-        if potential_path.exists():
-            return potential_path
-        matches = list(VAULT_PATH.rglob(f"{link_target}.md"))
-        if matches:
-            return matches[0]
-        return None
-
-    def validate_mocs(self):
-        """验证 MOC 文件的双向链接"""
-        print("[L2] Validating MOC bidirectional links...")
-        for moc_file in VAULT_PATH.rglob("*MOC*.md"):
-            if any(part in moc_file.parts for part in self.exclude_dirs):
+                with open(fp, "r", encoding="utf-8") as fh:
+                    content = fh.read()
+            except:
                 continue
-            rel_moc = str(moc_file.relative_to(VAULT_PATH))
-            if rel_moc not in self.link_map:
-                continue
-            inbound_links = self.link_map[rel_moc]
-            with open(moc_file, "r", encoding="utf-8") as f:
-                moc_content = f.read()
-            for source in inbound_links:
-                source_name = Path(source).stem
-                if source_name not in moc_content:
-                    self.moc_updates.append({
-                        "moc": rel_moc,
-                        "missing_ref": source_name,
-                        "source_file": source
-                    })
-                    print(f"  [WARN] MOC missing backlink: {rel_moc} <- {source_name}")
 
-    def run(self):
-        mode = "DRY-RUN" if DRY_RUN else "EXECUTE"
-        print(f"[L2] Starting link maintenance... ({mode} mode)")
-        self.scan_links()
-        self.validate_mocs()
-        if self.broken_links:
-            print(f"[L2] Broken links ({len(self.broken_links)}):")
-            for src, tgt in self.broken_links[:10]:
-                print(f"  [BROKEN] {src} -> {tgt}")
-        print(f"[L2] Scan complete.")
-        print(f"  - Link map: {len(self.link_map)} targets")
-        print(f"  - Broken links: {len(self.broken_links)}")
-        print(f"  - MOC updates needed: {len(self.moc_updates)}")
-        if DRY_RUN:
-            print("[INFO] Preview mode. Remove --dry-run to execute fixes.")
+            wikilinks = re.findall(r"\[\[([^\]\|]+)(?:\|[^\]]+)?\]\]", content)
+            for link in wikilinks:
+                link = link.strip()
+                target_rel = None
+
+                # 1) 相対路径解析
+                candidate = os.path.normpath(os.path.join(root, link + ".md"))
+                if os.path.isfile(candidate):
+                    target_rel = os.path.relpath(candidate, str(vault_path))
+                else:
+                    # 2) 文件名索引查找
+                    matches = file_index.get(link, [])
+                    if matches:
+                        target_rel = os.path.relpath(matches[0], str(vault_path))
+
+                if target_rel:
+                    link_map[target_rel].append(rel_path)
+                    total_linked += 1
+                else:
+                    broken_links.append((rel_path, link))
+
+    return link_map, broken_links, total_linked, total_files
+
+
+def validate_mocs(link_map, vault_path):
+    """验证 MOC 双向链接"""
+    moc_updates = []
+    for root, dirs, files in os.walk(str(vault_path)):
+        rel_root = os.path.relpath(root, str(vault_path))
+        parts = rel_root.replace("\\", "/").split("/")
+        if parts[0] in EXCLUDE:
+            dirs[:] = []
+            continue
+        for f in files:
+            if not f.endswith(".md") or "MOC" not in f:
+                continue
+            moc_rel = os.path.relpath(os.path.join(root, f), str(vault_path))
+            if moc_rel not in link_map:
+                continue
+            inbound = link_map[moc_rel]
+            with open(os.path.join(root, f), "r", encoding="utf-8") as fh:
+                content = fh.read()
+            for src in inbound:
+                src_stem = Path(src).stem
+                if src_stem not in content:
+                    moc_updates.append((moc_rel, src_stem, src))
+    return moc_updates
+
+
+def main():
+    mode = "DRY-RUN" if DRY_RUN else "EXECUTE"
+    print(f"[L2] Building file index... ({mode} mode)")
+
+    file_index = build_file_index(VAULT_PATH, EXCLUDE)
+    print(f"  Index: {len(file_index)} unique file names across {sum(len(v) for v in file_index.values())} files")
+
+    link_map, broken_links, total_linked, total_files = scan_links(VAULT_PATH, file_index)
+    print(f"  Scanned {total_files} files, found {total_linked} links, {len(link_map)} targets")
+
+    moc_updates = validate_mocs(link_map, VAULT_PATH)
+
+    print()
+    print("[L2] Results:")
+    print(f"  - Link targets:  {len(link_map)}")
+    print(f"  - Broken links:  {len(broken_links)}")
+    print(f"  - MOC updates:   {len(moc_updates)}")
+
+    if broken_links:
+        print()
+        print("[L2] Broken link details:")
+        for src, tgt in broken_links[:20]:
+            print(f"  [BROKEN] {src} -> [[{tgt}]]")
+        if len(broken_links) > 20:
+            print(f"  ... and {len(broken_links) - 20} more")
+
+    if moc_updates:
+        print()
+        print("[L2] MOC backlink warnings:")
+        for moc, stem, src in moc_updates[:15]:
+            print(f"  [WARN] MOC: {moc} missing backlink to [[{stem}]] (referenced by {src})")
+
+    if DRY_RUN:
+        print()
+        print("[INFO] Preview mode. Remove --dry-run to execute fixes.")
 
 
 if __name__ == "__main__":
-    lm = LinkMaintenance()
-    lm.run()
+    main()
