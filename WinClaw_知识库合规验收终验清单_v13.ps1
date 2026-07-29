@@ -86,10 +86,11 @@ git -C $root reset HEAD $tempFile 2>&1 | Out-Null
 Remove-Item $tempFile -Force -ErrorAction SilentlyContinue
 
 # P.5
-$p5Json = Get-Content "$root\cross_index\index.json" -Raw -ErrorAction SilentlyContinue
-if ($p5Json) {
-    $p5Obj = $p5Json | ConvertFrom-Json
-    $idxCount = if ($p5Obj.PSObject.Properties) { ($p5Obj.PSObject.Properties).Count } else { 0 }
+$p5IndexPath = "$root\cross_index\index.json"
+if (Test-Path $p5IndexPath) {
+    $env:INDEX_PATH = $p5IndexPath
+    $idxCount = python -c "import json,os; d=json.load(open(os.environ.get('INDEX_PATH',''),'r',encoding='utf-8')); print(len(d))" 2>$null
+    $idxCount = [int]$idxCount.Trim()
     $fileCount = (Get-ChildItem "$root\_approved" -Recurse -File -Filter "*.md" -ErrorAction SilentlyContinue).Count
     if ($idxCount -eq $fileCount) {
         Record "P.5" "索引一致性" "PASS" "索引 $idxCount = 文件 $fileCount"
