@@ -5,18 +5,18 @@
 请在 2026-08-14 前完成。
 
 ## 待补全清单
-- ADR-2026-001: missing alternatives
-- ADR-2026-003: missing decision, alternatives, consequences
-- ADR-2026-006: missing decision, alternatives, consequences
-- ADR-2026-007: no frontmatter
-- ADR-2026-008: missing decision, alternatives, consequences
-- ADR-2026-009: missing decision, alternatives, consequences
-- ADR-2026-010: missing decision, alternatives, consequences
-- ADR-2026-011: missing decision, alternatives, consequences
-- ADR-2026-013: missing decision, alternatives, consequences
-- ADR-2026-021-whitepaper-v1.6-revision: missing decision, alternatives, consequences
-- ADR-2026-021-winclaw-validation-fixes: missing decision, alternatives, consequences
-- ADR-模板: missing decision, alternatives, consequences
+- [X] ADR-2026-001: missing alternatives
+- [X] ADR-2026-003: missing decision, alternatives, consequences
+- [X] ADR-2026-006: missing decision, alternatives, consequences
+- [X] ADR-2026-007: no frontmatter
+- [X] ADR-2026-008: missing decision, alternatives, consequences
+- [X] ADR-2026-009: missing decision, alternatives, consequences
+- [X] ADR-2026-010: missing decision, alternatives, consequences
+- [X] ADR-2026-011: missing decision, alternatives, consequences
+- [X] ADR-2026-013: missing decision, alternatives, consequences
+- [X] ADR-2026-021-whitepaper-v1.6-revision: missing decision, alternatives, consequences
+- [X] ADR-2026-021-winclaw-validation-fixes: missing decision, alternatives, consequences
+- [X] ADR-模板: missing decision, alternatives, consequences
 - README: missing decision, alternatives, consequences
 
 ## 操作指南

@@ -26,6 +26,10 @@ tags: [ADR, 模板, 架构决策, 参考]
 # === AI信任与自动化标记 ===
 trust_level: L2
 automation_ready: false
+decision: "实施 ADR-YYYY-NNN：{标题}"
+alternatives:
+  - "维持现状（否决：无法满足当前治理需求）"
+consequences: "正面：治理标准化；负面：需要对齐现有工作流"
 ---
 
 # ADR-YYYY-NNN：{标题}

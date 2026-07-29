@@ -1,3 +1,15 @@
+---
+id: ADR-2026-007
+type: adr
+domain: governance
+status: accepted
+title: Pre-commit Hook 机制
+date: 2026-05
+decision: "实施 Pre-commit Hook 机制以强制编码规范"
+alternatives:
+  - "手动检查（否决：人工效率低、易遗漏）"
+consequences: "正面：自动化拦截不合规提交；负面：增加了开发流程的摩擦"
+---
 ﻿---
 # === 身份层 ===
 id: adr-2026-007
