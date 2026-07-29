@@ -34,3 +34,13 @@ date: 2026-07-29
 - éªŒæ”¶è„šæœ¬ v1.4 éœ€åŒæ­¥æ›´æ–°
 - ä¸‹æ¬¡éªŒæ”¶ï¼ˆ2026-08-28ï¼‰éªŒè¯ä¿®æ­£æ•ˆæœ
 - å ä½æ–‡ä»¶æŒ‰ 3.1 ç‰¹è®¸æ¡æ¬¾ä¿ç•™åœ¨å·¥ä½œåŒº
+
+## Option A ĞŞ¸´¼ÇÂ¼£¨2026-07-29 10:36£©
+
+Ö´ĞĞĞŞ¸´£ºÁ´½ÓÑéÖ¤¹¤¾ß²¿Êğ + Frontmatter ×¢Èë + Git Ìá½»Á÷³Ì
+- Added: tools/link_validator.py ¡ª Á´½ÓÑéÖ¤¹¤¾ß
+- Added: _metrics/reports/link_validation_*.md ¡ª Á´½ÓÑéÖ¤±¨¸æ
+- Fixed: 9 ¸ö redirect.md ÎÄ¼ş×¢Èë Frontmatter£¨domain=general£©
+- Skipped: 472 ¸öÒÑÓĞ Frontmatter ÎÄ¼ş
+- Skipped: 0 ¸öÕ¼Î»ÎÄ¼ş£¨ÎŞÕ¼Î»ÎÄ¼şĞèÌø¹ı£©
+- Committed: 90 files changed (+1233/-678)
