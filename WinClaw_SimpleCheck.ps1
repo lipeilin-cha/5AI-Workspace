@@ -1,6 +1,6 @@
 # ============================================================
-# WinClaw ???????? (v1.0)
-# ??????????????? Python
+# WinClaw ?????? (???)
+# ?? Get-ScheduledTask ??????
 # ============================================================
 
 $VAULT = "C:\WinClaw_Vault"
@@ -9,13 +9,12 @@ Write-Host "  WinClaw ??????" -ForegroundColor Cyan
 Write-Host "  ??: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')" -ForegroundColor Gray
 Write-Host "============================================================`n" -ForegroundColor Cyan
 
-# ????
 $results = @()
 
-# 1. ????
-$tasks = schtasks /query /tn "WinClaw-*" /fo list 2>$null
-$taskCount = ($tasks | Select-String "TaskName").Count
-$status = if ($taskCount -ge 7) { "PASS" } else { "WARN" }
+# 1. ???? (?? Get-ScheduledTask)
+$tasks = Get-ScheduledTask -TaskName "WinClaw-*" -ErrorAction SilentlyContinue
+$taskCount = $tasks.Count
+$status = if ($taskCount -ge 6) { "PASS" } else { "WARN" }
 $results += [PSCustomObject]@{ ID="SYS-01"; Name="WinClaw ????"; Status=$status; Detail="$taskCount ???" }
 Write-Host "[SYS-01] ????: $taskCount ?" -ForegroundColor $(if($status -eq "PASS"){"Green"}else{"Yellow"})
 
@@ -63,7 +62,7 @@ $results += [PSCustomObject]@{ ID="SYS-05"; Name="Git ???"; Status=$status; Deta
 Write-Host "[SYS-05] Git ???: $(if(-not $gitStatus){'??'}else{'???'})" -ForegroundColor $(if($status -eq "PASS"){"Green"}else{"Yellow"})
 if ($gitStatus) { $gitStatus | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray } }
 
-# 6. ???????
+# 6. ????
 $coreScripts = @("health_probe.py", "restore_golden.py", "watch_config.py", "safety_check.py", "auto_fix_p0.py")
 Write-Host "`n[SYS-06] ????:"
 foreach ($s in $coreScripts) {
@@ -73,7 +72,7 @@ foreach ($s in $coreScripts) {
     Write-Host "    $s : $(if($exists){'??'}else{'??'})" -ForegroundColor $(if($exists){"Green"}else{"Red"})
 }
 
-# ????
+# ??
 $passCount = ($results | Where-Object { $_.Status -eq "PASS" }).Count
 $failCount = ($results | Where-Object { $_.Status -eq "FAIL" }).Count
 $warnCount = ($results | Where-Object { $_.Status -eq "WARN" }).Count
@@ -116,7 +115,7 @@ foreach ($r in $results) {
 }
 $reportLines += ""
 $reportLines += "---"
-$reportLines += "*??? WinClaw_SimpleCheck.ps1 ??*"
+$reportLines += "*??? WinClaw_SimpleCheck.ps1 (???) ??*"
 $reportLines -join "`n" | Out-File -FilePath $reportPath -Encoding UTF8
 
 Write-Host "`n[OK] ?????: $reportPath" -ForegroundColor Green

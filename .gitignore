@@ -97,3 +97,6 @@ bin/
 *.log
 *.ps1
 _temp/
+bin/
+*.bat
+_metrics/reports/*.md
