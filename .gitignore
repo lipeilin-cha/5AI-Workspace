@@ -93,3 +93,7 @@ _metrics/reports/*_DEBUG.md
 # --- 5. 环境配置 ---
 .env
 .env.local
+bin/
+*.log
+*.ps1
+_temp/

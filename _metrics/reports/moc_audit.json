@@ -1,7 +1,6 @@
 {
   "mocs_found": [
     "memory\\2026-07-28.md",
-    "_governance\\治理中枢 MOC.md",
     "01_winclaw_core\\agents\\contract\\knowledge\\合同管理知识图谱MOC-v1.0.md",
     "wiki\\maps\\合同管理知识图谱MOC.md",
     "wiki\\maps\\招投标知识图谱运维MOC.md",
@@ -12,7 +11,6 @@
     "_approved\\finance\\经营分析知识图谱MOC-v1.0.md",
     "_approved\\procurement\\采购助手-KNOWLEDGE_MOC-v1.0.md",
     "_approved\\procurement\\采购管理知识图谱MOC-v1.0.md",
-    "_governance\\1.6修正\\v14_验收脚本升级草案.md",
     "_metrics\\reports\\moc_audit_20260728_1610.md",
     "_metrics\\reports\\moc_audit_20260729_111801.md",
     "_metrics\\reports\\moc_gap_fix_list_.md",
@@ -20,20 +18,17 @@
     "_metrics\\backups\\frontmatter_20260729_133523\\_governance\\1.6修正\\v14_验收脚本升级草案.md"
   ],
   "orphaned_nodes": [
-    "AGENTS.md",
+    "DREAMS.md",
     "EVENTS.md",
-    "HEARTBEAT.md",
     "IDENTITY.md",
     "MEMORY.md",
     "MOMENTS.md",
     "PERSONAS.md",
-    "SOUL.md",
     "TOOLS.md",
     "USER.md"
   ],
   "invalid_mocs": [
     "memory\\2026-07-28.md",
-    "_governance\\1.6修正\\v14_验收脚本升级草案.md",
     "_metrics\\reports\\moc_audit_20260728_1610.md",
     "_metrics\\reports\\moc_audit_20260729_111801.md",
     "_metrics\\reports\\moc_gap_fix_list_.md",
