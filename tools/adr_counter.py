@@ -44,4 +44,5 @@ if adr_numbers:
 with open(REPORT_PATH, "w", encoding="utf-8") as f:
     json.dump(results, f, ensure_ascii=False, indent=2)
 
-print(f"[ADR Counter] Count complete. Total: {results['total_adrs']}, Active: {results['active_adrs']}, Missing: {len(results['missing_numbers'])}")
+print(f"[ADR COUNTER] COUNT COMPLETE. Total: {results['total_adrs']}, Active: {results['active_adrs']}, Missing: {len(results['missing_numbers'])}")
+

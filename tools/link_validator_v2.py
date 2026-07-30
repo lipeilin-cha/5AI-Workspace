@@ -63,4 +63,5 @@ for md_file in md_files:
 with open(REPORT_PATH, "w", encoding="utf-8") as f:
     json.dump(results, f, ensure_ascii=False, indent=2)
 
-print(f"[Link Validator] Scan complete. Found {len(results['broken_links'])} broken, {len(results['folder_links'])} folder, {len(results['historical_links'])} historical.")
+print(f"[LINK VALIDATOR] SCAN COMPLETE. Found {len(results['broken_links'])} broken, {len(results['folder_links'])} folder, {len(results['historical_links'])} historical.")
+

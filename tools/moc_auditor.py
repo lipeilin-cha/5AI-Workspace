@@ -54,4 +54,5 @@ for md_file in md_files:
 with open(REPORT_PATH, "w", encoding="utf-8") as f:
     json.dump(results, f, ensure_ascii=False, indent=2)
 
-print(f"[MOC Auditor] Fixed. Found {len(results['mocs_found'])} MOCs, {len(results['orphaned_nodes'])} orphans.")
+print(f"[MOC AUDITOR] FIXED. Found {len(results['mocs_found'])} MOCs, {len(results['orphaned_nodes'])} orphans.")
+
