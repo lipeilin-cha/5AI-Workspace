@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-WinClaw v1.5 - Watch Config (配置看门狗)
+WinClaw v1.5 - Watch Config (配置看门狗) [FIXED]
 功能：监控 openclaw.json 的哈希值，防止配置漂移。
+修正点：
+1. 初始化逻辑：如果哈希库为空或不存在，强制以当前配置为准建立基准。
+2. 恢复逻辑：优先使用 .correct 备份，其次使用 .initial 备份。
 """
 
 import hashlib
@@ -18,7 +21,6 @@ HASH_DB_PATH = os.path.join(WINCLAW_HOME, "cross_index", "config_hash.json")
 BACKUP_DIR = os.path.join(WINCLAW_HOME, "backup_auto_fix")
 
 def calculate_hash(file_path):
-    """计算文件的 SHA256 哈希值"""
     sha256 = hashlib.sha256()
     try:
         with open(file_path, "rb") as f:
@@ -29,7 +31,6 @@ def calculate_hash(file_path):
         return None
 
 def load_expected_hash():
-    """从数据库加载预期的哈希值"""
     try:
         with open(HASH_DB_PATH, "r", encoding="utf-8") as f:
             data = json.load(f)
@@ -38,7 +39,6 @@ def load_expected_hash():
         return None
 
 def save_expected_hash(new_hash):
-    """保存新的预期哈希值（用于初始化或更新基准）"""
     os.makedirs(os.path.dirname(HASH_DB_PATH), exist_ok=True)
     data = {
         "expected_sha256": new_hash,
@@ -48,60 +48,63 @@ def save_expected_hash(new_hash):
         json.dump(data, f, indent=2)
 
 def restore_from_backup():
-    """从备份恢复配置"""
     print("[WATCHDOG] Attempting to restore from backup...")
-    # 这里简单实现为复制备份文件，复杂场景可调用 restore_golden.py
-    # 查找最新的备份
-    if not os.path.exists(BACKUP_DIR):
-        return False
-    backups = [f for f in os.listdir(BACKUP_DIR) if f.startswith("openclaw.json.backup")]
-    if not backups:
-        return False
+    os.makedirs(BACKUP_DIR, exist_ok=True)
     
-    latest_backup = sorted(backups)[-1]
-    backup_path = os.path.join(BACKUP_DIR, latest_backup)
+    # 优先级1：使用明确的正确备份
+    correct_backup = os.path.join(BACKUP_DIR, "openclaw.json.backup.correct")
+    if os.path.exists(correct_backup):
+        try:
+            shutil.copy2(correct_backup, CONFIG_PATH)
+            print(f"[WATCHDOG] Restored from correct backup.")
+            return True
+        except Exception as e:
+            print(f"[WATCHDOG] Failed to restore from correct backup: {e}", file=sys.stderr)
+
+    # 优先级2：使用初始备份
+    initial_backup = os.path.join(BACKUP_DIR, "openclaw.json.backup.initial")
+    if os.path.exists(initial_backup):
+        try:
+            shutil.copy2(initial_backup, CONFIG_PATH)
+            print(f"[WATCHDOG] Restored from initial backup.")
+            return True
+        except Exception as e:
+            print(f"[WATCHDOG] Failed to restore from initial backup: {e}", file=sys.stderr)
     
-    try:
-        shutil.copy2(backup_path, CONFIG_PATH)
-        print(f"[WATCHDOG] Restored config from {latest_backup}")
-        return True
-    except Exception as e:
-        print(f"[WATCHDOG] Restore failed: {e}", file=sys.stderr)
-        return False
+    return False
 
 def main():
     if not os.path.exists(CONFIG_PATH):
-        print("[WATCHDOG] Config file not found!", file=sys.stderr)
+        print("[WATCHDOG] CRITICAL: Config file not found!", file=sys.stderr)
         sys.exit(1)
 
     current_hash = calculate_hash(CONFIG_PATH)
     expected_hash = load_expected_hash()
 
-    # 初始化模式：如果数据库中没有哈希，则以当前配置为基准
-    if expected_hash is None:
+    # --- 核心修正逻辑 ---
+    # 情况1：哈希库不存在，或者里面的哈希值是空的（首次运行或数据库损坏）
+    if expected_hash is None or expected_hash == "":
         print("[WATCHDOG] Initialization mode: Setting current config as golden master.")
         save_expected_hash(current_hash)
         sys.exit(0)
 
-    # 验证模式：比较哈希
+    # 情况2：验证模式
     if current_hash != expected_hash:
         print(f"[WATCHDOG] ALERT! Config drift detected!")
         print(f"[WATCHDOG] Expected: {expected_hash}")
         print(f"[WATCHDOG] Current:  {current_hash}")
         
-        # 触发自动修复（L0）
         if restore_from_backup():
             print("[WATCHDOG] Auto-fix successful.")
-            # 更新哈希数据库以匹配恢复的备份
+            # 修复成功后，更新哈希数据库以匹配恢复的备份
             new_hash = calculate_hash(CONFIG_PATH)
             save_expected_hash(new_hash)
-            sys.exit(0)  # 修复成功
+            sys.exit(0)
         else:
             print("[WATCHDOG] Auto-fix failed. Manual intervention required.", file=sys.stderr)
-            sys.exit(2)  # 修复失败，需要人工介入
+            sys.exit(2)
     
-    # 一切正常
-    # print("[WATCHDOG] Config integrity verified.")
+    # 情况3：一切正常
     sys.exit(0)
 
 if __name__ == "__main__":
