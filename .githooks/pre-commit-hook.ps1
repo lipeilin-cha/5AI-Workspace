@@ -5,6 +5,13 @@
 
 $ErrorActionPreference = "Continue"
 
+# PS 5.1: decode native command (git) stdout as UTF-8 so CJK paths
+# (e.g. _governance/formal-assets/...) resolve via Test-Path.
+# Without this, git UTF-8 bytes are decoded as GBK/ANSI -> mojibake path
+# -> Test-Path fails -> false "empty file" block. (2026-07-31 P1 fix)
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+$OutputEncoding = [System.Text.Encoding]::UTF8
+
 # vault root: assume hook script is at $vaultRoot\tools\pre-commit-hook.ps1
 $vaultRoot = Split-Path -Parent $PSScriptRoot
 

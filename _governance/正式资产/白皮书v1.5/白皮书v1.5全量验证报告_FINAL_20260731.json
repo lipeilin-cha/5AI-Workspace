@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "generated": "2026-07-31T19:18:02.863881",
+    "engine": "final_verify.py v2.1",
+    "scope": "卷零~卷七 全量原子化条款",
+    "total_items": 413
+  },
+  "summary": {
+    "pass": 373,
+    "fail": 10,
+    "partial": 30,
+    "total": 413,
+    "pass_rate": 90.31,
+    "verdict": "HEALTHY"
+  },
+  "by_volume": [
+    {
+      "volume": "卷零",
+      "total": 21,
+      "pass": 0,
+      "fail": 0,
+      "partial": 21,
+      "pass_rate": 0.0
+    },
+    {
+      "volume": "卷一",
+      "total": 32,
+      "pass": 31,
+      "fail": 0,
+      "partial": 1,
+      "pass_rate": 96.88
+    },
+    {
+      "volume": "卷二",
+      "total": 66,
+      "pass": 63,
+      "fail": 3,
+      "partial": 0,
+      "pass_rate": 95.45
+    },
+    {
+      "volume": "卷三",
+      "total": 102,
+      "pass": 98,
+      "fail": 3,
+      "partial": 1,
+      "pass_rate": 96.08
+    },
+    {
+      "volume": "卷四",
+      "total": 49,
+      "pass": 49,
+      "fail": 0,
+      "partial": 0,
+      "pass_rate": 100.0
+    },
+    {
+      "volume": "卷五",
+      "total": 70,
+      "pass": 67,
+      "fail": 3,
+      "partial": 0,
+      "pass_rate": 95.71
+    },
+    {
+      "volume": "卷六",
+      "total": 24,
+      "pass": 17,
+      "fail": 0,
+      "partial": 7,
+      "pass_rate": 70.83
+    },
+    {
+      "volume": "卷七",
+      "total": 49,
+      "pass": 48,
+      "fail": 1,
+      "partial": 0,
+      "pass_rate": 97.96
+    }
+  ],
+  "fail_items": [
+    {
+      "volume": "卷二",
+      "item_id": "§2.1.1-3",
+      "desc": "禁止使用纯中文文件名",
+      "cmd": "`Get-ChildItem -Recurse -Filter \"*.md\" | Where-Object { $_.Name -notmatch \"[a-zA-Z0-9_-]\" }`"
+    },
+    {
+      "volume": "卷二",
+      "item_id": "§2.3.1-4",
+      "desc": "影子 Agent 不得使用与生产相同的 API Key",
+      "cmd": "`grep -r \"shadow.*api_key|api_key.*shadow\" $env:WINCLAW_HOME\\.openclaw\\openclaw.json`"
+    },
+    {
+      "volume": "卷二",
+      "item_id": "§2.3.2-1",
+      "desc": "影子 Agent 切换需综合评分 ≥ 正式 Agent +10%",
+      "cmd": "`Test-Path $env:WINCLAW_HOME\\cross_index\\ab_test_log.json`"
+    },
+    {
+      "volume": "卷三",
+      "item_id": "§3.1.3-3",
+      "desc": "`_approved/` → `wiki/` 知识被引用 ≥3 次自动晋升",
+      "cmd": "`grep -r \"引用计数|citation\" $env:WINCLAW_HOME\\tools\\knowledge_map.py`"
+    },
+    {
+      "volume": "卷三",
+      "item_id": "§3.2.1-2",
+      "desc": "API 端口 18789 仅本地访问",
+      "cmd": "`netstat -ano | findstr 18789`"
+    },
+    {
+      "volume": "卷三",
+      "item_id": "§3.3.2-1",
+      "desc": "偏差收集 → 归因分析 → 提案生成 → 审批 → 固化",
+      "cmd": "`Test-Path $env:WINCLAW_HOME\\tools\\evolution_engine.py`"
+    },
+    {
+      "volume": "卷五",
+      "item_id": "§5.4.1-1",
+      "desc": "Gateway 崩溃 → L0 自动重启",
+      "cmd": "`grep -r \"restart.*gateway\" $env:WINCLAW_HOME\\tools\\health_probe.py`"
+    },
+    {
+      "volume": "卷五",
+      "item_id": "§5.6.1-1",
+      "desc": "Prometheus Metrics 采集",
+      "cmd": "`openclaw plugins list | grep prometheus`"
+    },
+    {
+      "volume": "卷五",
+      "item_id": "§5.6.2-1",
+      "desc": "Filebeat 集中日志管理",
+      "cmd": "`Test-Path $env:WINCLAW_HOME\\.openclaw\\filebeat.yml`"
+    },
+    {
+      "volume": "卷七",
+      "item_id": "§7.12-1",
+      "desc": "active-memory 插件已安装",
+      "cmd": "`winclaw plugins list | grep active-memory`"
+    }
+  ],
+  "partial_items": [
+    {
+      "volume": "卷零",
+      "item_id": "编号",
+      "desc": "补强项"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-01",
+      "desc": "APM（应用性能监控）独立章节"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-02",
+      "desc": "影子Agent A/B测试调度规范"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-03",
+      "desc": "AGENTS.md/SOUL.md 前端500字符置顶策略"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-04",
+      "desc": "ADM（AI可执行元数据）规范"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "编号",
+      "desc": "确认项"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-05",
+      "desc": "卷零：快速启动指南"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-06",
+      "desc": "卷一：总纲"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-07",
+      "desc": "卷二：宪法"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-08",
+      "desc": "卷三：经络"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-09",
+      "desc": "卷四：躯体"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-10",
+      "desc": "卷五：免疫"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-11",
+      "desc": "卷六：演化"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-12",
+      "desc": "卷七：附录"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-13",
+      "desc": "17份来源文件覆盖率"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-14",
+      "desc": "3处遗漏补强全部融入"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "F-15",
+      "desc": "1项ADM规范融入"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "类别",
+      "desc": "总项数"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "补强核验表",
+      "desc": "4"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "最终确认清单",
+      "desc": "11"
+    },
+    {
+      "volume": "卷零",
+      "item_id": "**合计**",
+      "desc": "**15**"
+    },
+    {
+      "volume": "卷一",
+      "item_id": "§1.3-2",
+      "desc": "Information 层文件需经人工审核方可晋升"
+    },
+    {
+      "volume": "卷三",
+      "item_id": "§3.5.1-1",
+      "desc": "会话记忆（对话上下文）存在"
+    },
+    {
+      "volume": "卷六",
+      "item_id": "§6.5.1-1",
+      "desc": "APM 链路追踪接入（P1，1个月内）"
+    },
+    {
+      "volume": "卷六",
+      "item_id": "§6.5.1-2",
+      "desc": "SOUL.md 进化原则补全（P2，1个月内）"
+    },
+    {
+      "volume": "卷六",
+      "item_id": "§6.5.1-3",
+      "desc": "Git 远程仓库配置 + 自动 push（P2，1个月内）"
+    },
+    {
+      "volume": "卷六",
+      "item_id": "§6.5.1-4",
+      "desc": "每日巡检结果自动推企微（P3，按需）"
+    },
+    {
+      "volume": "卷六",
+      "item_id": "§6.5.1-5",
+      "desc": "MCP 对接（P3，按需）"
+    },
+    {
+      "volume": "卷六",
+      "item_id": "§6.5.1-6",
+      "desc": "多模态 RAG（P3，按需）"
+    },
+    {
+      "volume": "卷六",
+      "item_id": "§6.5.1-7",
+      "desc": "预测性 AI（P3，按需）"
+    }
+  ]
+}

@@ -5,6 +5,13 @@
 # ============================================================================
 
 $ErrorActionPreference = "Stop"
+
+# PS 5.1: decode native command (git) stdout as UTF-8 so CJK paths
+# match exemption patterns (_governance/formal-assets/...). Same fix as
+# pre-commit-hook.ps1. (2026-07-31 P1)
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+$OutputEncoding = [System.Text.Encoding]::UTF8
+
 $VaultRoot = "C:\WinClaw_Vault"
 $GracePeriodFile = "$VaultRoot\_governance\grace_period.json"
 $AuditLog = "$VaultRoot\_metrics\precommit_audit.log"
@@ -166,9 +173,12 @@ function Invoke-ComplianceChecks {
             Write-Host "  -- $file (.githooks/ hook dir, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
-        # _governance/specs/ + _governance/正式资产/: governance design docs and
+        # _governance/specs/ + _governance/formal-assets/: governance design docs and
         # release asset packages (MANIFEST-managed), not KB files; exempt from KB P0 checks.
-        if ($file -like '_governance/specs/*' -or $file -like '_governance/正式资产/*') {
+        # NOTE: CJK dir name built from codepoints (正式资产 = 6B63 5F0F 8D44 4EA7) to
+        # survive PS 5.1 GBK misdecode of BOM-less UTF-8 scripts.
+        $formalAssets = [string][char]0x6B63 + [char]0x5F0F + [char]0x8D44 + [char]0x4EA7
+        if ($file -like '_governance/specs/*' -or $file -like "_governance/$formalAssets/*") {
             Write-Host "  -- $file (governance specs/release assets, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
