@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-"""
+r"""
 full_selfcheck.py - WinClaw 227项全量自检脚本
 
 功能：
@@ -32,7 +32,7 @@ from datetime import datetime
 from collections import defaultdict
 
 # ========== 配置 ==========
-WINCLAW_HOME = os.environ.get("WINCLAW_HOME", "C:\\\\\WinClaw_Vault")
+WINCLAW_HOME = r"C:\WinClaw_Vault"
 APPDATA = os.environ.get("APPDATA", os.path.expanduser("~\\AppData\\Roaming"))
 
 LOG_PATH = os.path.join(WINCLAW_HOME, "logs", "selfcheck.log")
@@ -873,6 +873,10 @@ def _check(phase, item, check_fn):
 
 if __name__ == "__main__":
     main()
+
+
+
+
 
 
 

@@ -1112,7 +1112,7 @@
       },
       {
         "id": "contract",
-        "name": "鍚堝悓鍔╂墜",
+        "name": "合同助手",
         "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\contract",
         "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\contract",
         "tools": {
@@ -1141,7 +1141,7 @@
       },
       {
         "id": "procurement",
-        "name": "閲囪喘鍔╂墜",
+        "name": "采购助手",
         "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\procurement",
         "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\procurement",
         "tools": {
@@ -1170,7 +1170,7 @@
       },
       {
         "id": "bid",
-        "name": "鎶曟爣鍔╂墜",
+        "name": "投标助手",
         "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\bid",
         "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\bid",
         "tools": {
@@ -1199,7 +1199,7 @@
       },
       {
         "id": "analysis",
-        "name": "缁忚惀鍒嗘瀽鍔╂墜",
+        "name": "经营分析助手",
         "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\analysis",
         "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\analysis",
         "tools": {
@@ -1228,7 +1228,7 @@
       },
       {
         "id": "system-analyst",
-        "name": "杩涘寲寮曟搸",
+        "name": "进化引擎",
         "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\system-analyst",
         "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\system-analyst",
         "tools": {
@@ -1257,7 +1257,7 @@
       },
       {
         "id": "agent-7",
-        "name": "鏅鸿兘鎼滅储",
+        "name": "智能搜索",
         "workspace": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\workspace-agent-7",
         "agentDir": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\agents\\agent-7\\agent",
         "tools": {
@@ -1270,7 +1270,7 @@
       },
       {
         "id": "agent-8",
-        "name": "鏂囨。澶勭悊",
+        "name": "文档处理",
         "workspace": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\workspace-agent-8",
         "agentDir": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\agents\\agent-8\\agent",
         "tools": {
@@ -1422,29 +1422,21 @@
         "custom-winclawg:winclaw-managed"
       ]
     }
-  }
-  ,
-  "diagnostics": {
-    "enabled": true,
-    "otel": {
-      "enabled": true,
-      "endpoint": "http://127.0.0.1:8200",
-      "protocol": "http/protobuf",
-      "serviceName": "winclaw-main",
-      "traces": true,
-      "metrics": true,
-      "logs": true,
-      "sampleRate": 1.0,
-      "flushIntervalMs": 5000,
-      "captureContent": {
-        "enabled": false,
-        "inputMessages": false,
-        "outputMessages": false,
-        "toolInputs": false,
-        "toolOutputs": false,
-        "systemPrompt": false,
-        "toolDefinitions": false
-      }
-    }
+  },
+  "allowedPaths": [
+    "C:\\WinClaw_Vault",
+    "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw",
+    "C:\\Users\\lipeilin\\AppData\\Local\\Programs\\WinClaw"
+  ],
+  "deniedPaths": [
+    "C:\\Windows",
+    "C:\\Program Files",
+    "C:\\Program Files (x86)",
+    "C:\\Users\\lipeilin\\Documents",
+    "C:\\Users\\lipeilin\\Desktop",
+    "C:\\Users\\lipeilin\\Downloads"
+  ],
+  "sandbox": {
+    "mode": "all"
   }
 }
