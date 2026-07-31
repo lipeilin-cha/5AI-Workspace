@@ -73,7 +73,7 @@ def setup_logging():
 def phase0_environment():
     """Phase 0: 环境基线检查"""
     results = []
-    print("\n[Phase 0] 环境基线 (8项)")
+    print(r"\n[Phase 0] 环境基线 (8项)")
     print("-" * 50)
 
     # 0.1 工作区根目录
@@ -89,7 +89,7 @@ def phase0_environment():
 
     # 0.3 WinClaw版本
     try:
-        result = subprocess.run(["winclaw", "--version"], capture_output=True, text=True, timeout=5)
+        result = subprocess.run(["winclaw", "--version"], capture_output=True, text=True, timeout=5, encoding="utf-8", errors="ignore")
         version = result.stdout.strip() or result.stderr.strip()
         results.append(("0.3", "WinClaw版本可获取", "PASS" if version else "WARN", version or "未知"))
     except:
@@ -120,7 +120,7 @@ def phase0_environment():
 def phase1_constitution():
     """Phase 1: 宪法落地检查"""
     results = []
-    print("\n[Phase 1] 宪法落地 (25项)")
+    print(r"\n[Phase 1] 宪法落地 (25项)")
     print("-" * 50)
 
     # 1.1 五条红线硬编码
@@ -189,7 +189,7 @@ def phase1_constitution():
         if os.path.exists(path):
             # 简单检查权限（Windows icacls）
             try:
-                result = subprocess.run(["icacls", path], capture_output=True, text=True, timeout=5)
+                result = subprocess.run(["icacls", path], capture_output=True, text=True, timeout=5, encoding="utf-8", errors="ignore")
                 has_deny = "Everyone:(W,DC)" in result.stdout or "Everyone:(W)" in result.stdout
                 status = "PASS" if has_deny else "WARN"
                 results.append((f"1.{22+['_governance','_archive'].index(d)}", f"权限锁定: {d}", status, "已锁定" if has_deny else "未锁定"))
@@ -207,7 +207,7 @@ def phase1_constitution():
 def phase2_meridian():
     """Phase 2: 经络构建检查"""
     results = []
-    print("\n[Phase 2] 经络构建 (30项)")
+    print(r"\n[Phase 2] 经络构建 (30项)")
     print("-" * 50)
 
     # 2.1-2.2 零空窗守护脚本
@@ -224,7 +224,7 @@ def phase2_meridian():
 
     # 2.7-2.8 零空窗进程
     try:
-        result = subprocess.run(["tasklist", "/FI", "IMAGENAME eq python.exe", "/NH"], capture_output=True, text=True, timeout=5)
+        result = subprocess.run(["tasklist", "/FI", "IMAGENAME eq python.exe", "/NH"], capture_output=True, text=True, timeout=5, encoding="utf-8", errors="ignore")
         has_restore = "restore_golden" in result.stdout.lower() if result.stdout else False
         has_watch = "watch_config" in result.stdout.lower() if result.stdout else False
         results.append(("2.7", "restore_golden 进程运行", "PASS" if has_restore else "WARN", "运行中" if has_restore else "未运行"))
@@ -263,8 +263,8 @@ def phase2_meridian():
 
     # 2.13-2.17 HEARTBEAT计划任务
     try:
-        result = subprocess.run(["Get-ScheduledTask", "-TaskName", "WinClaw*"], capture_output=True, text=True, timeout=10, shell=True)
-        tasks = [line.strip() for line in result.stdout.split("\n") if "WinClaw" in line] if result.stdout else []
+        result = subprocess.run(["Get-ScheduledTask", "-TaskName", "WinClaw*"], capture_output=True, text=True, timeout=10, shell=True, encoding="utf-8", errors="ignore")
+        tasks = [line.strip() for line in result.stdout.split(r"\n") if "WinClaw" in line] if result.stdout else []
         count = len(tasks)
         status = "PASS" if count >= 3 else "WARN"
         results.append(("2.13", f"HEARTBEAT计划任务 ({count}个)", status, ", ".join(tasks[:5]) if tasks else "无"))
@@ -293,7 +293,7 @@ def phase2_meridian():
 def phase3_body():
     """Phase 3: 躯体生长检查"""
     results = []
-    print("\n[Phase 3] 躯体生长 (20项)")
+    print(r"\n[Phase 3] 躯体生长 (20项)")
     print("-" * 50)
 
     # 3.1-3.4 业务域目录
@@ -346,7 +346,7 @@ def phase3_body():
 def phase4_evolution():
     """Phase 4: 演化传承检查"""
     results = []
-    print("\n[Phase 4] 演化传承 (15项)")
+    print(r"\n[Phase 4] 演化传承 (15项)")
     print("-" * 50)
 
     # 4.1 ADR完整性
@@ -383,8 +383,8 @@ def phase4_evolution():
 
     # 4.4 Git Tag
     try:
-        result = subprocess.run(["git", "-C", WINCLAW_HOME, "tag", "-l"], capture_output=True, text=True, timeout=5)
-        tags = [t.strip() for t in result.stdout.split("\n") if t.strip()]
+        result = subprocess.run(["git", "-C", WINCLAW_HOME, "tag", "-l"], capture_output=True, text=True, timeout=5, encoding="utf-8", errors="ignore")
+        tags = [t.strip() for t in result.stdout.split(r"\n") if t.strip()]
         status = "PASS" if len(tags) >= 3 else "WARN"
         results.append(("4.4", f"Git Tag ({len(tags)}个)", status, ", ".join(tags[:5]) if tags else "无"))
     except:
@@ -428,7 +428,7 @@ def phase4_evolution():
 def phase5_security():
     """Phase 5: 安全与信任检查"""
     results = []
-    print("\n[Phase 5] 安全与信任 (20项)")
+    print(r"\n[Phase 5] 安全与信任 (20项)")
     print("-" * 50)
 
     # 5.1-5.4 安全配置
@@ -510,7 +510,7 @@ def phase5_security():
 def phase6_immunity():
     """Phase 6: 免疫与应急检查"""
     results = []
-    print("\n[Phase 6] 免疫与应急 (20项)")
+    print(r"\n[Phase 6] 免疫与应急 (20项)")
     print("-" * 50)
 
     # 6.1-6.5 自愈脚本
@@ -531,7 +531,7 @@ def phase6_immunity():
         ("emergency_kill", "紧急杀进程")
     ]
     try:
-        result = subprocess.run(["tasklist", "/FI", "IMAGENAME eq python.exe", "/NH"], capture_output=True, text=True, timeout=5)
+        result = subprocess.run(["tasklist", "/FI", "IMAGENAME eq python.exe", "/NH"], capture_output=True, text=True, timeout=5, encoding="utf-8", errors="ignore")
         stdout = result.stdout.lower() if result.stdout else ""
         for i, (proc, name) in enumerate(process_checks):
             running = proc in stdout
@@ -543,8 +543,8 @@ def phase6_immunity():
 
     # 6.10-6.14 计划任务
     try:
-        result = subprocess.run(["Get-ScheduledTask", "-TaskName", "WinClaw*"], capture_output=True, text=True, timeout=10, shell=True)
-        tasks = [line.strip() for line in result.stdout.split("\n") if "WinClaw" in line] if result.stdout else []
+        result = subprocess.run(["Get-ScheduledTask", "-TaskName", "WinClaw*"], capture_output=True, text=True, timeout=10, shell=True, encoding="utf-8", errors="ignore")
+        tasks = [line.strip() for line in result.stdout.split(r"\n") if "WinClaw" in line] if result.stdout else []
         for i, task_name in enumerate(["WinClaw-Heartbeat", "WinClaw-Harvest", "WinClaw-Canary", "WinClaw-Par2Check", "WinClaw-GitBackup"]):
             exists = any(task_name.lower() in t.lower() for t in tasks)
             status = "PASS" if exists else "WARN"
@@ -562,7 +562,7 @@ def phase6_immunity():
 def phase7_closure():
     """Phase 7: 全流程闭环检查"""
     results = []
-    print("\n[Phase 7] 全流程闭环 (20项)")
+    print(r"\n[Phase 7] 全流程闭环 (20项)")
     print("-" * 50)
 
     # 7.1-7.5 核心流程脚本
@@ -614,7 +614,7 @@ def phase7_closure():
 def phase8_acceptance():
     """Phase 8: 验收标准检查"""
     results = []
-    print("\n[Phase 8] 验收标准 (20项)")
+    print(r"\n[Phase 8] 验收标准 (20项)")
     print("-" * 50)
 
     # 8.1-8.5 白皮书文件
@@ -698,7 +698,7 @@ def main():
     parser.add_argument("--phase", type=int, choices=range(0, 9), help="仅检查指定Phase (0-8)")
     args = parser.parse_args()
 
-    print("\n")
+    print(r"\n")
     print("=" * 60)
     print("  WinClaw 227项全量自检")
     print("=" * 60)
@@ -711,7 +711,7 @@ def main():
                                 phase3_body, phase4_evolution, phase5_security,
                                 phase6_immunity, phase7_closure, phase8_acceptance,
                                 phase9_supplement][args.phase])]
-        print(f"\n[INFO] 仅执行 Phase {args.phase}")
+        print(fr"\n[INFO] 仅执行 Phase {args.phase}")
     else:
         all_phases = [
             ("环境基线", phase0_environment, 0),
@@ -726,10 +726,10 @@ def main():
         ]
         if args.quick:
             phases = [("环境基线", phase0_environment, 0), ("宪法落地", phase1_constitution, 1), ("经络构建", phase2_meridian, 2)]
-            print("\n[INFO] 快速模式：仅检查 Phase 0-2")
+            print(r"\n[INFO] 快速模式：仅检查 Phase 0-2")
         else:
             phases = all_phases
-            print("\n[INFO] 完整模式：检查全部 8 个 Phase")
+            print(r"\n[INFO] 完整模式：检查全部 8 个 Phase")
 
     # Phase 9: 补充检查（始终执行）
     supp_results = phase9_supplement()
@@ -747,7 +747,7 @@ def main():
     total = len(all_results)
 
     # 输出摘要
-    print("\n")
+    print(r"\n")
     print("=" * 60)
     print("  检查摘要")
     print("=" * 60)
@@ -775,7 +775,7 @@ def main():
     report_path = os.path.join(REPORT_DIR, f"selfcheck_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json")
     with open(report_path, "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2, ensure_ascii=False)
-    print(f"\n[OK] 报告已保存: {report_path}")
+    print(fr"\n[OK] 报告已保存: {report_path}")
 
     logger.info(f"自检完成: PASS={pass_count}, FAIL={fail_count}, WARN={warn_count}, MISS={miss_count}")
 
@@ -873,6 +873,7 @@ def _check(phase, item, check_fn):
 
 if __name__ == "__main__":
     main()
+
 
 
 
