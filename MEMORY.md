@@ -1,9 +1,19 @@
+---
+doc_id: SYS-MEMORY-001 # 对应文件名缩写，全局唯一
+status: active
+last_updated: 2026-07-31
+---
 # M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # MEMORY.md —— 雄安北排 & 京水 AI 系统
 
 > 最后更新：2026-07-18 22:34（考古合并版）
 
 ---
+
+## 用户偏好（硬性）
+
+- **默认输出 .md 格式文件**，并按文件存档规则归档（非四大业务线 → `其他工作文件/`）；**仅当老板明确要求** Word/Excel/PDF/PPT 等格式时才转换
+- 来源：2026-07-31 老板纠正（AGENTS.md「文档输出规则」本已规定，执行时被 winclaw-office 自动生成 docx 带偏，已强化三重固化）
 
 ## 系统身份
 
@@ -68,4 +78,6 @@
 
 ## 关键决策
 
+> [2026-07-31] ⚠️ P0 网关崩溃：阶段 E（final_verify.py 修复）后重启 → Doctor/sanitize 注入 `tools.exec.security`，旧版校验器只认 `mode` → 启动失败 → 重装 OpenClaw 2026.7.1-2 (0790d9f) 恢复。**铁律**：改配置前必查 config.schema.lookup；五步铁律（备份→编辑→validate→golden→重启+复验守护）不可跳；重启后确认 Gateway+守护进程在线；升级/重装后核对 schema 变化。详见 memory/2026-07-31.md 与 .learnings/LEARNINGS.md LRN-20260731-001。
+> [2026-07-31] 新增 ADR-2026-032：WinClaw 重装打不开根因与铁律（长路径+仅为我安装+最小配置启动，禁止外部脚本写 openclaw.json；adr_gate 检查项由 allowedPaths/deniedPaths/sandbox 改为 tools.profile==full）。详见 `_governance/ADR/ADR-2026-032-winclaw-startup-failure-root-cause.md`
 > [2026-07-19] Auto-compressed: 3.1KB -> 2.4KB. Full history: MEMORY.md.bak

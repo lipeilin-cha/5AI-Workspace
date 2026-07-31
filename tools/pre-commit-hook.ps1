@@ -64,11 +64,25 @@ foreach ($file in $stagedFiles) {
     $content = Get-Content $fullPath -Raw -Encoding UTF8
     if ($content -match '^---\s*\n([\s\S]+?)\n---') {
         $fm = $matches[1]
-        if ($fm -notmatch '(?m)^type:\s*\S') {
-            $blockErrors += "[BLOCK] $file -- frontmatter missing 'type', violates Business First"
-        }
-        if ($fm -notmatch '(?m)^domain:\s*\S') {
-            $blockErrors += "[BLOCK] $file -- frontmatter missing 'domain', violates Clear Architecture"
+        # System core files (doc_id: SYS-*): lightweight spec approved 2026-07-31
+        # (doc_id/status/last_updated only, no type/domain required)
+        if ($fm -match '(?m)^doc_id:\s*SYS-') {
+            if ($fm -notmatch '(?m)^doc_id:\s*\S') {
+                $blockErrors += "[BLOCK] $file -- frontmatter missing 'doc_id'"
+            }
+            if ($fm -notmatch '(?m)^status:\s*\S') {
+                $blockErrors += "[BLOCK] $file -- frontmatter missing 'status'"
+            }
+            if ($fm -notmatch '(?m)^last_updated:\s*\S') {
+                $blockErrors += "[BLOCK] $file -- frontmatter missing 'last_updated'"
+            }
+        } else {
+            if ($fm -notmatch '(?m)^type:\s*\S') {
+                $blockErrors += "[BLOCK] $file -- frontmatter missing 'type', violates Business First"
+            }
+            if ($fm -notmatch '(?m)^domain:\s*\S') {
+                $blockErrors += "[BLOCK] $file -- frontmatter missing 'domain', violates Clear Architecture"
+            }
         }
     } else {
         $blockErrors += "[BLOCK] $file -- no frontmatter (--- block)"

@@ -1,4 +1,9 @@
-﻿# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
+﻿---
+doc_id: SYS-AGENTS-001 # 对应文件名缩写，全局唯一
+status: active
+last_updated: 2026-07-31
+---
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # AGENTS.md - 主智能体工作区
 
 > 版本：v6.0 | 更新：2026-07-18 | 运行时工作区 — 考古合并版
@@ -146,6 +151,17 @@ uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\fix_correct.py
 uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\vrfy2.py
 ```
 
+### 配置修改防崩溃铁律（2026-07-31 P0 事故，最高优先级）
+
+> 事故：阶段 E 后重启 → Doctor/sanitize 注入 `tools.exec.security`，旧版校验器只认 `mode` → Gateway 启动失败 → 重装 OpenClaw 2026.7.1-2 恢复。详见 `.learnings/LEARNINGS.md` LRN-20260731-001。
+
+1. **改 openclaw.json 前必查 schema**：`gateway config.schema.lookup`（path=目标字段），确认当前版本合法字段名；绝不写入 schema 之外的字段
+2. **配置五步铁律不可跳**：备份 → 编辑 → `openclaw config validate` → 同步 golden → `gateway restart`；重启后 30s 内复验 Gateway 正常 + 守护进程（restore_golden/watch_config）在线
+3. **注意**：`openclaw config validate` 通过 ≠ Gateway 能启动（validate 忽略旧字段，启动时 sanitize 注入后 strict 校验）
+4. **脚本修复配置类文件后重启前**：先 validate，预判 Doctor/sanitize 是否会在启动时改写配置
+5. **Gateway 启动失败时**：先读错误信息判断是否版本兼容性问题（字段名不符），不盲目反复恢复备份
+6. **版本升级/重装后**：用 config.schema.lookup 核对 schema 变化，同步更新本文件中的基线字段名（当前版本：tools.exec 同时接受 mode/security）
+
 ### Ghost Agent 清理
 
 每次会话启动时检查 agents 目录，如果发现非核心 agent（agent-N, agency 影子等）：
@@ -288,10 +304,10 @@ uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\vrfy2.py
 - 文件名：有意义名称，不含时间戳（如 `雄安北排_物资采购合同审核报告`）
 - 必须标注公司主体（雄安北排 or 雄安京水）
 
-## 文档输出规则
+## 文档输出规则（硬性，2026-07-31 强化）
 
-> **以 SOUL.md 为准**：所有输出默认 Markdown 文本格式。仅在用户明确提出需要时，才执行格式转换。
-> 具体触发条件见 SOUL.md「文档输出规则」章节。
+> **以 SOUL.md 为准**：所有输出默认 Markdown 文本格式（.md 文件），并按文件存储规范归档。**仅在老板明确提出需要 Word/Excel/PDF/PPT 等格式时**，才执行格式转换（win_document_convert / create）。
+> **优先级：本规则 > winclaw-office 自动生成契约**。2026-07-31 教训：主智能体在复盘类回复中默认生成 docx 被老板纠正；已记 MEMORY.md「用户偏好」+ USER.md「工作习惯」。
 
 ## Skill 安全基线（强制执行）
 

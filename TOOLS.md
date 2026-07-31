@@ -1,3 +1,8 @@
+---
+doc_id: SYS-TOOLS-001 # 对应文件名缩写，全局唯一
+status: active
+last_updated: 2026-07-31
+---
 # M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # TOOLS.md —— 主智能体工具与资源索引
 
@@ -99,11 +104,13 @@
 
 ## 配置修改铁律
 
+0. **先查 schema** → `gateway config.schema.lookup` 确认当前版本合法字段名（2026-07-31 P0 事故：旧版只认 `tools.exec.mode`，Doctor 注入 `security` 导致启动失败；重装后 2026.7.1-2 同时接受 mode/security）
 1. 备份 → `_备份恢复/openclaw_bak_YYYYMMDD_HHMM.json`
 2. 编辑 → 写入修改
-3. 验证 → Node.js 确认 JSON 有效
+3. 验证 → `openclaw config validate`（**注意：validate 通过 ≠ Gateway 能启动**，需重启复验）
 4. Golden → 同步 `openclaw.golden.json`
 5. 重启 → `gateway restart`
+6. 复验 → 重启后 30s 内确认 Gateway 正常 + 守护进程（restore_golden/watch_config）在线
 **绝不跳过任何一步。**
 
 ## 权限
