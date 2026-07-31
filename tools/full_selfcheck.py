@@ -709,7 +709,8 @@ def main():
     if args.phase is not None:
         phases = [(args.phase, [phase0_environment, phase1_constitution, phase2_meridian,
                                 phase3_body, phase4_evolution, phase5_security,
-                                phase6_immunity, phase7_closure, phase8_acceptance][args.phase])]
+                                phase6_immunity, phase7_closure, phase8_acceptance,
+                                phase9_supplement][args.phase])]
         print(f"\n[INFO] 仅执行 Phase {args.phase}")
     else:
         all_phases = [
@@ -724,14 +725,16 @@ def main():
             ("验收标准", phase8_acceptance, 8)
         ]
         if args.quick:
-            # 快速模式：仅执行 Phase 0, 1, 2
             phases = [(0, phase0_environment), (1, phase1_constitution), (2, phase2_meridian)]
             print("\n[INFO] 快速模式：仅检查 Phase 0-2")
         else:
             phases = all_phases
             print("\n[INFO] 完整模式：检查全部 8 个 Phase")
 
-    all_results = []
+    # Phase 9: 补充检查（始终执行）
+    supp_results = phase9_supplement()
+
+    all_results = supp_results
     for name, phase_func, phase_num in phases:
         results = phase_func()
         all_results.extend(results)
@@ -778,6 +781,94 @@ def main():
 
     # 退出码：有FAIL则返回1，全部PASS返回0
     sys.exit(0 if fail_count == 0 else 1)
+
+
+def phase9_supplement():
+    """Phase 9: 补充专项检查（智能体/知识库/可观测性/自动化）"""
+    logger.info("=== Phase 9: 补充专项检查 ===")
+    results = []
+
+    # --- 智能体完整性检查 ---
+    results.append(_check("智能体完整性", "SOUL.md 存在", lambda: os.path.exists(os.path.join(WINCLAW_HOME, "SOUL.md"))))
+    results.append(_check("智能体完整性", "AGENTS.md 存在", lambda: os.path.exists(os.path.join(WINCLAW_HOME, "AGENTS.md"))))
+    results.append(_check("智能体完整性", "IDENTITY.md 存在", lambda: os.path.exists(os.path.join(WINCLAW_HOME, "IDENTITY.md"))))
+    results.append(_check("智能体完整性", "TOOLS.md 存在", lambda: os.path.exists(os.path.join(WINCLAW_HOME, "TOOLS.md"))))
+    results.append(_check("智能体完整性", "USER.md 存在", lambda: os.path.exists(os.path.join(WINCLAW_HOME, "USER.md"))))
+    results.append(_check("智能体完整性", "adr_gate.py IMMUTABLE_RULES", lambda: _grep(r"IMMUTABLE_RULES", os.path.join(TOOLS_DIR, "adr_gate.py"))))
+    results.append(_check("智能体完整性", "agent 5个核心", lambda: len(_find_agents()) >= 5))
+
+    # --- 知识库完整性检查 ---
+    results.append(_check("知识库完整性", "_approved 目录", lambda: os.path.exists(APPROVED_DIR)))
+    results.append(_check("知识库完整性", "_staging 目录", lambda: os.path.exists(STAGING_DIR)))
+    results.append(_check("知识库完整性", "wiki 目录", lambda: os.path.exists(WIKI_DIR)))
+    results.append(_check("知识库完整性", "知识文件数≥210", lambda: len(_find_md_files(APPROVED_DIR)) >= 210))
+    results.append(_check("知识库完整性", "术语统一表", lambda: os.path.exists(os.path.join(GOVERNANCE_DIR, "术语统一表.md"))))
+    results.append(_check("知识库完整性", "知识图谱 health check", lambda: os.path.exists(os.path.join(TOOLS_DIR, "knowledge_health_check.py"))))
+    results.append(_check("知识库完整性", "Frontmatter 检查", lambda: _grep(r"check_frontmatter", os.path.join(TOOLS_DIR, "knowledge_health_check.py"))))
+
+    # --- 可观测性检查 ---
+    results.append(_check("可观测性", "logs 目录", lambda: os.path.exists(LOGS_DIR)))
+    results.append(_check("可观测性", "health_probe.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "health_probe.py"))))
+    results.append(_check("可观测性", "full_selfcheck.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "full_selfcheck.py"))))
+    results.append(_check("可观测性", "health_check.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "health_check.py"))))
+    results.append(_check("可观测性", "knowledge_map.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "knowledge_map.py"))))
+    results.append(_check("可观测性", "canary_scorer.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "canary_scorer.py"))))
+
+    # --- 自动化检查 ---
+    results.append(_check("自动化", "post-commit hook 存在", lambda: os.path.exists(os.path.join(WINCLAW_HOME, ".git", "hooks", "post-commit"))))
+    results.append(_check("自动化", "post_commit_hook.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "post_commit_hook.py"))))
+    results.append(_check("自动化", "contribution_score.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "contribution_score.py"))))
+    results.append(_check("自动化", "log_rotate.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "log_rotate.py"))))
+    results.append(_check("自动化", "dream_processor.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "dream_processor.py"))))
+    results.append(_check("自动化", "restore_golden.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "restore_golden.py"))))
+    results.append(_check("自动化", "watch_config.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "watch_config.py"))))
+
+    if results:
+        logger.info(f"Phase 9 完成: {sum(1 for r in results if r[2]=='PASS')}/{len(results)}")
+    return results
+
+
+def _find_agents():
+    """查找 agents 目录下的核心 agent"""
+    agent_dir = os.path.join(WINCLAW_HOME, "01_winclaw_core", "agents")
+    if not os.path.exists(agent_dir):
+        return []
+    return [d for d in os.listdir(agent_dir) if os.path.isdir(os.path.join(agent_dir, d))]
+
+
+def _find_md_files(path):
+    """递归查找 .md 文件"""
+    if not os.path.exists(path):
+        return []
+    result = []
+    for root, dirs, files in os.walk(path):
+        for f in files:
+            if f.endswith(".md"):
+                result.append(os.path.join(root, f))
+    return result
+
+
+def _grep(pattern, filepath):
+    """在文件中搜索 pattern"""
+    if not os.path.exists(filepath):
+        return False
+    try:
+        with open(filepath, "r", encoding="utf-8") as f:
+            return bool(re.search(pattern, f.read()))
+    except:
+        return False
+
+
+def _check(phase, item, check_fn):
+    """执行检查并返回 (phase, item, status, msg) 元组"""
+    try:
+        result = check_fn()
+        if result:
+            return (phase, item, "PASS", "")
+        else:
+            return (phase, item, "FAIL", "")
+    except Exception as e:
+        return (phase, item, "FAIL", str(e))
 
 
 if __name__ == "__main__":

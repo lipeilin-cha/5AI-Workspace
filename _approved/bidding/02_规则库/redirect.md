@@ -1,3 +1,6 @@
+adm.id: ADM-rule-bid-0016
+adm.type: rule
+adm.domain: governance
 ---
 id: redirect-f17ca2
 type: database

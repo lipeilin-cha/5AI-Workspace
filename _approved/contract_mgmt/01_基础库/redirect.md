@@ -1,3 +1,6 @@
+adm.id: ADM-rule-ctr-0004
+adm.type: rule
+adm.domain: governance
 ---
 id: redirect-f17ca2
 type: database

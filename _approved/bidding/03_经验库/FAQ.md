@@ -1,3 +1,6 @@
+adm.id: ADM-checklist-bid-0041
+adm.type: checklist
+adm.domain: governance
 ---
 schema_version: "1.0"
 schema_type: "knowledge"

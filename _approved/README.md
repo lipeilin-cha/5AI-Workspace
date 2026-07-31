@@ -1,3 +1,6 @@
+adm.id: ADM-rule-gen-0001
+adm.type: rule
+adm.domain: knowledge
 ---
 id: readme-c47c7c
 type: document

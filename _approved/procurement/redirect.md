@@ -1,3 +1,6 @@
+adm.id: ADM-rule-pro-0002
+adm.type: rule
+adm.domain: governance
 ---
 id: redirect-f17ca2
 type: document

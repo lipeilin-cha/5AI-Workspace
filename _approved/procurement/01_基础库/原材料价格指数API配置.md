@@ -1,3 +1,6 @@
+adm.id: ADM-schema-pro-0057
+adm.type: schema
+adm.domain: governance
 ---
 schema_version: "1.0"
 schema_type: "knowledge"

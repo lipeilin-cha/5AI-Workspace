@@ -1,3 +1,6 @@
+adm.id: ADM-rule-pro-0047
+adm.type: rule
+adm.domain: governance
 ---
 id: history_contract_price_benchmark_v1.0-97c7be
 type: database

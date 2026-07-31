@@ -1,3 +1,6 @@
+adm.id: ADM-template-ctr-0204
+adm.type: template
+adm.domain: governance
 ---
 id: doc-服务水平协议SLA-示例版--md
 type: doc

@@ -1,0 +1,1426 @@
+{
+  "skills": {
+    "entries": {
+      "12306": {
+        "enabled": false
+      },
+      "find-skills": {
+        "enabled": true
+      },
+      "multi-search-engine": {
+        "enabled": true
+      },
+      "weather": {
+        "enabled": true
+      },
+      "tongdaxin-finance": {
+        "enabled": true
+      },
+      "csv-data-analysis": {
+        "enabled": true
+      },
+      "markdown-converter": {
+        "enabled": true
+      },
+      "self-improvement": {
+        "enabled": true
+      },
+      "skill-creator": {
+        "enabled": true
+      },
+      "deep-research": {
+        "enabled": true
+      },
+      "article-writing": {
+        "enabled": true
+      },
+      "project-planner": {
+        "enabled": true
+      },
+      "academic-translation": {
+        "enabled": true
+      },
+      "tencent-news": {
+        "enabled": true
+      },
+      "travel-planning": {
+        "enabled": true
+      },
+      "frontend-design": {
+        "enabled": true
+      },
+      "resume-assistant": {
+        "enabled": true
+      },
+      "prompt-engineering-expert": {
+        "enabled": true
+      },
+      "paper-quick-reader": {
+        "enabled": true
+      },
+      "study-planner": {
+        "enabled": true
+      },
+      "academic-tutor": {
+        "enabled": true
+      },
+      "english-intensive-reader": {
+        "enabled": true
+      },
+      "DesktopOrganizer": {
+        "enabled": true
+      },
+      "plan-tracker": {
+        "enabled": true
+      },
+      "knowledge-framework-builder": {
+        "enabled": true
+      },
+      "frontend-slides": {
+        "enabled": true
+      },
+      "material-organizer": {
+        "enabled": true
+      },
+      "copywriting": {
+        "enabled": true
+      },
+      "copy-editing": {
+        "enabled": true
+      },
+      "market-researcher": {
+        "enabled": true
+      },
+      "idea-validator": {
+        "enabled": true
+      },
+      "12306-train-assistant": {
+        "enabled": false
+      },
+      "ab-testing": {
+        "enabled": false
+      },
+      "ad-creative": {
+        "enabled": false
+      },
+      "admapix": {
+        "enabled": false
+      },
+      "Ads": {
+        "enabled": false
+      },
+      "agent-mbti": {
+        "enabled": false
+      },
+      "agent-team-orchestration": {
+        "enabled": false
+      },
+      "agentspace-dev": {
+        "enabled": false
+      },
+      "ai-avatar-video": {
+        "enabled": false
+      },
+      "ai-image-generation": {
+        "enabled": false
+      },
+      "ai-seo": {
+        "enabled": false
+      },
+      "ai-video-generation": {
+        "enabled": false
+      },
+      "aihot": {
+        "enabled": false
+      },
+      "airbnb": {
+        "enabled": false
+      },
+      "airchina-travel-assistant": {
+        "enabled": false
+      },
+      "algorithmic-art": {
+        "enabled": false
+      },
+      "Amap (Navigation/Search/Weather/Route Planning)": {
+        "enabled": false
+      },
+      "Analytics": {
+        "enabled": false
+      },
+      "andonq": {
+        "enabled": false
+      },
+      "android-native-dev": {
+        "enabled": false
+      },
+      "Animate": {
+        "enabled": false
+      },
+      "animejs": {
+        "enabled": false
+      },
+      "api-gateway": {
+        "enabled": false
+      },
+      "arxiv-reader": {
+        "enabled": false
+      },
+      "arxiv-watcher": {
+        "enabled": false
+      },
+      "audit": {
+        "enabled": false
+      },
+      "autoresearch": {
+        "enabled": false
+      },
+      "aviation-weather": {
+        "enabled": false
+      },
+      "awesome-design-md": {
+        "enabled": false
+      },
+      "baidu-ai-map": {
+        "enabled": false
+      },
+      "baidu-drive": {
+        "enabled": false
+      },
+      "blogwatcher": {
+        "enabled": false
+      },
+      "boss-skills": {
+        "enabled": false
+      },
+      "brainstorming": {
+        "enabled": false
+      },
+      "browser-use": {
+        "enabled": false
+      },
+      "caldav-calendar": {
+        "enabled": false
+      },
+      "canvas-design": {
+        "enabled": false
+      },
+      "capability-evolver": {
+        "enabled": false
+      },
+      "captions": {
+        "enabled": false
+      },
+      "cavecrew": {
+        "enabled": false
+      },
+      "charity-finance-assistant": {
+        "enabled": false
+      },
+      "charity-writing-assistant": {
+        "enabled": false
+      },
+      "citation-manager": {
+        "enabled": false
+      },
+      "claude-api": {
+        "enabled": false
+      },
+      "ClawdStrike": {
+        "enabled": false
+      },
+      "cloudbase": {
+        "enabled": false
+      },
+      "cloudflare": {
+        "enabled": false
+      },
+      "cloudflare-worker-builder": {
+        "enabled": false
+      },
+      "cloudq": {
+        "enabled": false
+      },
+      "cn-ecommerce-search": {
+        "enabled": false
+      },
+      "cnb-skill": {
+        "enabled": false
+      },
+      "codex-pet": {
+        "enabled": false
+      },
+      "colleague-skill": {
+        "enabled": false
+      },
+      "competitor-alternatives": {
+        "enabled": false
+      },
+      "ComplianceCheck": {
+        "enabled": false
+      },
+      "content-factory": {
+        "enabled": false
+      },
+      "content-ops": {
+        "enabled": false
+      },
+      "content-repurposer": {
+        "enabled": false
+      },
+      "content-strategy": {
+        "enabled": false
+      },
+      "contribute-catalog": {
+        "enabled": false
+      },
+      "controlnet-pose": {
+        "enabled": false
+      },
+      "conversion-ops": {
+        "enabled": false
+      },
+      "Convex": {
+        "enabled": false
+      },
+      "crash-expert-skill": {
+        "enabled": false
+      },
+      "CRO / Chief Revenue Officer": {
+        "enabled": false
+      },
+      "cross-platform-computer-use-skill": {
+        "enabled": false
+      },
+      "css-animations": {
+        "enabled": false
+      },
+      "ctrip-wendao": {
+        "enabled": false
+      },
+      "customer-research": {
+        "enabled": false
+      },
+      "darwin-skill": {
+        "enabled": false
+      },
+      "deck-generator": {
+        "enabled": false
+      },
+      "design-md": {
+        "enabled": false
+      },
+      "didi-ride-skill": {
+        "enabled": false
+      },
+      "dingtalk-unified": {
+        "enabled": false
+      },
+      "doc-coauthoring": {
+        "enabled": false
+      },
+      "earnings-tracker": {
+        "enabled": false
+      },
+      "ecommerce-copywriter": {
+        "enabled": false
+      },
+      "ecomseer": {
+        "enabled": false
+      },
+      "edgeone": {
+        "enabled": false
+      },
+      "edgeone-pages-deploy": {
+        "enabled": false
+      },
+      "editor": {
+        "enabled": false
+      },
+      "education": {
+        "enabled": false
+      },
+      "elevenlabs-music-generation": {
+        "enabled": false
+      },
+      "english-exam-writing-reviewer": {
+        "enabled": false
+      },
+      "excalidraw-diagram": {
+        "enabled": false
+      },
+      "executing-plans": {
+        "enabled": false
+      },
+      "extract": {
+        "enabled": false
+      },
+      "extract-design-system": {
+        "enabled": false
+      },
+      "faceswap": {
+        "enabled": false
+      },
+      "fbs-bookwriter": {
+        "enabled": false
+      },
+      "file-organizer": {
+        "enabled": false
+      },
+      "finance-ops": {
+        "enabled": false
+      },
+      "fintech-engineer": {
+        "enabled": false
+      },
+      "flight-tracker": {
+        "enabled": false
+      },
+      "flutter-dev": {
+        "enabled": false
+      },
+      "flux-2-klein": {
+        "enabled": false
+      },
+      "flux-kontext": {
+        "enabled": false
+      },
+      "football-bayes": {
+        "enabled": false
+      },
+      "frontend-dev": {
+        "enabled": false
+      },
+      "frontend-ui-ux": {
+        "enabled": false
+      },
+      "fullstack-dev": {
+        "enabled": false
+      },
+      "futuapi": {
+        "enabled": false
+      },
+      "gif-sticker-maker": {
+        "enabled": false
+      },
+      "gifgrep": {
+        "enabled": false
+      },
+      "github": {
+        "enabled": false
+      },
+      "github-ai-trends": {
+        "enabled": false
+      },
+      "github-pages-auto-deploy": {
+        "enabled": false
+      },
+      "github-trending-cn": {
+        "enabled": false
+      },
+      "goal-tracker": {
+        "enabled": false
+      },
+      "gpt-image-2": {
+        "enabled": false
+      },
+      "growth-engine": {
+        "enabled": false
+      },
+      "gsap": {
+        "enabled": false
+      },
+      "guizang-ppt-skill": {
+        "enabled": false
+      },
+      "habit-tracker": {
+        "enabled": false
+      },
+      "handoff": {
+        "enabled": false
+      },
+      "healthcheck": {
+        "enabled": false
+      },
+      "html-deploy": {
+        "enabled": false
+      },
+      "humanize-ai-text": {
+        "enabled": false
+      },
+      "humanizer": {
+        "enabled": false
+      },
+      "hyperframes": {
+        "enabled": false
+      },
+      "hyperframes-media": {
+        "enabled": false
+      },
+      "ima-skills": {
+        "enabled": false
+      },
+      "Image": {
+        "enabled": false
+      },
+      "Image Editing": {
+        "enabled": false
+      },
+      "image-inpainting": {
+        "enabled": false
+      },
+      "image-to-code": {
+        "enabled": false
+      },
+      "image-to-video": {
+        "enabled": false
+      },
+      "imap-smtp-email": {
+        "enabled": false
+      },
+      "impeccable": {
+        "enabled": false
+      },
+      "infographic-maker": {
+        "enabled": false
+      },
+      "internal-comms": {
+        "enabled": false
+      },
+      "ios-application-dev": {
+        "enabled": false
+      },
+      "jiaozhen-factcheck": {
+        "enabled": false
+      },
+      "jinshuju": {
+        "enabled": false
+      },
+      "kdocs": {
+        "enabled": false
+      },
+      "khazix-writer": {
+        "enabled": false
+      },
+      "kling-3-0": {
+        "enabled": false
+      },
+      "landing-page-generator": {
+        "enabled": false
+      },
+      "lark-unified": {
+        "enabled": false
+      },
+      "Launch": {
+        "enabled": false
+      },
+      "launch-strategy": {
+        "enabled": false
+      },
+      "lead-magnets": {
+        "enabled": false
+      },
+      "legal-logic-analysis": {
+        "enabled": false
+      },
+      "lexiang-knowledge-base": {
+        "enabled": false
+      },
+      "libtv-skill": {
+        "enabled": false
+      },
+      "lingxi-financialsearch-skill": {
+        "enabled": false
+      },
+      "llm-wiki": {
+        "enabled": false
+      },
+      "lottie": {
+        "enabled": false
+      },
+      "macro-monitor": {
+        "enabled": false
+      },
+      "marketing-ideas": {
+        "enabled": false
+      },
+      "marketing-psychology": {
+        "enabled": false
+      },
+      "marketing-skills": {
+        "enabled": false
+      },
+      "mcp-builder": {
+        "enabled": false
+      },
+      "mcporter": {
+        "enabled": false
+      },
+      "meituan-coupon-workbuddy": {
+        "enabled": false
+      },
+      "meituan-huisheng-coupon": {
+        "enabled": false
+      },
+      "migraq": {
+        "enabled": false
+      },
+      "minimalist-ui": {
+        "enabled": false
+      },
+      "minimax-pdf": {
+        "enabled": false
+      },
+      "model-usage": {
+        "enabled": false
+      },
+      "my-novel-writer": {
+        "enabled": false
+      },
+      "nano-banana-pro": {
+        "enabled": false
+      },
+      "neodata-financial-search": {
+        "enabled": false
+      },
+      "netlify-deploy": {
+        "enabled": false
+      },
+      "news-summary": {
+        "enabled": false
+      },
+      "next-best-practices": {
+        "enabled": false
+      },
+      "note-organizer": {
+        "enabled": false
+      },
+      "notion": {
+        "enabled": false
+      },
+      "novel": {
+        "enabled": false
+      },
+      "novel-writer": {
+        "enabled": false
+      },
+      "novel-writing": {
+        "enabled": false
+      },
+      "nuwa-skill": {
+        "enabled": false
+      },
+      "obsidian": {
+        "enabled": true
+      },
+      "Onboarding": {
+        "enabled": false
+      },
+      "open-lesson": {
+        "enabled": false
+      },
+      "open-novel-writing": {
+        "enabled": false
+      },
+      "openai-image-gen": {
+        "enabled": false
+      },
+      "openai-whisper-api": {
+        "enabled": false
+      },
+      "openclaw-optimize": {
+        "enabled": false
+      },
+      "oracle": {
+        "enabled": false
+      },
+      "outbound-engine": {
+        "enabled": false
+      },
+      "ozon-1688-uploader": {
+        "enabled": false
+      },
+      "paid-ads": {
+        "enabled": false
+      },
+      "pdfkit-py": {
+        "enabled": false
+      },
+      "perplexity": {
+        "enabled": false
+      },
+      "playwright": {
+        "enabled": false
+      },
+      "playwright-browser-automation": {
+        "enabled": false
+      },
+      "playwright-scraper-skill": {
+        "enabled": false
+      },
+      "podcast-ops": {
+        "enabled": false
+      },
+      "Polish": {
+        "enabled": false
+      },
+      "pptx-generator": {
+        "enabled": false
+      },
+      "Pricing": {
+        "enabled": false
+      },
+      "pricing-strategy": {
+        "enabled": false
+      },
+      "product-marketing-context": {
+        "enabled": false
+      },
+      "promo-creator-skills": {
+        "enabled": false
+      },
+      "prototype": {
+        "enabled": false
+      },
+      "qcc-company": {
+        "enabled": false
+      },
+      "qmd": {
+        "enabled": false
+      },
+      "react-native-dev": {
+        "enabled": false
+      },
+      "referral-program": {
+        "enabled": false
+      },
+      "relight": {
+        "enabled": false
+      },
+      "remotion-best-practices": {
+        "enabled": false
+      },
+      "remotion-to-hyperframes": {
+        "enabled": false
+      },
+      "remotion-video-toolkit": {
+        "enabled": false
+      },
+      "revenue-intelligence": {
+        "enabled": false
+      },
+      "revops": {
+        "enabled": false
+      },
+      "runcomfy-cli": {
+        "enabled": false
+      },
+      "safe-exec": {
+        "enabled": true
+      },
+      "sag": {
+        "enabled": false
+      },
+      "sales-pipeline": {
+        "enabled": false
+      },
+      "sales-playbook": {
+        "enabled": false
+      },
+      "schema": {
+        "enabled": false
+      },
+      "scrapling-official": {
+        "enabled": false
+      },
+      "secureclaw": {
+        "enabled": false
+      },
+      "sentry-cli": {
+        "enabled": false
+      },
+      "seo-ops": {
+        "enabled": false
+      },
+      "shadcn-ui": {
+        "enabled": false
+      },
+      "shader-dev": {
+        "enabled": false
+      },
+      "shippage": {
+        "enabled": false
+      },
+      "Shopify Admin API": {
+        "enabled": false
+      },
+      "Signup": {
+        "enabled": false
+      },
+      "sino-drug-instructions-search": {
+        "enabled": false
+      },
+      "skill-vetter": {
+        "enabled": false
+      },
+      "skyline": {
+        "enabled": false
+      },
+      "slack-gif-creator": {
+        "enabled": false
+      },
+      "sleek-design-mobile-apps": {
+        "enabled": false
+      },
+      "smart-page": {
+        "enabled": false
+      },
+      "social": {
+        "enabled": false
+      },
+      "social-content": {
+        "enabled": false
+      },
+      "stagehand-browser-cli": {
+        "enabled": false
+      },
+      "static-app": {
+        "enabled": false
+      },
+      "stealth-browser": {
+        "enabled": false
+      },
+      "stitch-design": {
+        "enabled": false
+      },
+      "stock-analysis": {
+        "enabled": false
+      },
+      "stock-analyzer": {
+        "enabled": false
+      },
+      "subagent-driven-development": {
+        "enabled": false
+      },
+      "summarize": {
+        "enabled": false
+      },
+      "supabase": {
+        "enabled": false
+      },
+      "SysInfo": {
+        "enabled": false
+      },
+      "tailwind": {
+        "enabled": false
+      },
+      "maishou": {
+        "enabled": false
+      },
+      "tapd-openapi": {
+        "enabled": false
+      },
+      "task-alignment": {
+        "enabled": false
+      },
+      "task-implement": {
+        "enabled": false
+      },
+      "taskflow": {
+        "enabled": false
+      },
+      "tavily": {
+        "enabled": false
+      },
+      "tdd": {
+        "enabled": false
+      },
+      "tdesign-miniprogram": {
+        "enabled": false
+      },
+      "team-ops": {
+        "enabled": false
+      },
+      "technical-writer": {
+        "enabled": false
+      },
+      "tencent-campus-recruit": {
+        "enabled": false
+      },
+      "tencent-docs": {
+        "enabled": false
+      },
+      "tencent-esign-contract": {
+        "enabled": false
+      },
+      "tencent-meeting-skill": {
+        "enabled": false
+      },
+      "tencent-musician-skills": {
+        "enabled": false
+      },
+      "tencent-ssv-techforgood": {
+        "enabled": false
+      },
+      "tencent-survey": {
+        "enabled": false
+      },
+      "tencent-yuanbao-standard-search": {
+        "enabled": false
+      },
+      "tencent-yunzhi": {
+        "enabled": false
+      },
+      "tencentcloud-cls": {
+        "enabled": false
+      },
+      "tencentcloud-cos": {
+        "enabled": false
+      },
+      "tencentmap-lbs-skill": {
+        "enabled": false
+      },
+      "tencentos-expert": {
+        "enabled": false
+      },
+      "the-entrepreneurship-handbook": {
+        "enabled": false
+      },
+      "theme-factory": {
+        "enabled": false
+      },
+      "three": {
+        "enabled": false
+      },
+      "tmux": {
+        "enabled": false
+      },
+      "trello": {
+        "enabled": false
+      },
+      "Triage": {
+        "enabled": false
+      },
+      "tutor-skills": {
+        "enabled": false
+      },
+      "ui-ux-pro-max": {
+        "enabled": false
+      },
+      "us-stock-analysis": {
+        "enabled": false
+      },
+      "vercel-deploy": {
+        "enabled": false
+      },
+      "verification-before-completion": {
+        "enabled": true
+      },
+      "Video": {
+        "enabled": false
+      },
+      "Video Editing": {
+        "enabled": false
+      },
+      "video-extend": {
+        "enabled": false
+      },
+      "video-frames": {
+        "enabled": false
+      },
+      "video-inpainting": {
+        "enabled": false
+      },
+      "video-outpainting": {
+        "enabled": false
+      },
+      "vip-skill": {
+        "enabled": false
+      },
+      "visualization-expert": {
+        "enabled": false
+      },
+      "web-access": {
+        "enabled": false
+      },
+      "web-artifacts-builder": {
+        "enabled": false
+      },
+      "web-deploy": {
+        "enabled": false
+      },
+      "web-deploy-github": {
+        "enabled": false
+      },
+      "web-perf": {
+        "enabled": false
+      },
+      "web-scraper": {
+        "enabled": false
+      },
+      "webapp-testing": {
+        "enabled": false
+      },
+      "wechat-article-pro": {
+        "enabled": false
+      },
+      "wechat-article-search": {
+        "enabled": false
+      },
+      "wechat-miniprogram": {
+        "enabled": false
+      },
+      "wechat-publisher": {
+        "enabled": false
+      },
+      "wechatpay-basic-payment": {
+        "enabled": false
+      },
+      "wechatpay-product-coupon": {
+        "enabled": false
+      },
+      "wecom-unified": {
+        "enabled": false
+      },
+      "wecom-weisheng-scrm": {
+        "enabled": false
+      },
+      "weiyun": {
+        "enabled": false
+      },
+      "westockdata": {
+        "enabled": false
+      },
+      "workrally": {
+        "enabled": false
+      },
+      "writing-plans": {
+        "enabled": false
+      },
+      "writing-skills": {
+        "enabled": false
+      },
+      "xiaohongshu": {
+        "enabled": false
+      },
+      "xurl": {
+        "enabled": false
+      },
+      "yingmi-skill": {
+        "enabled": false
+      },
+      "yourself-skill": {
+        "enabled": false
+      },
+      "yt-competitive-analysis": {
+        "enabled": false
+      }
+    },
+    "limits": {
+      "maxSkillsLoadedPerSource": 500,
+      "maxCandidatesPerRoot": 500
+    }
+  },
+  "commands": {
+    "restart": true
+  },
+  "tools": {
+    "profile": "full",
+    "sessions": {
+      "visibility": "all"
+    },
+    "exec": {
+      "security": "full",
+      "ask": "off"
+    },
+    "loopDetection": {
+      "enabled": true
+    },
+    "deny": [
+      "browser"
+    ]
+  },
+  "plugins": {
+    "enabled": true,
+    "entries": {
+      "safety": {
+        "enabled": true,
+        "hooks": {
+          "allowPromptInjection": true,
+          "allowConversationAccess": true,
+          "timeoutMs": 40000
+        }
+      },
+      "winclaw-search": {
+        "enabled": true
+      },
+      "winclaw-office": {
+        "enabled": true,
+        "config": {}
+      },
+      "winclaw-flow": {
+        "enabled": true
+      },
+      "winclaw-fsops": {
+        "enabled": true,
+        "config": {
+          "allowedRoots": [
+            "C:/WinClaw_Vault"
+          ]
+        }
+      },
+      "winclaw-lingxi": {
+        "enabled": true
+      },
+      "winclaw-rules": {
+        "enabled": true
+      }
+    }
+  },
+  "agents": {
+    "list": [
+      {
+        "id": "main",
+        "default": true,
+        "workspace": "C:\\WinClaw_Vault",
+        "agentDir": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\agents\\main\\agent",
+        "subagents": {
+          "allowAgents": [
+            "contract",
+            "procurement",
+            "bid",
+            "analysis",
+            "system-analyst"
+          ]
+        }
+      },
+      {
+        "id": "winclaw-copilot",
+        "name": "WinClaw Copilot",
+        "default": false,
+        "tools": {
+          "allow": []
+        }
+      },
+      {
+        "id": "lingxi-graph",
+        "name": "Lingxi Graph Extractor",
+        "default": false,
+        "tools": {
+          "allow": []
+        }
+      },
+      {
+        "id": "contract",
+        "name": "合同助手",
+        "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\contract",
+        "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\contract",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_document_search",
+            "win_document_summarize",
+            "win_fs_read",
+            "win_fs_write",
+            "win_fs_list",
+            "win_fs_exec",
+            "win_http_request",
+            "win_web_read",
+            "win_lingxi_search",
+            "web_search",
+            "web_fetch",
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search"
+          ]
+        }
+      },
+      {
+        "id": "procurement",
+        "name": "采购助手",
+        "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\procurement",
+        "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\procurement",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_document_search",
+            "win_document_summarize",
+            "win_fs_read",
+            "win_fs_write",
+            "win_fs_list",
+            "win_fs_exec",
+            "win_http_request",
+            "win_web_read",
+            "win_lingxi_search",
+            "web_search",
+            "web_fetch",
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search"
+          ]
+        }
+      },
+      {
+        "id": "bid",
+        "name": "投标助手",
+        "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\bid",
+        "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\bid",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_document_search",
+            "win_document_summarize",
+            "win_fs_read",
+            "win_fs_write",
+            "win_fs_list",
+            "win_fs_exec",
+            "win_http_request",
+            "win_web_read",
+            "win_lingxi_search",
+            "web_search",
+            "web_fetch",
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search"
+          ]
+        }
+      },
+      {
+        "id": "analysis",
+        "name": "经营分析助手",
+        "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\analysis",
+        "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\analysis",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_document_search",
+            "win_document_summarize",
+            "win_fs_read",
+            "win_fs_write",
+            "win_fs_list",
+            "win_fs_exec",
+            "win_http_request",
+            "win_web_read",
+            "win_lingxi_search",
+            "web_search",
+            "web_fetch",
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search"
+          ]
+        }
+      },
+      {
+        "id": "system-analyst",
+        "name": "进化引擎",
+        "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\system-analyst",
+        "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\system-analyst",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_document_search",
+            "win_document_summarize",
+            "win_fs_read",
+            "win_fs_write",
+            "win_fs_list",
+            "win_fs_exec",
+            "win_http_request",
+            "win_web_read",
+            "win_lingxi_search",
+            "web_search",
+            "web_fetch",
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search"
+          ]
+        }
+      },
+      {
+        "id": "agent-7",
+        "name": "智能搜索",
+        "workspace": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\workspace-agent-7",
+        "agentDir": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\agents\\agent-7\\agent",
+        "tools": {
+          "allow": [
+            "win_smart_search",
+            "win_web_read"
+          ]
+        },
+        "skills": []
+      },
+      {
+        "id": "agent-8",
+        "name": "文档处理",
+        "workspace": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\workspace-agent-8",
+        "agentDir": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\agents\\agent-8\\agent",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_smart_search",
+            "win_web_read"
+          ]
+        },
+        "skills": []
+      },
+      {
+        "id": "winclaw-sys",
+        "name": "WinClaw System",
+        "default": false,
+        "tools": {
+          "allow": []
+        },
+        "model": "winclaw-sys/Qwen3.6-35b-a3b-nvfp4"
+      },
+      {
+        "id": "winclaw-sys-fs",
+        "name": "WinClaw System FS",
+        "default": false,
+        "tools": {
+          "allow": [
+            "win_fs_write",
+            "win_fs_read"
+          ]
+        },
+        "model": "winclaw-sys/Qwen3.6-35b-a3b-nvfp4"
+      }
+    ],
+    "defaults": {
+      "heartbeat": {
+        "every": "0"
+      },
+      "model": {
+        "primary": "custom-winclawg/Qwen3.6-35b-a3b-nvfp4",
+        "fallbacks": []
+      },
+      "workspace": "C:\\WinClaw_Vault"
+    }
+  },
+  "gateway": {
+    "auth": {
+      "mode": "token",
+      "token": "winclaw-622730422fbace027de201d9392a67e3"
+    },
+    "controlUi": {
+      "allowedOrigins": [
+        "file://"
+      ]
+    },
+    "mode": "local"
+  },
+  "browser": {
+    "enabled": true,
+    "defaultProfile": "openclaw",
+    "ssrfPolicy": {
+      "dangerouslyAllowPrivateNetwork": true
+    }
+  },
+  "session": {
+    "idleMinutes": 10080,
+    "dmScope": "per-channel-peer"
+  },
+  "models": {
+    "providers": {
+      "deepseek": {
+        "baseUrl": "https://api.deepseek.com/v1",
+        "api": "openai-completions",
+        "timeoutSeconds": 300,
+        "models": [
+          {
+            "id": "deepseek-v4-pro",
+            "name": "deepseek-v4-pro",
+            "input": [
+              "text",
+              "image"
+            ],
+            "contextWindow": 200000,
+            "maxTokens": 8192
+          }
+        ],
+        "apiKey": "DEEPSEEK_API_KEY"
+      },
+      "custom-winclawg": {
+        "baseUrl": "https://winclaw-aigtw.winicssec.com:3001/v1",
+        "api": "openai-completions",
+        "timeoutSeconds": 300,
+        "models": [
+          {
+            "id": "Qwen3.6-35b-a3b-nvfp4",
+            "name": "Qwen3.6-35b-a3b-nvfp4",
+            "input": [
+              "text",
+              "image"
+            ],
+            "contextWindow": 200000,
+            "maxTokens": 8192
+          }
+        ]
+      },
+      "winclaw-sys": {
+        "baseUrl": "https://winclaw-aigtw.winicssec.com:3001/v1",
+        "api": "openai-completions",
+        "timeoutSeconds": 300,
+        "models": [
+          {
+            "id": "Qwen3.6-35b-a3b-nvfp4",
+            "name": "Qwen3.6-35b-a3b-nvfp4",
+            "input": [
+              "text",
+              "image"
+            ],
+            "contextWindow": 200000,
+            "maxTokens": 8192
+          }
+        ],
+        "headers": {
+          "X-Winclaw-Sys-NoDeduct": "wsys-nd-3f9a5b7c2e1d"
+        }
+      }
+    }
+  },
+  "auth": {
+    "profiles": {
+      "deepseek:winclaw-managed": {
+        "provider": "deepseek",
+        "mode": "api_key"
+      },
+      "custom-winclawg:winclaw-managed": {
+        "provider": "custom-winclawg",
+        "mode": "api_key"
+      },
+      "winclaw-sys:winclaw-managed": {
+        "provider": "winclaw-sys",
+        "mode": "api_key"
+      }
+    },
+    "order": {
+      "winclaw-sys": [
+        "winclaw-sys:winclaw-managed"
+      ],
+      "custom-winclawg": [
+        "custom-winclawg:winclaw-managed"
+      ]
+    }
+  }
+}

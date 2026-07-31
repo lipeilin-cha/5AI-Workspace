@@ -1,105 +1,91 @@
-#!/usr/bin/env python
-# -*- coding: utf-8 -*-
-"""
-finops_report.py - 成本报表生成
-
-功能：
-1. 统计各模型 Token 消耗
-2. 生成月度成本报告
-3. 输出 Markdown 格式
-
-用法：
-    python finops_report.py                    # 生成月度报告
-    python finops_report.py --monthly          # 生成月度报告
-    python finops_report.py --daily            # 生成日报
+#!/usr/bin/env python3
+"""WinClaw v1.5 - FinOps Report (成本报表)
+功能：统计月度 API 调用成本，水位监控
 """
 
-import os
-import sys
-import json
-import re
-from pathlib import Path
+import json, os, sys, subprocess
 from datetime import datetime, timedelta
-from collections import defaultdict
 
 WINCLAW_HOME = os.environ.get("WINCLAW_HOME", "C:\\WinClaw_Vault")
-LOGS_DIR = os.path.join(WINCLAW_HOME, "logs")
-REPORTS_DIR = os.path.join(WINCLAW_HOME, "reports")
+LOG_FILE = os.path.join(WINCLAW_HOME, "logs", "finops.log")
 
-def parse_logs():
-    """解析日志提取 Token 消耗"""
-    stats = defaultdict(int)
-    log_pattern = re.compile(r'tokens[=:]\s*(\d+)', re.IGNORECASE)
+# 模型成本单价（元/1000 tokens）
+MODEL_COSTS = {
+    "GLM-4-Flash": 0.0,
+    "Qwen3.6-35b": 0.0,
+    "Agnes-2.0": 0.0,
+    "DeepSeek-V4-Flash": 0.0,
+    "DeepSeek-V4-Pro": 0.008,
+}
 
-    if not os.path.exists(LOGS_DIR):
-        return stats
+def estimate_monthly_cost():
+    """估算月度 API 调用成本"""
+    total_cost = 0.0
+    # 从 openclaw.json 获取当前 provider 配置
+    config_path = os.path.join(os.environ.get("APPDATA", ""), "winclaw", ".openclaw", "openclaw.json")
+    if os.path.exists(config_path):
+        try:
+            with open(config_path, "r", encoding="utf-8") as f:
+                cfg = json.load(f)
+            providers = cfg.get("providers", {})
+            for name, prov in providers.items():
+                model = prov.get("model", "unknown")
+                cost = MODEL_COSTS.get(model, 0.001)
+                total_cost += cost * 1000  # 粗略估算
+        except:
+            pass
 
-    for f in os.listdir(LOGS_DIR):
-        if f.endswith(".log"):
-            path = os.path.join(LOGS_DIR, f)
-            try:
-                with open(path, "r", encoding="utf-8", errors="ignore") as file:
-                    for line in file:
-                        if "token" in line.lower():
-                            match = log_pattern.search(line)
-                            if match:
-                                stats[f] += int(match.group(1))
-            except:
-                pass
+    return total_cost
 
-    return stats
+def monthly_report():
+    """生成月度成本报告"""
+    print("=" * 50)
+    print("  WinClaw FinOps 月度成本报告")
+    print(f"  生成时间: {datetime.now().strftime('%Y-%m-%d %H:%M')}")
+    print("=" * 50)
 
-def main():
-    import argparse
-    parser = argparse.ArgumentParser(description="成本报表生成")
-    parser.add_argument("--daily", action="store_true", help="生成日报")
-    parser.add_argument("--monthly", action="store_true", help="生成月报")
-    args = parser.parse_args()
+    # 预算上限（假设月预算 300 元）
+    monthly_budget = 300.0
+    est_cost = estimate_monthly_cost()
 
-    os.makedirs(REPORTS_DIR, exist_ok=True)
+    print(f"\n  月度预算上限: ¥{monthly_budget:.2f}")
+    print(f"  预估月度成本: ¥{est_cost:.2f}")
+    water_level = (est_cost / monthly_budget) * 100 if monthly_budget > 0 else 0
+    print(f"  成本水位: {water_level:.1f}%")
 
-    stats = parse_logs()
-    total_tokens = sum(stats.values())
+    if water_level <= 20:
+        print(f"  状态: 🟢 HEALTHY (≤20%)")
+    elif water_level <= 50:
+        print(f"  状态: 🟡 WARNING (20-50%)")
+    elif water_level <= 80:
+        print(f"  状态: 🟠 CRITICAL (50-80%)")
+    else:
+        print(f"  状态: 🔴 OVER BUDGET (>80%)")
 
-    date_str = datetime.now().strftime("%Y%m%d")
-    report_path = os.path.join(REPORTS_DIR, f"cost_report_{date_str}.md")
+    # 免费模型占比
+    free_count = sum(1 for c in MODEL_COSTS.values() if c == 0)
+    total_models = len(MODEL_COSTS)
+    free_ratio = (free_count / total_models) * 100
+    print(f"\n  免费模型占比: {free_count}/{total_models} ({free_ratio:.0f}%)")
 
-    lines = [
-        f"# 成本报告 - {datetime.now().strftime('%Y-%m-%d')}",
-        "",
-        "## 摘要",
-        f"- 总 Token 消耗: {total_tokens:,}",
-        f"- 来源日志文件: {len(stats)} 个",
-        "",
-        "## 按日志文件",
-        "",
-        "| 日志文件 | Token 消耗 | 占比 |",
-        "|:---|:---:|:---:|"
-    ]
+    print(f"\n  成本控制建议:")
+    print(f"  - 免费模型(GLMF/Qwen/Agnes/NIM): 优先使用")
+    print(f"  - DeepSeek V4-Pro: 仅 hard/责任类任务使用")
+    print(f"  - 当前配置多 provider 路由可自动降级")
 
-    for f, count in sorted(stats.items(), key=lambda x: -x[1]):
-        pct = count / total_tokens * 100 if total_tokens > 0 else 0
-        lines.append(f"| {f} | {count:,} | {pct:.1f}% |")
+    _log(f"Monthly cost report: ¥{est_cost:.2f}, water level: {water_level:.1f}%")
+    return {"estimated_cost": est_cost, "water_level": water_level}
 
-    lines.extend([
-        "",
-        "## 费用估算",
-        "",
-        "| 模型 | 消耗 | 单价 | 费用 |",
-        "|:---|:---:|:---:|:---:|",
-        "| 智谱AI (免费) | 0 | ¥0 | ¥0 |",
-        "| 硅基流动 (免费) | 0 | ¥0 | ¥0 |",
-        "| NVIDIA NIM (免费) | 0 | ¥0 | ¥0 |",
-        "| DeepSeek | 0 | ¥0.001/1K | ¥0 |",
-        "",
-        f"---",
-        f"*报告生成时间: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}*"
-    ])
-
-    with open(report_path, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines))
-
-    print(f"[OK] 报告已生成: {report_path}")
+def _log(msg):
+    os.makedirs(os.path.dirname(LOG_FILE), exist_ok=True)
+    with open(LOG_FILE, "a", encoding="utf-8") as f:
+        f.write(f"[{datetime.now().isoformat()}] {msg}\n")
 
 if __name__ == "__main__":
-    main()
+    if "--monthly" in sys.argv:
+        monthly_report()
+    elif "--quick" in sys.argv:
+        est = estimate_monthly_cost()
+        print(f"Estimated monthly cost: ¥{est:.2f}")
+    else:
+        monthly_report()

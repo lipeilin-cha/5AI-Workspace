@@ -1,3 +1,6 @@
+adm.id: ADM-rule-ctr-0005
+adm.type: rule
+adm.domain: governance
 ---
 id: sop-七阶段流程SOP
 type: sop

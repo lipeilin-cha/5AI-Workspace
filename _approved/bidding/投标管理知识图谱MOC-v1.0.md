@@ -1,3 +1,6 @@
+adm.id: ADM-rule-bid-0002
+adm.type: rule
+adm.domain: governance
 ---
 id: moc-v10
 type: document

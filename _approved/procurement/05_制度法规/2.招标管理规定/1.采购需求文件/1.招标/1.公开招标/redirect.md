@@ -1,3 +1,6 @@
+adm.id: ADM-rule-pro-0159
+adm.type: rule
+adm.domain: governance
 ---
 id: redirect
 type: document

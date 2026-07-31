@@ -1,3 +1,6 @@
+adm.id: ADM-checklist-fin-0025
+adm.type: checklist
+adm.domain: governance
 ---
 schema_version: "1.0"
 schema_type: "knowledge"

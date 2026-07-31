@@ -1,0 +1,34 @@
+# WinClaw Filebeat 集中日志采集配置
+# 对应白皮书 v1.5 §5.6.2
+
+filebeat.inputs:
+- type: log
+  enabled: true
+  paths:
+    - C:\WinClaw_Vault\logs\*.log
+  fields:
+    app: winclaw
+    env: production
+  multiline:
+    pattern: '^\['
+    negate: true
+    match: after
+
+- type: log
+  enabled: true
+  paths:
+    - ${APPDATA}\winclaw\logs\*.log
+  fields:
+    app: winclaw-gateway
+    env: production
+
+output.elasticsearch:
+  hosts: ["localhost:9200"]
+  index: "winclaw-logs-%{+yyyy.MM.dd}"
+
+logging.level: info
+logging.to_files: true
+logging.files:
+  path: C:\WinClaw_Vault\logs\filebeat
+  name: filebeat.log
+  keepfiles: 7

@@ -1,0 +1,8 @@
+﻿# WinClaw Safety Rules — Cron Whitelist
+# 对应白皮书 v1.5 卷七 §7.6
+
+whitelist:
+  - path: "C:/WinClaw_Vault/tools/"
+    patterns: ["health_*.py", "canary_*.py", "trigger_*.py"]
+  - path: "C:/WinClaw_Vault/scripts/"
+    patterns: ["*.ps1"]

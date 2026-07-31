@@ -1,3 +1,6 @@
+adm.id: ADM-template-ctr-0027
+adm.type: template
+adm.domain: governance
 ---
 id: template-md
 type: template

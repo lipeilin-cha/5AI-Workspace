@@ -442,5 +442,48 @@ def main():
         print(f"\n[建议] 发现 {link_stats['broken']} 条断链，请运行 link_validator_v2.py 修复")
 
 
+def check_tombstone_pruning_mutex():
+    """检查修剪 vs 墓碑互斥：确保同一文件不会同时被标记为"墓碑"和"待修剪"""
+    approved_dir = os.path.join(WINCLAW_HOME, "_approved")
+    staging_dir = os.path.join(WINCLAW_HOME, "_staging")
+    conflicts = []
+    total = 0
+
+    for search_dir, label in [(approved_dir, "_approved"), (staging_dir, "_staging")]:
+        if not os.path.exists(search_dir):
+            continue
+        for root, dirs, files in os.walk(search_dir):
+            for f in files:
+                if not f.endswith(".md"):
+                    continue
+                path = os.path.join(root, f)
+                total += 1
+                try:
+                    with open(path, "r", encoding="utf-8") as fh:
+                        content = fh.read(2000)
+                    has_tombstone = "墓碑" in content or "tombstone" in content.lower()
+                    has_pruning = "修剪" in content or "pruning" in content.lower() or "待修剪" in content
+                    if has_tombstone and has_pruning:
+                        rel = os.path.relpath(path, WINCLAW_HOME)
+                        conflicts.append(rel)
+                except:
+                    pass
+
+    status = "OK" if len(conflicts) == 0 else "CONFLICTS"
+    print(f"\n[互斥检查] 修剪 vs 墓碑")
+    print(f"  扫描文件数: {total}")
+    print(f"  冲突文件数: {len(conflicts)}")
+    if conflicts:
+        print(f"  冲突文件:")
+        for c in conflicts[:20]:
+            print(f"    - {c}")
+    else:
+        print(f"  状态: ✅ 无互斥冲突")
+    return {"status": status, "total": total, "conflicts": len(conflicts), "samples": conflicts[:20]}
+
+
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "--check-mutex":
+        check_tombstone_pruning_mutex()
+    else:
+        main()

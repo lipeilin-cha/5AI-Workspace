@@ -87,20 +87,108 @@ class ADRGate:
         print("[ADR_GATE] Self-Check Complete: System Secure.")
         return True
 
+# ============================================================
+# P0 v1.5 第③步补丁 — openclaw.json 合规检查 & --pre-commit 支持
+# ============================================================
+
+class OpenClawConfigCompliance:
+    """检查 openclaw.json 是否符合白皮书安全基线"""
+
+    def __init__(self, config_path=None):
+        if config_path is None:
+            appdata = os.environ.get("APPDATA", os.path.expanduser("~\\AppData\\Roaming"))
+            self.config_path = os.path.join(appdata, "winclaw", ".openclaw", "openclaw.json")
+        else:
+            self.config_path = config_path
+
+    def load_config(self):
+        try:
+            with open(self.config_path, 'r', encoding='utf-8') as f:
+                return json.load(f)
+        except (FileNotFoundError, json.JSONDecodeError):
+            return None
+
+    def check(self):
+        """返回 (passed: bool, message: str)"""
+        config = self.load_config()
+        if config is None:
+            return False, f"openclaw.json not found or invalid: {self.config_path}"
+
+        errors = []
+
+        # allowedPaths
+        if "allowedPaths" not in config or not isinstance(config["allowedPaths"], list):
+            errors.append("missing/invalid 'allowedPaths' (required: list)")
+        elif len(config["allowedPaths"]) == 0:
+            errors.append("'allowedPaths' is empty")
+
+        # deniedPaths
+        if "deniedPaths" not in config or not isinstance(config["deniedPaths"], list):
+            errors.append("missing/invalid 'deniedPaths' (required: list)")
+        elif len(config["deniedPaths"]) == 0:
+            errors.append("'deniedPaths' is empty")
+
+        # sandbox.mode
+        if "sandbox" not in config or "mode" not in config.get("sandbox", {}):
+            errors.append("missing/invalid 'sandbox.mode'")
+        else:
+            mode = config["sandbox"]["mode"]
+            if mode not in ("all", "restricted"):
+                errors.append(f"invalid 'sandbox.mode': {mode}")
+
+        # tools.exec.policy (security field)
+        try:
+            policy = config["tools"]["exec"]["security"]
+            if policy not in ("deny", "allowlist", "full", "restricted"):
+                errors.append(f"invalid 'tools.exec.security': {policy}")
+        except KeyError:
+            errors.append("missing/invalid 'tools.exec.security'")
+
+        if errors:
+            return False, "Compliance failures:\n  - " + "\n  - ".join(errors)
+        return True, "All required security fields are present and valid."
+
+
+def pre_commit_check():
+    """--pre-commit 入口：检查 Constitution + openclaw.json 合规性"""
+    gate = ADRGate()
+
+    # 1. Constitution 存在性
+    if not gate.check_constitution_exists():
+        print(f"[ADR_GATE] BLOCKED: Constitution missing at {CONSTITUTION_FILE}", file=sys.stderr)
+        return 1
+
+    # 2. openclaw.json 合规性
+    compliance = OpenClawConfigCompliance()
+    passed, msg = compliance.check()
+    if passed:
+        print("[ADR_GATE] Pre-commit check PASSED.")
+        gate.log_violation("P0_CHECK", "Pre-commit check passed")
+        return 0
+    else:
+        print(f"[ADR_GATE] Pre-commit check FAILED:\n{msg}", file=sys.stderr)
+        gate.log_violation("P0_CHECK", f"Pre-commit check failed: {msg}")
+        return 1
+
+
 def main():
     parser = argparse.ArgumentParser(description="WinClaw ADR Gate")
     parser.add_argument("--self-check", action="store_true", help="Run self-diagnostic check")
     parser.add_argument("--validate", action="store_true", help="Validate an operation (requires stdin JSON)")
+    parser.add_argument("--pre-commit", action="store_true", help="Run pre-commit compliance checks")
     args = parser.parse_args()
 
     gate = ADRGate()
+
+    if args.pre_commit:
+        sys.exit(pre_commit_check())
 
     if args.self_check:
         if gate.self_check():
             sys.exit(0)
         else:
             sys.exit(1)
-    
+
     if args.validate:
         try:
             meta = json.load(sys.stdin)
@@ -111,6 +199,10 @@ def main():
         except json.JSONDecodeError:
             print("[ADR_GATE] Invalid JSON input.", file=sys.stderr)
             sys.exit(1)
+
+    # No known argument
+    parser.print_help()
+    sys.exit(1)
 
 if __name__ == "__main__":
     main()

@@ -1,3 +1,6 @@
+adm.id: ADM-rule-ctr-0001
+adm.type: rule
+adm.domain: governance
 ---
 id: sop-md
 type: sop

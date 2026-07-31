@@ -1,3 +1,6 @@
+adm.id: ADM-rule-pro-0003
+adm.type: rule
+adm.domain: governance
 ---
 schema_version: "1.0"
 schema_type: "knowledge"

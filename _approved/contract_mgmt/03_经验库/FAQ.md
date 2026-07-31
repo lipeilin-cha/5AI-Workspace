@@ -1,3 +1,6 @@
+adm.id: ADM-checklist-ctr-0015
+adm.type: checklist
+adm.domain: governance
 ---
 id: sop-FAQ
 type: sop

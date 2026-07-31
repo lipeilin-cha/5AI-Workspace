@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "name": "agent_failure_rate",
+      "description": "智能体失败率 > 10%",
+      "condition": "agent_failure_rate > 0.10",
+      "duration": "5m",
+      "severity": "warning",
+      "action": "notify"
+    },
+    {
+      "name": "token_daily_consumption",
+      "description": "Token 日消耗 > 50 万",
+      "condition": "token_daily_consumption > 500000",
+      "duration": "1d",
+      "severity": "warning",
+      "action": "notify"
+    },
+    {
+      "name": "audit_log_stall",
+      "description": "审计日志停滞 > 24h",
+      "condition": "audit_log_last_write > 86400",
+      "duration": "1h",
+      "severity": "critical",
+      "action": "notify"
+    },
+    {
+      "name": "health_probe_failure",
+      "description": "健康探针连续失败 ≥ 3 次",
+      "condition": "health_probe_consecutive_failures >= 3",
+      "duration": "15m",
+      "severity": "critical",
+      "action": "escalate"
+    },
+    {
+      "name": "free_quota_exceeded",
+      "description": "Qwen 免费额度 > 950 万/天",
+      "condition": "qwen_daily_tokens > 9500000",
+      "duration": "1h",
+      "severity": "warning",
+      "action": "switch_provider"
+    }
+  ]
+}

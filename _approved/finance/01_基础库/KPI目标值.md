@@ -1,3 +1,6 @@
+adm.id: ADM-rule-fin-0004
+adm.type: rule
+adm.domain: governance
 ---
 id: kpi目标值-086034
 type: database

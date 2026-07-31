@@ -1,3 +1,6 @@
+adm.id: ADM-template-ctr-0003
+adm.type: template
+adm.domain: governance
 ---
 type: moc
 id: moc-v10

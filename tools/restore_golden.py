@@ -36,6 +36,41 @@ def restore(backup_name=None):
         print(f"[RESTORE] Failed: {e}")
         return False
 
+# Doctor 清洗特征字段
+DOCTOR_SIGNATURES = [
+    ('exec.security', 'full'),
+    ('exec.ask', 'off'),
+    ('wizard.lastRunCommand', 'doctor'),
+]
+
+def detect_doctor_cleaning():
+    """检测 Doctor 清洗特征：检查 openclaw.json 是否被 Doctor 篡改"""
+    if not os.path.exists(CONFIG_PATH):
+        return False
+    try:
+        with open(CONFIG_PATH, 'r', encoding='utf-8') as f:
+            cfg = json.load(f)
+        # 递归检查 Doctor 特征
+        def check_path(obj, path_parts):
+            current = obj
+            for part in path_parts:
+                if isinstance(current, dict):
+                    current = current.get(part)
+                else:
+                    return None
+            return current
+        for key, value in DOCTOR_SIGNATURES:
+            keys = key.split('.')
+            actual = check_path(cfg, keys)
+            if actual == value:
+                print(f"[RESTORE] Doctor signature detected: {key}={actual}")
+                return True
+        return False
+    except Exception as e:
+        print(f"[RESTORE] Doctor detection error: {e}")
+        return False
+
+
 def watch_mode():
     print("[RESTORE] Entering watch mode... (Ctrl+C to exit)")
     last_hash = ""
@@ -49,6 +84,9 @@ def watch_mode():
                 print(f"[RESTORE] Change detected! Restoring...")
                 restore()
             last_hash = current_hash
+            if detect_doctor_cleaning():
+                print(f"[RESTORE] !!! Doctor 清洗检测到，立即恢复!")
+                restore()
             time.sleep(30)
         except KeyboardInterrupt:
             break

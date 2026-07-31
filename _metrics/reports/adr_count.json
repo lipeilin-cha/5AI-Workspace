@@ -1,7 +1,42 @@
 {
-  "total_adrs": 0,
-  "active_adrs": 0,
+  "total_adrs": 22,
+  "active_adrs": 14,
   "draft_adrs": 0,
-  "missing_numbers": [],
-  "adr_list": []
+  "missing_numbers": [
+    2,
+    4,
+    5,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "adr_list": [
+    "ADR-2026-001-三层目录隔离架构升级.md",
+    "ADR-2026-003-知识库三层结构化.md",
+    "ADR-2026-006_AI信任分级机制.md",
+    "ADR-2026-007_Pre-commit Hook 机制.md",
+    "ADR-2026-008_灾备恢复自动化.md",
+    "ADR-2026-009_知识治理评估与渐进采纳.md",
+    "ADR-2026-010_创建进化引擎智能体.md",
+    "ADR-2026-011_四阶段系统修复.md",
+    "ADR-2026-013-固态迁移记录.md",
+    "ADR-2026-021-whitepaper-v1.6-revision.md",
+    "ADR-2026-021-winclaw-validation-fixes.md",
+    "ADR-2026-022-selfhealing-l1-l4.md",
+    "ADR-2026-023-cross-domain-references.md",
+    "ADR-2026-024-wikilink-standardization.md",
+    "ADR-2026-025-l2-link-maintenance.md",
+    "ADR-2026-026-five-piece-set.md",
+    "ADR-2026-027-self-healing-tests.md",
+    "ADR-2026-028-acceptance-release.md",
+    "ADR-2026-029-terminology-maintenance.md",
+    "ADR-2026-030-agent-three-tier-architecture.md",
+    "ADR-2026-031-agent-git-ignore-runtime.md",
+    "ADR-模板.md"
+  ]
 }

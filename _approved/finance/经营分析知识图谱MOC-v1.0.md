@@ -1,3 +1,6 @@
+adm.id: ADM-rule-fin-0001
+adm.type: rule
+adm.domain: governance
 ---
 id: moc-v10
 type: document
