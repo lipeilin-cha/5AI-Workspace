@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-r"""
+"""
 full_selfcheck.py - WinClaw 227项全量自检脚本
 
 功能：
@@ -15,8 +15,8 @@ full_selfcheck.py - WinClaw 227项全量自检脚本
     python full_selfcheck.py --phase 3    # 指定Phase
 
 路径：
-    报告: C:\\\\WinClaw_Vault\logs\selfcheck_*.json
-    日志: C:\\\\WinClaw_Vault\logs\selfcheck.log
+    报告: C:\WinClaw_Vault\logs\selfcheck_*.json
+    日志: C:\WinClaw_Vault\logs\selfcheck.log
 """
 
 import os
@@ -30,6 +30,11 @@ import hashlib
 from pathlib import Path
 from datetime import datetime
 from collections import defaultdict
+
+# 强制标准输出使用 UTF-8（解决 Windows GBK 编码问题）
+if sys.stdout.encoding != 'UTF-8':
+    import io
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
 # ========== 配置 ==========
 WINCLAW_HOME = r"C:\WinClaw_Vault"
@@ -73,7 +78,7 @@ def setup_logging():
 def phase0_environment():
     """Phase 0: 环境基线检查"""
     results = []
-    print(r"\n[Phase 0] 环境基线 (8项)")
+    print("\n[Phase 0] 环境基线 (8项)")
     print("-" * 50)
 
     # 0.1 工作区根目录
@@ -120,7 +125,7 @@ def phase0_environment():
 def phase1_constitution():
     """Phase 1: 宪法落地检查"""
     results = []
-    print(r"\n[Phase 1] 宪法落地 (25项)")
+    print("\n[Phase 1] 宪法落地 (25项)")
     print("-" * 50)
 
     # 1.1 五条红线硬编码
@@ -134,7 +139,7 @@ def phase1_constitution():
         results.append(("1.1", "五条红线硬编码", "FAIL", "adr_gate.py 不存在"))
 
     # 1.2 五条红线内容完整性
-    redlines = ["deniedPaths", "_backup_fs", "exec.policy", "sandbox.mode", "injection_scanner"]
+    redlines = ["deniedPaths", "allowedPaths", "exec.policy", "sandbox.mode", "injection_scanner"]
     if os.path.exists(adr_gate):
         with open(adr_gate, "r", encoding="utf-8", errors="ignore") as f:
             content = f.read()
@@ -161,7 +166,7 @@ def phase1_constitution():
             results.append((f"1.{soul_files.index(sf)+3}", f"六步法: {rel_path}", "WARN", "无法读取"))
 
     # 1.12-1.16 五件套检查
-    agent_dirs = ["main", "contract", "procurement", "bidding", "analysis", "system-analyst"]
+    agent_dirs = ["main", "contract", "procurement", "bid", "analysis", "system-analyst"]
     for ad in agent_dirs:
         agent_path = os.path.join(WINCLAW_HOME, "01_winclaw_core", "agents", ad)
         if os.path.exists(agent_path):
@@ -183,20 +188,31 @@ def phase1_constitution():
     status = "PASS" if os.path.exists(ARCHIVE_DIR) else "MISS"
     results.append(("1.21", "_archive 目录存在", status, ARCHIVE_DIR))
 
-    # 1.22-1.25 目录权限
+    # 1.22-1.23 目录权限
     for d in ["_governance", "_archive"]:
         path = os.path.join(WINCLAW_HOME, d)
         if os.path.exists(path):
-            # 简单检查权限（Windows icacls）
             try:
-                result = subprocess.run(["icacls", path], capture_output=True, text=True, timeout=5, encoding="utf-8", errors="ignore")
-                except Exception:
-                    pass
-        has_deny = r"Everyone:\(DENY\)" in result.stdout or "Everyone:(W)" in result.stdout
-            except:
-                results.append((f"1.{22+['_governance','_archive'].index(d)}", f"权限锁定: {d}", "WARN", "无法检查"))
+                result = subprocess.run(
+                    ["icacls", path],
+                    capture_output=True,
+                    text=True,
+                    timeout=5,
+                    encoding="utf-8",
+                    errors="ignore"
+                )
+                if r"Everyone:\(DENY\)" in result.stdout or "Everyone:(W)" in result.stdout:
+                    idx = ["_governance", "_archive"].index(d)
+                    results.append((f"1.{22+idx}", f"权限锁定: {d}", "WARN", "未锁定"))
+                else:
+                    idx = ["_governance", "_archive"].index(d)
+                    results.append((f"1.{22+idx}", f"权限锁定: {d}", "PASS", "已锁定"))
+            except Exception:
+                idx = ["_governance", "_archive"].index(d)
+                results.append((f"1.{22+idx}", f"权限锁定: {d}", "WARN", "无法检查"))
         else:
-            results.append((f"1.{22+['_governance','_archive'].index(d)}", f"权限锁定: {d}", "MISS", "目录不存在"))
+            idx = ["_governance", "_archive"].index(d)
+            results.append((f"1.{22+idx}", f"权限锁定: {d}", "MISS", "目录不存在"))
 
     return results
 
@@ -207,7 +223,7 @@ def phase1_constitution():
 def phase2_meridian():
     """Phase 2: 经络构建检查"""
     results = []
-    print(r"\n[Phase 2] 经络构建 (30项)")
+    print("\n[Phase 2] 经络构建 (30项)")
     print("-" * 50)
 
     # 2.1-2.2 零空窗守护脚本
@@ -239,9 +255,9 @@ def phase2_meridian():
             with open(CONFIG_PATH, "r", encoding="utf-8") as f:
                 config = json.load(f)
             bind = config.get("gateway", {}).get("bind")
-            status = "PASS" if bind == "127.0.0.1|loopback" else "WARN"
+            status = "PASS" if bind in ("127.0.0.1", "loopback") else "WARN"
             results.append(("2.9", "gateway.bind = 127.0.0.1|loopback", status, bind or "未配置"))
-            has_allowed = bool(config.get("fs", {}).get("_backup_fs"))
+            has_allowed = bool(config.get("fs", {}).get("allowedPaths"))
             has_denied = bool(config.get("fs", {}).get("deniedPaths"))
             status = "PASS" if has_allowed and has_denied else "WARN"
             results.append(("2.10", "文件系统围栏双锁", status, f"allowed:{has_allowed}, denied:{has_denied}"))
@@ -261,10 +277,10 @@ def phase2_meridian():
     status = "PASS" if os.path.exists(env_path) else "MISS"
     results.append(("2.12", ".env文件存在", status, env_path))
 
-    # 2.13-2.17 HEARTBEAT计划任务
+    # 2.13 HEARTBEAT计划任务
     try:
         result = subprocess.run(["Get-ScheduledTask", "-TaskName", "WinClaw*"], capture_output=True, text=True, timeout=10, shell=True, encoding="utf-8", errors="ignore")
-        tasks = [line.strip() for line in result.stdout.split(r"\n") if "WinClaw" in line] if result.stdout else []
+        tasks = [line.strip() for line in result.stdout.split("\n") if "WinClaw" in line] if result.stdout else []
         count = len(tasks)
         status = "PASS" if count >= 3 else "WARN"
         results.append(("2.13", f"HEARTBEAT计划任务 ({count}个)", status, ", ".join(tasks[:5]) if tasks else "无"))
@@ -293,11 +309,11 @@ def phase2_meridian():
 def phase3_body():
     """Phase 3: 躯体生长检查"""
     results = []
-    print(r"\n[Phase 3] 躯体生长 (20项)")
+    print("\n[Phase 3] 躯体生长 (20项)")
     print("-" * 50)
 
     # 3.1-3.4 业务域目录
-    biz_dirs = ["contract_mgmt", "procurement", "bidding", "finance"]
+    biz_dirs = ["contract_mgmt", "procurement", "bid", "finance"]
     for d in biz_dirs:
         path = os.path.join(APPROVED_DIR, d)
         status = "PASS" if os.path.exists(path) else "MISS"
@@ -346,7 +362,7 @@ def phase3_body():
 def phase4_evolution():
     """Phase 4: 演化传承检查"""
     results = []
-    print(r"\n[Phase 4] 演化传承 (15项)")
+    print("\n[Phase 4] 演化传承 (15项)")
     print("-" * 50)
 
     # 4.1 ADR完整性
@@ -384,7 +400,7 @@ def phase4_evolution():
     # 4.4 Git Tag
     try:
         result = subprocess.run(["git", "-C", WINCLAW_HOME, "tag", "-l"], capture_output=True, text=True, timeout=5, encoding="utf-8", errors="ignore")
-        tags = [t.strip() for t in result.stdout.split(r"\n") if t.strip()]
+        tags = [t.strip() for t in result.stdout.split("\n") if t.strip()]
         status = "PASS" if len(tags) >= 3 else "WARN"
         results.append(("4.4", f"Git Tag ({len(tags)}个)", status, ", ".join(tags[:5]) if tags else "无"))
     except:
@@ -428,7 +444,7 @@ def phase4_evolution():
 def phase5_security():
     """Phase 5: 安全与信任检查"""
     results = []
-    print(r"\n[Phase 5] 安全与信任 (20项)")
+    print("\n[Phase 5] 安全与信任 (20项)")
     print("-" * 50)
 
     # 5.1-5.4 安全配置
@@ -443,7 +459,6 @@ def phase5_security():
             with open(CONFIG_PATH, "r", encoding="utf-8") as f:
                 config = json.load(f)
             for i, (key, name) in enumerate(sec_configs):
-                # 穿透路径
                 keys = key.split(".")
                 value = config
                 for k in keys:
@@ -510,7 +525,7 @@ def phase5_security():
 def phase6_immunity():
     """Phase 6: 免疫与应急检查"""
     results = []
-    print(r"\n[Phase 6] 免疫与应急 (20项)")
+    print("\n[Phase 6] 免疫与应急 (20项)")
     print("-" * 50)
 
     # 6.1-6.5 自愈脚本
@@ -544,7 +559,7 @@ def phase6_immunity():
     # 6.10-6.14 计划任务
     try:
         result = subprocess.run(["Get-ScheduledTask", "-TaskName", "WinClaw*"], capture_output=True, text=True, timeout=10, shell=True, encoding="utf-8", errors="ignore")
-        tasks = [line.strip() for line in result.stdout.split(r"\n") if "WinClaw" in line] if result.stdout else []
+        tasks = [line.strip() for line in result.stdout.split("\n") if "WinClaw" in line] if result.stdout else []
         for i, task_name in enumerate(["WinClaw-Heartbeat", "WinClaw-Harvest", "WinClaw-Canary", "WinClaw-Par2Check", "WinClaw-GitBackup"]):
             exists = any(task_name.lower() in t.lower() for t in tasks)
             status = "PASS" if exists else "WARN"
@@ -562,7 +577,7 @@ def phase6_immunity():
 def phase7_closure():
     """Phase 7: 全流程闭环检查"""
     results = []
-    print(r"\n[Phase 7] 全流程闭环 (20项)")
+    print("\n[Phase 7] 全流程闭环 (20项)")
     print("-" * 50)
 
     # 7.1-7.5 核心流程脚本
@@ -614,7 +629,7 @@ def phase7_closure():
 def phase8_acceptance():
     """Phase 8: 验收标准检查"""
     results = []
-    print(r"\n[Phase 8] 验收标准 (20项)")
+    print("\n[Phase 8] 验收标准 (20项)")
     print("-" * 50)
 
     # 8.1-8.5 白皮书文件
@@ -625,7 +640,7 @@ def phase8_acceptance():
         "卷三_经络_修正版.md",
         "卷四_躯体_修正版.md"
     ]
-    wb_dir = os.path.join(GOVERNANCE_DIR, "WinClawAI_白皮书-v1.6_修订中")
+    wb_dir = os.path.join(GOVERNANCE_DIR, "正式资产", "白皮书v1.5")
     if os.path.exists(wb_dir):
         existing = os.listdir(wb_dir)
         for i, f in enumerate(wb_files):
@@ -641,7 +656,6 @@ def phase8_acceptance():
         try:
             with open(CONFIG_PATH, "r", encoding="utf-8") as f:
                 config = json.load(f)
-            # 检查关键配置
             checks = [
                 ("fs", "文件系统配置"),
                 ("gateway", "网关配置"),
@@ -664,7 +678,6 @@ def phase8_acceptance():
     report_files = ["acceptance_report", "health_dashboard", "selfcheck_log", "par2_report", "canary_log"]
     for i, f in enumerate(report_files):
         pattern = f"{f}*.md" if f.endswith("report") or f.endswith("dashboard") else f"{f}*.log"
-        # 简化检查：查找LOGS_DIR下是否有匹配文件
         try:
             import glob
             matches = glob.glob(os.path.join(LOGS_DIR, pattern))
@@ -685,106 +698,9 @@ def phase8_acceptance():
 
 
 # ============================================================
-# 主函数
+# Phase 9: 补充专项检查（智能体/知识库/可观测性/自动化）
 # ============================================================
-def main():
-    global logger
-    logger = setup_logging()
-
-    import argparse
-    parser = argparse.ArgumentParser(description="WinClaw 227项全量自检")
-    parser.add_argument("--quick", action="store_true", help="快速模式（仅核心检查）")
-    parser.add_argument("--full", action="store_true", help="完整模式（227项）")
-    parser.add_argument("--phase", type=int, choices=range(0, 9), help="仅检查指定Phase (0-8)")
-    args = parser.parse_args()
-
-    print(r"\n")
-    print("=" * 60)
-    print("  WinClaw 227项全量自检")
-    print("=" * 60)
-
-    start_time = time.time()
-
-    # 选择要执行的Phase
-    if args.phase is not None:
-        phases = [(args.phase, [phase0_environment, phase1_constitution, phase2_meridian,
-                                phase3_body, phase4_evolution, phase5_security,
-                                phase6_immunity, phase7_closure, phase8_acceptance,
-                                phase9_supplement][args.phase])]
-        print(fr"\n[INFO] 仅执行 Phase {args.phase}")
-    else:
-        all_phases = [
-            ("环境基线", phase0_environment, 0),
-            ("宪法落地", phase1_constitution, 1),
-            ("经络构建", phase2_meridian, 2),
-            ("躯体生长", phase3_body, 3),
-            ("演化传承", phase4_evolution, 4),
-            ("安全与信任", phase5_security, 5),
-            ("免疫与应急", phase6_immunity, 6),
-            ("全流程闭环", phase7_closure, 7),
-            ("验收标准", phase8_acceptance, 8)
-        ]
-        if args.quick:
-            phases = [("环境基线", phase0_environment, 0), ("宪法落地", phase1_constitution, 1), ("经络构建", phase2_meridian, 2)]
-            print(r"\n[INFO] 快速模式：仅检查 Phase 0-2")
-        else:
-            phases = all_phases
-            print(r"\n[INFO] 完整模式：检查全部 8 个 Phase")
-
-    # Phase 9: 补充检查（始终执行）
-    supp_results = phase9_supplement()
-
-    all_results = supp_results
-    for name, phase_func, phase_num in phases:
-        results = phase_func()
-        all_results.extend(results)
-
-    # 统计
-    pass_count = sum(1 for r in all_results if r[2] == "PASS")
-    fail_count = sum(1 for r in all_results if r[2] == "FAIL")
-    warn_count = sum(1 for r in all_results if r[2] == "WARN")
-    miss_count = sum(1 for r in all_results if r[2] == "MISS")
-    total = len(all_results)
-
-    # 输出摘要
-    print(r"\n")
-    print("=" * 60)
-    print("  检查摘要")
-    print("=" * 60)
-    print(f"  总检查项: {total}")
-    print(f"  [PASS] PASS: {pass_count} ({pass_count/total*100:.1f}%)")
-    print(f"  [FAIL] FAIL: {fail_count} ({fail_count/total*100:.1f}%)")
-    print(f"  [WARN] WARN: {warn_count} ({warn_count/total*100:.1f}%)")
-    print(f"  [MISS] MISS: {miss_count} ({miss_count/total*100:.1f}%)")
-    print(f"  耗时: {time.time() - start_time:.1f} 秒")
-    print("=" * 60)
-
-    # 保存报告
-    report = {
-        "timestamp": datetime.now().isoformat(),
-        "mode": "quick" if args.quick else "full",
-        "total": total,
-        "pass": pass_count,
-        "fail": fail_count,
-        "warn": warn_count,
-        "miss": miss_count,
-        "pass_rate": pass_count/total*100,
-        "results": all_results
-    }
-
-    report_path = os.path.join(REPORT_DIR, f"selfcheck_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json")
-    with open(report_path, "w", encoding="utf-8") as f:
-        json.dump(report, f, indent=2, ensure_ascii=False)
-    print(fr"\n[OK] 报告已保存: {report_path}")
-
-    logger.info(f"自检完成: PASS={pass_count}, FAIL={fail_count}, WARN={warn_count}, MISS={miss_count}")
-
-    # 退出码：有FAIL则返回1，全部PASS返回0
-    sys.exit(0 if fail_count == 0 else 1)
-
-
 def phase9_supplement():
-    """Phase 9: 补充专项检查（智能体/知识库/可观测性/自动化）"""
     logger.info("=== Phase 9: 补充专项检查 ===")
     results = []
 
@@ -801,27 +717,27 @@ def phase9_supplement():
     results.append(_check("知识库完整性", "_approved 目录", lambda: os.path.exists(APPROVED_DIR)))
     results.append(_check("知识库完整性", "_staging 目录", lambda: os.path.exists(STAGING_DIR)))
     results.append(_check("知识库完整性", "wiki 目录", lambda: os.path.exists(WIKI_DIR)))
-    results.append(_check("知识库完整性", "知识文件数≥210", lambda: len(_find_md_files(APPROVED_DIR)) >= 210))
+    results.append(_check("知识库完整性", "知识文件数>=210", lambda: len(_find_md_files(APPROVED_DIR)) >= 210))
     results.append(_check("知识库完整性", "术语统一表", lambda: os.path.exists(os.path.join(GOVERNANCE_DIR, "术语统一表.md"))))
-    results.append(_check("知识库完整性", "知识图谱 health check", lambda: os.path.exists(os.path.join(TOOLS_DIR, "knowledge_health_check.py"))))
+    results.append(_check("知识库完整性", "knowledge_health_check.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "knowledge_health_check.py"))))
     results.append(_check("知识库完整性", "Frontmatter 检查", lambda: _grep(r"check_frontmatter", os.path.join(TOOLS_DIR, "knowledge_health_check.py"))))
 
     # --- 可观测性检查 ---
     results.append(_check("可观测性", "logs 目录", lambda: os.path.exists(LOGS_DIR)))
-    results.append(_check("可观测性", "health_probe.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "health_probe.py"))))
-    results.append(_check("可观测性", "full_selfcheck.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "full_selfcheck.py"))))
-    results.append(_check("可观测性", "health_check.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "health_check.py"))))
-    results.append(_check("可观测性", "knowledge_map.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "knowledge_map.py"))))
-    results.append(_check("可观测性", "canary_scorer.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "canary_scorer.py"))))
+    results.append(_check("可观测性", "health_probe.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "health_probe.py"))))
+    results.append(_check("可观测性", "full_selfcheck.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "full_selfcheck.py"))))
+    results.append(_check("可观测性", "health_check.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "health_check.py"))))
+    results.append(_check("可观测性", "knowledge_map.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "knowledge_map.py"))))
+    results.append(_check("可观测性", "canary_scorer.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "canary_scorer.py"))))
 
     # --- 自动化检查 ---
-    results.append(_check("自动化", "post-commit hook 存在", lambda: os.path.exists(os.path.join(WINCLAW_HOME, ".git", "hooks", "post-commit"))))
-    results.append(_check("自动化", "post_commit_hook.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "post_commit_hook.py"))))
-    results.append(_check("自动化", "contribution_score.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "contribution_score.py"))))
-    results.append(_check("自动化", "log_rotate.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "log_rotate.py"))))
-    results.append(_check("自动化", "dream_processor.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "dream_processor.py"))))
-    results.append(_check("自动化", "restore_golden.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "restore_golden.py"))))
-    results.append(_check("自动化", "watch_config.py 存在", lambda: os.path.exists(os.path.join(TOOLS_DIR, "watch_config.py"))))
+    results.append(_check("自动化", "post-commit hook", lambda: os.path.exists(os.path.join(WINCLAW_HOME, ".git", "hooks", "post-commit"))))
+    results.append(_check("自动化", "post_commit_hook.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "post_commit_hook.py"))))
+    results.append(_check("自动化", "contribution_score.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "contribution_score.py"))))
+    results.append(_check("自动化", "log_rotate.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "log_rotate.py"))))
+    results.append(_check("自动化", "dream_processor.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "dream_processor.py"))))
+    results.append(_check("自动化", "restore_golden.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "restore_golden.py"))))
+    results.append(_check("自动化", "watch_config.py", lambda: os.path.exists(os.path.join(TOOLS_DIR, "watch_config.py"))))
 
     if results:
         logger.info(f"Phase 9 完成: {sum(1 for r in results if r[2]=='PASS')}/{len(results)}")
@@ -871,26 +787,107 @@ def _check(phase, item, check_fn):
         return (phase, item, "FAIL", str(e))
 
 
+# ============================================================
+# 主函数
+# ============================================================
+def main():
+    global logger
+    logger = setup_logging()
+
+    import argparse
+    parser = argparse.ArgumentParser(description="WinClaw 227项全量自检")
+    parser.add_argument("--quick", action="store_true", help="快速模式（仅核心检查）")
+    parser.add_argument("--full", action="store_true", help="完整模式（227项）")
+    parser.add_argument("--phase", type=int, choices=range(0, 9), help="仅检查指定Phase (0-8)")
+    args = parser.parse_args()
+
+    print("\n")
+    print("=" * 60)
+    print("  WinClaw 227项全量自检")
+    print("=" * 60)
+
+    start_time = time.time()
+
+    # 定义所有 phase 函数
+    all_phase_funcs = [
+        ("环境基线", phase0_environment, 0),
+        ("宪法落地", phase1_constitution, 1),
+        ("经络构建", phase2_meridian, 2),
+        ("躯体生长", phase3_body, 3),
+        ("演化传承", phase4_evolution, 4),
+        ("安全与信任", phase5_security, 5),
+        ("免疫与应急", phase6_immunity, 6),
+        ("全流程闭环", phase7_closure, 7),
+        ("验收标准", phase8_acceptance, 8)
+    ]
+
+    # 选择要执行的Phase
+    if args.phase is not None:
+        phase_funcs = [phase0_environment, phase1_constitution, phase2_meridian,
+                       phase3_body, phase4_evolution, phase5_security,
+                       phase6_immunity, phase7_closure, phase8_acceptance]
+        if 0 <= args.phase < len(phase_funcs):
+            phases = [(args.phase, phase_funcs[args.phase])]
+        else:
+            phases = []
+    elif args.quick:
+        phases = [(0, phase0_environment), (1, phase1_constitution), (2, phase2_meridian)]
+        print("\n[INFO] 快速模式：仅检查 Phase 0-2")
+    else:
+        phases = [(i, func) for i, (name, func, idx) in enumerate(all_phase_funcs)]
+        print("\n[INFO] 完整模式：检查全部 8 个 Phase")
+
+    # 始终执行 Phase 9 补充检查
+    supp_results = phase9_supplement()
+
+    all_results = supp_results
+    for phase_num, phase_func in phases:
+        results = phase_func()
+        all_results.extend(results)
+
+    # 统计
+    pass_count = sum(1 for r in all_results if r[2] == "PASS")
+    fail_count = sum(1 for r in all_results if r[2] == "FAIL")
+    warn_count = sum(1 for r in all_results if r[2] == "WARN")
+    miss_count = sum(1 for r in all_results if r[2] == "MISS")
+    total = len(all_results)
+
+    # 输出摘要
+    print("\n")
+    print("=" * 60)
+    print("  检查摘要")
+    print("=" * 60)
+    print(f"  总检查项: {total}")
+    print(f"  [PASS] PASS: {pass_count} ({pass_count/total*100:.1f}%)")
+    print(f"  [FAIL] FAIL: {fail_count} ({fail_count/total*100:.1f}%)")
+    print(f"  [WARN] WARN: {warn_count} ({warn_count/total*100:.1f}%)")
+    print(f"  [MISS] MISS: {miss_count} ({miss_count/total*100:.1f}%)")
+    print(f"  耗时: {time.time() - start_time:.1f} 秒")
+    print("=" * 60)
+
+    # 保存报告
+    report = {
+        "timestamp": datetime.now().isoformat(),
+        "mode": "quick" if args.quick else "full",
+        "total": total,
+        "pass": pass_count,
+        "fail": fail_count,
+        "warn": warn_count,
+        "miss": miss_count,
+        "pass_rate": pass_count/total*100,
+        "results": all_results
+    }
+
+    report_path = os.path.join(REPORT_DIR, f"selfcheck_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json")
+    with open(report_path, "w", encoding="utf-8") as f:
+        json.dump(report, f, indent=2, ensure_ascii=False)
+    print(f"\n[OK] 报告已保存: {report_path}")
+
+    logger.info(f"自检完成: PASS={pass_count}, FAIL={fail_count}, WARN={warn_count}, MISS={miss_count}")
+
+    sys.exit(0 if fail_count == 0 else 1)
+
+
 if __name__ == "__main__":
     main()
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
