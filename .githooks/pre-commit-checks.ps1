@@ -1,0 +1,201 @@
+# ============================================================================
+# WinClaw Pre-Commit Checks Module
+# Version: 1.0
+# Purpose: Implements P0 checks for Whitepaper v1.5 compliance
+# ============================================================================
+
+$ErrorActionPreference = "Stop"
+$VaultRoot = "C:\WinClaw_Vault"
+$GracePeriodFile = "$VaultRoot\_governance\grace_period.json"
+$AuditLog = "$VaultRoot\_metrics\precommit_audit.log"
+
+# init grace period file
+if (-not (Test-Path $GracePeriodFile)) {
+    @{} | ConvertTo-Json | Set-Content $GracePeriodFile -Encoding UTF8
+}
+
+function Write-P0AuditLog {
+    param([string]$Message)
+    $ts = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+    Add-Content -Path $AuditLog -Value "[$ts] $Message"
+}
+
+# ----------------------------------------------------------------------------
+# Check 1: Frontmatter completeness (S2.1.1-1)
+# ----------------------------------------------------------------------------
+function Test-FrontmatterIntegrity {
+    param([string]$FilePath)
+    $content = Get-Content $FilePath -Raw -Encoding UTF8
+    if ($content -notmatch '(?s)^---\s*(.*?)\s*---') {
+        Write-Host "  [FAIL] S2.1.1-1: no frontmatter block" -ForegroundColor Red
+        return $false
+    }
+    $fm = $matches[1]
+    $required = @("doc_id", "title", "status", "owner")
+    foreach ($key in $required) {
+        if ($fm -notmatch "(?m)^$key\s*:") {
+            Write-Host "  [FAIL] S2.1.1-1: frontmatter missing '$key'" -ForegroundColor Red
+            return $false
+        }
+    }
+    return $true
+}
+
+# ----------------------------------------------------------------------------
+# Check 2: ID naming convention (S2.1.1-2)
+# ----------------------------------------------------------------------------
+function Test-IdNamingConvention {
+    param([string]$FilePath)
+    $fileName = Split-Path $FilePath -Leaf
+    if ($fileName -match '^([A-Z]+)_\d{3}\.md$') {
+        return $true
+    }
+    if ($fileName -eq "README.md") {
+        return $true
+    }
+    Write-Host "  [FAIL] S2.1.1-2: filename '$fileName' not TYPE_001.md format" -ForegroundColor Red
+    return $false
+}
+
+# ----------------------------------------------------------------------------
+# Check 3: YAML validity (S2.1.3-2)
+# ----------------------------------------------------------------------------
+function Test-YamlValidity {
+    param([string]$FilePath)
+    try {
+        $content = Get-Content $FilePath -Raw -Encoding UTF8
+        if ($content -match '(?s)^---\s*(.*?)\s*---') {
+            $yamlText = $matches[1]
+            $lines = $yamlText -split "`n"
+            foreach ($line in $lines) {
+                if ($line.Trim() -and $line -notmatch '^\s*#' -and $line -notmatch ':' -and $line -notmatch '^-') {
+                    Write-Host "  [FAIL] S2.1.3-2: yaml syntax error (no colon): '$line'" -ForegroundColor Red
+                    return $false
+                }
+            }
+        }
+        return $true
+    }
+    catch {
+        Write-Host "  [FAIL] S2.1.3-2: yaml parse exception: $_" -ForegroundColor Red
+        return $false
+    }
+}
+
+# ----------------------------------------------------------------------------
+# Check 4: Trust level (S2.1.3-4)
+# ----------------------------------------------------------------------------
+function Test-TrustLevel {
+    param([string]$FilePath)
+    $content = Get-Content $FilePath -Raw -Encoding UTF8
+    if ($content -match 'trust_level\s*:\s*(\w+)') {
+        $level = $matches[1]
+        $validLevels = @("P0", "P1", "P2", "P3", "UNKNOWN")
+        if ($level -in $validLevels) {
+            return $true
+        }
+        Write-Host "  [WARN] S2.1.3-4: trust_level '$level' invalid (P0-P3|UNKNOWN)" -ForegroundColor Yellow
+        return $true
+    }
+    Write-Host "  [WARN] S2.1.3-4: no trust_level (grace period)" -ForegroundColor Yellow
+    return $true
+}
+
+# ----------------------------------------------------------------------------
+# Check 5: Grace period (S2.1.3-6)
+# ----------------------------------------------------------------------------
+function Test-GracePeriod {
+    param([string]$FilePath)
+
+    $graceDays = 7
+    $relativePath = $FilePath.Replace("$VaultRoot\", "")
+
+    $raw = Get-Content $GracePeriodFile -Raw -Encoding UTF8
+    $gpData = $raw | ConvertFrom-Json
+
+    if (-not ($gpData.$relativePath)) {
+        $gpData | Add-Member -NotePropertyName $relativePath -NotePropertyValue (Get-Date -Format "yyyy-MM-dd") -Force
+        $gpData | ConvertTo-Json -Depth 10 | Set-Content $GracePeriodFile -Encoding UTF8
+        Write-Host "  [INFO] new file in grace period: $relativePath" -ForegroundColor Cyan
+        return $true
+    }
+
+    $firstSeen = [datetime]::Parse($gpData.$relativePath)
+    $age = (Get-Date) - $firstSeen
+
+    if ($age.Days -le $graceDays) {
+        Write-Host "  [INFO] still in grace period ($($age.Days)/$graceDays days): $relativePath" -ForegroundColor Cyan
+        return $true
+    }
+
+    Write-Host "  [FAIL] S2.1.3-6: grace period expired ($graceDays days): $relativePath" -ForegroundColor Red
+    return $false
+}
+
+# ----------------------------------------------------------------------------
+# Main Entry for Checks
+# ----------------------------------------------------------------------------
+function Invoke-ComplianceChecks {
+    param([string[]]$StagedFiles)
+
+    $overallResult = $true
+    $p0BlockErrors = @()
+    $p0Warnings = @()
+
+    foreach ($file in $StagedFiles) {
+        if ($file -notmatch '\.md$') { continue }
+        # ADR directory exemption (2026-07-31 fix): _governance/ADR/ follows _ADR_TEMPLATE.md
+        # (frontmatter: id/type/domain/status/title/... + filename ADR-YYYY-NNN-slug.md),
+        # which conflicts with knowledge-base P0 checks (doc_id/owner + TYPE_001.md format).
+        if ($file -like '_governance/ADR/*') {
+            Write-Host "  -- $file (ADR spec file, exempt from KB P0 checks)" -ForegroundColor DarkGray
+            continue
+        }
+        $fullPath = Join-Path $VaultRoot $file
+
+        # System core files (doc_id: SYS-*): lightweight frontmatter spec approved 2026-07-31
+        # (doc_id/status/last_updated only), exempt from KB P0 checks (doc_id/owner + TYPE_001.md).
+        $sysContent = Get-Content $fullPath -Raw -Encoding UTF8
+        if ($sysContent -match '(?m)^doc_id:\s*SYS-') {
+            Write-Host "  -- $file (SYS core file, exempt from KB P0 checks)" -ForegroundColor DarkGray
+            continue
+        }
+        # .githooks/ directory: hook mechanism files (pre-commit + ps1 + README),
+        # not knowledge base; exempt from KB P0 checks.
+        if ($file -like '.githooks/*') {
+            Write-Host "  -- $file (.githooks/ hook dir, exempt from KB P0 checks)" -ForegroundColor DarkGray
+            continue
+        }
+
+        Write-Host "  -- $file" -ForegroundColor Gray
+
+        $gpResult = Test-GracePeriod -FilePath $fullPath
+        if (-not $gpResult) { $overallResult = $false; $p0BlockErrors += "${file}: grace period expired"; continue }
+
+        $idResult = Test-IdNamingConvention -FilePath $fullPath
+        if (-not $idResult) { $overallResult = $false; $p0BlockErrors += "${file}: naming violation"; continue }
+
+        $fmResult = Test-FrontmatterIntegrity -FilePath $fullPath
+        if (-not $fmResult) { $overallResult = $false; $p0BlockErrors += "${file}: frontmatter incomplete"; continue }
+
+        $yamlResult = Test-YamlValidity -FilePath $fullPath
+        if (-not $yamlResult) { $overallResult = $false; $p0BlockErrors += "${file}: yaml syntax error"; continue }
+
+        $tlResult = Test-TrustLevel -FilePath $fullPath
+        if (-not $tlResult) { $p0Warnings += "${file}: trust level issue" }
+
+        Write-Host "  [PASS] $file" -ForegroundColor Green
+    }
+
+    if ($p0Warnings.Count -gt 0) {
+        Write-Host "`n[P0-WARN] $($p0Warnings.Count) warnings:" -ForegroundColor Yellow
+        foreach ($w in $p0Warnings) { Write-Host "  $w" }
+    }
+
+    if ($p0BlockErrors.Count -gt 0) {
+        Write-Host "`n[P0-FAIL] $($p0BlockErrors.Count) violations:" -ForegroundColor Red
+        foreach ($e in $p0BlockErrors) { Write-Host "  [BLOCK] $e" }
+    }
+
+    return $overallResult
+}

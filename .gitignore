@@ -100,3 +100,8 @@ _temp/
 bin/
 *.bat
 _metrics/reports/*.md
+
+# --- 6. .githooks/ 豁免 (2026-07-31 P1): hook 修复版入库，重装/克隆后自动生效 ---
+!.githooks/
+!.githooks/*
+!.githooks/*.ps1
