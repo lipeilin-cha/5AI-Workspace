@@ -105,3 +105,6 @@ _metrics/reports/*.md
 !.githooks/
 !.githooks/*
 !.githooks/*.ps1
+# --- 7. Runtime state (hook auto-generated, NOT assets) (2026-07-31 P1) ---
+_governance/grace_period.json
+_governance/verification/baseline_current_*.txt

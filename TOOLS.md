@@ -58,7 +58,7 @@ last_updated: 2026-07-31
 | system-guardian | `01_手脚_WinClaw\02_系统内核\system-guardian-v1.0.md` | 独立心跳 + 容灾降级 |
 | fix_correct.py | `01_手脚_WinClaw\03_工具箱\02_知识同步\fix_correct.py` | 配置自愈 |
 | vrfy2.py | `01_手脚_WinClaw\03_工具箱\02_知识同步\vrfy2.py` | 配置验证 |
-| Golden配置 | `_备份恢复/openclaw.golden.json` | 配置黄金副本 |
+| Golden配置 | `_governance/正式资产/白皮书v1.5/openclaw.golden.json` | 配置黄金副本（2026-07-31 迁自 _备份恢复/） |
 
 ## 共享中枢
 

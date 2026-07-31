@@ -19,7 +19,7 @@ last_updated: 2026-07-31
 
 - **工作区**：`C:\WinClaw_Vault` | **端口**：`14918`
 - **配置**：`%APPDATA%\winclaw\.openclaw\openclaw.json`
-- **Golden**：`C:\WinClaw_Vault\_备份恢复\openclaw.golden.json`
+- **Golden**：`C:\WinClaw_Vault\_governance\正式资产\白皮书v1.5\openclaw.golden.json`（2026-07-31 自 `_备份恢复/` 迁移归档）
 - **Obsidian**：`C:\WinClaw_Vault\00_大脑_Obsidian\`
 
 ## 智能体（5个核心 + 5个辅助）全部验收
