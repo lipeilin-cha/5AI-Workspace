@@ -15,8 +15,8 @@ full_selfcheck.py - WinClaw 227项全量自检脚本
     python full_selfcheck.py --phase 3    # 指定Phase
 
 路径：
-    报告: C:\WinClaw_Vault\logs\selfcheck_*.json
-    日志: C:\WinClaw_Vault\logs\selfcheck.log
+    报告: C:\\\\WinClaw_Vault\logs\selfcheck_*.json
+    日志: C:\\\\WinClaw_Vault\logs\selfcheck.log
 """
 
 import os
@@ -32,7 +32,7 @@ from datetime import datetime
 from collections import defaultdict
 
 # ========== 配置 ==========
-WINCLAW_HOME = os.environ.get("WINCLAW_HOME", "C:\\WinClaw_Vault")
+WINCLAW_HOME = os.environ.get("WINCLAW_HOME", "C:\\\\\WinClaw_Vault")
 APPDATA = os.environ.get("APPDATA", os.path.expanduser("~\\AppData\\Roaming"))
 
 LOG_PATH = os.path.join(WINCLAW_HOME, "logs", "selfcheck.log")
@@ -873,3 +873,6 @@ def _check(phase, item, check_fn):
 
 if __name__ == "__main__":
     main()
+
+
+
