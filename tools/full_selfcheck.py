@@ -49,7 +49,7 @@ CROSS_INDEX_DIR = os.path.join(WINCLAW_HOME, "cross_index")
 RAW_INBOX_DIR = os.path.join(WINCLAW_HOME, "raw_inbox")
 ARCHIVE_DIR = os.path.join(WINCLAW_HOME, "_archive")
 CONFIG_PATH = os.path.join(APPDATA, "winclaw", ".openclaw", "openclaw.json")
-GOLDEN_PATH = "C:\WinClaw_Vault\_备份恢复\openclaw.golden.json"
+GOLDEN_PATH = r"C:\WinClaw_Vault\_备份恢复\openclaw.golden.json"
 ADR_DIR = os.path.join(GOVERNANCE_DIR, "ADR")
 
 
@@ -190,9 +190,9 @@ def phase1_constitution():
             # 简单检查权限（Windows icacls）
             try:
                 result = subprocess.run(["icacls", path], capture_output=True, text=True, timeout=5, encoding="utf-8", errors="ignore")
-                has_deny = "Everyone:\(DENY\)" in result.stdout or "Everyone:(W)" in result.stdout
-                status = "PASS" if has_deny else "WARN"
-                results.append((f"1.{22+['_governance','_archive'].index(d)}", f"权限锁定: {d}", status, "已锁定" if has_deny else "未锁定"))
+                except Exception:
+                    pass
+        has_deny = r"Everyone:\(DENY\)" in result.stdout or "Everyone:(W)" in result.stdout
             except:
                 results.append((f"1.{22+['_governance','_archive'].index(d)}", f"权限锁定: {d}", "WARN", "无法检查"))
         else:
@@ -873,6 +873,8 @@ def _check(phase, item, check_fn):
 
 if __name__ == "__main__":
     main()
+
+
 
 
 
