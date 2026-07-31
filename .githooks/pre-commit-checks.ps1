@@ -166,6 +166,12 @@ function Invoke-ComplianceChecks {
             Write-Host "  -- $file (.githooks/ hook dir, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
+        # _governance/specs/ + _governance/正式资产/: governance design docs and
+        # release asset packages (MANIFEST-managed), not KB files; exempt from KB P0 checks.
+        if ($file -like '_governance/specs/*' -or $file -like '_governance/正式资产/*') {
+            Write-Host "  -- $file (governance specs/release assets, exempt from KB P0 checks)" -ForegroundColor DarkGray
+            continue
+        }
 
         Write-Host "  -- $file" -ForegroundColor Gray
 
