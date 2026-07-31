@@ -725,7 +725,7 @@ def main():
             ("验收标准", phase8_acceptance, 8)
         ]
         if args.quick:
-            phases = [(0, phase0_environment), (1, phase1_constitution), (2, phase2_meridian)]
+            phases = [("环境基线", phase0_environment, 0), ("宪法落地", phase1_constitution, 1), ("经络构建", phase2_meridian, 2)]
             print("\n[INFO] 快速模式：仅检查 Phase 0-2")
         else:
             phases = all_phases

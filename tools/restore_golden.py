@@ -7,18 +7,35 @@ import os, sys, shutil, time, json
 from datetime import datetime
 
 VAULT = os.environ.get("WINCLAW_HOME", "C:\\WinClaw_Vault")
-CONFIG_PATH = os.path.join(os.environ.get("APPDATA", ""), "winclaw", ".openclaw", "openclaw.json")
+def _resolve_config_path():
+    """多候选路径：cron/隔离上下文 APPDATA 可能为空，回退 Vault 根部署副本"""
+    candidates = [
+        os.path.join(os.environ.get("APPDATA", ""), "winclaw", ".openclaw", "openclaw.json"),
+        os.path.join(VAULT, "openclaw.json"),
+        r"C:\Users\lipeilin\AppData\Roaming\winclaw\.openclaw\openclaw.json",
+    ]
+    for c in candidates:
+        if c and os.path.exists(c):
+            return c
+    return candidates[0]
+
+CONFIG_PATH = _resolve_config_path()
 BACKUP_DIR = os.path.join(VAULT, "backup_auto_fix")
 HASH_DB = os.path.join(VAULT, "cross_index", "config_hash.json")
 
+GOLDEN_FILE = os.path.join(VAULT, "_备份恢复", "openclaw.golden.json")
+
 def restore(backup_name=None):
-    # 查找最新备份
+    # 默认从 Golden 基线恢复（唯一真理源）；仅当显式指定 backup_name 时才用 backup_auto_fix
     if not backup_name:
-        backups = [f for f in os.listdir(BACKUP_DIR) if f.startswith("openclaw.json.backup")]
-        if not backups: return False
-        backup_name = sorted(backups)[-1]
-    
-    backup_path = os.path.join(BACKUP_DIR, backup_name)
+        if os.path.exists(GOLDEN_FILE):
+            backup_path = GOLDEN_FILE
+        else:
+            backups = [f for f in os.listdir(BACKUP_DIR) if f.startswith("openclaw.json.backup")]
+            if not backups: return False
+            backup_path = os.path.join(BACKUP_DIR, sorted(backups)[-1])
+    else:
+        backup_path = os.path.join(BACKUP_DIR, backup_name)
     if not os.path.exists(backup_path): return False
     
     try:

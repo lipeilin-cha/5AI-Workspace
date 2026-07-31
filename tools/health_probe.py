@@ -55,9 +55,19 @@ def check_disk():
 def check_config():
     """检查配置完整性（与黄金基线对比 SHA256）"""
     golden = os.path.join(WINCLAW_HOME, "_备份恢复", "openclaw.golden.json")
-    config_path = os.path.join(os.environ.get("APPDATA", ""), "winclaw", ".openclaw", "openclaw.json")
-    if not os.path.exists(config_path):
-        return (False, "openclaw.json 不存在")
+    # 多候选路径：cron/隔离上下文 APPDATA 可能为空，回退到 Vault 根部署副本
+    candidates = [
+        os.path.join(os.environ.get("APPDATA", ""), "winclaw", ".openclaw", "openclaw.json"),
+        os.path.join(WINCLAW_HOME, "openclaw.json"),
+        r"C:\Users\lipeilin\AppData\Roaming\winclaw\.openclaw\openclaw.json",
+    ]
+    config_path = None
+    for c in candidates:
+        if c and os.path.exists(c):
+            config_path = c
+            break
+    if config_path is None:
+        return (False, "openclaw.json not found (checked %d candidates)" % len(candidates))
     try:
         with open(config_path, "rb") as f:
             current_hash = hashlib.sha256(f.read()).hexdigest()
