@@ -1425,18 +1425,17 @@
   },
   "allowedPaths": [
     "C:\\WinClaw_Vault",
-    "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw",
-    "C:\\Users\\lipeilin\\AppData\\Local\\Programs\\WinClaw"
+    "C:\\WinClaw_Vault\\_approved",
+    "C:\\WinClaw_Vault\\_governance",
+    "C:\\WinClaw_Vault\\tools"
   ],
   "deniedPaths": [
-    "C:\\Windows",
-    "C:\\Program Files",
-    "C:\\Program Files (x86)",
-    "C:\\Users\\lipeilin\\Documents",
-    "C:\\Users\\lipeilin\\Desktop",
-    "C:\\Users\\lipeilin\\Downloads"
+    "C:\\WinClaw_Vault\\.git",
+    "C:\\WinClaw_Vault\\_archive",
+    "C:\\WinClaw_Vault\\cross_index",
+    "C:\\WinClaw_Vault\\logs"
   ],
   "sandbox": {
-    "mode": "all"
+    "mode": "enabled"
   }
 }

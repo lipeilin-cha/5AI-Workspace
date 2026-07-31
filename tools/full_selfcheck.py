@@ -49,7 +49,7 @@ CROSS_INDEX_DIR = os.path.join(WINCLAW_HOME, "cross_index")
 RAW_INBOX_DIR = os.path.join(WINCLAW_HOME, "raw_inbox")
 ARCHIVE_DIR = os.path.join(WINCLAW_HOME, "_archive")
 CONFIG_PATH = os.path.join(APPDATA, "winclaw", ".openclaw", "openclaw.json")
-GOLDEN_PATH = os.path.join(WINCLAW_HOME, ".openclaw", ".golden.json")
+GOLDEN_PATH = "C:\WinClaw_Vault\_备份恢复\openclaw.golden.json"
 ADR_DIR = os.path.join(GOVERNANCE_DIR, "ADR")
 
 
@@ -134,7 +134,7 @@ def phase1_constitution():
         results.append(("1.1", "五条红线硬编码", "FAIL", "adr_gate.py 不存在"))
 
     # 1.2 五条红线内容完整性
-    redlines = ["deniedPaths", "allowedPaths", "exec.policy", "sandbox.mode", "injection_scanner"]
+    redlines = ["deniedPaths", "_backup_fs", "exec.policy", "sandbox.mode", "injection_scanner"]
     if os.path.exists(adr_gate):
         with open(adr_gate, "r", encoding="utf-8", errors="ignore") as f:
             content = f.read()
@@ -190,7 +190,7 @@ def phase1_constitution():
             # 简单检查权限（Windows icacls）
             try:
                 result = subprocess.run(["icacls", path], capture_output=True, text=True, timeout=5, encoding="utf-8", errors="ignore")
-                has_deny = "Everyone:(W,DC)" in result.stdout or "Everyone:(W)" in result.stdout
+                has_deny = "Everyone:\(DENY\)" in result.stdout or "Everyone:(W)" in result.stdout
                 status = "PASS" if has_deny else "WARN"
                 results.append((f"1.{22+['_governance','_archive'].index(d)}", f"权限锁定: {d}", status, "已锁定" if has_deny else "未锁定"))
             except:
@@ -239,17 +239,17 @@ def phase2_meridian():
             with open(CONFIG_PATH, "r", encoding="utf-8") as f:
                 config = json.load(f)
             bind = config.get("gateway", {}).get("bind")
-            status = "PASS" if bind == "127.0.0.1" else "WARN"
-            results.append(("2.9", "gateway.bind = 127.0.0.1", status, bind or "未配置"))
-            has_allowed = bool(config.get("fs", {}).get("allowedPaths"))
+            status = "PASS" if bind == "127.0.0.1|loopback" else "WARN"
+            results.append(("2.9", "gateway.bind = 127.0.0.1|loopback", status, bind or "未配置"))
+            has_allowed = bool(config.get("fs", {}).get("_backup_fs"))
             has_denied = bool(config.get("fs", {}).get("deniedPaths"))
             status = "PASS" if has_allowed and has_denied else "WARN"
             results.append(("2.10", "文件系统围栏双锁", status, f"allowed:{has_allowed}, denied:{has_denied}"))
         except:
-            results.append(("2.9", "gateway.bind = 127.0.0.1", "WARN", "解析失败"))
+            results.append(("2.9", "gateway.bind = 127.0.0.1|loopback", "WARN", "解析失败"))
             results.append(("2.10", "文件系统围栏双锁", "WARN", "解析失败"))
     else:
-        results.append(("2.9", "gateway.bind = 127.0.0.1", "MISS", "openclaw.json不存在"))
+        results.append(("2.9", "gateway.bind = 127.0.0.1|loopback", "MISS", "openclaw.json不存在"))
         results.append(("2.10", "文件系统围栏双锁", "MISS", "openclaw.json不存在"))
 
     # 2.11 黄金镜像
@@ -752,10 +752,10 @@ def main():
     print("  检查摘要")
     print("=" * 60)
     print(f"  总检查项: {total}")
-    print(f"  ✅ PASS: {pass_count} ({pass_count/total*100:.1f}%)")
-    print(f"  ❌ FAIL: {fail_count} ({fail_count/total*100:.1f}%)")
-    print(f"  ⚠️ WARN: {warn_count} ({warn_count/total*100:.1f}%)")
-    print(f"  ❓ MISS: {miss_count} ({miss_count/total*100:.1f}%)")
+    print(f"  [PASS] PASS: {pass_count} ({pass_count/total*100:.1f}%)")
+    print(f"  [FAIL] FAIL: {fail_count} ({fail_count/total*100:.1f}%)")
+    print(f"  [WARN] WARN: {warn_count} ({warn_count/total*100:.1f}%)")
+    print(f"  [MISS] MISS: {miss_count} ({miss_count/total*100:.1f}%)")
     print(f"  耗时: {time.time() - start_time:.1f} 秒")
     print("=" * 60)
 
@@ -873,6 +873,17 @@ def _check(phase, item, check_fn):
 
 if __name__ == "__main__":
     main()
+
+
+
+
+
+
+
+
+
+
+
 
 
 
