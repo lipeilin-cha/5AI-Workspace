@@ -19,6 +19,11 @@ IMMUTABLE_RULES = {
     "RULE_003": "DATA_SOVEREIGNTY",
     "RULE_004": "TRACEABILITY",
     "RULE_005": "ZERO_REGRESSION"
+    "fs.deniedPaths": ["_staging", "_archive", "raw_inbox"],
+    "fs.allowedPaths": ["_approved", "wiki", "tools"],
+    "injection_scanner": True,
+    "sandbox.mode": "all",
+    "exec.policy": "restricted"
 }
 
 # 红线的物理载体（必须存在的文件）

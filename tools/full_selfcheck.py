@@ -451,7 +451,7 @@ def phase5_security():
     sec_configs = [
         ("cooling_period", "高危操作冷静期"),
         ("sandbox.mode", "沙箱模式"),
-        ("exec.security", "执行安全"),
+        ("exec.policy", "执行安全"),
         ("tavily.enabled", "Tavily启用")
     ]
     if os.path.exists(CONFIG_PATH):
@@ -890,4 +890,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
