@@ -16,8 +16,8 @@ knowledge_map.py - 知识地图生成
     python knowledge_map.py --output json      # 输出JSON
 
 路径：
-    索引: C:\WinClaw_Vault\cross_index\index.json
-    输出: C:\WinClaw_Vault\wiki\maps\graph.md
+    索引: C:\\WinClaw_Vault\\cross_index\\index.json
+    输出: C:\\WinClaw_Vault\\wiki\\maps\\graph.md
 """
 
 import os
@@ -32,13 +32,49 @@ WINCLAW_HOME = os.environ.get("WINCLAW_HOME", "C:\\WinClaw_Vault")
 INDEX_PATH = os.path.join(WINCLAW_HOME, "cross_index", "index.json")
 OUTPUT_DIR = os.path.join(WINCLAW_HOME, "wiki", "maps")
 
+def count_edges_from_files():
+    """索引无边数据时回退：扫描 _approved 下 md 文件 frontmatter 的 relates 统计边数"""
+    n = 0
+    base = os.path.join(WINCLAW_HOME, "_approved")
+    for root, _, files in os.walk(base):
+        for fn in files:
+            if not fn.endswith(".md"):
+                continue
+            try:
+                txt = open(os.path.join(root, fn), encoding="utf-8").read()
+            except Exception:
+                continue
+            m = re.search(r"^relates:\s*(.+)$", txt, re.M)
+            if not m:
+                continue
+            val = m.group(1).strip()
+            if not val or val == "[]":
+                continue
+            if val.startswith("["):
+                n += max(0, val.count(",") + 1)
+            else:
+                n += 1
+            n += len(re.findall(r"^\s+-\s+", txt, re.M))
+    return n
+
+
 def load_index():
-    """加载索引"""
+    """加载索引，兼容两种格式：{nodes, edges} 与 rebuild 的 {path: info}"""
     if not os.path.exists(INDEX_PATH):
         print("[ERROR] 索引文件不存在，请先运行 rebuild_cross_index.py")
         return None
     with open(INDEX_PATH, "r", encoding="utf-8") as f:
-        return json.load(f)
+        data = json.load(f)
+    if isinstance(data, dict) and "nodes" in data and "edges" in data:
+        return data
+    # rebuild_cross_index 格式：{path: {frontmatter}} → 构造 nodes/edges
+    nodes, edges = {}, []
+    for path, info in data.items():
+        nid = info.get("id") or path
+        nodes[nid] = info
+        for rel in (info.get("relates") or []):
+            edges.append({"from": nid, "to": rel})
+    return {"nodes": nodes, "edges": edges}
 
 def generate_mermaid(nodes, edges, max_nodes=100):
     """生成 Mermaid 格式图"""
@@ -94,6 +130,7 @@ def main():
     parser = argparse.ArgumentParser(description="知识地图生成")
     parser.add_argument("--depth", type=int, default=3, help="关联深度")
     parser.add_argument("--output", choices=["md", "json"], default="md", help="输出格式")
+    parser.add_argument("--stats", action="store_true", help="仅输出节点/边统计（供 §4.6-4 验证）")
     args = parser.parse_args()
 
     index = load_index()
@@ -102,6 +139,13 @@ def main():
 
     nodes = index.get("nodes", {})
     edges = index.get("edges", [])
+
+    if args.stats:
+        edges_n = len(edges)
+        if edges_n == 0:
+            edges_n = count_edges_from_files()
+        print(f"NODES={len(nodes)} EDGES={edges_n}")
+        sys.exit(0)
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 

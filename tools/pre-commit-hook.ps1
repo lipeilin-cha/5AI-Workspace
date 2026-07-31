@@ -62,7 +62,7 @@ foreach ($file in $stagedFiles) {
 
     # 4: frontmatter => BLOCK
     $content = Get-Content $fullPath -Raw -Encoding UTF8
-    if ($content -match '^---\s*\n(.+?)\n---') {
+    if ($content -match '^---\s*\n([\s\S]+?)\n---') {
         $fm = $matches[1]
         if ($fm -notmatch '(?m)^type:\s*\S') {
             $blockErrors += "[BLOCK] $file -- frontmatter missing 'type', violates Business First"

@@ -19,11 +19,6 @@ IMMUTABLE_RULES = {
     "RULE_003": "DATA_SOVEREIGNTY",
     "RULE_004": "TRACEABILITY",
     "RULE_005": "ZERO_REGRESSION"
-    "fs.deniedPaths": ["_staging", "_archive", "raw_inbox"],
-    "fs.allowedPaths": ["_approved", "wiki", "tools"],
-    "injection_scanner": True,
-    "sandbox.mode": "all",
-    "exec.policy": "restricted"
 }
 
 # 红线的物理载体（必须存在的文件）
@@ -94,6 +89,9 @@ class ADRGate:
 
 # ============================================================
 # P0 v1.5 第③步补丁 — openclaw.json 合规检查 & --pre-commit 支持
+# 2026-07-31 ADR-2026-032 修订：allowedPaths/deniedPaths/sandbox 为当前引擎
+# 非法顶层键（config.schema.lookup 实测 schema_path_not_found），配置 truth
+# source 改为 tools.profile；exec.security 为合法字段，保留检查。
 # ============================================================
 
 class OpenClawConfigCompliance:
@@ -114,34 +112,30 @@ class OpenClawConfigCompliance:
             return None
 
     def check(self):
-        """返回 (passed: bool, message: str)"""
+        """返回 (passed: bool, message: str)
+
+        依据 ADR-2026-032（2026-07-31）：allowedPaths/deniedPaths/sandbox 为
+        当前 OpenClaw 引擎非法顶层键，配置 truth source 改为 tools.profile；
+        tools.exec.security 为引擎合法字段，保留合规检查。
+        """
         config = self.load_config()
         if config is None:
             return False, f"openclaw.json not found or invalid: {self.config_path}"
 
         errors = []
 
-        # allowedPaths
-        if "allowedPaths" not in config or not isinstance(config["allowedPaths"], list):
-            errors.append("missing/invalid 'allowedPaths' (required: list)")
-        elif len(config["allowedPaths"]) == 0:
-            errors.append("'allowedPaths' is empty")
+        # tools.profile —— 配置 truth source（ADR-2026-032 决策点）
+        # 基线值 full 为老板 2026-07-31 21:37 决策（与安全基线 restricted 偏离，已留痕）；
+        # 若未来切换基线（如 restricted），同步修改此处并更新 ADR/golden。
+        PROFILE_REQUIRED = "full"
+        try:
+            profile = config["tools"]["profile"]
+            if profile != PROFILE_REQUIRED:
+                errors.append(f"invalid 'tools.profile': {profile} (required: {PROFILE_REQUIRED})")
+        except KeyError:
+            errors.append(f"missing/invalid 'tools.profile' (required: {PROFILE_REQUIRED})")
 
-        # deniedPaths
-        if "deniedPaths" not in config or not isinstance(config["deniedPaths"], list):
-            errors.append("missing/invalid 'deniedPaths' (required: list)")
-        elif len(config["deniedPaths"]) == 0:
-            errors.append("'deniedPaths' is empty")
-
-        # sandbox.mode
-        if "sandbox" not in config or "mode" not in config.get("sandbox", {}):
-            errors.append("missing/invalid 'sandbox.mode'")
-        else:
-            mode = config["sandbox"]["mode"]
-            if mode not in ("all", "restricted"):
-                errors.append(f"invalid 'sandbox.mode': {mode}")
-
-        # tools.exec.policy (security field)
+        # tools.exec.security（当前引擎合法字段，保留检查）
         try:
             policy = config["tools"]["exec"]["security"]
             if policy not in ("deny", "allowlist", "full", "restricted"):

@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-07-31T18:10:30.096777",
+  "index_file": "cross_index/index.json",
+  "index_entries": 520,
+  "renamed_old_removed": 8,
+  "renamed_old_still_present": [],
+  "new_names_present": 8,
+  "unrenamed_copies_kept": 5,
+  "files_created": [
+    {
+      "file": "syntheses/index.md",
+      "status": "created",
+      "id": "synthesis-general-index-20260731",
+      "type": "synthesis",
+      "domain": "general"
+    },
+    {
+      "file": "proposed_rules/index.md",
+      "status": "created",
+      "id": "rule-general-proposed-index-20260731",
+      "type": "rule",
+      "domain": "general"
+    },
+    {
+      "file": "设计思想溯源/index.md",
+      "status": "created",
+      "id": "concept-design-thoughts-index-20260731",
+      "type": "concept",
+      "domain": "general"
+    },
+    {
+      "file": "procurement/采购管理知识图谱运维MOC.md",
+      "status": "created",
+      "id": "concept-procurement-ops-moc-20260731",
+      "type": "concept",
+      "domain": "procurement"
+    },
+    {
+      "file": "finance/经营管理知识图谱运维MOC.md",
+      "status": "created",
+      "id": "concept-finance-ops-moc-20260731",
+      "type": "concept",
+      "domain": "finance"
+    },
+    {
+      "file": "contract_mgmt/合同管理知识图谱运维MOC.md",
+      "status": "created",
+      "id": "concept-contract-ops-moc-20260731",
+      "type": "concept",
+      "domain": "contract_mgmt"
+    }
+  ],
+  "backup": "_staging/cross_index_backup_20260731.json"
+}

@@ -18,7 +18,7 @@ knowledge_health_check.py - 知识库健康检查（完善版）
     python knowledge_health_check.py --fix              # 自动修复部分问题
 
 路径：
-    报告: C:\WinClaw_Vault\logs\knowledge_health_*.json
+    报告: C:/WinClaw_Vault/logs/knowledge_health_*.json
 """
 
 import os
@@ -39,7 +39,7 @@ REPORT_PATH = os.path.join(LOGS_DIR, f"knowledge_health_{datetime.now().strftime
 
 # 域定义
 STRICT_DOMAINS = {"contract_mgmt", "procurement", "bidding", "finance"}
-VALID_TYPES = {"rule", "contract", "case", "reference", "template", "index", "adr", "faq", "soul", "agent", "document", "concept", "placeholder"}
+VALID_TYPES = {"rule", "contract", "case", "reference", "template", "index", "adr", "faq", "soul", "agent", "document", "concept", "placeholder", "synthesis"}
 VALID_STATUS = {"active", "draft", "deprecated", "archived", "pending"}
 VALID_TRUST = {"L0", "L1", "L2"}
 
@@ -208,8 +208,9 @@ def check_links(content, filepath):
                 broken.append(link)
             continue
 
-        # 检查链接目标是否存在
-        target = link.split("/")[-1] if "/" in link else link
+        # 检查链接目标是否存在（支持 [[target|display]] 管道格式）
+        target = link.split("|")[0]
+        target = target.split("/")[-1] if "/" in target else target
         target_clean = target.replace(".md", "")
 
         # 查找对应文件
@@ -377,7 +378,7 @@ def main():
         trust_result = check_trust_consistency(f)
         if not trust_result["consistent"]:
             # 记录但不计入错误
-
+            pass
         results.append({
             "file": f["rel_path"],
             "frontmatter": fm_result,
