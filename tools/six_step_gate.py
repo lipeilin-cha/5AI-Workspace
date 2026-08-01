@@ -90,6 +90,25 @@ class SixStepGate:
 
     # ---------- 获取 commit message ----------
     def commit_message(self):
+        """pre-commit 阶段：读取 .git/COMMIT_EDITMSG（本次提交消息）；
+        手动模式：取最近一次提交消息。"""
+        try:
+            # pre-commit 钩子运行时，本次提交消息已写入 COMMIT_EDITMSG
+            git_dir = subprocess.run(
+                ["git", "rev-parse", "--git-dir"],
+                capture_output=True, text=True, encoding="utf-8", errors="replace",
+            ).stdout.strip()
+            if not git_dir:
+                git_dir = ".git"
+            edit_msg = os.path.join(git_dir, "COMMIT_EDITMSG")
+            if os.path.exists(edit_msg):
+                with open(edit_msg, encoding="utf-8", errors="replace") as f:
+                    msg = f.read().strip()
+                if msg:
+                    return msg
+        except Exception:
+            pass
+        # 回退：最近一次提交（手动模式）
         try:
             out = subprocess.run(
                 ["git", "log", "-1", "--format=%s%n%b"],
