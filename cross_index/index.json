@@ -34,32 +34,32 @@
     "mtime": "2026-08-01T10:05:43.796213",
     "keywords": []
   },
-  "_approved\\bidding\\01_基础库\\bid-capability-matrix-20260731.md": {
+  "_approved\\bidding\\01_基础库\\投标能力矩阵.md": {
     "size": 2251,
     "mtime": "2026-08-01T10:05:43.796213",
     "keywords": []
   },
-  "_approved\\bidding\\01_基础库\\bid-escape-hatch-manual-20260731.md": {
+  "_approved\\bidding\\01_基础库\\投标逃生舱手册.md": {
     "size": 3698,
     "mtime": "2026-08-01T10:05:43.796213",
     "keywords": []
   },
-  "_approved\\bidding\\01_基础库\\bid-history-index-20260731.md": {
-    "size": 4031,
-    "mtime": "2026-08-01T10:05:43.797718",
+  "_approved\\bidding\\01_基础库\\历史投标索引.md": {
+    "size": 4135,
+    "mtime": "2026-08-01T13:51:55.946537",
     "keywords": []
   },
-  "_approved\\bidding\\01_基础库\\bid-opportunity-matching-20260731.md": {
+  "_approved\\bidding\\01_基础库\\商机品类匹配.md": {
     "size": 7383,
     "mtime": "2026-08-01T10:05:43.797718",
     "keywords": []
   },
-  "_approved\\bidding\\01_基础库\\bid-qualification-db-20260731.md": {
+  "_approved\\bidding\\01_基础库\\资质证书库.md": {
     "size": 1048,
     "mtime": "2026-08-01T10:05:43.798722",
     "keywords": []
   },
-  "_approved\\bidding\\01_基础库\\bid-tender-sources-20260731.md": {
+  "_approved\\bidding\\01_基础库\\招标信息源清单.md": {
     "size": 2978,
     "mtime": "2026-08-01T10:05:43.799722",
     "keywords": []
@@ -2480,13 +2480,13 @@
     "keywords": []
   },
   "_approved\\whitepaper\\0.WinClawAI_白皮书_v15_终极融合版框架.md": {
-    "size": 88309,
-    "mtime": "2026-08-01T10:05:44.077085",
+    "size": 90205,
+    "mtime": "2026-08-01T21:13:09.491656",
     "keywords": []
   },
   "_approved\\whitepaper\\1.WinClawAI_白皮书_v15_卷零_快速启动指南_终版.md": {
-    "size": 25943,
-    "mtime": "2026-08-01T10:05:44.078085",
+    "size": 30057,
+    "mtime": "2026-08-01T21:07:51.404072",
     "keywords": []
   },
   "_approved\\whitepaper\\10.README.md": {
@@ -2520,23 +2520,23 @@
     "keywords": []
   },
   "_approved\\whitepaper\\3.WinClawAI_白皮书_v15_卷二_宪法_修正版.md": {
-    "size": 33993,
-    "mtime": "2026-08-01T10:05:44.082084",
+    "size": 35021,
+    "mtime": "2026-08-01T13:49:16.611244",
     "keywords": []
   },
   "_approved\\whitepaper\\4.WinClawAI_白皮书_v15_卷三_经络_修正版.md": {
-    "size": 39235,
-    "mtime": "2026-08-01T10:05:44.083087",
+    "size": 40448,
+    "mtime": "2026-08-01T21:07:51.398071",
     "keywords": []
   },
   "_approved\\whitepaper\\5.WinClawAI_白皮书_v15_卷四_躯体_修正版.md": {
-    "size": 22381,
-    "mtime": "2026-08-01T10:05:44.084087",
+    "size": 22939,
+    "mtime": "2026-08-01T21:07:51.400076",
     "keywords": []
   },
   "_approved\\whitepaper\\6.WinClawAI_白皮书_v15_卷五：免疫——运维与应急体系.md": {
-    "size": 46329,
-    "mtime": "2026-08-01T10:05:44.085087",
+    "size": 50785,
+    "mtime": "2026-08-01T21:07:51.401076",
     "keywords": []
   },
   "_approved\\whitepaper\\7.WinClawAI_白皮书_v15_卷六：演化——版本沿革与修正录系.md": {
@@ -2545,23 +2545,28 @@
     "keywords": []
   },
   "_approved\\whitepaper\\8.WinClawAI_白皮书_v15_卷七：附录——工具箱与速查表.md": {
-    "size": 25912,
-    "mtime": "2026-08-01T10:05:44.086087",
+    "size": 26556,
+    "mtime": "2026-08-01T21:07:51.402073",
     "keywords": []
   },
   "_approved\\whitepaper\\9.CHANGELOG.md": {
-    "size": 5270,
-    "mtime": "2026-08-01T10:05:44.087087",
+    "size": 5415,
+    "mtime": "2026-08-01T21:15:42.155641",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic白皮书落地验证报告_v2.0.md": {
-    "size": 3248,
-    "mtime": "2026-08-01T11:02:46.148960",
+    "size": 3334,
+    "mtime": "2026-08-01T21:07:51.407073",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic白皮书落地验证报告_v2.1.md": {
     "size": 3277,
     "mtime": "2026-08-01T12:51:22.434261",
+    "keywords": []
+  },
+  "_approved\\whitepaper\\atomic白皮书落地验证报告_v2.2.md": {
+    "size": 3567,
+    "mtime": "2026-08-01T13:32:36.776551",
     "keywords": []
   },
   "_approved\\whitepaper\\WinClaw_验收总指挥文档_v13.md": {
@@ -2590,13 +2595,13 @@
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷二_原子化条款表.md": {
-    "size": 15742,
-    "mtime": "2026-08-01T13:31:07.642278",
+    "size": 15895,
+    "mtime": "2026-08-01T21:07:51.406079",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷五_原子化条款表.md": {
-    "size": 14671,
-    "mtime": "2026-08-01T13:31:39.799807",
+    "size": 14987,
+    "mtime": "2026-08-01T13:48:40.437038",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷六_原子化条款表.md": {
@@ -2615,8 +2620,8 @@
     "keywords": []
   },
   "_approved\\设计思想溯源\\index.md": {
-    "size": 200,
-    "mtime": "2026-08-01T10:05:44.093087",
+    "size": 235,
+    "mtime": "2026-08-01T13:51:55.948537",
     "keywords": []
   }
 }
