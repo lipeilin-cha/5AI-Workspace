@@ -77,6 +77,171 @@
       "severity": "FAIL"
     },
     {
+      "source": "_governance\\宪法修正案：WinClaw治理美学三原则.md",
+      "target": "WikiLink",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\宪法修正案：WinClaw治理美学三原则.md",
+      "target": "01-物资采购合同",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "00_知识库宪法",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "宪法修正案：WinClaw治理美学三原则",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "0.WinClawAI_白皮书_v15_终极融合版框架",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "1.WinClawAI_白皮书_v15_卷零_快速启动指南_终版",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "2.WinClawAI_白皮书_v15_卷一_总纲_数字生命体哲学_终版",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "3.WinClawAI_白皮书_v15_卷二_宪法_修正版",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "4.WinClawAI_白皮书_v15_卷三_经络_修正版",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "5.WinClawAI_白皮书_v15_卷四_躯体_修正版",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "6.WinClawAI_白皮书_v15_卷五：免疫——运维与应急体系",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "7.WinClawAI_白皮书_v15_卷六：演化——版本沿革与修正录系",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "8.WinClawAI_白皮书_v15_卷七：附录——工具箱与速查表",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "ADR-2026-006_AI信任分级机制",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "ADR-2026-007_Pre-commit Hook 机制",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "ADR-2026-008_灾备恢复自动化",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "ADR-2026-009_知识治理评估与渐进采纳",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "ADR-2026-010_创建进化引擎智能体",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "ADR-2026-011_四阶段系统修复",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "ADR-2026-013-固态迁移记录",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "ADR-模板",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "README",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "contract_mgmt/合同管理知识图谱MOC-v1.0",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "procurement/采购管理知识图谱MOC-v1.0",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "bidding/投标管理知识图谱MOC-v1.0",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "finance/经营分析知识图谱MOC-v1.0",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "agents/persona_审核专家",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\治理中枢 MOC.md",
+      "target": "agents/persona_合同顾问",
+      "severity": "FAIL"
+    },
+    {
+      "source": "其他工作文件\\阶段C-Step1c-Step2执行验证报告.md",
+      "target": "旧中文名",
+      "severity": "FAIL"
+    },
+    {
+      "source": "其他工作文件\\阶段C-Step1c-Step2执行验证报告.md",
+      "target": "新名",
+      "severity": "FAIL"
+    },
+    {
+      "source": "其他工作文件\\阶段C-Step1c-Step2执行验证报告.md",
+      "target": "治理中枢 MOC",
+      "severity": "FAIL"
+    },
+    {
+      "source": "其他工作文件\\阶段C-Step1c-Step2执行验证报告.md",
+      "target": "目标",
+      "severity": "FAIL"
+    },
+    {
       "source": "01_winclaw_core\\agents\\bid\\KNOWLEDGE.md",
       "target": "_approved/bidding/术语与定义.md",
       "severity": "FAIL"
@@ -122,11 +287,6 @@
       "severity": "FAIL"
     },
     {
-      "source": "01_winclaw_core\\agents\\main\\AGENTS.md",
-      "target": "../../AGENTS.md",
-      "severity": "FAIL"
-    },
-    {
       "source": "01_winclaw_core\\agents\\main\\HEARTBEAT.md",
       "target": "../../HEARTBEAT.md",
       "severity": "FAIL"
@@ -137,28 +297,13 @@
       "severity": "FAIL"
     },
     {
-      "source": "01_winclaw_core\\agents\\main\\SOUL.md",
-      "target": "../../SOUL.md",
-      "severity": "FAIL"
-    },
-    {
-      "source": "01_winclaw_core\\agents\\main\\TOOLS.md",
-      "target": "../../TOOLS.md",
-      "severity": "FAIL"
-    },
-    {
       "source": "01_winclaw_core\\agents\\procurement\\KNOWLEDGE.md",
       "target": "_approved/procurement/术语与定义.md",
       "severity": "FAIL"
     },
     {
-      "source": "01_winclaw_core\\agents\\purchase\\KNOWLEDGE.md",
-      "target": "_approved/finance/术语与定义.md",
-      "severity": "FAIL"
-    },
-    {
       "source": "01_winclaw_core\\agents\\contract\\knowledge\\contract_mgmt_checklist.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -188,7 +333,7 @@
     },
     {
       "source": "01_winclaw_core\\agents\\contract\\knowledge\\KNOWLEDGE.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -623,16 +768,6 @@
     },
     {
       "source": "01_winclaw_core\\agents\\contract\\knowledge\\合同管理知识图谱MOC-v1.0.md",
-      "target": "治理中枢 MOC",
-      "severity": "FAIL"
-    },
-    {
-      "source": "01_winclaw_core\\agents\\contract\\knowledge\\合同管理知识图谱MOC-v1.0.md",
-      "target": "合同管理知识图谱MOC",
-      "severity": "FAIL"
-    },
-    {
-      "source": "01_winclaw_core\\agents\\contract\\knowledge\\合同管理知识图谱MOC-v1.0.md",
       "target": "KNOWLEDGE",
       "severity": "FAIL"
     },
@@ -643,7 +778,7 @@
     },
     {
       "source": "01_winclaw_core\\agents\\contract\\knowledge\\合同管理知识图谱MOC-v1.0.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -953,17 +1088,17 @@
     },
     {
       "source": "01_winclaw_core\\agents\\contract\\knowledge\\03_合同模板\\00_合同编制工作台.md",
-      "target": "05-妫€娴嬫妧鏈湇鍔″悎鍚?鍒跺紡鐗?05-妫€娴嬫妧鏈湇鍔″悎鍚岋紙鍒跺紡鐗堬級",
+      "target": "05-检测技术服务合同（制式版）",
       "severity": "FAIL"
     },
     {
       "source": "01_winclaw_core\\agents\\contract\\knowledge\\03_合同模板\\00_合同编制工作台.md",
-      "target": "13-鎶€鏈湇鍔″悎鍚?鍒跺紡鐗?13-鎶€鏈湇鍔″悎鍚岋紙鍒跺紡鐗堬級",
+      "target": "13-技术服务合同（制式版）",
       "severity": "FAIL"
     },
     {
       "source": "01_winclaw_core\\agents\\contract\\knowledge\\03_合同模板\\00_合同编制工作台.md",
-      "target": "瀹夊叏鐢熶骇绠＄悊鍗忚/瀹夊叏鐢熶骇绠＄悊鍗忚锛堥€氱敤鐗堬級",
+      "target": "安全生产管理协议（通用版）",
       "severity": "FAIL"
     },
     {
@@ -2003,7 +2138,7 @@
     },
     {
       "source": "_approved\\bidding\\bidding_checklist.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -2013,7 +2148,7 @@
     },
     {
       "source": "_approved\\bidding\\README.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -2043,7 +2178,7 @@
     },
     {
       "source": "_approved\\bidding\\投标流程-制度法规桥接表-v1.0.md",
-      "target": "招标信息源清单",
+      "target": "bid-tender-sources-20260731",
       "severity": "FAIL"
     },
     {
@@ -2268,17 +2403,7 @@
     },
     {
       "source": "_approved\\bidding\\投标流程-制度法规桥接表-v1.0.md",
-      "target": "历史投标索引",
-      "severity": "FAIL"
-    },
-    {
-      "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "治理中枢 MOC",
-      "severity": "FAIL"
-    },
-    {
-      "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "招投标知识图谱运维MOC",
+      "target": "bid-history-index-20260731",
       "severity": "FAIL"
     },
     {
@@ -2288,7 +2413,7 @@
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -2298,7 +2423,7 @@
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "投标能力矩阵",
+      "target": "bid-capability-matrix-20260731",
       "severity": "FAIL"
     },
     {
@@ -2448,7 +2573,7 @@
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "商机品类匹配",
+      "target": "bid-opportunity-matching-20260731",
       "severity": "FAIL"
     },
     {
@@ -2463,12 +2588,12 @@
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "招标信息源清单",
+      "target": "bid-tender-sources-20260731",
       "severity": "FAIL"
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "历史投标索引",
+      "target": "bid-history-index-20260731",
       "severity": "FAIL"
     },
     {
@@ -2513,7 +2638,7 @@
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "投标逃生舱手册",
+      "target": "bid-escape-hatch-manual-20260731",
       "severity": "FAIL"
     },
     {
@@ -2528,7 +2653,7 @@
     },
     {
       "source": "_approved\\contract_mgmt\\contract_mgmt_checklist.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -2558,7 +2683,7 @@
     },
     {
       "source": "_approved\\contract_mgmt\\KNOWLEDGE.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -2993,16 +3118,6 @@
     },
     {
       "source": "_approved\\contract_mgmt\\合同管理知识图谱MOC-v1.0.md",
-      "target": "治理中枢 MOC",
-      "severity": "FAIL"
-    },
-    {
-      "source": "_approved\\contract_mgmt\\合同管理知识图谱MOC-v1.0.md",
-      "target": "合同管理知识图谱MOC",
-      "severity": "FAIL"
-    },
-    {
-      "source": "_approved\\contract_mgmt\\合同管理知识图谱MOC-v1.0.md",
       "target": "KNOWLEDGE",
       "severity": "FAIL"
     },
@@ -3013,7 +3128,7 @@
     },
     {
       "source": "_approved\\contract_mgmt\\合同管理知识图谱MOC-v1.0.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -3318,7 +3433,7 @@
     },
     {
       "source": "_approved\\finance\\finance_checklist.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -3328,17 +3443,12 @@
     },
     {
       "source": "_approved\\finance\\README.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
       "source": "_approved\\finance\\README.md",
       "target": "finance_checklist",
-      "severity": "FAIL"
-    },
-    {
-      "source": "_approved\\finance\\经营分析知识图谱MOC-v1.0.md",
-      "target": "治理中枢 MOC",
       "severity": "FAIL"
     },
     {
@@ -3353,7 +3463,7 @@
     },
     {
       "source": "_approved\\finance\\经营分析知识图谱MOC-v1.0.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -3538,7 +3648,7 @@
     },
     {
       "source": "_approved\\procurement\\KNOWLEDGE.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -3643,7 +3753,7 @@
     },
     {
       "source": "_approved\\procurement\\procurement_checklist.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -4253,11 +4363,6 @@
     },
     {
       "source": "_approved\\procurement\\采购管理知识图谱MOC-v1.0.md",
-      "target": "治理中枢 MOC",
-      "severity": "FAIL"
-    },
-    {
-      "source": "_approved\\procurement\\采购管理知识图谱MOC-v1.0.md",
       "target": "采购管理知识图谱MOC",
       "severity": "FAIL"
     },
@@ -4278,7 +4383,7 @@
     },
     {
       "source": "_approved\\procurement\\采购管理知识图谱MOC-v1.0.md",
-      "target": "术语与定义",
+      "target": "governance-glossary-20260731",
       "severity": "FAIL"
     },
     {
@@ -4628,7 +4733,7 @@
     },
     {
       "source": "_approved\\procurement\\采购管理知识图谱MOC-v1.0.md",
-      "target": "招标信息源清单",
+      "target": "bid-tender-sources-20260731",
       "severity": "FAIL"
     },
     {
@@ -4677,18 +4782,18 @@
       "severity": "FAIL"
     },
     {
-      "source": "_approved\\bidding\\01_基础库\\redirect.md",
-      "target": "采购管理知识图谱MOC-v1.0",
-      "severity": "FAIL"
-    },
-    {
-      "source": "_approved\\bidding\\01_基础库\\商机品类匹配.md",
+      "source": "_approved\\bidding\\01_基础库\\bid-opportunity-matching-20260731.md",
       "target": "六阶段投标流程SOP",
       "severity": "FAIL"
     },
     {
-      "source": "_approved\\bidding\\01_基础库\\商机品类匹配.md",
-      "target": "投标能力矩阵",
+      "source": "_approved\\bidding\\01_基础库\\bid-opportunity-matching-20260731.md",
+      "target": "bid-capability-matrix-20260731",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_approved\\bidding\\01_基础库\\redirect.md",
+      "target": "采购管理知识图谱MOC-v1.0",
       "severity": "FAIL"
     },
     {
@@ -4743,17 +4848,17 @@
     },
     {
       "source": "_approved\\contract_mgmt\\03_合同模板\\00_合同编制工作台.md",
-      "target": "05-妫€娴嬫妧鏈湇鍔″悎鍚?鍒跺紡鐗?05-妫€娴嬫妧鏈湇鍔″悎鍚岋紙鍒跺紡鐗堬級",
+      "target": "05-检测技术服务合同（制式版）",
       "severity": "FAIL"
     },
     {
       "source": "_approved\\contract_mgmt\\03_合同模板\\00_合同编制工作台.md",
-      "target": "13-鎶€鏈湇鍔″悎鍚?鍒跺紡鐗?13-鎶€鏈湇鍔″悎鍚岋紙鍒跺紡鐗堬級",
+      "target": "13-技术服务合同（制式版）",
       "severity": "FAIL"
     },
     {
       "source": "_approved\\contract_mgmt\\03_合同模板\\00_合同编制工作台.md",
-      "target": "瀹夊叏鐢熶骇绠＄悊鍗忚/瀹夊叏鐢熶骇绠＄悊鍗忚锛堥€氱敤鐗堬級",
+      "target": "安全生产管理协议（通用版）",
       "severity": "FAIL"
     },
     {
@@ -5917,6 +6022,681 @@
       "severity": "FAIL"
     },
     {
+      "source": "_governance\\ADR\\ADR-2026-001-三层目录隔离架构升级.md",
+      "target": "SOUL_主智能体",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-003-知识库三层结构化.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-003-知识库三层结构化.md",
+      "target": "00_知识库宪法",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-003-知识库三层结构化.md",
+      "target": "SOUL_主智能体",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-003-知识库三层结构化.md",
+      "target": ".../制式版",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-003-知识库三层结构化.md",
+      "target": ".../示例版",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-003-知识库三层结构化.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-003-知识库三层结构化.md",
+      "target": "00_知识库宪法",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-003-知识库三层结构化.md",
+      "target": "SOUL_主智能体",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-003-知识库三层结构化.md",
+      "target": "治理中枢 MOC",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-003-知识库三层结构化.md",
+      "target": "link_validation_20260728_1652",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-006_AI信任分级机制.md",
+      "target": "ADR-2026-038",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-006_AI信任分级机制.md",
+      "target": "tpl_adr",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-006_AI信任分级机制.md",
+      "target": "tpl_rule",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-006_AI信任分级机制.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-006_AI信任分级机制.md",
+      "target": "ADR-2026-003-知识库三层结构化",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "tpl_adr",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "tpl_rule",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "tpl_entity",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "tpl_case",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "ADR-2026-006_AI信任分级机制",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-008_灾备恢复自动化.md",
+      "target": "tpl_adr",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-008_灾备恢复自动化.md",
+      "target": "tpl_rule",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-008_灾备恢复自动化.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-008_灾备恢复自动化.md",
+      "target": "ADR-2026-007-Pre-commit Hook 机制",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "ADR-2026-003_知识库三层结构化",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "ADR-2026-006_AI信任分级机制",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "ADR-2026-007_Pre-commit Hook 机制",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "Obsidian+Git+WinClaw深度落地指南",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "信任等级指南",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "治理规范_进化提案模板",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-022-selfhealing-l1-l4.md",
+      "target": "ADR-2026-021-whitepaper-v1.6-revision",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-023-cross-domain-references.md",
+      "target": "file.md",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-023-cross-domain-references.md",
+      "target": "file",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-023-cross-domain-references.md",
+      "target": "采购流程",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-024-wikilink-standardization.md",
+      "target": "采购流程概述",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-024-wikilink-standardization.md",
+      "target": "procurement_flow_v2",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-024-wikilink-standardization.md",
+      "target": "目标文件",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-030-agent-three-tier-architecture.md",
+      "target": "_approved/{domain}/术语与定义",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-030-agent-three-tier-architecture.md",
+      "target": "ADR-2026-023",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-030-agent-three-tier-architecture.md",
+      "target": "ADR-2026-024",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-030-agent-three-tier-architecture.md",
+      "target": "ADR-2026-026",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-030-agent-three-tier-architecture.md",
+      "target": "ADR-2026-028",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-031-agent-git-ignore-runtime.md",
+      "target": "ADR-2026-030",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-031-agent-git-ignore-runtime.md",
+      "target": "ADR-2026-022",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-031-agent-git-ignore-runtime.md",
+      "target": "Phase3_Closure_Summary_20260729_141607",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-模板.md",
+      "target": "tpl_adr",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-模板.md",
+      "target": "tpl_rule",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-模板.md",
+      "target": "tpl_entity",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-模板.md",
+      "target": "tpl_case",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-模板.md",
+      "target": "rule-xxx",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-模板.md",
+      "target": "entity-xxx",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-模板.md",
+      "target": "case-xxx",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-001-三层目录隔离架构升级.md",
+      "target": "SOUL_主智能体",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-003-知识库三层结构化.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-003-知识库三层结构化.md",
+      "target": "00_知识库宪法",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-003-知识库三层结构化.md",
+      "target": "SOUL_主智能体",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-003-知识库三层结构化.md",
+      "target": ".../制式版",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-003-知识库三层结构化.md",
+      "target": ".../示例版",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-003-知识库三层结构化.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-003-知识库三层结构化.md",
+      "target": "00_知识库宪法",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-003-知识库三层结构化.md",
+      "target": "SOUL_主智能体",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-003-知识库三层结构化.md",
+      "target": "治理中枢 MOC",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-003-知识库三层结构化.md",
+      "target": "link_validation_20260728_1652",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-006_AI信任分级机制.md",
+      "target": "tpl_adr",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-006_AI信任分级机制.md",
+      "target": "tpl_rule",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-006_AI信任分级机制.md",
+      "target": "tpl_entity",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-006_AI信任分级机制.md",
+      "target": "tpl_case",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-006_AI信任分级机制.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-006_AI信任分级机制.md",
+      "target": "ADR-2026-003-知识库三层结构化",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "tpl_adr",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "tpl_rule",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "tpl_entity",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "tpl_case",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-007_Pre-commit Hook 机制.md",
+      "target": "ADR-2026-006_AI信任分级机制",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-008_灾备恢复自动化.md",
+      "target": "tpl_adr",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-008_灾备恢复自动化.md",
+      "target": "tpl_rule",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-008_灾备恢复自动化.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-008_灾备恢复自动化.md",
+      "target": "ADR-2026-007-Pre-commit Hook 机制",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "ADR-2026-001-三层目录隔离架构升级",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "ADR-2026-003_知识库三层结构化",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "ADR-2026-006_AI信任分级机制",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "ADR-2026-007_Pre-commit Hook 机制",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "Obsidian+Git+WinClaw深度落地指南",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "信任等级指南",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-009_知识治理评估与渐进采纳.md",
+      "target": "治理规范_进化提案模板",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-022-selfhealing-l1-l4.md",
+      "target": "ADR-2026-021-whitepaper-v1.6-revision",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-023-cross-domain-references.md",
+      "target": "file.md",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-023-cross-domain-references.md",
+      "target": "file",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-023-cross-domain-references.md",
+      "target": "采购流程",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-024-wikilink-standardization.md",
+      "target": "采购流程概述",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-024-wikilink-standardization.md",
+      "target": "procurement_flow_v2",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-024-wikilink-standardization.md",
+      "target": "目标文件",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-030-agent-three-tier-architecture.md",
+      "target": "_approved/{domain}/术语与定义",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-030-agent-three-tier-architecture.md",
+      "target": "ADR-2026-023",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-030-agent-three-tier-architecture.md",
+      "target": "ADR-2026-024",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-030-agent-three-tier-architecture.md",
+      "target": "ADR-2026-026",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-030-agent-three-tier-architecture.md",
+      "target": "ADR-2026-028",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-031-agent-git-ignore-runtime.md",
+      "target": "ADR-2026-030",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-031-agent-git-ignore-runtime.md",
+      "target": "ADR-2026-022",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-031-agent-git-ignore-runtime.md",
+      "target": "Phase3_Closure_Summary_20260729_141607",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-模板.md",
+      "target": "tpl_adr",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-模板.md",
+      "target": "tpl_rule",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-模板.md",
+      "target": "tpl_entity",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-模板.md",
+      "target": "tpl_case",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-模板.md",
+      "target": "rule-xxx",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-模板.md",
+      "target": "entity-xxx",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-模板.md",
+      "target": "case-xxx",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\执行报告归档\\阶段C-Step1c-Step2执行验证报告.md",
+      "target": "旧中文名",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\执行报告归档\\阶段C-Step1c-Step2执行验证报告.md",
+      "target": "新名",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\执行报告归档\\阶段C-Step1c-Step2执行验证报告.md",
+      "target": "治理中枢 MOC",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\执行报告归档\\阶段C-Step1c-Step2执行验证报告.md",
+      "target": "目标",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_120745.md",
+      "target": "PASS",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_120745.md",
+      "target": "PASS",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_120745.md",
+      "target": "FAIL",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_120745.md",
+      "target": "FAIL",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_120745.md",
+      "target": "PASS",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_120745.md",
+      "target": "PASS",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_120745.md",
+      "target": "待补充",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_120745.md",
+      "target": "待补充",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_120745.md",
+      "target": "待补充",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_120745.md",
+      "target": "待补充",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_124659.md",
+      "target": "PASS",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_124659.md",
+      "target": "PASS",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_124659.md",
+      "target": "FAIL",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_124659.md",
+      "target": "FAIL",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_124659.md",
+      "target": "PASS",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_124659.md",
+      "target": "WARN",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_124659.md",
+      "target": "待补充",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_124659.md",
+      "target": "待补充",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_124659.md",
+      "target": "待补充",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_metrics\\reports\\acceptance_report_v15_20260730_124659.md",
+      "target": "待补充",
+      "severity": "FAIL"
+    },
+    {
       "source": "_metrics\\reports\\agent_logic_survival_audit_v2.md",
       "target": "...",
       "severity": "FAIL"
@@ -6610,6 +7390,16 @@
       "source": "_metrics\\backups\\frontmatter_20260729_133523\\_governance\\WinClawAI_白皮书-基础文件\\7.WinClaw v1.3 “永恒宪法” 最终封版.md",
       "target": "rule-contract-overdue-v2.1",
       "severity": "FAIL"
+    },
+    {
+      "source": "_staging\\dev_wip\\ws_survey\\方案_工作区上线前最终梳理_v1.0.md",
+      "target": "",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_staging\\dev_wip\\ws_survey\\方案_工作区上线前最终梳理_v1.0.md",
+      "target": "file",
+      "severity": "FAIL"
     }
   ],
   "folder_links": [
@@ -6621,6 +7411,26 @@
     {
       "source": "_approved\\finance\\README.md",
       "target": "templates/",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-023-cross-domain-references.md",
+      "target": "../../procurement/",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\ADR\\ADR-2026-023-cross-domain-references.md",
+      "target": "../../procurement/",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-023-cross-domain-references.md",
+      "target": "../../procurement/",
+      "severity": "FAIL"
+    },
+    {
+      "source": "_governance\\正式资产\\白皮书v1.5\\ADR归档\\ADR-2026-023-cross-domain-references.md",
+      "target": "../../procurement/",
       "severity": "FAIL"
     }
   ],
