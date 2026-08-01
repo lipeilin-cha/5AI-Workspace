@@ -1,4 +1,5 @@
 ---
+
 id: ADR-XXXX-XX-short-title
 type: adr
 domain: governance
@@ -15,6 +16,7 @@ tags:
 - template
 created: '2026-07-29'
 ---
+trust_level: L2
 # ADR-XXXX-XX：标题
 
 ## 背景

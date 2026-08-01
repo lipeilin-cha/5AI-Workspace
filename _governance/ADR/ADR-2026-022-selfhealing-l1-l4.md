@@ -1,4 +1,5 @@
 ---
+
 id: ADR-2026-022
 type: adr
 domain: governance
@@ -17,6 +18,7 @@ tags:
 - adr
 - governance
 ---
+trust_level: L2
 # ADR-2026-022: L1-L4 自修复脚本体系
 
 ## 背景

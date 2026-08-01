@@ -1,3 +1,14 @@
+---
+id: reference-bidding-toubiaoguanlizhishitupu-v1-0-20260730
+type: reference
+title: 投标管理知识图谱MOC-v1.0
+domain: bidding
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-bid-0002
 adm.type: rule
 adm.domain: governance
@@ -19,25 +30,25 @@ tags: [moc, bidding]
 status: "staging"
 relates_core:
   - "治理中枢 MOC"
-  - "wiki/maps/招投标知识图谱运维MOC.md"
+  - "wiki/maps/标知识图谱运维M.md"
 relates_core_strength: "strong"
 relates:
   - "治理中枢 MOC"
-  - "wiki/maps/招投标知识图谱运维MOC.md"
+  - "wiki/maps/标知识图谱运维M.md"
   - "00_知识库宪法"
 ---
 # 招投标业务入口 MOC-v1.0
 
-> 📜 上位法：[[治理中枢 MOC]] | 📊 运维看板：[[招投标知识图谱运维MOC]]
+> 📜 上位法：治理中枢 MOC | 📊 运维看板：治理中枢 MOC
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
 
 ## 一、核心知识 🏛️
 
 - [[公司信息]] — 雄安北排 + 雄安京水主体信息
-- [[术语与定义]] — 投标管理统一术语
+- [[governance-glossary-20260731]] — 投标管理统一术语
 - [[投标管理工作区管理规则-v1.0]] — 工作区操作规范
-- [[投标能力矩阵]] — 投标能力自评
+- [[bid-capability-matrix-20260731]] — 投标能力自评
 
 ## 二、流程与决策 📋
 
@@ -88,7 +99,7 @@ relates:
 
 - [[竞争对手情报分析模板]] — 情报分析
 - [[竞争对手自动监测系统]] — 自动监测
-- [[商机品类匹配]] — 商机匹配
+- [[bid-opportunity-matching-20260731]] — 商机匹配
 
 ## 七、资质管理 📜
 
@@ -97,8 +108,8 @@ relates:
 
 ## 八、信息源 📡
 
-- [[招标信息源清单]] — 招标信息来源
-- [[历史投标索引]] — 历史投标索引
+- [[bid-tender-sources-20260731]] — 招标信息来源
+- [[bid-history-index-20260731]] — 历史投标索引
 
 ## 九、案例与复盘 📚
 
@@ -113,7 +124,7 @@ relates:
 
 ## 十、应急与维护 🔄
 
-- [[投标逃生舱手册]] — 系统故障应急预案
+- [[bid-escape-hatch-manual-20260731]] — 系统故障应急预案
 - [[投标风险评估模型]] — 风险评估
 - [[FAQ]] — 常见问答
 

@@ -1,3 +1,14 @@
+---
+id: rule-procurement-redirect-20260730
+type: rule
+title: redirect
+domain: procurement
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-pro-0002
 adm.type: rule
 adm.domain: governance

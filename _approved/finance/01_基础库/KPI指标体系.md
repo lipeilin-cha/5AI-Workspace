@@ -1,3 +1,14 @@
+---
+id: document-finance-01-jichuku-zhibiaotixi-20260730
+type: document
+title: KPI指标体系
+domain: finance
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-fin-0002
 adm.type: rule
 adm.domain: governance

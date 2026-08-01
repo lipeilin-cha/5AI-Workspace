@@ -1,3 +1,14 @@
+---
+id: contract-contract_mgmt-03-hetongmuban-13-jishufuwuhetong-shiliban-fujianyi-fuwushuipingxieyi-shiliban-20260730
+type: contract
+title: 附件一-服务水平协议SLA（示例版）
+domain: contract_mgmt
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-template-ctr-0204
 adm.type: template
 adm.domain: governance

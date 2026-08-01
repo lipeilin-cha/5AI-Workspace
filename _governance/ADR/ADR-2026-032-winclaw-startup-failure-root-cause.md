@@ -1,4 +1,5 @@
 ---
+
 id: ADR-2026-032-winclaw-startup-failure-root-cause
 type: adr
 domain: governance
@@ -19,6 +20,7 @@ tags:
 - p0
 created: '2026-07-31'
 ---
+trust_level: L2
 # ADR-2026-032：WinClaw 重装打不开的根因与铁律
 
 ## 背景

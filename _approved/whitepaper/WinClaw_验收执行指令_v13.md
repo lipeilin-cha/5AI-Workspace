@@ -1,3 +1,14 @@
+---
+id: concept-general-in-law-yanshouzhixingzhiling-v13-20260730
+type: concept
+title: WinClaw_验收执行指令_v13
+domain: general
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 # 🚀 验收执行指令：将 v1.3 清单转为自动化脚本
 
 ## 给 WinClaw 的执行指令（可直接发送）

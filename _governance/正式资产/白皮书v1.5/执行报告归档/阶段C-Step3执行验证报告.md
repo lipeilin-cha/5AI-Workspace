@@ -1,7 +1,9 @@
 ---
+
 type: report
 domain: whitepaper
 ---
+trust_level: L2
 # 阶段 C · Step 3 执行验证报告（收口）
 
 > 日期：2026-07-31 | 范围：cross_index 同步 + 目录占位 + 最终验收

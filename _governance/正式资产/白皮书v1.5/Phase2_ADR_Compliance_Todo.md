@@ -1,4 +1,5 @@
 ---
+
 id: 3feff7b8-3ded-4978-aff6-42f865767bd2
 type: whitepaper
 domain: governance
@@ -6,6 +7,7 @@ status: final
 title: "Phase2_ADR_Compliance_Todo"
 created: 2026-07-31
 ---
+trust_level: L2
 # Phase 2: ADR 合规补全清单 (截至 20260729_123815)
 
 ## 任务说明

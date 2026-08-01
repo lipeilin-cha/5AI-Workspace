@@ -1,4 +1,5 @@
 ---
+
 id: README-md
 type: 架构规范
 domain: 通用
@@ -10,6 +11,7 @@ tags:
 - adr
 - governance
 ---
+trust_level: L2
 # ADR 目录（架构决策记录）
 
 > 版本: 1.0 | 更新日期: 2026-07-07

@@ -1,7 +1,9 @@
 ---
+
 type: documentation
 domain: governance
 ---
+trust_level: L2
 # 白皮书 v1.5 正式资产归档索引
 
 > 版本：v1.5-Ultimate-Fusion

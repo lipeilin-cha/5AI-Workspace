@@ -1,4 +1,5 @@
 ---
+
 id: constitution-amendment-governance-aesthetics
 type: adr
 domain: governance
@@ -16,6 +17,7 @@ tags:
 - 治理美学
 created: '2026-07-29'
 ---
+trust_level: L2
 # 宪法修正案：WinClaw 治理美学三原则
 
 > 本修正案是对《WinClaw 知识库白皮书》卷零至卷七的补充与固化，旨在确立知识库建设的根本遵循。

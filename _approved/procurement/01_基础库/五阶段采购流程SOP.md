@@ -1,3 +1,14 @@
+---
+id: rule-procurement-01-jichuku-wujieduancaigouliucheng-20260730
+type: rule
+title: 五阶段采购流程SOP
+domain: procurement
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-pro-0048
 adm.type: rule
 adm.domain: governance

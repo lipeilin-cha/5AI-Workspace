@@ -1,9 +1,11 @@
 ---
+
 id: doc-accept-路由调度验收-20260731
 type: document
 domain: whitepaper
 status: active
 ---
+trust_level: L2
 # 路由调度验收验收报告（白皮书 v1.5）
 
 - 验收对象：路由调度验收

@@ -1,4 +1,5 @@
 ---
+
 id: f4bd38f7-2d25-41f7-b40d-2991dbbb050c
 type: whitepaper
 domain: governance
@@ -6,6 +7,7 @@ status: final
 title: "Phase3_Acceptance_Plan"
 created: 2026-07-31
 ---
+trust_level: L2
 # Phase 3：验收冲刺作战计划 (2026-07-29)
 
 ## 敌情侦查（来自 Sprint 2 扫描）

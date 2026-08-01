@@ -1,3 +1,14 @@
+---
+id: reference-bidding-01-jichuku-redirect-20260730
+type: reference
+title: redirect
+domain: bidding
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-bid-0003
 adm.type: rule
 adm.domain: governance

@@ -1,7 +1,8 @@
 ---
 doc_id: SYS-TOOLS-001 # 对应文件名缩写，全局唯一
 status: active
-last_updated: 2026-07-31
+version: v6.0
+last_updated: 2026-08-01
 ---
 # M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # TOOLS.md —— 主智能体工具与资源索引
@@ -36,29 +37,28 @@ last_updated: 2026-07-31
 
 | 资源 | 路径 | 说明 |
 |------|------|------|
-| 路由表 | `01_手脚_WinClaw/01_业务执行库/00_主智能体执行库/knowledge/01_基础库/路由表.md` | 关键词→智能体映射 |
-| 受限独立SOP | `01_手脚_WinClaw/01_业务执行库/00_主智能体执行库/knowledge/01_基础库/受限独立模式SOP.md` | 主智能体故障降级方案 |
-| 系统建设知识库 | `00_大脑_Obsidian/_approved/业务知识库/00_系统建设/` | 故障速查/配置守护/调度矩阵 |
-| 快参考卡 | `00_大脑_Obsidian/_approved/业务知识库/00_系统建设/AI系统快速参考卡.md` | 命令/路径速查 |
-| 验收清单 | `00_大脑_Obsidian/_approved/业务知识库/00_系统建设/0.最终验收-AI系统完整配置检查清单-v3.0.md` | 系统验收 |
+| 路由表 | `AGENTS.md §路由表` | 关键词→智能体映射（内嵌于 AGENTS.md） |
+| 系统知识库 | `_approved/whitepaper/` | 白皮书唯一真理源（卷零~卷七 + atomic/） |
+| 系统治理 | `_governance/00_知识库宪法.md` | 故障速查/配置守护/调度矩阵 |
+| 快参考卡 | `其他工作文件/AI系统快速参考卡_故障速查增补.md` | 命令/路径速查 |
+| 验收指令 | `_approved/whitepaper/WinClaw_验收执行指令_v13.md` | 系统验收 |
 
 ## 业务智能体索引
 
 | 智能体 | ID | 工作区 | 用途 |
 |------|:--:|------|------|
-| 合同助手 | contract | `01_合同管理执行库/` | 合同审核/分类/台账/模板匹配 |
-| 采购助手 | purchase | `02_采购管理执行库/` | 需求预审/采购文件/评审报告 |
-| 投标助手 | bid | `03_投标管理执行库/` | 招标解析/红队检查/报价策略 |
-| 经营分析助手 | analysis | `04_经营分析执行库/` | KPI/周报/归因分析/趋势预测 |
+| 合同助手 | contract | `01_winclaw_core/agents/contract/` | 合同审核/分类/台账/模板匹配 |
+| 采购助手 | procurement | `01_winclaw_core/agents/procurement/` | 需求预审/采购文件/评审报告 |
+| 投标助手 | bid | `01_winclaw_core/agents/bid/` | 招标解析/红队检查/报价策略 |
+| 经营分析助手 | analysis | `01_winclaw_core/agents/analysis/` | KPI/周报/归因分析/趋势预测 |
+| 系统分析师 | system-analyst | `01_winclaw_core/agents/system-analyst/` | 只读分析/诊断/审计 |
 
 ## 系统内核
 
 | 文件 | 路径 | 用途 |
 |------|------|------|
-| system-guardian | `01_手脚_WinClaw\02_系统内核\system-guardian-v1.0.md` | 独立心跳 + 容灾降级 |
-| fix_correct.py | `01_手脚_WinClaw\03_工具箱\02_知识同步\fix_correct.py` | 配置自愈 |
-| vrfy2.py | `01_手脚_WinClaw\03_工具箱\02_知识同步\vrfy2.py` | 配置验证 |
-| Golden配置 | `_governance/正式资产/白皮书v1.5/openclaw.golden.json` | 配置黄金副本（2026-07-31 迁自 _备份恢复/） |
+| fix_correct.py | `tools/fix_correct.py` | 配置自愈 |
+| Golden配置 | `_governance/正式资产/白皮书v1.5/openclaw.golden.json` | 配置黄金副本 |
 
 ## 共享中枢
 

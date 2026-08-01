@@ -1,4 +1,5 @@
 ---
+
 id: ADR-2026-007
 type: adr
 domain: governance
@@ -14,6 +15,7 @@ tags:
 - adr
 - governance
 ---
+trust_level: L2
 ﻿---
 # === 身份层 ===
 id: adr-2026-007

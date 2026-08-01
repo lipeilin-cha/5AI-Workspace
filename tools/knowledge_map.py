@@ -58,6 +58,57 @@ def count_edges_from_files():
     return n
 
 
+def count_references(nodes, edges):
+    """引用计数（入边数 in-degree）：统计每个节点被其他节点 relates 引用的次数。
+
+    返回 dict: {node_id: ref_count}。引用 ≥3 次的节点视为"高频引用"
+    （对应白皮书 §3.1.3-3 知识引用≥3次自动晋升候选）。
+    索引无边数据时回退到扫描文件 relates 字段。
+    """
+    refs = defaultdict(int)
+    if edges:
+        for e in edges:
+            to_id = e.get("to")
+            if to_id and to_id in nodes:
+                refs[to_id] += 1
+        return refs
+    # 回退：扫描 _approved 下 md 文件 frontmatter 的 relates，统计每个目标被引用次数
+    base = os.path.join(WINCLAW_HOME, "_approved")
+    for root, _, files in os.walk(base):
+        for fn in files:
+            if not fn.endswith(".md"):
+                continue
+            try:
+                txt = open(os.path.join(root, fn), encoding="utf-8").read()
+            except Exception:
+                continue
+            m = re.search(r"^relates:\s*(.+)$", txt, re.M)
+            if not m:
+                continue
+            val = m.group(1).strip()
+            if not val or val == "[]":
+                continue
+            # 提取 relates 目标列表
+            if val.startswith("["):
+                # ["a", "b"] 或 [a, b]
+                targets = re.findall(r"[\"']?([^\"',\[\]]+)[\"']?", val[1:-1])
+            else:
+                # 缩进列表或单值
+                targets = re.findall(r"^\s+-\s+([^\n]+)", txt[val_start(txt, m):], re.M) if False else []
+                # 简化：单值视为一个目标
+                targets = [val]
+            for t in targets:
+                t = t.strip()
+                if t:
+                    refs[t] += 1
+    return refs
+
+
+def val_start(txt, m):
+    """辅助：返回 relates 匹配行的下一行偏移（用于缩进列表提取）"""
+    return m.end()
+
+
 def load_index():
     """加载索引，兼容两种格式：{nodes, edges} 与 rebuild 的 {path: info}"""
     if not os.path.exists(INDEX_PATH):
@@ -131,6 +182,7 @@ def main():
     parser.add_argument("--depth", type=int, default=3, help="关联深度")
     parser.add_argument("--output", choices=["md", "json"], default="md", help="输出格式")
     parser.add_argument("--stats", action="store_true", help="仅输出节点/边统计（供 §4.6-4 验证）")
+    parser.add_argument("--refs", action="store_true", help="输出引用计数（入边数）与晋升候选（供 §3.1.3-3 验证）")
     args = parser.parse_args()
 
     index = load_index()
@@ -145,6 +197,21 @@ def main():
         if edges_n == 0:
             edges_n = count_edges_from_files()
         print(f"NODES={len(nodes)} EDGES={edges_n}")
+        sys.exit(0)
+
+    if args.refs:
+        refs = count_references(nodes, edges)
+        total = sum(refs.values())
+        prom = [(nid, c) for nid, c in refs.items() if c >= 3]
+        prom.sort(key=lambda x: -x[1])
+        top = sorted(refs.items(), key=lambda x: -x[1])[:10]
+        print(f"REFS_TOTAL={total} NODES_WITH_REFS={len(refs)} PROMOTABLE_GE3={len(prom)}")
+        for nid, c in top:
+            print(f"  REF {c}x {nid}")
+        if prom:
+            print("PROMOTABLE:")
+            for nid, c in prom:
+                print(f"  {nid} ({c}x)")
         sys.exit(0)
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)

@@ -1,7 +1,9 @@
 ---
+
 type: draft
 domain: governance
 ---
+trust_level: L2
 # WinClaw 白皮书 v1.7 修订候选清单（ADR 草案）
 
 > 本文档由 `WinClaw_v15_Final.ps1` 自动生成的「白皮书修订候选清单」整理而成，

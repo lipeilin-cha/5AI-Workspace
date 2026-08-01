@@ -1,3 +1,14 @@
+---
+id: rule-procurement-caigouguanlizhishitupu-v1-0-20260730
+type: rule
+title: 采购管理知识图谱MOC-v1.0
+domain: procurement
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-pro-0005
 adm.type: rule
 adm.domain: governance
@@ -29,7 +40,7 @@ relates:
 ---
 # 采购管理业务入口 MOC
 
-> 📜 上位法：[[治理中枢 MOC]] | 📊 运维看板：[[采购管理知识图谱MOC]]
+> 📜 上位法：治理中枢 M]] | 📊 运维看板：[[采购管理知识图谱MOC]]
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
 
@@ -43,7 +54,7 @@ relates:
 
 - [[KNOWLEDGE]] — 采购助手知识总索引
 - [[公司信息]] — 雄安北排 + 雄安京水主体信息
-- [[术语与定义]] — 采购管理统一术语
+- [[governance-glossary-20260731]] — 采购管理统一术语
 - [[采购管理工作区管理规则-v2.0]] — 工作区操作规范
 
 ## 二、流程与制度 📋
@@ -141,7 +152,7 @@ relates:
 
 - [[市场行情数据源]] — 市场数据
 - [[原材料价格指数API配置]] — API 配置
-- [[招标信息源清单]] — 招标信息源
+- [[bid-tender-sources-20260731]] — 招标信息源
 - [[国产替代品牌库]] — 国产品牌
 - [[采购趋势预测模型]] — 趋势预测
 - [[行业对标基准库]] — 行业对标

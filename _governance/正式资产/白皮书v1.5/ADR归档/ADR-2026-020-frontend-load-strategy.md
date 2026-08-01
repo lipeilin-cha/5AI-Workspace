@@ -1,4 +1,5 @@
 ---
+
 id: ADR-2026-020
 type: adr
 domain: governance
@@ -17,6 +18,7 @@ tags:
 - whitepaper-v1.5
 - frontend-load
 ---
+trust_level: L2
 # ADR-2026-020: v1.5 前端加载策略（前500字符置顶 + 防截断）
 
 ## 背景

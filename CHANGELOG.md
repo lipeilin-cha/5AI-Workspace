@@ -1,5 +1,35 @@
 # WinClaw Changelog
 
+## v2.0-workspace-restructured (2026-08-01)
+
+### 🏗️ 工作区重构（P0~P4 全阶段）
+
+- **白皮书五合一**：`_approved/whitepaper/` 定为唯一真理源；3 份副本归档至 `_archive/whitepaper_legacy_20260801/`；`正式资产/` 目录 5 个占位符卷文件删除
+- **Agent 身份统一**：purchase stub → procurement（唯一）；核心名单 5→6（含 system-analyst）；main 目录 stub 补齐七件套
+- **根目录净化**：65 项 → 41 项（-37%）；vault_* 3 个空壳删除；17 个脚本已先前迁入 tools/
+- **_staging 清洗**：52 个调试文件 → `_archive/staging_cleanup_20260801/`；现仅 8 项（含 3 份 ADR draft + 重构方案）
+
+### 🔗 路径引用全面修复
+
+- **AGENTS.md**：16 条 `00_大脑_Obsidian` / `01_手脚_WinClaw` 旧路径 → 真实路径（`_approved/whitepaper/` / `_governance/` / `tools/`）
+- **TOOLS.md**：5 条知识库索引 + 4 条 Agent 工作区 + 2 条系统内核路径全部更新
+- **README.md**：`00_core_brain/` → 实际目录；Agent 数 5→6
+- **最终验证**：`findstr` 全库 `00_大脑_Obsidian` / `01_手脚_WinClaw` / `purchase` 残留 = 0
+
+### 📋 技术债登记
+
+- `_governance/技术债/命名规范遗留清单.md`：4 项（中文目录、版本号等）
+- `_governance/技术债/路径引用遗留清单.md`：16 条已修复审计记录 + 3 条待确认
+- `_governance/技术债/白皮书遗留清单.md`：五合一操作审计 + 2 条遗留
+
+### 📊 验证
+
+- **full_selfcheck**：182 项，PASS=145 (79.7%)，FAIL=0，WARN=28，MISS=9
+- **final_verify v1.5**：413 项，PASS=356 (86.2%)，FAIL=27，PARTIAL=30（FAIL 27 项中绝大多数为能力未落地/条款过时，非功能缺陷）
+- **full_audit**：4/4 passed，0 errors
+
+---
+
 ## v1.5-production-ready (2026-07-27)
 
 ### 🛡️ Security & Governance

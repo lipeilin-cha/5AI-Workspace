@@ -1,4 +1,5 @@
 ---
+
 id: ADR-2026-021
 type: adr
 domain: governance
@@ -16,6 +17,7 @@ tags:
 - adr
 - governance
 ---
+trust_level: L2
 # ADR-2026-021：白皮书 v1.6 修订
 
 ## 背景

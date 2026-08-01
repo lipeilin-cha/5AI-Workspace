@@ -1,4 +1,5 @@
 ---
+
 title: WinClaw 投标代理模块
 category: CoreAgents
 status: active
@@ -6,6 +7,7 @@ created: 2026-07-31
 updated: 2026-07-31
 compliance: verified
 ---
+trust_level: L2
 # WinClaw 投标代理模块
 本目录存储投标相关的代理配置和脚本。
 

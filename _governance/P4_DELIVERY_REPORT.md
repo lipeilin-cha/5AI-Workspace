@@ -1,11 +1,12 @@
 ---
+
 id: p4-delivery-report-20260731
 type: report
 title: "P4批次交付报告"
 domain: governance
 created: 2026-07-31
 status: active
-trust_level: L1
+trust_level: L2
 tags: [milestone, p4, delivery]
 ---
 

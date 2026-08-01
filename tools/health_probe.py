@@ -155,12 +155,15 @@ def check_alerts(current_status, consecutive_failures, probe_ok):
                           f"FAIL 且连续失败 {consecutive_failures} 次 (>3)"))
     # Rule 2: Token Consumption —— TODO：需 Token 用量数据源，框架预留，阶段 E 接入
     # if token_usage_today > TOKEN_BUDGET: triggered.append(...)
-    # Rule 3: Audit Stagnation
+    # Rule 3: Audit Stagnation（工作时段感知：仅 8:00-20:00 检查，阈值 4h）
+    # 背景：夜间/低活动期无操作属正常，固定 1h 阈值导致误报（2026-08-01 A3 修复）
     if os.path.exists(AUDIT_LOG):
         age_h = (now - os.path.getmtime(AUDIT_LOG)) / 3600
-        if age_h > 1:
+        hour = datetime.now().hour
+        work_hours = 8 <= hour < 20
+        if work_hours and age_h > 4:
             triggered.append(("rule_3_audit_stagnation", "Audit Stagnation",
-                              f"audit.log 超过 {age_h:.1f}h 未更新 (>1h)"))
+                              f"audit.log 工作时段超过 {age_h:.1f}h 未更新 (>4h)"))
     # Rule 4: Health Probe
     if not probe_ok:
         triggered.append(("rule_4_health_probe", "Health Probe",

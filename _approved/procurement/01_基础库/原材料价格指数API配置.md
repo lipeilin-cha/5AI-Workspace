@@ -1,3 +1,14 @@
+---
+id: rule-procurement-01-jichuku-yuancailiaojiagezhishu-peizhi-20260730
+type: rule
+title: 原材料价格指数API配置
+domain: procurement
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-schema-pro-0057
 adm.type: schema
 adm.domain: governance

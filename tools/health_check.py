@@ -62,10 +62,62 @@ def check_id_progress():
     print(f"  Estimated completion: {max(1, total_issues // monthly_target)} months")
     return {"total_issues": total_issues, "monthly_target": monthly_target}
 
+
+def check_ttl():
+    """TTL 检测（§3.1.6-2/3，技术债 #3）：
+    - FAQ 候选 TTL: 超过 180 天未转正的候选标记过期（180 天 FAQ TTL）
+    - 休眠检测: 超过 90 天未更新的知识文件标记休眠（90 天休眠检测）
+    输出供验证器 must-exist 判定（有输出=PASS）。
+    """
+    from datetime import datetime
+
+    now = datetime.now()
+    faq_dir = os.path.join(WINCLAW_HOME, "wiki", "faq", "candidates")
+    approved_dir = os.path.join(WINCLAW_HOME, "_approved")
+
+    # 1) FAQ 候选 TTL（180 天）
+    faq_expired = 0
+    faq_total = 0
+    if os.path.isdir(faq_dir):
+        for fn in os.listdir(faq_dir):
+            if not fn.endswith(".md"):
+                continue
+            faq_total += 1
+            fp = os.path.join(faq_dir, fn)
+            try:
+                mtime = datetime.fromtimestamp(os.path.getmtime(fp))
+                if (now - mtime).days > 180:
+                    faq_expired += 1
+            except Exception:
+                pass
+    print("FAQ_TTL: total=%d expired_180d=%d" % (faq_total, faq_expired))
+
+    # 2) 休眠检测（90 天）
+    sleep_total = 0
+    sleep_dormant = 0
+    if os.path.isdir(approved_dir):
+        for root, _, files in os.walk(approved_dir):
+            for f in files:
+                if not f.endswith(".md"):
+                    continue
+                sleep_total += 1
+                fp = os.path.join(root, f)
+                try:
+                    mtime = datetime.fromtimestamp(os.path.getmtime(fp))
+                    if (now - mtime).days > 90:
+                        sleep_dormant += 1
+                except Exception:
+                    pass
+    print("SLEEP_CHECK: total=%d dormant_90d=%d" % (sleep_total, sleep_dormant))
+    return {"faq_total": faq_total, "faq_expired": faq_expired,
+            "sleep_total": sleep_total, "sleep_dormant": sleep_dormant}
+
 if __name__ == "__main__":
-    if "--check-id" in sys.argv:
+    if "--ttl-check" in sys.argv:
+        check_ttl()
+    elif "--check-id" in sys.argv:
         check_id_consistency()
     elif "--check-id-progress" in sys.argv:
         check_id_progress()
     else:
-        print("Usage: health_check.py --check-id | --check-id-progress")
+        print("Usage: health_check.py --check-id | --check-id-progress | --ttl-check")

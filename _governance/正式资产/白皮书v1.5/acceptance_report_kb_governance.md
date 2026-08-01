@@ -1,9 +1,11 @@
 ---
+
 id: doc-accept-知识库治理-20260731
 type: document
 domain: whitepaper
 status: active
 ---
+trust_level: L2
 # 知识库治理验收验收报告（白皮书 v1.5）
 
 - 验收对象：知识库治理验收

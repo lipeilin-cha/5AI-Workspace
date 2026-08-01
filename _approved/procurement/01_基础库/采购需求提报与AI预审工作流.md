@@ -1,3 +1,14 @@
+---
+id: rule-procurement-01-jichuku-caigouxuqiutibaoyu-yushengongzuoliu-20260730
+type: rule
+title: 采购需求提报与AI预审工作流
+domain: procurement
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-pro-0075
 adm.type: rule
 adm.domain: governance

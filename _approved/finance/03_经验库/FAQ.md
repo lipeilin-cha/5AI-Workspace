@@ -1,3 +1,14 @@
+---
+id: document-finance-03-jingyanku-faq-20260730
+type: document
+title: FAQ
+domain: finance
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-checklist-fin-0025
 adm.type: checklist
 adm.domain: governance

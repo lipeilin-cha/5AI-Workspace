@@ -1,3 +1,14 @@
+---
+id: rule-procurement-knowledge-20260730
+type: rule
+title: KNOWLEDGE
+domain: procurement
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-pro-0001
 adm.type: rule
 adm.domain: governance
@@ -37,7 +48,7 @@ trust_level: L1
 | [[采购品类编码]] | 物资/服务/工程编码体系 |
 | [[采购品类与参数标准库]] | 各品类技术参数标准（JSON） |
 | [[公司信息]] | 雄安北排/京水基本信息 |
-| [[术语与定义]] | 采购管理术语表 |
+| [[governance-glossary-20260731]] | 采购管理术语表 |
 | [[供应商分级体系]] | 核心/稳定/考察期三级分类 |
 | 其他 10 个 | 报价行为库/能力画像/价格索引/成本模板等 |
 

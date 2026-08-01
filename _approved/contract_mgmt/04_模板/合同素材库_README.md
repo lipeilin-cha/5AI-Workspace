@@ -1,3 +1,14 @@
+---
+id: contract-contract_mgmt-04-muban-hetongsucaiku-20260730
+type: contract
+title: 合同素材库_README
+domain: contract_mgmt
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-template-ctr-0027
 adm.type: template
 adm.domain: governance

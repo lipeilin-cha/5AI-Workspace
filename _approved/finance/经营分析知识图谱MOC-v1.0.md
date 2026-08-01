@@ -1,3 +1,14 @@
+---
+id: document-finance-jingyingfenxizhishitupu-v1-0-20260730
+type: document
+title: 经营分析知识图谱MOC-v1.0
+domain: finance
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-fin-0001
 adm.type: rule
 adm.domain: governance
@@ -28,14 +39,14 @@ relates:
 ---
 # 经营管理业务入口 MOC-v1.0
 
-> 📜 上位法：[[治理中枢 MOC]] | 📊 运维看板：[[经营管理知识图谱运维MOC]]
+> 📜 上位法：治理中枢 M]] | 📊 运维看板：[[经营管理知识图谱运维MOC]]
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
 
 ## 一、核心知识 🏛️
 
 - [[公司信息]] — 雄安北排 + 雄安京水主体信息
-- [[术语与定义]] — 经营分析统一术语
+- [[governance-glossary-20260731]] — 经营分析统一术语
 - [[经营管理工作区管理规则-v1.0]] — 工作区规范
 - [[经营分析工作流SOP]] — 分析工作流
 

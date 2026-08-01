@@ -1,7 +1,9 @@
 ---
+
 type: spec
 domain: governance
 ---
+trust_level: L2
 # Shadow Agent 影子智能体 · 占位规范（文档化占位）
 
 > 状态：📌 占位（documented placeholder）｜版本：v0.1-draft｜日期：2026-07-31

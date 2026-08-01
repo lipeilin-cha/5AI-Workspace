@@ -122,6 +122,47 @@ def rrf_fusion(bm25_results, vector_results, k=60):
         scores[idx] += 1 / (k + rank + 1)
     return sorted(scores.items(), key=lambda x: -x[1])
 
+
+# ============ 分类路由（技术债 #6, §3.8.2-1）============
+ROUTE_RULES = [
+    ("contract", ["合同", "模板", "审核", "台账", "签约", "到期", "补充协议", "违约金", "履约", "contract"]),
+    ("procurement", ["采购", "询价", "招标", "开标", "供应商", "比价", "框架协议", "物资", "采购管理", "procurement"]),
+    ("bid", ["投标", "标书", "中标", "资质", "投标文件", "竞争对手", "开标", "bid"]),
+    ("analysis", ["周报", "月报", "KPI", "营收", "成本", "毛利", "净利润", "仪表盘", "经营", "analysis"]),
+    ("system", ["系统", "配置", "智能体", "脚本", "备份", "恢复", "网关", "守护", "健康", "system", "winclaw"]),
+]
+
+
+def classify_query(query):
+    """分类路由：根据查询关键词将查询路由到对应业务域的检索策略。
+
+    返回: (category, matched_keywords)
+    category ∈ {contract, procurement, bid, analysis, system, general}
+    """
+    q = query.lower()
+    best_cat = "general"
+    best_hits = []
+    for cat, kws in ROUTE_RULES:
+        hits = [kw for kw in kws if kw.lower() in q]
+        if len(hits) > len(best_hits):
+            best_cat = cat
+            best_hits = hits
+    return best_cat, best_hits
+
+
+def route_strategy(category):
+    """返回该分类的检索策略说明（供 §3.8.2-1 验证与文档化）"""
+    strategies = {
+        "contract": "BM25 优先 + 合同台账域内过滤",
+        "procurement": "BM25 优先 + 采购知识库域内过滤",
+        "bid": "BM25 优先 + 投标资质域内过滤",
+        "analysis": "向量优先 + KPI 指标域内过滤",
+        "system": "关键词精确匹配 + 系统文档域内过滤",
+        "general": "RRF 融合全库检索",
+    }
+    return strategies.get(category, strategies["general"])
+
+
 def main():
     import argparse
     parser = argparse.ArgumentParser(description="混合检索")
@@ -129,11 +170,20 @@ def main():
     parser.add_argument("--bm25", action="store_true", help="仅 BM25")
     parser.add_argument("--vector", action="store_true", help="仅向量")
     parser.add_argument("--top", type=int, default=10, help="返回结果数")
+    parser.add_argument("--classify", action="store_true", help="仅输出查询分类与路由策略（供 §3.8.2-1 验证）")
     args = parser.parse_args()
 
     if not args.query:
         print("用法: python hybrid_search.py \"查询词\"")
         sys.exit(1)
+
+    # 分类路由（技术债 #6）
+    category, hits = classify_query(args.query)
+    if args.classify:
+        print(f"QUERY={args.query}")
+        print(f"CATEGORY={category} MATCHED={','.join(hits) if hits else '(none)'}")
+        print(f"STRATEGY={route_strategy(category)}")
+        sys.exit(0)
 
     corpus = load_corpus()
     if not corpus:
@@ -150,13 +200,16 @@ def main():
             print("[WARN] 向量检索不可用，使用 BM25")
             results = bm25_results
     else:
+        # 分类路由融合：按分类选择主策略
         vector_results = vector_search(args.query, args.top)
-        if vector_results:
+        if category in ("analysis",) and vector_results:
+            results = vector_results
+        elif vector_results:
             results = rrf_fusion(bm25_results, vector_results)
         else:
             results = bm25_results
 
-    print(f"[结果] 找到 {len(results)} 条")
+    print(f"[结果] 找到 {len(results)} 条 | 路由: {category} ({route_strategy(category)})")
     for idx, score in results[:args.top]:
         if idx < len(corpus):
             print(f"  {score:.4f}: {corpus[idx][:80]}...")

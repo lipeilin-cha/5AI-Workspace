@@ -14,8 +14,8 @@ faq_incubator.py - FAQ 孵化器
     python faq_incubator.py --promote <id>   # 转正
 
 路径：
-    候选: C:\WinClaw_Vault\wiki\faq\candidates\
-    正式: C:\WinClaw_Vault\_approved\faqs\
+    候选: C:\\WinClaw_Vault\\wiki\\faq\\candidates\\
+    正式: C:\\WinClaw_Vault\\_approved\\faqs\\
 """
 
 import os
@@ -38,7 +38,7 @@ MIN_COUNT = 3
 def normalize_text(text):
     """标准化文本"""
     text = text.lower()
-    text = re.sub(r'[，。！？、；：""''（）\.,!?;:()""\'\']', ' ', text)
+    text = re.sub(r"[，。！？、；：“”‘’（）\\.,!?;:()“”‘’']", " ", text)
     text = re.sub(r'\s+', ' ', text).strip()
     stopwords = {'的', '了', '在', '是', '我', '有', '和', '就', '不', '人', '都', '一', '一个', '上', '也', '很', '到', '说', '要', '去', '你', '会', '着', '没有', '看', '好', '自己', '这'}
     words = [w for w in text.split() if w not in stopwords]
@@ -73,6 +73,14 @@ def create_candidate(group_hash, questions):
     candidate_path = os.path.join(CANDIDATE_DIR, f"faq_candidate_{group_hash}.md")
 
     content = [
+        "---",
+        "id: faq-%s" % group_hash,
+        "type: faq-candidate",
+        "status: pending",
+        "reviewed: false",
+        "occurrences: %d" % len(questions),
+        "---",
+        "",
         f"# FAQ 候选: {main_question}",
         "",
         f"**哈希**: {group_hash}",
@@ -120,6 +128,8 @@ def promote_candidate(candidate_id):
         content = f.read()
 
     content = content.replace("状态: 待审核", "状态: 已审核")
+    content = content.replace("reviewed: false", "reviewed: true")
+    content = content.replace("status: pending", "status: approved")
     content = content.replace("## 审核", "## 审核\n\n- [x] 人工审核通过\n- [x] 移入正式 FAQ")
 
     with open(target_path, "w", encoding="utf-8") as f:
@@ -128,12 +138,43 @@ def promote_candidate(candidate_id):
     os.remove(candidate_path)
     print(f"[OK] FAQ 已转正: {candidate_id}")
 
+
+
+def list_candidates():
+    """列出候选 FAQ 与复核状态（§3.5.6-1 人工复核标记）"""
+    if not os.path.isdir(CANDIDATE_DIR):
+        print("CANDIDATES=0")
+        return
+    files = sorted(os.listdir(CANDIDATE_DIR))
+    files = [f for f in files if f.endswith(".md")]
+    reviewed = 0
+    pending = 0
+    print("CANDIDATES=%d" % len(files))
+    for fn in files:
+        fp = os.path.join(CANDIDATE_DIR, fn)
+        try:
+            txt = open(fp, encoding="utf-8").read(800)
+        except Exception:
+            txt = ""
+        is_reviewed = "reviewed: true" in txt or "[x] 人工审核通过" in txt
+        status = "REVIEWED" if is_reviewed else "PENDING"
+        if is_reviewed:
+            reviewed += 1
+        else:
+            pending += 1
+        print("  %s %s" % (status, fn))
+    print("REVIEWED=%d PENDING=%d" % (reviewed, pending))
 def main():
     import argparse
     parser = argparse.ArgumentParser(description="FAQ 孵化器")
     parser.add_argument("--scan", action="store_true", help="仅扫描")
     parser.add_argument("--promote", help="转正候选 FAQ")
+    parser.add_argument("--list", action="store_true", help="列出候选与复核状态（§3.5.6-1）")
     args = parser.parse_args()
+
+    if args.list:
+        list_candidates()
+        return
 
     if args.promote:
         promote_candidate(args.promote)

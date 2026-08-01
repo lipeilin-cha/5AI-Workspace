@@ -1,3 +1,14 @@
+---
+id: document-finance-01-jichuku-mubiaozhi-20260730
+type: document
+title: KPI目标值
+domain: finance
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-fin-0004
 adm.type: rule
 adm.domain: governance

@@ -28,6 +28,44 @@ function Write-P0AuditLog {
 }
 
 # ----------------------------------------------------------------------------
+# Check 0: Root directory naked file check (WorkSpace Governance v2.0 §3)
+# ----------------------------------------------------------------------------
+function Test-RootDirectoryNakedFiles {
+    param([string[]]$StagedFiles)
+
+    $whitelist = @(
+        # Identity files (6)
+        "SOUL.md", "AGENTS.md", "IDENTITY.md", "MEMORY.md", "USER.md", "TOOLS.md",
+        # Root docs (2)
+        "README.md", "CHANGELOG.md",
+        # Runtime config (3)
+        "openclaw.json", ".env", ".gitignore",
+        # Narrative docs (5)
+        "HEARTBEAT.md", "EVENTS.md", "MOMENTS.md", "PERSONAS.md", "DREAMS.md"
+    )
+
+    $violations = @()
+    foreach ($file in $StagedFiles) {
+        # Only check root-level files (no directory separator)
+        if ($file -match '[\\/]') { continue }
+        if ($file -in $whitelist) { continue }
+        $violations += $file
+    }
+
+    if ($violations.Count -gt 0) {
+        Write-Host "" -ForegroundColor Red
+        Write-Host "[P0-BLOCK] Root naked file violation (WorkSpace Governance v2.0 §3):" -ForegroundColor Red
+        Write-Host "  The following files are staged at root but not in the 21-item whitelist:" -ForegroundColor Red
+        foreach ($f in $violations) { Write-Host "    ❌ $f" -ForegroundColor Red }
+        Write-Host "  Allowed root files: $($whitelist -join ', ')" -ForegroundColor DarkGray
+        Write-Host "  → Move to appropriate subdirectory (tools/ _staging/ _metrics/reports/ etc.)" -ForegroundColor Yellow
+        Write-Host "  → See _governance/规则/WinClaw_工作区治理规则_v2.0.md §2-3 for directory map" -ForegroundColor Yellow
+        return $false
+    }
+    return $true
+}
+
+# ----------------------------------------------------------------------------
 # Check 1: Frontmatter completeness (S2.1.1-1)
 # ----------------------------------------------------------------------------
 function Test-FrontmatterIntegrity {
@@ -148,6 +186,10 @@ function Invoke-ComplianceChecks {
     $overallResult = $true
     $p0BlockErrors = @()
     $p0Warnings = @()
+
+    # --- Check 0: Root directory naked file (runs first, before per-file checks) ---
+    $rootResult = Test-RootDirectoryNakedFiles -StagedFiles $StagedFiles
+    if (-not $rootResult) { $overallResult = $false; return $overallResult }
 
     foreach ($file in $StagedFiles) {
         if ($file -notmatch '\.md$') { continue }

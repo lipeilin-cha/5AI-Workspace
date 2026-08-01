@@ -1,3 +1,14 @@
+---
+id: contract-contract_mgmt-hetongguanlizhishitupu-v1-0-20260730
+type: contract
+title: 合同管理知识图谱MOC-v1.0
+domain: contract_mgmt
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-template-ctr-0003
 adm.type: template
 adm.domain: governance
@@ -23,7 +34,7 @@ created: '2026-07-29'
 ---
 # 合同管理业务入口 MOC-v1.0
 
-> 📜 上位法：[[治理中枢 MOC]] | 📊 运维看板：[[合同管理知识图谱MOC]]
+> 📜 上位法：治理中枢 MOC | 📊 运维看板：治理中枢 MOC
 
 > Map of Content | 创建于 2026-07-10 | 雄安北排 & 京水
 
@@ -31,7 +42,7 @@ created: '2026-07-29'
 
 - [[KNOWLEDGE]] — 合同助手知识总索引（33 双链）
 - [[公司信息]] — 雄安北排 + 雄安京水主体信息
-- [[术语与定义]] — 合同管理统一术语
+- [[governance-glossary-20260731]] — 合同管理统一术语
 - [[合同编码体系]] — 编码规则与字段
 
 ## 二、流程与制度 📋

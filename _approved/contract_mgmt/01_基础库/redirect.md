@@ -1,3 +1,14 @@
+---
+id: contract-contract_mgmt-01-jichuku-redirect-20260730
+type: contract
+title: redirect
+domain: contract_mgmt
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-ctr-0004
 adm.type: rule
 adm.domain: governance

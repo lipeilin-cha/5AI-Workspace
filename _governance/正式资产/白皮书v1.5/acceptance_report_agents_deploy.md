@@ -1,9 +1,11 @@
 ---
+
 id: doc-accept-部署验收-20260731
 type: document
 domain: whitepaper
 status: active
 ---
+trust_level: L2
 # 智能体部署验收验收报告（白皮书 v1.5）
 
 - 验收对象：智能体部署验收

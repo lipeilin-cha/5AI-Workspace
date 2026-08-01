@@ -1,3 +1,14 @@
+---
+id: rule-procurement-01-jichuku-history-contract-price-benchmark-v1-0-20260730
+type: rule
+title: History_Contract_Price_Benchmark_v1.0
+domain: procurement
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-pro-0047
 adm.type: rule
 adm.domain: governance

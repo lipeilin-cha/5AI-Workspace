@@ -1,7 +1,9 @@
 ---
+
 type: report
 domain: whitepaper
 ---
+trust_level: L2
 # 阶段 B 配置修复报告（2026-07-31）
 
 ## 一、执行摘要

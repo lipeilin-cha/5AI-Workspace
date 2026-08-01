@@ -1,3 +1,14 @@
+---
+id: concept-general-in-law-yanshouzongzhihuiwendang-v13-20260730
+type: concept
+title: WinClaw_验收总指挥文档_v13
+domain: general
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 # 📋 WinClaw 知识库合规验收终验清单 v1.3 — 自动化执行包
 
 **编制日期**：2026-07-28  

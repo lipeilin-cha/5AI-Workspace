@@ -1,0 +1,72 @@
+#!/bin/bash
+# WinClaw Pre-commit Hook — 祖父条款 + Break-Glass + 6+1 拦截规则
+# 对应白皮书 v1.5 卷六 §6.2 / §6.3
+
+WINCLAW_HOME="C:\\WinClaw_Vault"
+HONEYPOT_LOG="$WINCLAW_HOME\\logs\\honeypot.log"
+GRANDFATHER_LOG="$WINCLAW_HOME\\logs\\grandfather.log"
+COMMIT_MSG_FILE=".git/COMMIT_EDITMSG"
+
+# ─── 读取提交信息 ───
+COMMIT_MSG=""
+if [ -f "$COMMIT_MSG_FILE" ]; then
+    COMMIT_MSG=$(cat "$COMMIT_MSG_FILE")
+fi
+
+# ─── Break-Glass（最高优先级）§6.3 ───
+if echo "$COMMIT_MSG" | grep -q -- "--break-glass"; then
+    echo ""
+    echo "[HOOK] ⚠️ BREAK-GLASS TRIGGERED"
+    echo "[HOOK] All checks bypassed — honeypot alert logged."
+    echo ""
+
+    # 蜜罐告警：写入时间、操作人、变更内容
+    TIMESTAMP=$(date '+%Y-%m-%d %H:%M:%S')
+    AUTHOR=$(git config user.name 2>/dev/null || echo "unknown")
+    CHANGED=$(git diff --cached --name-only 2>/dev/null | tr '\n' ' ')
+
+    mkdir -p "$(dirname "$HONEYPOT_LOG")"
+    echo "[$TIMESTAMP] BREAK_GLASS author=$AUTHOR files=[$CHANGED] msg=${COMMIT_MSG:0:200}" >> "$HONEYPOT_LOG"
+    echo "[HOOK] Honeypot logged: $HONEYPOT_LOG"
+
+    # Break-glass：跳过所有检查，允许提交
+    exit 0
+fi
+
+# ─── 祖父条款 §6.2 ───
+if echo "$COMMIT_MSG" | grep -q "grandfather:[[:space:]]*true"; then
+    echo ""
+    echo "[HOOK] 🕊️ GRANDFATHER CLAUSE ACTIVE"
+    echo "[HOOK] ADR + Constitution co-commit ALLOWED."
+    echo ""
+
+    # 记录祖父条款使用
+    mkdir -p "$(dirname "$GRANDFATHER_LOG")"
+    TIMESTAMP=$(date '+%Y-%m-%d %H:%M:%S')
+    AUTHOR=$(git config user.name 2>/dev/null || echo "unknown")
+    echo "[$TIMESTAMP] GRANDFATHER author=$AUTHOR msg=${COMMIT_MSG:0:200}" >> "$GRANDFATHER_LOG"
+
+    # 仍然运行 PowerShell 基础检查（但跳过 ADR 红线）
+    powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:/WinClaw_Vault/tools/pre-commit-hook.ps1"
+    # 不调用 adr_gate.py，允许 ADR+宪法同次提交
+    exit 0
+fi
+
+# ─── 正常模式：标准 6+1 检查 ───
+echo "[HOOK] Normal mode — running standard checks..."
+
+# Phase 1: PowerShell 红线检查
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:/WinClaw_Vault/tools/pre-commit-hook.ps1"
+if [ $? -ne 0 ]; then
+    echo "[HOOK] COMMIT BLOCKED by PowerShell checks."
+    exit 1
+fi
+
+# Phase 2: ADR Gate 宪法检查
+PYTHON_CMD="py"
+command -v $PYTHON_CMD >/dev/null 2>&1 || PYTHON_CMD="python"
+command -v $PYTHON_CMD >/dev/null 2>&1 || { echo "[HOOK] ERROR: no Python found (tried py, python)"; exit 1; }
+
+exec $PYTHON_CMD "C:/WinClaw_Vault/tools/adr_gate.py" --pre-commit "$@"
+
+# backup timestamp: 2026-08-01 13:30 (before grace-period patch)

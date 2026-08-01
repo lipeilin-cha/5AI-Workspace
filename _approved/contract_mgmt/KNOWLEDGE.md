@@ -1,3 +1,14 @@
+---
+id: contract-contract_mgmt-knowledge-20260730
+type: contract
+title: KNOWLEDGE
+domain: contract_mgmt
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-ctr-0001
 adm.type: rule
 adm.domain: governance
@@ -32,7 +43,7 @@ tags:
 | [[合同分类与模板映射]] | 17 类合同与模板路径映射                                    |     L0      |
 | [[合同台账字段定义]]  | 台账 Schema 字段说明 — 对应 `contract_ledger.jsonl` 529条 |     L0      |
 | [[合同编码体系]]    | 合同编号规则                                           |     L0      |
-| [[术语与定义]]     | 合同管理术语表                                          |     L0      |
+| [[governance-glossary-20260731]]     | 合同管理术语表                                          |     L0      |
 
 ## 02_规则库（27 文件）
 

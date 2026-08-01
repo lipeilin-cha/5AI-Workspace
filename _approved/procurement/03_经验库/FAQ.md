@@ -1,3 +1,14 @@
+---
+id: rule-procurement-03-jingyanku-faq-20260730
+type: rule
+title: FAQ
+domain: procurement
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-checklist-pro-0116
 adm.type: checklist
 adm.domain: governance

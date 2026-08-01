@@ -1,0 +1,57 @@
+# ============================================================
+# WinClaw Filebeat 配置 (2026-08-01) — 技术债 #8 (§5.6.2-1)
+# 日志采集：heartbeat / audit / evolution / emergency_kill
+# 说明：filebeat 为 v1.6 外部采集器集成目标；本配置为就绪态定义，
+#       当前日志采集由本地 heartbeat.log + audit.log 承担。
+# ============================================================
+
+filebeat.inputs:
+  - type: filestream
+    id: winclaw-heartbeat
+    enabled: true
+    paths:
+      - C:/WinClaw_Vault/logs/heartbeat.log
+    fields:
+      log_type: heartbeat
+      app: winclaw
+
+  - type: filestream
+    id: winclaw-audit
+    enabled: true
+    paths:
+      - C:/WinClaw_Vault/03_共享中枢/00_系统状态/audit.log
+    fields:
+      log_type: audit
+      app: winclaw
+
+  - type: filestream
+    id: winclaw-evolution
+    enabled: false
+    paths:
+      - C:/WinClaw_Vault/logs/evolution.log
+    fields:
+      log_type: evolution
+      app: winclaw
+
+  - type: filestream
+    id: winclaw-emergency
+    enabled: false
+    paths:
+      - C:/WinClaw_Vault/logs/emergency_kill.log
+    fields:
+      log_type: emergency
+      app: winclaw
+
+# 输出：本地 Elasticsearch 或 Logstash（v1.6 集成时启用）
+output.elasticsearch:
+  hosts: ["localhost:9200"]
+  enabled: false
+
+# 采集器自身日志
+logging.level: info
+logging.to_files: true
+logging.files:
+  path: C:/WinClaw_Vault/logs/filebeat
+  name: filebeat.log
+  keepfiles: 7
+  permissions: 0644

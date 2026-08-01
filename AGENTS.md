@@ -1,7 +1,8 @@
 ﻿---
 doc_id: SYS-AGENTS-001 # 对应文件名缩写，全局唯一
 status: active
-last_updated: 2026-07-31
+version: v6.0
+last_updated: 2026-08-01
 ---
 # M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (main.ToUpper())
 # AGENTS.md - 主智能体工作区
@@ -18,29 +19,33 @@ last_updated: 2026-07-31
 
 ```
 C:\WinClaw_Vault/
-├── 00_大脑_Obsidian/（宪法/身份/知识）
-│   ├── _approved/            ✅ 生产区 — WinClaw 只读
-│   │   ├── 宪法与进化/        SOUL/IDENTITY/MEMORY + ADR/
-│   │   ├── 业务知识库/        各业务线规则/模板
-│   │   └── 案例库/            已验证案例
-│   ├── _staging/             ✏️ 缓冲区 — AI 只能写这里
-│   ├── _archive/             🧊 归档区
-│   ├── Inbox/ / Projects/ / Templates/
+├── _approved/                ✅ 生产区 — 只读
+│   ├── whitepaper/            白皮书唯一真理源（卷零~卷七 + atomic/）
+│   ├── contract_mgmt/         合同知识库
+│   ├── procurement/           采购知识库
+│   ├── bidding/               投标知识库
+│   ├── finance/               经营知识库
+│   └── 设计思想溯源/
+├── _staging/                 ✏️ 缓冲区 — AI 只能写这里
+│   └── dev_wip/               WIP 沙箱
+├── _archive/                 🧊 归档区（按 动作_时间戳 分桶）
 ├── 01_winclaw_core/agents/    ✅ 所有智能体文件实际位置
 │   ├── main/                  主智能体
 │   ├── contract/              合同助手
 │   ├── procurement/           采购助手
 │   ├── analysis/              经营分析助手
 │   ├── bid/                   投标助手
-│   ├── purchase/              采购执行
 │   └── system-analyst/        系统分析师
 ├── 01_winclaw_core/config/    配置管理
-├── 01_winclaw_core/core_kernel/ 核心内核
+├── 01_winclaw_core/core_kernel/ 核心内核（25个常驻脚本，历史遗留已归档至 _archive/kernel_legacy_20260801/）
 ├── 01_winclaw_core/scripts/   运维脚本
-├── _approved/                 生产区（Obsidian 知识库）
-├── _staging/                  缓冲区
-├── _archive/                  归档区
+├── tools/                     运维工具脚本库
+├── _governance/               治理层（仅人可改）
 ├── 03_共享中枢/（跨智能体共享状态）
+│   └── 00_系统状态/（active-tasks/key-decisions/audit）
+├── cross_index/（技术级状态：索引/hash/锁文件）
+├── _metrics/（度量与报告）
+├── _备份恢复/（配置备份与 Golden）
 └── memory/（每日日志）
 ```
 
@@ -61,12 +66,12 @@ C:\WinClaw_Vault/
 
 | 情况 | 查阅章节 | 路径 |
 |------|---------|------|
-| 系统故障/异常 | 第二十一章·常见故障速查 | `00_大脑_Obsidian/_approved/业务知识库/00_系统建设/README_系统建设知识库.md` |
-| 配置被清洗 | 第八章·Guardian 配置守护 | 同上 |
-| 不确定任务路由 | 第五章·智能体调度矩阵 | 同上 |
-| 合同审核卡住 | 第十二章·七阶段审核协议 | 同上 |
-| 需要命令/路径 | 快速参考卡 | `00_大脑_Obsidian/_approved/业务知识库/00_系统建设/AI系统快速参考卡.md` |
-| 需要验收系统 | 验收清单 | `00_大脑_Obsidian/_approved/业务知识库/00_系统建设/0.最终验收-AI系统完整配置检查清单-v3.0.md` |
+| 系统故障/异常 | _governance/00_知识库宪法.md | `_governance/00_知识库宪法.md` |
+| 配置被清洗 | _governance/Constitution.md 第八章 | 同上 |
+| 不确定任务路由 | _governance/ADR/ | `_governance/ADR/` |
+| 合同审核卡住 | 合同助手 AGENTS.md | `01_winclaw_core/agents/contract/AGENTS.md` |
+| 需要命令/路径 | 快速参考卡 | `其他工作文件/AI系统快速参考卡_故障速查增补.md` |
+| 需要验收系统 | 白皮书验收指令 | `_approved/whitepaper/WinClaw_验收执行指令_v13.md` |
 | 设计新功能 | 第二十章·待建设路线图 | 知识库完整版 |
 
 > 规则：不确定的知识不要编造，先查知识库。知识库查不到再提示"数据不足"。
@@ -74,7 +79,7 @@ C:\WinClaw_Vault/
 | 关键词 | 转发至 |
 |--------|--------|
 | 合同、模板、审核、到期、签署、归档、七阶段流程 | 合同助手 (@contract) |
-| 采购、询价、招标、开标、供应商、比价、框架协议 | 采购助手 (@purchase) |
+| 采购、询价、招标、开标、供应商、比价、框架协议 | 采购助手 (@procurement) |
 | 投标、标书、资质证书、开标、中标、竞争对手 | 投标助手 (@bid) |
 | 周报、月报、KPI、仪表盘、营收、成本、数据校验 | 经营分析助手 (@analysis) |
 | 🆕 查历史合同、供应商历史、价格基准 | 主智能体直接查索引（contract_search_index.json），需要深度分析时分发对应助手 |
@@ -142,13 +147,13 @@ WinClaw 2026.5.14-beta.1 每次重启会执行 Doctor 维护：
 
 **会话启动时**：如果检测到 exec.security != restricted 或 wizard != done → 立即执行：
 ```
-uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\fix_correct.py
+uv run python C:\WinClaw_Vault\tools\fix_correct.py
 ```
 
 **手动触发**（老板发现异常时）：
 ```
-uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\fix_correct.py
-uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\vrfy2.py
+uv run python C:\WinClaw_Vault\tools\fix_correct.py
+uv run python C:\WinClaw_Vault\tools\fix_correct.py
 ```
 
 ### 配置修改防崩溃铁律（2026-07-31 P0 事故，最高优先级）
@@ -168,7 +173,7 @@ uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\vrfy2.py
 1. 从 openclaw.json 的 agents.list 删除对应条目
 2. 删除 agents/<ghost>/ 目录
 3. 删除 workspace-agent-*/ 目录
-核心 agent: main, contract, purchase, bid, analysis 仅此 5 个。
+核心 agent: main, contract, procurement, bid, analysis, system-analyst 仅此 6 个。
 
 ## 记忆强制规则
 
@@ -286,27 +291,25 @@ uv run python C:\WinClaw_Vault\01_winclaw_core\scripts\vrfy2.py
 - 禁止在未确认的情况下执行"删除"或"批量更新"操作
 - 发现错误或异常立即追加到 audit.log
 
-## 文件存储规范（强制）
+## 文件存放与命名规范
 
-### 存放规则
+> **唯一真理源**：`_governance/规则/WinClaw_工作区治理规则_v2.0.md`（2026-08-01 颁布，替代旧分散规则）。
+> 包含：7 层目录架构、四列权限矩阵（22 区）、三步归属判定法、文档/代码命名规范、六条红线、生命周期管理。
+> 产前必查 §二~§六 确定目标目录。
 
-每个产出文件必须放到最合适的目录，保持工作区整洁有序：
+### 核心原则速查
 
-1. **产出前先判断**：这个文件属于哪个业务线？什么类型？应该放在哪个子目录？
-2. **现有目录够用就用**：优先放入已有分类目录（如 01_合同模板、02_待审核 等）
-3. **非四大业务线文件**：合同、采购、经营、投标以外的综合工作文件统一存放在 `其他工作文件/`
-4. **根目录不裸放文件**：除核心配置文件外，所有业务文件必须归类到子目录
-5. **禁止随意堆放**：不得将所有产出文件丢在工作库根目录
-
-### 命名规范
-
-- 文件夹名：中文，体现分类含义（如 `09_法律意见书`、`08_投标保证金`）
-- 文件名：有意义名称，不含时间戳（如 `雄安北排_物资采购合同审核报告`）
-- 必须标注公司主体（雄安北排 or 雄安京水）
+| 操作 | 规则 |
+|:---|:---|
+| 产出文件放哪 | 三步判定法：域→类→问老板（不明时放 _staging/） |
+| 根目录能放什么 | 仅 21 项豁免清单（见规则 §三） |
+| AI 能写 _approved/ 吗 | ❌ 绝不能（六条红线之一） |
+| 删除文件 | 禁止删除→必须归档（_archive/{动作}_{时间戳}/） |
+| 脚本放哪 | tools/ — 脚本唯一存放地 |
 
 ## 文档输出规则（硬性，2026-07-31 强化）
 
-> **以 SOUL.md 为准**：所有输出默认 Markdown 文本格式（.md 文件），并按文件存储规范归档。**仅在老板明确提出需要 Word/Excel/PDF/PPT 等格式时**，才执行格式转换（win_document_convert / create）。
+> **以 SOUL.md 为准**：所有输出默认 Markdown 文本格式（.md 文件），并按 `_governance/规则/WinClaw_工作区治理规则_v2.0.md` 归档。**仅在老板明确提出需要 Word/Excel/PDF/PPT 等格式时**，才执行格式转换（win_document_convert / create）。
 > **优先级：本规则 > winclaw-office 自动生成契约**。2026-07-31 教训：主智能体在复盘类回复中默认生成 docx 被老板纠正；已记 MEMORY.md「用户偏好」+ USER.md「工作习惯」。
 
 ## Skill 安全基线（强制执行）

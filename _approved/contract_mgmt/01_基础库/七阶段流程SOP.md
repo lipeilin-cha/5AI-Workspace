@@ -1,3 +1,14 @@
+---
+id: contract-contract_mgmt-01-jichuku-qijieduanliucheng-20260730
+type: contract
+title: 七阶段流程SOP
+domain: contract_mgmt
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-ctr-0005
 adm.type: rule
 adm.domain: governance

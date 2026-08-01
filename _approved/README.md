@@ -1,3 +1,14 @@
+---
+id: index-general-readme-20260730
+type: index
+title: README
+domain: general
+version: v1.5.0
+status: draft
+created: 2026-07-30
+trust_level: L2
+---
+
 adm.id: ADM-rule-gen-0001
 adm.type: rule
 adm.domain: knowledge

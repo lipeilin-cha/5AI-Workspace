@@ -1,4 +1,5 @@
 ---
+
 id: adr-2026-021
 type: adr
 domain: governance
@@ -15,6 +16,7 @@ tags:
 - adr
 - governance
 ---
+trust_level: L2
 # ADR-2026-021：验收驱动的白皮书修正
 
 ## 背景

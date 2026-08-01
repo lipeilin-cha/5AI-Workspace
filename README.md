@@ -1,6 +1,6 @@
 # WinClaw 知识库 Vault
 
-> 版本：v1.2 | 创建：2026-07-24 | 治理版本：知识库宪法 v1.2
+> 版本：v2.0 | 创建：2026-07-24 | 治理规则：`_governance/规则/WinClaw_工作区治理规则_v2.0.md`（2026-08-01）
 
 ## 🎯 Vault 用途
 
@@ -55,21 +55,19 @@ C:\WinClaw_Vault/
 │   ├── monthly/                  ← 每月汇总
 │   └── logs/                     ← 运行日志
 │
-├── _inbox/                       📥 收件箱 — 未分类输入
-├── _projects/                    📁 项目区 — 跨领域协作
+├── _inbox/                       📥 收件箱 — 未分类输入（注：实际目录 raw_inbox/）
+├── _projects/                    📁 项目区 — 跨领域协作（注：实际不存在，用 其他工作文件/）
 ├── memory/                       📝 记忆区 — 每日交互日志
-├── 00_core_brain/                🧠 核心大脑 — Obsidian 根知识
-│   ├── _approved/
-│   ├── _staging/
-│   ├── _archive/
-│   ├── _governance/
-│   ├── _metrics/
-│   ├── 01_winclaw_core/
-│   ├── 04_Runtime_Logs/
-│   └── _Backup_Recovery/
+├── _approved/                    📦 生产区 — 只读
+│   ├── whitepaper/                白皮书唯一真理源
+│   ├── contract_mgmt/             合同知识库
+│   ├── procurement/               采购知识库
+│   ├── bidding/                   投标知识库
+│   ├── finance/                   经营知识库
+│   └── 设计思想溯源/
 │
 ├── 01_winclaw_core/              ⚙️ 核心运行时
-│   ├── agents/                   ← 5 个核心智能体 + system-analyst
+│   ├── agents/                   ← 6 个核心智能体
 │   │   ├── main/                 ← 主智能体
 │   │   ├── contract/             ← 合同助手
 │   │   ├── procurement/          ← 采购助手
@@ -104,8 +102,8 @@ C:\WinClaw_Vault/
 | 文件模板 | `_governance/02_文件模板库.md` |
 | 知识流转流程 | `_governance/03_知识流转SOP.md` |
 | 架构决策 | `_governance/ADR/` |
-| 审核通过的知识 | `_approved/业务知识库/` |
-| 待审核的草稿 | `_staging/业务知识库/` |
+| 审核通过的知识 | `_approved/` |
+| 待审核的草稿 | `_staging/` |
 | 已归档的历史 | `_archive/` |
 | 合同助手 | `01_winclaw_core/agents/contract/` |
 | 采购助手 | `01_winclaw_core/agents/procurement/` |

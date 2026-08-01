@@ -1,4 +1,5 @@
 ---
+
 id: 44400a86-32d3-4f8c-9fa0-9b751a8560a8
 type: whitepaper
 domain: governance
@@ -6,6 +7,7 @@ status: final
 title: "Phase2_Isolated_Nodes_Todo"
 created: 2026-07-31
 ---
+trust_level: L2
 # Phase 2: 孤立节点转正工作流 (2026-07-29)
 
 ## 任务说明
