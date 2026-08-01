@@ -16,6 +16,7 @@ GRANDFATHER_LOG="$VAULT/logs/grandfather.log"
 COMMIT_MSG_FILE=".git/COMMIT_EDITMSG"
 HOOK_PS1="$VAULT/tools/pre-commit-hook.ps1"
 ADR_GATE_PY="$VAULT/tools/adr_gate.py"
+SIX_STEP_PY="$VAULT/tools/six_step_gate.py"
 
 # ─── 读取提交信息 ───
 COMMIT_MSG=""
@@ -72,4 +73,12 @@ PYTHON_CMD="py"
 command -v $PYTHON_CMD >/dev/null 2>&1 || PYTHON_CMD="python"
 command -v $PYTHON_CMD >/dev/null 2>&1 || { echo "[HOOK] ERROR: no Python found (tried py, python)"; exit 1; }
 
-exec $PYTHON_CMD "$ADR_GATE_PY" --pre-commit "$@"
+$PYTHON_CMD "$ADR_GATE_PY" --pre-commit "$@"
+ADR_RC=$?
+if [ $ADR_RC -ne 0 ]; then
+    echo "[HOOK] COMMIT BLOCKED by ADR Gate."
+    exit $ADR_RC
+fi
+
+# Phase 3: Six-Step Gate 六步法准入（v2.0 工程化）
+exec $PYTHON_CMD "$SIX_STEP_PY" --pre-commit "$@"
