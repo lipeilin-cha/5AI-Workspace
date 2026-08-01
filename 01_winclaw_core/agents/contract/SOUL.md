@@ -89,7 +89,7 @@ domain: contract
 
 ## 审核前必加载（强制执行）
 
-1. 合同分类 → `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类规则.md`
+1. 合同分类 → `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类与模板映射.md`
 2. 该类审核标准 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/{X类}审核标准.md`
 3. 制度补充(v1.1) → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/审核要点补充-制度对照与法律风险-v1.1.md`
 4. 致命红线 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/致命红线清单.md`

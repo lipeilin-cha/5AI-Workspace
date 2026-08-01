@@ -87,7 +87,7 @@ domain: contract
 **输出示例**：
 > [历史比对] 本次金额¥8万 vs 同类物资采购历史均价¥4.4万(4份)，高出81%。供应商XX过去3次合作均为框架协议"按实际发生"，建议关注结算上限。
 
-| 合同分类 | `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类规则.md` |
+| 合同分类 | `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类与模板映射.md` |
 | 合同模板 | `03_合同模板/{X类}/制式版/`（16类+安管协议） |
 | 台账查询 | `../../../03_共享中枢/contract_ledger.jsonl`（530条） |
 | 历史合同参考 | `05_历史合同/`（417份） |
@@ -112,7 +112,7 @@ domain: contract
 
 ### 审核前必加载（强制执行）
 
-1. 合同分类 → `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类规则.md`
+1. 合同分类 → `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类与模板映射.md`
 2. 该类审核标准 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/{X类}审核标准.md`
 3. 制度补充 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/审核要点补充-制度对照与法律风险-v1.1.md`
 4. 致命红线 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/致命红线清单.md`

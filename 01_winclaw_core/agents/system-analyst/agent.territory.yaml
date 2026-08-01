@@ -7,16 +7,16 @@ agent_id: system-analyst
 
 | 领地 | 权限 | 路径 |
 |------|:--:|------|
-| 宪法与规则 | 只读 | _approved/宪法与进化/ |
-| 业务知识库 | 只读 | _approved/业务知识库/ |
-| ADR 目录 | 只读 | _approved/宪法与进化/ADR/ |
+| 宪法与规则 | 只读 | _governance/ |
+| 业务知识库 | 只读 | _approved/ |
+| ADR 目录 | 只读 | _governance/ADR/ |
 | 健康检查日志 | 只读 | 04_运行日志/knowledge_health.log |
 | 热度图 | 只读 | 03_共享中枢/knowledge_heatmap.json |
 | 进化提案草稿 | 读写 | _staging/进化系统/ |
 | 进化提案归档 | write-once | _archive/进化系统/ |
 | 知识墓碑 | read+append | _archive/僵尸知识/ |
 | 审计日志 | append-only | 03_共享中枢/00_系统状态/audit.log |
-| 健康检查脚本 | read-only | 01_手脚_WinClaw/02_系统内核/knowledge_health_check.py |
+| 健康检查脚本 | read-only | tools/knowledge_health_check.py |
 
 ## 禁区
 

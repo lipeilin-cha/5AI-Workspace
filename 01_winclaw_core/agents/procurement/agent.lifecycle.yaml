@@ -8,11 +8,11 @@ life_mode: event_driven
   3. 扫描 _staging/procurement/ 下 status=pending 的 deal，重新入队（幂等恢复）
   4. 确认 rule_set 版本与 _approved/ 中当前生效版本一致
   5. 规则内容哈希校验:
-     path: "_approved/业务知识库/02_采购管理/"
-     expected_hash_source: "_approved/宪法与进化/agents/rule_hash_registry.yaml"
+     path: "_approved/procurement/"
+     expected_hash_source: "_governance/agents/rule_hash_registry.yaml"
      on_mismatch: "拒绝启动，写入 audit.log"
   6. 市场数据新鲜度检查:
-     path: "01_手脚_WinClaw/01_业务执行库/02_采购管理执行库/01_供应商库/市场行情快照.xlsx"
+     path: "01_winclaw_core/agents/procurement/01_供应商库/市场行情快照.xlsx"
      max_age_days: 7
      on_stale: "拒绝启动，提示人工更新行情数据"
      on_missing: "降级启动，标注 [行情数据缺失，控制价仅基于历史数据]"

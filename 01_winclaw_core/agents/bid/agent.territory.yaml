@@ -7,8 +7,8 @@ agent_id: bid
 
 | 领地 | 权限 | 路径 |
 |------|:--:|------|
-| 宪法与规则 | 只读 | _approved/宪法与进化/ |
-| 投标知识库 | 只读 | _approved/业务知识库/投标管理/ |
+| 宪法与规则 | 只读 | _governance/ |
+| 投标知识库 | 只读 | _approved/bidding/ |
 | 投标工作区 | 读写 | _staging/bids/<project_id>/ |
 | 投标台账 | append-only | 03_共享中枢/bid_ledger.jsonl |
 | 采购台账 | 只读 | 03_共享中枢/purchase_ledger.jsonl |

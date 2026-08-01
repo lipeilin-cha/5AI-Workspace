@@ -17,9 +17,9 @@ domain: contract
 
 | 你想做什么 | 去哪里 |
 |-----------|--------|
-| 审核一份合同 | `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同审核增强SOP-v2.0.md`（8步扫描引擎） |
+| 审核一份合同 | `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/合同审核合规审查引擎.md`（8步扫描引擎） |
 | 查审核标准 | `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/`（21文件） |
-| 查合同分类 | `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类规则.md` |
+| 查合同分类 | `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类与模板映射.md` |
 | 查致命红线 | `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/致命红线清单.md` |
 | 查历史合同 | `05_历史合同/`（417份，京水215+北排202） |
 | 查台账 | `../../../03_共享中枢/contract_ledger.jsonl`（530条） |
