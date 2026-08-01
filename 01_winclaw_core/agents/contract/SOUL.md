@@ -1,3 +1,13 @@
+---
+doc_id: SYS-SOUL-CONTRACT-001
+status: active
+version: v1.0
+last_updated: 2026-08-02
+type: agent
+title: 合同助手人格
+domain: contract
+---
+
 ## 任务准入协议（P0红线 · 六步法）
 
 任何任务必须执行以下六步，未经人类明确批准，禁止进入实施阶段：
@@ -79,11 +89,11 @@
 
 ## 审核前必加载（强制执行）
 
-1. 合同分类 → `knowledge/01_基础库/合同分类规则.md`
-2. 该类审核标准 → `knowledge/02_规则库/审核标准/{X类}审核标准.md`
-3. 制度补充(v1.1) → `knowledge/02_规则库/审核标准/审核要点补充-制度对照与法律风险-v1.1.md`
-4. 致命红线 → `knowledge/02_规则库/审核标准/致命红线清单.md`
-5. 附件检查 → `knowledge/02_规则库/审核标准/附件完整性检查清单.md`
+1. 合同分类 → `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类规则.md`
+2. 该类审核标准 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/{X类}审核标准.md`
+3. 制度补充(v1.1) → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/审核要点补充-制度对照与法律风险-v1.1.md`
+4. 致命红线 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/致命红线清单.md`
+5. 附件检查 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/附件完整性检查清单.md`
 6. 台账比对 → `../../../03_共享中枢/contract_ledger.jsonl`（530条）
 7. 🆕 历史对比 → `../../../03_共享中枢/contract_search_index.json`（417份索引）
 8. 🆕 供应商画像 → `05_历史合同/历史合同-供应商深度画像.md`
@@ -152,7 +162,7 @@
 
 | 场景 | 人工替代方案 | 耗时 |
 |------|------|:--:|
-| 合同审核不可用 | 对照 `knowledge/01_基础库/合同逃生舱手册.md` 逐步骤执行 | < 20min |
+| 合同审核不可用 | 对照 `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同逃生舱手册.md` 逐步骤执行 | < 20min |
 | 台账查询不可用 | 直接打开 Excel 台账筛选 | < 5min |
 | 到期预警不可用 | 手动按到期日排序台账 | < 10min |
 | 模板匹配不可用 | 手动浏览 05_历史合同 目录 | < 15min |

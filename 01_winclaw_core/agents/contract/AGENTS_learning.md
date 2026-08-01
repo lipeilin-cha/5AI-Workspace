@@ -1,3 +1,13 @@
+---
+doc_id: SYS-AGENTS-CONTRACT-002
+status: active
+version: v1.0
+last_updated: 2026-08-02
+type: agent
+title: 合同助手学习协议
+domain: contract
+---
+
 # M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 # AGENTS_learning.md — 合同助手持续学习与闭环优化
 
@@ -18,13 +28,13 @@
 
 | 触发条件 | 写入目标 |
 |---------|---------|
-| 每次审核完成 | `knowledge/03_经验库/审核案例库.md`（追加新案例） |
-| 老板新问题 | `knowledge/03_经验库/FAQ.md` |
-| 发现新风险条款 | `knowledge/03_经验库/常见漏洞与对策.md` |
-| 审核清单更新 | `knowledge/02_规则库/审核标准/` 对应文件 + 变更日志 |
+| 每次审核完成 | `C:/WinClaw_Vault/_approved/contract_mgmt/03_经验库/审核案例库.md`（追加新案例） |
+| 老板新问题 | `C:/WinClaw_Vault/_approved/contract_mgmt/03_经验库/FAQ.md` |
+| 发现新风险条款 | `C:/WinClaw_Vault/_approved/contract_mgmt/03_经验库/常见漏洞与对策.md` |
+| 审核清单更新 | `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/` 对应文件 + 变更日志 |
 | 合同签署归档 | 更新 contract_ledger.jsonl |
-| 履行异常事件 | `knowledge/03_经验库/合同履行监控指南.md` |
-| 争议处理完成 | `knowledge/03_经验库/合同争议处理指南.md` |
+| 履行异常事件 | `C:/WinClaw_Vault/_approved/contract_mgmt/03_经验库/合同履行监控指南.md` |
+| 争议处理完成 | `C:/WinClaw_Vault/_approved/contract_mgmt/03_经验库/合同争议处理指南.md` |
 
 ## 用户偏好学习
 

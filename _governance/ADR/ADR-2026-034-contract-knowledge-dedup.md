@@ -1,6 +1,6 @@
 ---
 doc_id: ADR-2026-034
-status: proposed
+status: accepted
 date: 2026-08-02
 title: 合同知识库双份镜像去重方案裁定
 type: architecture
@@ -42,7 +42,15 @@ domain: governance
 
 ## 决策
 
-**待老板选择 B 或 C。** 本 ADR 状态：proposed。
+**采用方案 C**（老板 2026-08-02 06:55 裁定）：删除 agent 侧 knowledge/ 副本，Agent 直接读 `_approved/contract_mgmt/`。
+
+执行内容：
+- 6 个 contract 文件（AGENTS.md/AGENTS_learning.md/HEARTBEAT.md/README.md/SOUL.md/TOOLS.md）52 处 `knowledge/` 相对引用 → `C:/WinClaw_Vault/_approved/contract_mgmt/` 绝对路径
+- `knowledge/` 目录（278 文件）归档至 `_archive/contract_knowledge_legacy_20260802/`
+- `agent.territory.yaml` 更新为 v2.0：read 增加 `_approved/contract_mgmt/**`，路径对齐当前工作区
+- 全系统一致（其他 agent 均直读 _approved）
+
+本 ADR 状态：accepted。
 
 ## 影响
 

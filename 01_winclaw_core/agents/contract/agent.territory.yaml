@@ -1,26 +1,25 @@
 # M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 # contract Agent · 领土声明 (Territory Declaration)
-# 版本: v1.0 | 创建: 2026-06-22
+# 版本: v2.0 | 更新: 2026-08-02（路径对齐当前工作区结构，关联 ADR-2026-034）
 
 agent_id: contract
 territory:
   read:
-    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/01_合同管理执行库/**   # 自身全部
-    - C:/WinClaw_Vault/00_大脑_Obsidian/_approved/业务知识库/02_合同管理/**  # 合同知识库
-    - C:/WinClaw_Vault/03_共享中枢/**          # 跨智能体共享状态（只读）
+    - C:/WinClaw_Vault/01_winclaw_core/agents/contract/**   # 自身全部
+    - C:/WinClaw_Vault/_approved/contract_mgmt/**            # 合同知识库唯一真理源（ADR-2026-034 方案C）
+    - C:/WinClaw_Vault/03_共享中枢/**                        # 跨智能体共享状态（只读）
   write:
-    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/01_合同管理执行库/memory/**  # 每日日志
-    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/01_合同管理执行库/HEARTBEAT.md
-    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/01_合同管理执行库/03_到期预警/**
-    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/01_合同管理执行库/06_归档管理/**
+    - C:/WinClaw_Vault/01_winclaw_core/agents/contract/memory/**   # 每日日志
+    - C:/WinClaw_Vault/01_winclaw_core/agents/contract/HEARTBEAT.md
+    - C:/WinClaw_Vault/01_winclaw_core/agents/contract/03_到期预警/**
+    - C:/WinClaw_Vault/01_winclaw_core/agents/contract/06_归档管理/**
   deny:
-    - C:/WinClaw_Vault/00_大脑_Obsidian/_approved/**   # 禁止写入生产区知识库
-    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/02_采购管理执行库/**
-    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/03_投标管理执行库/**
-    - C:/WinClaw_Vault/01_手脚_WinClaw/01_业务执行库/04_经营分析执行库/**
+    - C:/WinClaw_Vault/_approved/**   # 禁止写入生产区知识库（只读真理源）
+    - C:/WinClaw_Vault/01_winclaw_core/agents/procurement/**
+    - C:/WinClaw_Vault/01_winclaw_core/agents/bid/**
+    - C:/WinClaw_Vault/01_winclaw_core/agents/analysis/**
 
 scope: |
-  合同助手仅管辖合同管理执行库。
+  合同助手仅管辖合同管理知识库（_approved/contract_mgmt/ 只读）与自身工作区。
   对其他业务库（采购/投标/经营）无任何权限。
   不可修改 _approved/ 知识库——所有产出经人工审核后移入。
-

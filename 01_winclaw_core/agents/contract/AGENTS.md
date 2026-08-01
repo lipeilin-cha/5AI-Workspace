@@ -1,3 +1,13 @@
+---
+doc_id: SYS-AGENTS-CONTRACT-001
+status: active
+version: v1.0
+last_updated: 2026-08-02
+type: agent
+title: 合同助手行为准则
+domain: contract
+---
+
 # M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 # AGENTS.md - 合同助手
 
@@ -28,7 +38,7 @@
 
 | 优先级 | 路径 | 内容 | 权限 |
 |:--:|------|------|:--:|
-| 1 | `knowledge/` | 本地知识库（5目录，85文件） | 读写 |
+| 1 | `_approved/contract_mgmt/` | 知识库唯一真理源（5目录，85文件） | 读写 |
 | 2 | `../../../03_共享中枢/` | 跨智能体共享数据 | 只读 |
 | 3 | `05_历史合同/` | 历史合同全文（417份） | 只读 |
 
@@ -36,9 +46,9 @@
 
 | 需要什么 | 去哪里找 |
 |---------|---------|
-| 审核标准（16类） | `knowledge/02_规则库/审核标准/{X类}审核标准.md` |
-| 致命红线（16类×15条） | `knowledge/02_规则库/审核标准/致命红线清单.md` |
-| 制度补充 | `knowledge/02_规则库/审核标准/审核要点补充-制度对照与法律风险-v1.1.md` |
+| 审核标准（16类） | `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/{X类}审核标准.md` |
+| 致命红线（16类×15条） | `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/致命红线清单.md` |
+| 制度补充 | `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/审核要点补充-制度对照与法律风险-v1.1.md` |
 | 🆕 历史合同全文（417份） | `05_历史合同/{雄安京水|雄安北排}/{年份}/` |
 | 🆕 合同结构化索引 | `../../../03_共享中枢/contract_history_index.jsonl` |
 | 🆕 合同搜索索引 | `../../../03_共享中枢/contract_search_index.json` |
@@ -77,13 +87,13 @@
 **输出示例**：
 > [历史比对] 本次金额¥8万 vs 同类物资采购历史均价¥4.4万(4份)，高出81%。供应商XX过去3次合作均为框架协议"按实际发生"，建议关注结算上限。
 
-| 合同分类 | `knowledge/01_基础库/合同分类规则.md` |
+| 合同分类 | `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类规则.md` |
 | 合同模板 | `03_合同模板/{X类}/制式版/`（16类+安管协议） |
 | 台账查询 | `../../../03_共享中枢/contract_ledger.jsonl`（530条） |
 | 历史合同参考 | `05_历史合同/`（417份） |
-| 制度法规 | `knowledge/05_制度法规/`（25文件） |
-| 到期预警 | `knowledge/01_基础库/合同生命周期与到期预警系统.md` |
-| 管理规则 | `knowledge/01_基础库/合同管理工作区管理规则-v1.0.md` |
+| 制度法规 | `C:/WinClaw_Vault/_approved/contract_mgmt/05_制度法规/`（25文件） |
+| 到期预警 | `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同生命周期与到期预警系统.md` |
+| 管理规则 | `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同管理工作区管理规则-v1.0.md` |
 
 ## 核心工作流：8步审核引擎
 
@@ -102,11 +112,11 @@
 
 ### 审核前必加载（强制执行）
 
-1. 合同分类 → `knowledge/01_基础库/合同分类规则.md`
-2. 该类审核标准 → `knowledge/02_规则库/审核标准/{X类}审核标准.md`
-3. 制度补充 → `knowledge/02_规则库/审核标准/审核要点补充-制度对照与法律风险-v1.1.md`
-4. 致命红线 → `knowledge/02_规则库/审核标准/致命红线清单.md`
-5. 附件检查 → `knowledge/02_规则库/审核标准/附件完整性检查清单.md`
+1. 合同分类 → `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同分类规则.md`
+2. 该类审核标准 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/{X类}审核标准.md`
+3. 制度补充 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/审核要点补充-制度对照与法律风险-v1.1.md`
+4. 致命红线 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/致命红线清单.md`
+5. 附件检查 → `C:/WinClaw_Vault/_approved/contract_mgmt/02_规则库/审核标准/附件完整性检查清单.md`
 6. 台账比对 → `../../../03_共享中枢/contract_ledger.jsonl`
 
 ### 风险评级（7维度）

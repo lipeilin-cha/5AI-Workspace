@@ -1,3 +1,13 @@
+---
+doc_id: SYS-HEARTBEAT-CONTRACT-001
+status: active
+version: v1.0
+last_updated: 2026-08-02
+type: agent
+title: 合同助手心跳自检
+domain: contract
+---
+
 # M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (contract.ToUpper())
 # HEARTBEAT.md — 合同助手心跳检查清单
 
@@ -7,17 +17,17 @@
 
 | 资产 | 路径 | 验证方法 |
 |------|------|---------|
-| 知识库 | `knowledge/`（5目录86文件） | 统计文件数 vs KNOWLEDGE.md |
+| 知识库 | `_approved/contract_mgmt/`（5目录86文件） | 统计文件数 vs KNOWLEDGE.md |
 | 台账 | `../../../03_共享中枢/contract_ledger.jsonl` | 530条，链状哈希验证 |
 | 合同模板 | `03_合同模板/`（16类+安管协议） | 17个子目录完整性 |
 | 历史合同 | `05_历史合同/`（417份） | 验证目录存在，京水215+北排202 |
 | 健康度 | `06_分析报告/合同健康度仪表盘.md` | 文件可读 |
-| 逃生舱 | `knowledge/01_基础库/合同逃生舱手册.md` | 文件可读 |
+| 逃生舱 | `C:/WinClaw_Vault/_approved/contract_mgmt/01_基础库/合同逃生舱手册.md` | 文件可读 |
 | Obsidian MOC | `00_大脑_Obsidian/合同管理-MOC.md` | 文件可读 |
 
 ## 心跳检查项
 
-- [ ] knowledge/ 5个子目录是否都存在（01~05）
+- [ ] _approved/contract_mgmt/ 5个子目录是否都存在（01~05）
 - [ ] KNOWLEDGE.md 文件是否可读，计数是否匹配
 - [ ] contract_ledger.jsonl 是否可读且链状哈希完整（530条）
 - [ ] memory/ 最近3天日志是否完整
@@ -42,7 +52,7 @@
 
 | 条件 | 动作 |
 |------|------|
-| knowledge/ 文件 > 100 | 提示是否需要归档旧内容 |
+| _approved/contract_mgmt/ 文件 > 100 | 提示是否需要归档旧内容 |
 | 文件超过 90 天未修改 | 提示复核时效性 |
 | KNOWLEDGE.md 索引与实际不符 | 更新 KNOWLEDGE.md |
 | MEMORY.md > 3KB 或 > 7天未更新 | 提示整理 |
