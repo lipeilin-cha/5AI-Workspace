@@ -40,6 +40,6 @@ updated: 20260730_090722
 3. 验收 4.7 返回 PASS。
 
 ## 关联
-- [[ADR-2026-030]] (智能体配置三层规范)
-- [[ADR-2026-022]] (L1-L4 自修复体系)
+- [[ADR-2026-030-agent-three-tier-architecture]] (智能体配置三层规范)
+- [[ADR-2026-022-selfhealing-l1-l4]] (L1-L4 自修复体系)
 - [[Phase3_Closure_Summary_20260729_141607]]

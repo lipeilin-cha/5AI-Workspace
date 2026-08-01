@@ -40,6 +40,6 @@ relates_core_strength: "strong"
 - [[finance/经营分析知识图谱MOC-v1.0|经营管理]]
 
 ## 🤖 智能体 (Agents)
-- [[agents/persona_审核专家|审核专家 Agent]]
-- [[agents/persona_合同顾问|合同顾问 Agent]]
+- [[PERSONAS|审核专家 Agent]]
+- [[PERSONAS|合同顾问 Agent]]
 
