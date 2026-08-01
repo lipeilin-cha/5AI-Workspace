@@ -291,7 +291,9 @@ def check_item(segs):
 
 
 def load_all_items():
+    """加载全卷条款。v2.2：PLANNED/VISION 条款不参与验证（直接跳过）。"""
     items = []
+    skipped = []  # (vol, item_id, capability)
     for fname in sorted(os.listdir(ATOMIC_DIR)):
         if not fname.endswith(".md"):
             continue
@@ -308,19 +310,25 @@ def load_all_items():
             if len(parts) < 5:
                 continue
             if vol == "卷零":
+                # 卷零无「类型」列，默认为 ENFORCED
                 item_id, desc, cmd = parts[1], parts[2], parts[3]
+                capability = "ENFORCED"
             else:
                 if len(parts) < 7:
                     continue
-                item_id, desc, cmd = parts[1], parts[2], parts[5]
+                item_id, desc, capability, cmd = parts[1], parts[2], parts[3], parts[5]
+            # v2.2：PLANNED/VISION 条款不参与验证
+            if capability in ("PLANNED", "VISION"):
+                skipped.append((vol, item_id, capability))
+                continue
             if cmd and cmd not in ("验证命令", "自动执行"):
                 items.append((vol, item_id, desc, cmd))
-    return items
+    return items, skipped
 
 
 def main():
-    items = load_all_items()
-    print(f"[VERIFY] Loaded {len(items)} items from 8 volumes")
+    items, skipped = load_all_items()
+    print(f"[VERIFY] Loaded {len(items)} items from 8 volumes; skipped {len(skipped)} PLANNED/VISION")
 
     results = {}
     for vol, item_id, desc, cmd in items:
@@ -357,6 +365,8 @@ def main():
         print(f"  {vol}: {p}/{n} PASS ({rate:.1f}%), FAIL {f}, PARTIAL {pa}")
     print(f"\n  TOTAL: {total_pass}/{total} ({overall:.1f}%)  FAIL {total_fail}  PARTIAL {total_partial}")
     print(f"  判定: {verdict}")
+    if skipped:
+        print(f"\n  [SKIP] {len(skipped)} 条 PLANNED/VISION 条款不参与验证（v1.6 降级）")
     if fails:
         print("\n== FAIL 清单 ==")
         for vol, iid, desc, cmd in fails:
@@ -373,6 +383,7 @@ def main():
     md.append(f"- **通过率：{overall:.1f}%**（{total_pass}/{total}）")
     md.append(f"- **判定：{'HEALTHY' if overall >= 90 else 'NEED_FIX'}**（验收标准 ≥ 90%）")
     md.append(f"- 剩余 FAIL：{total_fail} 条 | PARTIAL（人工验证）：{total_partial} 条")
+    md.append(f"- 已跳过（PLANNED/VISION）：{len(skipped)} 条（v1.6 能力分级，不参与验证）")
     md.append("")
     md.append("## 二、分卷统计")
     md.append("")
@@ -403,15 +414,23 @@ def main():
             md.append(f"| {vol} | {iid} | {desc[:70]} |")
     else:
         md.append("无 PARTIAL 项。")
+    if skipped:
+        md.append("")
+        md.append("## 五、已跳过条款（PLANNED/VISION — v1.6 降级）")
+        md.append("")
+        md.append("| 卷 | 条款 | 分级 |")
+        md.append("|:---|:---|:---|")
+        for vol, iid, cap in skipped:
+            md.append(f"| {vol} | {iid} | {cap} |")
     md.append("")
     md.append("---")
-    md.append("*本报告由 final_verify.py v2.1 自动生成，随附 JSON 同源数据。*")
+    md.append("*本报告由 final_verify.py v2.2 自动生成，随附 JSON 同源数据。*")
     with open(MD_OUT, "w", encoding="utf-8") as f:
         f.write("\n".join(md) + "\n")
     print(f"\n[OUT] {MD_OUT}")
 
     j = {
-        "meta": {"generated": datetime.now().isoformat(), "engine": "final_verify.py v2.1",
+        "meta": {"generated": datetime.now().isoformat(), "engine": "final_verify.py v2.2",
                  "scope": "卷零~卷七 全量原子化条款", "total_items": total},
         "summary": {"pass": total_pass, "fail": total_fail, "partial": total_partial,
                     "total": total, "pass_rate": round(overall, 2), "verdict": verdict},
@@ -421,6 +440,9 @@ def main():
                        for vol, iid, desc, cmd in fails],
         "partial_items": [{"volume": vol, "item_id": iid, "desc": desc}
                           for vol, iid, desc in partials],
+        "skipped_planned": len(skipped),
+        "skipped_items": [{"volume": vol, "item_id": iid, "capability": cap}
+                         for vol, iid, cap in skipped],
     }
     with open(JSON_OUT, "w", encoding="utf-8") as f:
         json.dump(j, f, ensure_ascii=False, indent=2)
