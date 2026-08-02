@@ -4,11 +4,6 @@
     "mtime": "2026-08-01T10:05:43.792209",
     "keywords": []
   },
-  "_approved\\governance-workspace-rules-20260731.md": {
-    "size": 3828,
-    "mtime": "2026-08-01T10:05:43.793209",
-    "keywords": []
-  },
   "_approved\\README.md": {
     "size": 573,
     "mtime": "2026-08-01T10:05:43.793209",
@@ -20,48 +15,18 @@
     "keywords": []
   },
   "_approved\\bidding\\README.md": {
-    "size": 566,
-    "mtime": "2026-08-01T10:05:43.794211",
+    "size": 586,
+    "mtime": "2026-08-02T08:01:47.094059",
     "keywords": []
   },
   "_approved\\bidding\\投标流程-制度法规桥接表-v1.0.md": {
-    "size": 8397,
-    "mtime": "2026-08-01T10:05:43.795211",
+    "size": 8573,
+    "mtime": "2026-08-02T06:25:18.999564",
     "keywords": []
   },
   "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md": {
-    "size": 3926,
-    "mtime": "2026-08-01T10:05:43.796213",
-    "keywords": []
-  },
-  "_approved\\bidding\\01_基础库\\投标能力矩阵.md": {
-    "size": 2251,
-    "mtime": "2026-08-01T10:05:43.796213",
-    "keywords": []
-  },
-  "_approved\\bidding\\01_基础库\\投标逃生舱手册.md": {
-    "size": 3698,
-    "mtime": "2026-08-01T10:05:43.796213",
-    "keywords": []
-  },
-  "_approved\\bidding\\01_基础库\\历史投标索引.md": {
-    "size": 4135,
-    "mtime": "2026-08-01T13:51:55.946537",
-    "keywords": []
-  },
-  "_approved\\bidding\\01_基础库\\商机品类匹配.md": {
-    "size": 7383,
-    "mtime": "2026-08-01T10:05:43.797718",
-    "keywords": []
-  },
-  "_approved\\bidding\\01_基础库\\资质证书库.md": {
-    "size": 1048,
-    "mtime": "2026-08-01T10:05:43.798722",
-    "keywords": []
-  },
-  "_approved\\bidding\\01_基础库\\招标信息源清单.md": {
-    "size": 2978,
-    "mtime": "2026-08-01T10:05:43.799722",
+    "size": 4005,
+    "mtime": "2026-08-02T06:25:19.000565",
     "keywords": []
   },
   "_approved\\bidding\\01_基础库\\governance-glossary-20260731.md": {
@@ -79,14 +44,44 @@
     "mtime": "2026-08-01T10:05:43.800723",
     "keywords": []
   },
+  "_approved\\bidding\\01_基础库\\历史投标索引.md": {
+    "size": 4135,
+    "mtime": "2026-08-01T13:51:55.946537",
+    "keywords": []
+  },
+  "_approved\\bidding\\01_基础库\\商机品类匹配.md": {
+    "size": 7536,
+    "mtime": "2026-08-02T06:25:19.001564",
+    "keywords": []
+  },
   "_approved\\bidding\\01_基础库\\投标管理工作区管理规则-v1.0.md": {
     "size": 8335,
     "mtime": "2026-08-01T10:05:43.801725",
     "keywords": []
   },
+  "_approved\\bidding\\01_基础库\\投标能力矩阵.md": {
+    "size": 2251,
+    "mtime": "2026-08-01T10:05:43.796213",
+    "keywords": []
+  },
+  "_approved\\bidding\\01_基础库\\投标逃生舱手册.md": {
+    "size": 3698,
+    "mtime": "2026-08-01T10:05:43.796213",
+    "keywords": []
+  },
+  "_approved\\bidding\\01_基础库\\招标信息源清单.md": {
+    "size": 2978,
+    "mtime": "2026-08-01T10:05:43.799722",
+    "keywords": []
+  },
   "_approved\\bidding\\01_基础库\\资质证书_标准清单.md": {
     "size": 2393,
     "mtime": "2026-08-01T10:05:43.801725",
+    "keywords": []
+  },
+  "_approved\\bidding\\01_基础库\\资质证书库.md": {
+    "size": 1048,
+    "mtime": "2026-08-01T10:05:43.798722",
     "keywords": []
   },
   "_approved\\bidding\\01_基础库\\资质证书管理.md": {
@@ -310,13 +305,13 @@
     "keywords": []
   },
   "_approved\\contract_mgmt\\合同审核-制度法规桥接表-v1.0.md": {
-    "size": 7927,
-    "mtime": "2026-08-01T10:05:43.829724",
+    "size": 8042,
+    "mtime": "2026-08-02T08:01:47.092058",
     "keywords": []
   },
   "_approved\\contract_mgmt\\合同管理知识图谱MOC-v1.0.md": {
-    "size": 4876,
-    "mtime": "2026-08-01T10:05:43.829724",
+    "size": 4941,
+    "mtime": "2026-08-02T08:01:47.094059",
     "keywords": []
   },
   "_approved\\contract_mgmt\\合同管理知识图谱运维MOC.md": {
@@ -344,9 +339,24 @@
     "mtime": "2026-08-01T10:05:43.832724",
     "keywords": []
   },
+  "_approved\\contract_mgmt\\01_基础库\\合同生命周期与到期预警系统.md": {
+    "size": 3544,
+    "mtime": "2026-08-02T07:57:11.310156",
+    "keywords": []
+  },
+  "_approved\\contract_mgmt\\01_基础库\\合同管理工作区管理规则-v1.0.md": {
+    "size": 3903,
+    "mtime": "2026-08-02T07:57:35.215207",
+    "keywords": []
+  },
   "_approved\\contract_mgmt\\01_基础库\\合同编码体系.md": {
     "size": 2303,
     "mtime": "2026-08-01T10:05:43.833724",
+    "keywords": []
+  },
+  "_approved\\contract_mgmt\\01_基础库\\合同逃生舱手册.md": {
+    "size": 3667,
+    "mtime": "2026-08-02T07:57:22.254849",
     "keywords": []
   },
   "_approved\\contract_mgmt\\01_基础库\\术语与定义.md": {
@@ -362,6 +372,11 @@
   "_approved\\contract_mgmt\\02_规则库\\合同风险评估模型.md": {
     "size": 4138,
     "mtime": "2026-08-01T10:05:43.835724",
+    "keywords": []
+  },
+  "_approved\\contract_mgmt\\02_规则库\\金额阈值与审批路径.md": {
+    "size": 2959,
+    "mtime": "2026-08-02T07:57:01.395253",
     "keywords": []
   },
   "_approved\\contract_mgmt\\02_规则库\\风险矩阵.md": {
@@ -505,8 +520,8 @@
     "keywords": []
   },
   "_approved\\contract_mgmt\\03_合同模板\\00_合同编制工作台.md": {
-    "size": 39785,
-    "mtime": "2026-08-01T10:05:43.853727",
+    "size": 4536,
+    "mtime": "2026-08-02T12:17:19.567971",
     "keywords": []
   },
   "_approved\\contract_mgmt\\03_合同模板\\制式合同编制工作手册.md": {
@@ -1685,8 +1700,8 @@
     "keywords": []
   },
   "_approved\\finance\\README.md": {
-    "size": 551,
-    "mtime": "2026-08-01T10:05:43.987856",
+    "size": 580,
+    "mtime": "2026-08-02T12:31:42.394210",
     "keywords": []
   },
   "_approved\\finance\\经营分析知识图谱MOC-v1.0.md": {
@@ -1870,8 +1885,8 @@
     "keywords": []
   },
   "_approved\\procurement\\采购助手-KNOWLEDGE_MOC-v1.0.md": {
-    "size": 3843,
-    "mtime": "2026-08-01T10:05:44.008084",
+    "size": 3979,
+    "mtime": "2026-08-02T07:58:42.567991",
     "keywords": []
   },
   "_approved\\procurement\\采购流程-制度法规桥接表-v1.0.md": {
@@ -1880,8 +1895,8 @@
     "keywords": []
   },
   "_approved\\procurement\\采购管理知识图谱MOC-v1.0.md": {
-    "size": 5699,
-    "mtime": "2026-08-01T10:05:44.009082",
+    "size": 5660,
+    "mtime": "2026-08-02T18:46:36.006429",
     "keywords": []
   },
   "_approved\\procurement\\采购管理知识图谱MOC.md": {
@@ -2480,13 +2495,13 @@
     "keywords": []
   },
   "_approved\\whitepaper\\0.WinClawAI_白皮书_v15_终极融合版框架.md": {
-    "size": 90205,
-    "mtime": "2026-08-01T21:13:09.491656",
+    "size": 90251,
+    "mtime": "2026-08-02T08:07:21.663625",
     "keywords": []
   },
   "_approved\\whitepaper\\1.WinClawAI_白皮书_v15_卷零_快速启动指南_终版.md": {
-    "size": 30057,
-    "mtime": "2026-08-01T21:07:51.404072",
+    "size": 30103,
+    "mtime": "2026-08-02T08:07:21.666622",
     "keywords": []
   },
   "_approved\\whitepaper\\10.README.md": {
@@ -2525,8 +2540,8 @@
     "keywords": []
   },
   "_approved\\whitepaper\\4.WinClawAI_白皮书_v15_卷三_经络_修正版.md": {
-    "size": 40448,
-    "mtime": "2026-08-01T21:07:51.398071",
+    "size": 40494,
+    "mtime": "2026-08-02T08:07:21.669619",
     "keywords": []
   },
   "_approved\\whitepaper\\5.WinClawAI_白皮书_v15_卷四_躯体_修正版.md": {
@@ -2535,8 +2550,8 @@
     "keywords": []
   },
   "_approved\\whitepaper\\6.WinClawAI_白皮书_v15_卷五：免疫——运维与应急体系.md": {
-    "size": 50785,
-    "mtime": "2026-08-01T21:07:51.401076",
+    "size": 50831,
+    "mtime": "2026-08-02T08:07:21.671620",
     "keywords": []
   },
   "_approved\\whitepaper\\7.WinClawAI_白皮书_v15_卷六：演化——版本沿革与修正录系.md": {
@@ -2545,18 +2560,18 @@
     "keywords": []
   },
   "_approved\\whitepaper\\8.WinClawAI_白皮书_v15_卷七：附录——工具箱与速查表.md": {
-    "size": 26556,
-    "mtime": "2026-08-01T21:07:51.402073",
+    "size": 26602,
+    "mtime": "2026-08-02T08:07:21.672620",
     "keywords": []
   },
   "_approved\\whitepaper\\9.CHANGELOG.md": {
-    "size": 5415,
-    "mtime": "2026-08-01T21:15:42.155641",
+    "size": 5467,
+    "mtime": "2026-08-02T08:07:21.673620",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic白皮书落地验证报告_v2.0.md": {
-    "size": 3334,
-    "mtime": "2026-08-01T21:07:51.407073",
+    "size": 3481,
+    "mtime": "2026-08-02T08:06:21.847989",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic白皮书落地验证报告_v2.1.md": {
@@ -2580,43 +2595,43 @@
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷一_原子化条款表.md": {
-    "size": 7709,
-    "mtime": "2026-08-01T12:58:18.114684",
+    "size": 7727,
+    "mtime": "2026-08-02T18:59:25.412434",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷七_原子化条款表.md": {
-    "size": 9780,
-    "mtime": "2026-08-01T10:57:02.004848",
+    "size": 9798,
+    "mtime": "2026-08-02T18:59:25.418432",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷三_原子化条款表.md": {
-    "size": 24179,
-    "mtime": "2026-08-01T12:59:13.564877",
+    "size": 24197,
+    "mtime": "2026-08-02T18:59:25.415431",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷二_原子化条款表.md": {
-    "size": 15895,
-    "mtime": "2026-08-01T21:07:51.406079",
+    "size": 15760,
+    "mtime": "2026-08-02T18:59:25.413435",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷五_原子化条款表.md": {
-    "size": 14987,
-    "mtime": "2026-08-01T13:48:40.437038",
+    "size": 15005,
+    "mtime": "2026-08-02T18:59:25.416433",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷六_原子化条款表.md": {
-    "size": 5339,
-    "mtime": "2026-08-01T10:57:02.003848",
+    "size": 5357,
+    "mtime": "2026-08-02T18:59:25.417430",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷四_原子化条款表.md": {
-    "size": 10307,
-    "mtime": "2026-08-01T10:59:04.316185",
+    "size": 10325,
+    "mtime": "2026-08-02T18:59:25.416433",
     "keywords": []
   },
   "_approved\\whitepaper\\atomic\\卷零_框架核验表.md": {
-    "size": 4358,
-    "mtime": "2026-08-01T10:05:44.093087",
+    "size": 4376,
+    "mtime": "2026-08-02T18:59:25.411433",
     "keywords": []
   },
   "_approved\\设计思想溯源\\index.md": {
