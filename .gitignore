@@ -108,3 +108,9 @@ _metrics/reports/*.md
 # --- 7. Runtime state (hook auto-generated, NOT assets) (2026-07-31 P1) ---
 _governance/grace_period.json
 _governance/verification/baseline_current_*.txt
+
+# --- 8. 自动生成图谱与敏感配置备份 (2026-08-02) ---
+# Obsidian 知识地图自动生成产物
+wiki/maps/*.md
+# 配置备份 json（含 apiKey/token 等敏感信息，严禁入库）
+_备份恢复/*.json

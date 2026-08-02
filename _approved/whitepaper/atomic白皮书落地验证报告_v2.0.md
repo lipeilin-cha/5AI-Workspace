@@ -1,3 +1,12 @@
+---
+doc_id: SYS-REPORT-ATOMIC-V2
+type: verification_report
+domain: whitepaper
+status: active
+version: "2.0"
+last_updated: 2026-08-01
+---
+
 # atomic白皮书落地验证报告 v2.0
 
 > 版本：v2.0 | 日期：2026-08-01 11:02:46 | 状态：✅ 达标（≥90%）
@@ -35,7 +44,7 @@
 ### 轨 B：条款修订匹配现实（阶段 B，B1-B8 全覆盖）
 | 编号 | 内容 | 修订卷 |
 |:--|:--|:--|
-| B1 | 配置类条款改现行 schema（tools.profile/deny/exec.security） | 卷一~卷七 |
+| B1 | 配置类条款改现行 schema（tools.profile/deny/exec.security 🔒锁定配置） | 卷一~卷七 |
 | B2 | 端口 18789→14918（gateway.mode=local） | 卷三/卷五 |
 | B3 | 日志关键字 HEALTHY→STATUS=OK | 卷四/卷五 |
 | B4 | 计划任务→WinClaw_Daemons + cron 双机制 | 卷三/卷五 |

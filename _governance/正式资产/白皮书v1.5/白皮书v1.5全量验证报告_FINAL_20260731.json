@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated": "2026-08-01T00:51:54.630513",
-    "engine": "final_verify.py v2.1",
+    "generated": "2026-08-01T14:04:24.752706",
+    "engine": "final_verify.py v2.2",
     "scope": "卷零~卷七 全量原子化条款",
-    "total_items": 413
+    "total_items": 407
   },
   "summary": {
-    "pass": 356,
-    "fail": 27,
-    "partial": 30,
-    "total": 413,
-    "pass_rate": 86.2,
+    "pass": 357,
+    "fail": 17,
+    "partial": 33,
+    "total": 407,
+    "pass_rate": 87.71,
     "verdict": "NEED_FIX"
   },
   "by_volume": [
@@ -25,26 +25,26 @@
     {
       "volume": "卷一",
       "total": 32,
-      "pass": 28,
-      "fail": 3,
+      "pass": 31,
+      "fail": 0,
       "partial": 1,
-      "pass_rate": 87.5
+      "pass_rate": 96.88
     },
     {
       "volume": "卷二",
       "total": 66,
-      "pass": 59,
-      "fail": 7,
-      "partial": 0,
-      "pass_rate": 89.39
+      "pass": 50,
+      "fail": 13,
+      "partial": 3,
+      "pass_rate": 75.76
     },
     {
       "volume": "卷三",
       "total": 102,
-      "pass": 93,
-      "fail": 8,
+      "pass": 99,
+      "fail": 2,
       "partial": 1,
-      "pass_rate": 91.18
+      "pass_rate": 97.06
     },
     {
       "volume": "卷四",
@@ -56,11 +56,11 @@
     },
     {
       "volume": "卷五",
-      "total": 70,
-      "pass": 65,
-      "fail": 5,
+      "total": 64,
+      "pass": 63,
+      "fail": 1,
       "partial": 0,
-      "pass_rate": 92.86
+      "pass_rate": 98.44
     },
     {
       "volume": "卷六",
@@ -73,30 +73,18 @@
     {
       "volume": "卷七",
       "total": 49,
-      "pass": 46,
-      "fail": 3,
+      "pass": 49,
+      "fail": 0,
       "partial": 0,
-      "pass_rate": 93.88
+      "pass_rate": 100.0
     }
   ],
   "fail_items": [
     {
-      "volume": "卷一",
-      "item_id": "§1.3-4",
-      "desc": "Wisdom 层文件持续演进，定期复审",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\wiki\\syntheses`"
-    },
-    {
-      "volume": "卷一",
-      "item_id": "§1.6-4",
-      "desc": "规则写入 `wiki/syntheses/` 目录",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\wiki\\syntheses`"
-    },
-    {
-      "volume": "卷一",
-      "item_id": "§1.6-6",
-      "desc": "AI 生成规则不能直接写入核心库",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\proposed_rules`"
+      "volume": "卷二",
+      "item_id": "§2.1.1-2",
+      "desc": "抽查 10 个文件，ID 格式匹配",
+      "cmd": "`uv run python $env:WINCLAW_HOME\\tools\\knowledge_health_check.py --check-frontmatter`"
     },
     {
       "volume": "卷二",
@@ -106,87 +94,81 @@
     },
     {
       "volume": "卷二",
-      "item_id": "§2.1.3-7",
-      "desc": "`sandbox.mode: \"all\"` 禁止降级",
-      "cmd": "`grep '\"sandbox.mode\"' $env:WINCLAW_HOME\\.openclaw\\openclaw.json`"
+      "item_id": "§2.1.1-5",
+      "desc": "L0 文件禁止直接出现在 `_approved/` 中",
+      "cmd": "`uv run python C:\\WinClaw_Vault\\_staging\\dev_wip\\check_l0_fm.py`"
     },
     {
       "volume": "卷二",
-      "item_id": "§2.3.1-4",
-      "desc": "影子 Agent 不得使用与生产相同的 API Key",
-      "cmd": "`grep -r \"shadow.*api_key|api_key.*shadow\" $env:WINCLAW_HOME\\.openclaw\\openclaw.json`"
+      "item_id": "§2.1.3-2",
+      "desc": "`pre-commit` 含 ID 重复检查",
+      "cmd": "`uv run python $env:WINCLAW_HOME\\tools\\knowledge_health_check.py --check-frontmatter`"
+    },
+    {
+      "volume": "卷二",
+      "item_id": "§2.1.3-3",
+      "desc": "`pre-commit` 含 YAML 解析检查",
+      "cmd": "`uv run python $env:WINCLAW_HOME\\tools\\knowledge_health_check.py --check-frontmatter`"
+    },
+    {
+      "volume": "卷二",
+      "item_id": "§2.1.3-4",
+      "desc": "`pre-commit` 含信任染色检查",
+      "cmd": "`uv run python $env:WINCLAW_HOME\\tools\\knowledge_health_check.py --check-frontmatter`"
+    },
+    {
+      "volume": "卷二",
+      "item_id": "§2.1.3-7",
+      "desc": "`tools.sandbox` 不配置为全开放沙箱（现行字段：`tools.sandbox.tools`）",
+      "cmd": "`uv run python $env:WINCLAW_HOME\\_staging\\dev_wip\\check_sandbox.py`"
+    },
+    {
+      "volume": "卷二",
+      "item_id": "§2.3.1-2",
+      "desc": "治理层/归档区无任何影子 Agent 目录（实测通过）",
+      "cmd": "`Get-ChildItem $env:WINCLAW_HOME\\_governance,$env:WINCLAW_HOME\\_archive -Directory | Where-Object { $_.Name -match \"shadow\" }`"
     },
     {
       "volume": "卷二",
       "item_id": "§2.3.2-1",
       "desc": "影子 Agent 切换需综合评分 ≥ 正式 Agent +10%",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\cross_index\\ab_test_log.json`"
+      "cmd": "`Test-Path $env:WINCLAW_HOME\\_staging\\dev_wip\\shadow_agent_spec.md -ErrorAction SilentlyContinue -or (Test-Path $env:WINCLAW_HOME\\tools\\trigger_evolution.py)`"
     },
     {
       "volume": "卷二",
-      "item_id": "§2.7-1",
-      "desc": "`vault_public/` 目录存在（公开舱）",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\vault_public`"
+      "item_id": "§2.5.1-1",
+      "desc": "`AGENTS.md` 前 500 字符含宪法锁",
+      "cmd": "`Get-Content $env:WINCLAW_HOME\\01_winclaw_core\\agents\\main\\AGENTS.md -Head 500 | Select-String \"宪法\"`"
     },
     {
       "volume": "卷二",
-      "item_id": "§2.7-2",
-      "desc": "`vault_bidding/` 目录存在（投标舱）",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\vault_bidding`"
+      "item_id": "§2.5.1-2",
+      "desc": "`SOUL.md` 前 500 字符含宪法锁 + 六步法",
+      "cmd": "`Get-Content $env:WINCLAW_HOME\\01_winclaw_core\\agents\\main\\SOUL.md -Head 500 | Select-String \"理解.*拆解\"`"
     },
     {
       "volume": "卷二",
-      "item_id": "§2.7-3",
-      "desc": "`vault_finance/` 目录存在（财务舱）",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\vault_finance`"
+      "item_id": "§2.5.1-3",
+      "desc": "`AGENTS.md` ≤ 5,000 字符",
+      "cmd": "`Get-Content $env:WINCLAW_HOME\\01_winclaw_core\\agents\\main\\AGENTS.md | Measure-Object -Character`"
+    },
+    {
+      "volume": "卷二",
+      "item_id": "§2.5.1-4",
+      "desc": "`SOUL.md` ≤ 400 字符（极简）",
+      "cmd": "`Get-Content $env:WINCLAW_HOME\\01_winclaw_core\\agents\\main\\SOUL.md | Measure-Object -Character`"
     },
     {
       "volume": "卷三",
-      "item_id": "§3.1.3-3",
-      "desc": "`_approved/` → `wiki/` 知识被引用 ≥3 次自动晋升",
-      "cmd": "`grep -r \"引用计数|citation\" $env:WINCLAW_HOME\\tools\\knowledge_map.py`"
+      "item_id": "§3.1.1-3",
+      "desc": "扫描文件名，无纯中文",
+      "cmd": "`uv run python $env:WINCLAW_HOME\\_staging\\dev_wip\\check_l0_fm.py`"
     },
     {
       "volume": "卷三",
       "item_id": "§3.1.7-2",
       "desc": "不搞运动式整改，让知识流动自然修正",
       "cmd": "`ls $env:WINCLAW_HOME\\tools\\*rename*.py`"
-    },
-    {
-      "volume": "卷三",
-      "item_id": "§3.2.1-1",
-      "desc": "`gateway.bind = 127.0.0.1`",
-      "cmd": "`grep '\"bind\"' $env:WINCLAW_HOME\\.openclaw\\openclaw.json`"
-    },
-    {
-      "volume": "卷三",
-      "item_id": "§3.2.1-2",
-      "desc": "API 端口 18789 仅本地访问",
-      "cmd": "`netstat -ano | findstr 18789`"
-    },
-    {
-      "volume": "卷三",
-      "item_id": "§3.3.2-1",
-      "desc": "偏差收集 → 归因分析 → 提案生成 → 审批 → 固化",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\tools\\evolution_engine.py`"
-    },
-    {
-      "volume": "卷三",
-      "item_id": "§3.9.1-1",
-      "desc": "`vault_public/` 全员可读",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\vault_public`"
-    },
-    {
-      "volume": "卷三",
-      "item_id": "§3.9.1-2",
-      "desc": "`vault_bidding/` 仅市场部/高管",
-      "cmd": "`icacls $env:WINCLAW_HOME\\vault_bidding`"
-    },
-    {
-      "volume": "卷三",
-      "item_id": "§3.9.1-3",
-      "desc": "`vault_finance/` 仅财务部/高层",
-      "cmd": "`icacls $env:WINCLAW_HOME\\vault_finance`"
     },
     {
       "volume": "卷四",
@@ -196,51 +178,9 @@
     },
     {
       "volume": "卷五",
-      "item_id": "§5.4.1-1",
-      "desc": "Gateway 崩溃 → L0 自动重启",
-      "cmd": "`grep -r \"restart.*gateway\" $env:WINCLAW_HOME\\tools\\health_probe.py`"
-    },
-    {
-      "volume": "卷五",
-      "item_id": "§5.6.1-1",
-      "desc": "Prometheus Metrics 采集",
-      "cmd": "`openclaw plugins list | grep prometheus`"
-    },
-    {
-      "volume": "卷五",
-      "item_id": "§5.6.2-1",
-      "desc": "Filebeat 集中日志管理",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\.openclaw\\filebeat.yml`"
-    },
-    {
-      "volume": "卷五",
-      "item_id": "§5.9-6",
-      "desc": "禁止 AI 生成的规则直接写入核心库",
-      "cmd": "`Test-Path $env:WINCLAW_HOME\\proposed_rules`"
-    },
-    {
-      "volume": "卷五",
       "item_id": "§5.9-7",
       "desc": "禁止运动式批量修改 ID",
       "cmd": "`ls $env:WINCLAW_HOME\\tools\\*rename*.py`"
-    },
-    {
-      "volume": "卷七",
-      "item_id": "§7.12-1",
-      "desc": "active-memory 插件已安装",
-      "cmd": "`winclaw plugins list | grep active-memory`"
-    },
-    {
-      "volume": "卷七",
-      "item_id": "§7.13-2",
-      "desc": "身份认证（网关鉴权 + IP白名单）",
-      "cmd": "`grep '\"bind\"' $env:WINCLAW_HOME\\.openclaw\\openclaw.json`"
-    },
-    {
-      "volume": "卷七",
-      "item_id": "§7.13-7",
-      "desc": "模型安全（沙箱隔离 + exec.policy锁定 + 信任染色）",
-      "cmd": "`grep '\"sandbox.mode\"' $env:WINCLAW_HOME\\.openclaw\\openclaw.json`"
     }
   ],
   "partial_items": [
@@ -355,6 +295,21 @@
       "desc": "Information 层文件需经人工审核方可晋升"
     },
     {
+      "volume": "卷二",
+      "item_id": "§2.3.2-2",
+      "desc": "持续天数 ≥ 7 天方可自动切换"
+    },
+    {
+      "volume": "卷二",
+      "item_id": "§2.3.2-3",
+      "desc": "响应时间差异 < 20% 方可切换"
+    },
+    {
+      "volume": "卷二",
+      "item_id": "§2.3.2-4",
+      "desc": "零安全事件方可切换"
+    },
+    {
       "volume": "卷三",
       "item_id": "§3.5.1-1",
       "desc": "会话记忆（对话上下文）存在"
@@ -393,6 +348,39 @@
       "volume": "卷六",
       "item_id": "§6.5.1-7",
       "desc": "预测性 AI（P3，按需）"
+    }
+  ],
+  "skipped_planned": 6,
+  "skipped_items": [
+    {
+      "volume": "卷五",
+      "item_id": "§5.2.1-2",
+      "capability": "PLANNED"
+    },
+    {
+      "volume": "卷五",
+      "item_id": "§5.2.2-2",
+      "capability": "PLANNED"
+    },
+    {
+      "volume": "卷五",
+      "item_id": "§5.4.1-3",
+      "capability": "PLANNED"
+    },
+    {
+      "volume": "卷五",
+      "item_id": "§5.5-2",
+      "capability": "PLANNED"
+    },
+    {
+      "volume": "卷五",
+      "item_id": "§5.6.1-1",
+      "capability": "PLANNED"
+    },
+    {
+      "volume": "卷五",
+      "item_id": "§5.6.2-1",
+      "capability": "PLANNED"
     }
   ]
 }

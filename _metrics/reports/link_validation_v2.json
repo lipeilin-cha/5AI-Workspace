@@ -2178,7 +2178,7 @@
     },
     {
       "source": "_approved\\bidding\\投标流程-制度法规桥接表-v1.0.md",
-      "target": "bid-tender-sources-20260731",
+      "target": "招标信息源清单",
       "severity": "FAIL"
     },
     {
@@ -2403,7 +2403,7 @@
     },
     {
       "source": "_approved\\bidding\\投标流程-制度法规桥接表-v1.0.md",
-      "target": "bid-history-index-20260731",
+      "target": "历史投标索引",
       "severity": "FAIL"
     },
     {
@@ -2423,7 +2423,7 @@
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "bid-capability-matrix-20260731",
+      "target": "投标能力矩阵",
       "severity": "FAIL"
     },
     {
@@ -2573,7 +2573,7 @@
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "bid-opportunity-matching-20260731",
+      "target": "商机品类匹配",
       "severity": "FAIL"
     },
     {
@@ -2588,12 +2588,12 @@
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "bid-tender-sources-20260731",
+      "target": "招标信息源清单",
       "severity": "FAIL"
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "bid-history-index-20260731",
+      "target": "历史投标索引",
       "severity": "FAIL"
     },
     {
@@ -2638,7 +2638,7 @@
     },
     {
       "source": "_approved\\bidding\\投标管理知识图谱MOC-v1.0.md",
-      "target": "bid-escape-hatch-manual-20260731",
+      "target": "投标逃生舱手册",
       "severity": "FAIL"
     },
     {
@@ -4733,7 +4733,7 @@
     },
     {
       "source": "_approved\\procurement\\采购管理知识图谱MOC-v1.0.md",
-      "target": "bid-tender-sources-20260731",
+      "target": "招标信息源清单",
       "severity": "FAIL"
     },
     {
@@ -4782,13 +4782,13 @@
       "severity": "FAIL"
     },
     {
-      "source": "_approved\\bidding\\01_基础库\\bid-opportunity-matching-20260731.md",
+      "source": "_approved\\bidding\\01_基础库\\商机品类匹配.md",
       "target": "六阶段投标流程SOP",
       "severity": "FAIL"
     },
     {
-      "source": "_approved\\bidding\\01_基础库\\bid-opportunity-matching-20260731.md",
-      "target": "bid-capability-matrix-20260731",
+      "source": "_approved\\bidding\\01_基础库\\商机品类匹配.md",
+      "target": "投标能力矩阵",
       "severity": "FAIL"
     },
     {
