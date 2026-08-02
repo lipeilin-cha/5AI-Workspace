@@ -41,15 +41,15 @@ created: '2026-08-01'
 - Step 2: emergency_kill.py 有序终止（ordered_kill）
 - Step 3: 守护进程调度优化（基于 Windows 计划任务 WinClaw_Daemons）
 
-### 第二批：白皮书 v1.6 修订（⚠️ 部分完成）
+### 第二批：白皮书 v1.6 修订（✅ 部分完成）
 - Step 4: 能力分级体系（ENFORCED/SHOULD/PLANNED/VISION）——卷零/卷五原子表已含分级表述
-- Step 5: 术语统一（消除 L0/L1/L2 双轨制）——Constitution 仍含 L0/L1/L2，待统一
+- Step 5: 术语统一（消除 L0/L1/L2 双轨制）——✅ 已完成（2026-08-02，提交 01c2896）：ADR-2026-006 正文旧表格/规则/实施要求已更新为区域安全等级语义，quality 字段独立标记 AI 产出质量
 - Step 6: OpenClaw 版本绑定
 - Step 7: 紧急干预 SOP（卷八/与 ADR-2026-032 合并）
 
-### 第三批：原子笔记 Frontmatter 清洗（⚠️ 部分完成）
+### 第三批：原子笔记 Frontmatter 清洗（✅ 部分完成）
 - Step 8: trust_level 按物理位置规范化（atomic 表已含 trust_level ✅）
-- Step 9: quality 字段初始化（atomic 表 quality 字段缺失 ❌ 待补）
+- Step 9: quality 字段初始化 —— ✅ 已完成（2026-08-02，提交 01c2896）：8 个 atomic 表（卷零~卷七）已补 quality: verified
 - Step 10: trigger_evolution 逻辑微调（适配新字段）
 
 ### 第四批：验证与封存（⚠️ 待执行）
@@ -80,8 +80,8 @@ created: '2026-08-01'
 | 批次 | 验证方式 | 当前状态 |
 |:---|:---|:---|
 | 第一批 | 脚本含 lock/dry-run/validate 特性 | ✅ 已确认 |
-| 第二批 | 白皮书含能力分级、术语统一 | ⚠️ 部分完成 |
-| 第三批 | atomic 表 frontmatter 含 trust_level/quality | ⚠️ quality 待补 |
+| 第二批 | 白皮书含能力分级、术语统一 | ⚠️ 部分完成（Step5 术语统一 ✅，Step6/7 待续） |
+| 第三批 | atomic 表 frontmatter 含 trust_level/quality | ⚠️ 部分完成（Step8/9 ✅，Step10 待续） |
 | 第四批 | final_verify/health_probe 自检通过 | ⚠️ 待执行 |
 
 ## 变更记录
@@ -90,6 +90,7 @@ created: '2026-08-01'
 |------|:--:|------|
 | 2026-08-01 | — | 方案创建，第一批执行 |
 | 2026-08-02 | 转正 | 草稿转正为 accepted，记录各批完成度 |
+| 2026-08-02 | 第二/三批 | Step5 术语统一 + Step9 quality 字段初始化完成（提交 01c2896），ADR-2026-006 正文对齐区域安全等级语义 |
 
 ## 关联
 
