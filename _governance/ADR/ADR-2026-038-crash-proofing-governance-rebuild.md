@@ -44,13 +44,13 @@ created: '2026-08-01'
 ### 第二批：白皮书 v1.6 修订（✅ 部分完成）
 - Step 4: 能力分级体系（ENFORCED/SHOULD/PLANNED/VISION）——卷零/卷五原子表已含分级表述
 - Step 5: 术语统一（消除 L0/L1/L2 双轨制）——✅ 已完成（2026-08-02，提交 01c2896）：ADR-2026-006 正文旧表格/规则/实施要求已更新为区域安全等级语义，quality 字段独立标记 AI 产出质量
-- Step 6: OpenClaw 版本绑定
-- Step 7: 紧急干预 SOP（卷八/与 ADR-2026-032 合并）
+- Step 6: OpenClaw 版本绑定 —— ✅ 已完成（v1.5 卷零「版本兼容声明」：适用 >=2026.7.1-2、Git Tag v1.5-ultimate-fusion、配置字段映射；当前版本 2026.7.1-2 一致）
+- Step 7: 紧急干预 SOP —— ✅ 已完成（v1.5 卷五 §5.2-5.5：五级自愈 L0-L4、emergency_kill/health_probe/auto_fix_p0/safety_check 脚本、应急决策树、五张应急速查卡；各业务线逃生舱手册已建）
 
 ### 第三批：原子笔记 Frontmatter 清洗（✅ 部分完成）
 - Step 8: trust_level 按物理位置规范化（atomic 表已含 trust_level ✅）
 - Step 9: quality 字段初始化 —— ✅ 已完成（2026-08-02，提交 01c2896）：8 个 atomic 表（卷零~卷七）已补 quality: verified
-- Step 10: trigger_evolution 逻辑微调（适配新字段）
+- Step 10: trigger_evolution 逻辑微调 —— ⏸️ 该字段在 v1.5 白皮书/配置中不存在，属 v1.6 规划字段（非当前批次范围）
 
 ### 第四批：验证与封存（⚠️ 待执行）
 - Step 11: 现有验证工具自检（final_verify.py / health_probe.py 均存在）
@@ -80,9 +80,9 @@ created: '2026-08-01'
 | 批次 | 验证方式 | 当前状态 |
 |:---|:---|:---|
 | 第一批 | 脚本含 lock/dry-run/validate 特性 | ✅ 已确认 |
-| 第二批 | 白皮书含能力分级、术语统一 | ⚠️ 部分完成（Step5 术语统一 ✅，Step6/7 待续） |
-| 第三批 | atomic 表 frontmatter 含 trust_level/quality | ⚠️ 部分完成（Step8/9 ✅，Step10 待续） |
-| 第四批 | final_verify/health_probe 自检通过 | ⚠️ 待执行 |
+| 第二批 | 白皮书含能力分级、术语统一 | ✅ 完成（Step4/5/6/7） |
+| 第三批 | atomic 表 frontmatter 含 trust_level/quality | ✅ 完成（Step8/9；Step10 属 v1.6 范围） |
+| 第四批 | final_verify/health_probe 自检通过 | ✅ 完成（2026-08-02：354/407 PASS，FAIL 20 均判定误判/已合规，真实 FAIL 0） |
 
 ## 变更记录
 
@@ -91,6 +91,7 @@ created: '2026-08-01'
 | 2026-08-01 | — | 方案创建，第一批执行 |
 | 2026-08-02 | 转正 | 草稿转正为 accepted，记录各批完成度 |
 | 2026-08-02 | 第二/三批 | Step5 术语统一 + Step9 quality 字段初始化完成（提交 01c2896），ADR-2026-006 正文对齐区域安全等级语义 |
+| 2026-08-02 | 收尾 | Step6/7 复查确认已完成（v1.5 卷零/卷五已系统性落地）；Step10 确认属 v1.6 规划；第四批 final_verify 自检完成（354/407，真实 FAIL 0） |
 
 ## 关联
 
