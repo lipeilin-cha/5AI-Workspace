@@ -19,4 +19,4 @@ trust_level: L2
 - [[经营分析工作流SOP]]：财务分析核心流程
 - [[governance-glossary-20260731]]：领域术语表
 - [[finance_checklist]]：合规审查要点
-- `templates/`：标准化文档模板库
+- [[通用财务报告模板]]：标准化文档模板（财务报告）
