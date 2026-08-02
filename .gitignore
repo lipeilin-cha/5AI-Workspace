@@ -26,6 +26,8 @@ _archive/
 
 # Ignore runtime artifacts
 agents/
+# 例外：_governance/agents/ 下的规则哈希注册表必须入库（agent 启动校验基准）
+!_governance/agents/
 memory/
 reference/
 winclaw-sys-fs/
