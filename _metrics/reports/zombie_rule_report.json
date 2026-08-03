@@ -1,0 +1,27 @@
+{
+  "tool": "zombie_rule_detector.py",
+  "version": "1.0.0",
+  "timestamp": "2026-08-03T21:18:14.441896",
+  "stage": "entropy_reversal",
+  "overall_status": "PASS",
+  "18A1_detect": {
+    "passed": true,
+    "detail": "检测 620 文件，僵尸 0"
+  },
+  "18A2_proposal": {
+    "passed": true,
+    "detail": "僵尸占比 0.0%（阈值 10%），未超阈值无需提案"
+  },
+  "18A3_veto": {
+    "passed": true,
+    "detail": "未超阈值"
+  },
+  "stats": {
+    "total_files": 620,
+    "active": 620,
+    "zombies": 0,
+    "zombie_ratio": 0.0
+  },
+  "zombie_list": [],
+  "proposal_path": null
+}
