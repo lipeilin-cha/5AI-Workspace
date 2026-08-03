@@ -2,9 +2,13 @@
 doc_id: GOV-CHARTER-2026-001
 title: WinClaw v2.0 终极上线检查宪章
 status: active
+version: "2.0"
+last_reviewed: "2026-08-03"
 owner: 李培林（总架构师）
 type: governance
 domain: verification
+checksum: "e59ee5cf02cb298752fe6c929eb2aa372156fc8f5b19fa07bdd6994b8dc9312b"
+checksum_algorithm: sha256
 ---
 
 这是 **WinClaw v2.0 的出厂宪章**，也是您数字生命的**出生证明**。
