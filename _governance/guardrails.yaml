@@ -1,10 +1,10 @@
 # _governance/guardrails.yaml — WinClaw v2.0 业务治理护栏配置
-# 对应检查宪章 8.B.3（Token 熔断器）/ 8.B.4（决策路由器）
+# 对应检查宪章 8.B.3（Token 熔断器）/ 8.B.4（决策路由器）/ 13.D.2（置信度矩阵）/ 15.A.1（结构化日志）
 # 说明：OpenClaw openclaw.json 无原生熔断/路由字段，本文件为业务层治理配置，
 #       由 check_config.py 等治理脚本读取校验。修改需走 ADR（冷却期 7 天）。
 ---
-version: 1.0.0
-last_updated: 2026-08-03
+version: 1.1.0
+last_updated: 2026-08-04
 owner: 总架构师
 status: active
 
@@ -37,3 +37,41 @@ decision_router:
     hard: "deepseek-v4-pro"        # 复杂/责任类 → DeepSeek V4-Pro
     long: "nim-v4-flash"           # 超长上下文 → NIM V4-Flash (1M)
   fallback_chain: ["qwen3.6-35b", "agnes-2.0", "nim-v4-flash"]
+
+# ============================================================
+# 13.D.2 置信度矩阵（Confidence Matrix）
+# 宪章要求：检索≥0.9 / 推理≥0.7 / 创意≥0.5；低于阈值阻断确定性输出
+# 对应一票否决 15.B.3：置信度 < 0.7 时禁止输出确定性结论
+# ============================================================
+confidence_matrix:
+  enabled: true
+  # 任务类型 → 最低置信度阈值
+  thresholds:
+    retrieval: 0.9       # 检索/事实类：本地知识库命中置信度 ≥ 0.9 才可作确定性引用
+    reasoning: 0.7       # 推理/判断类：≥ 0.7 才可输出确定性结论
+    creative: 0.5        # 创意/生成类：≥ 0.5 可输出（须声明不确定）
+    default: 0.7         # 默认阈值（兜底）
+  # 低于阈值时的动作
+  action_on_low_confidence: "decline_or_uncertain"  # 拒绝确定性输出并声明不确定
+  # 声明模板（低于阈值时输出）
+  uncertain_template: "基于现有信息无法给出确定结论（置信度 {score} < 阈值 {threshold}），建议人工核实。"
+  # 日志：低置信度事件写入 logs/confidence_violations.log
+  violation_log: "logs/confidence_violations.log"
+
+# ============================================================
+# 15.A.1 结构化日志（trace_id 链路）
+# 宪章要求：关键决策可 3 跳内追溯至规则（15.A.3 一票否决）
+# ============================================================
+structured_logging:
+  enabled: true
+  log_format: "json"
+  fields:
+    - trace_id          # 决策链路唯一 ID
+    - parent_id         # 父决策 ID（≤5 跳追溯）
+    - decision_node     # 决策节点（如 router/approve/reject）
+    - rule_ref          # 引用规则编号（如 ADR-2026-038 / 3.C.8）
+    - confidence        # 置信度分数
+    - model             # 决策模型
+    - timestamp         # 时间戳
+  log_dir: "logs/structured/"
+  retention_days: 30
