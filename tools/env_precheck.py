@@ -96,7 +96,7 @@ def check_pip_integrity():
     try:
         r = subprocess.run(
             [sys.executable, "-m", "pip", "check"],
-            capture_output=True, text=True, timeout=60,
+            capture_output=True, text=True, encoding='gbk', errors='replace', timeout=60,
         )
         ok = (r.returncode == 0)
         detail = r.stdout.strip()[:500] if ok else (r.stdout + r.stderr).strip()[:500]
@@ -165,7 +165,7 @@ def check_gateway():
     proc_ok = False
     try:
         r = subprocess.run(["tasklist", "/FI", "IMAGENAME eq node.exe"],
-                           capture_output=True, text=True, timeout=15)
+                           capture_output=True, text=True, encoding='gbk', errors='replace', timeout=15)
         proc_ok = ("node.exe" in r.stdout)
     except Exception:
         proc_ok = False

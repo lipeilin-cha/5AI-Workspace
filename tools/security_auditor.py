@@ -133,7 +133,7 @@ def check_watch_config_selfheal():
     # 语法检查
     try:
         r = subprocess.run([sys.executable, "-m", "py_compile", script],
-                           capture_output=True, text=True, timeout=30)
+                           capture_output=True, text=True, encoding='gbk', errors='replace', timeout=30)
         ok = r.returncode == 0
         return Result("watch_config_selfheal", ok,
                       "watch_config.py 语法正常" if ok else f"语法错误: {r.stderr[:200]}",
@@ -150,7 +150,7 @@ def check_injection_scanner():
                       "补齐注入扫描脚本", veto=True)
     try:
         r = subprocess.run([sys.executable, "-m", "py_compile", script],
-                           capture_output=True, text=True, timeout=30)
+                           capture_output=True, text=True, encoding='gbk', errors='replace', timeout=30)
         ok = r.returncode == 0
         return Result("injection_scanner", ok,
                       "injection_scanner.py 可用" if ok else f"语法错误: {r.stderr[:200]}",
@@ -171,7 +171,7 @@ def find_pip_audit_interpreter():
     # 2. 系统 Python（py launcher）
     try:
         r = subprocess.run(["py", "-c", "import sys; print(sys.executable)"],
-                           capture_output=True, text=True, timeout=10)
+                           capture_output=True, text=True, encoding='gbk', errors='replace', timeout=10)
         if r.returncode == 0 and r.stdout.strip():
             candidates.append(r.stdout.strip())
     except Exception:
@@ -180,7 +180,7 @@ def find_pip_audit_interpreter():
     for cmd in ("python", "python3"):
         try:
             r = subprocess.run([cmd, "-c", "import sys; print(sys.executable)"],
-                               capture_output=True, text=True, timeout=10)
+                               capture_output=True, text=True, encoding='gbk', errors='replace', timeout=10)
             if r.returncode == 0 and r.stdout.strip():
                 candidates.append(r.stdout.strip())
         except Exception:
@@ -193,7 +193,7 @@ def find_pip_audit_interpreter():
         seen.add(py)
         try:
             r = subprocess.run([py, "-m", "pip", "show", "pip-audit"],
-                               capture_output=True, text=True, timeout=30)
+                               capture_output=True, text=True, encoding='gbk', errors='replace', timeout=30)
             if r.returncode == 0:
                 return py
         except Exception:
@@ -212,7 +212,7 @@ def check_pip_audit():
         # 运行审计（可超时跳过，避免阻塞）
         try:
             ra = subprocess.run([py, "-m", "pip_audit"],
-                                capture_output=True, text=True, timeout=120)
+                                capture_output=True, text=True, encoding='gbk', errors='replace', timeout=120)
             if ra.returncode == 0:
                 return Result("pip_audit", True, "pip-audit 无已知漏洞", "required")
             # 有漏洞：区分高危

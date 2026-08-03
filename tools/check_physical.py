@@ -66,7 +66,7 @@ def _get_windows_build():
     """获取 Windows 真实 build 号（兼容 Win10/11/Server，绕开 win32_ver 不可靠）。"""
     try:
         # 方法1：ver 命令（可靠）
-        r = subprocess.run(["ver"], capture_output=True, text=True, timeout=10)
+        r = subprocess.run(["ver"], capture_output=True, text=True, encoding='gbk', errors='replace', timeout=10)
         m = re.search(r"\[Version\s+10\.0\.(\d+)", r.stdout)
         if m:
             return int(m.group(1))
@@ -74,7 +74,7 @@ def _get_windows_build():
         pass
     try:
         # 方法2：cmd /c ver
-        r = subprocess.run(["cmd", "/c", "ver"], capture_output=True, text=True, timeout=10)
+        r = subprocess.run(["cmd", "/c", "ver"], capture_output=True, text=True, encoding='gbk', errors='replace', timeout=10)
         m = re.search(r"10\.0\.(\d+)", r.stdout)
         if m:
             return int(m.group(1))
@@ -116,7 +116,7 @@ def check_python():
 
 def check_git():
     try:
-        r = subprocess.run(["git", "--version"], capture_output=True, text=True, timeout=15)
+        r = subprocess.run(["git", "--version"], capture_output=True, text=True, encoding='gbk', errors='replace', timeout=15)
         if r.returncode != 0:
             return Result("git_version", False, "git 不可用", "required", "安装 Git ≥ 2.30")
         m = re.search(r"(\d+)\.(\d+)", r.stdout)
@@ -164,7 +164,7 @@ def check_autostart():
     try:
         # 检查计划任务
         r = subprocess.run(["schtasks", "/Query", "/FO", "CSV", "/NH"],
-                           capture_output=True, text=True, timeout=30)
+                           capture_output=True, text=True, encoding='gbk', errors='replace', timeout=30)
         if r.returncode == 0 and any(k in r.stdout.lower() for k in
                                      ["openclaw", "winclaw", "gateway"]):
             found = True
@@ -198,7 +198,7 @@ def check_ntp():
     """B7: NTP 时间同步（偏差 < 5 秒）。"""
     try:
         r = subprocess.run(["w32tm", "/query", "/status"],
-                           capture_output=True, text=True, timeout=20)
+                           capture_output=True, text=True, encoding='gbk', errors='replace', timeout=20)
         out = (r.stdout or "") + (r.stderr or "")
         # 中文/英文系统兼容：同步成功标志 = 出现"上次成功同步时间/Last Successful Sync Time"或"源/Source"
         # 失败标志 = "服务尚未启动" 或 "no response from server" 或错误码

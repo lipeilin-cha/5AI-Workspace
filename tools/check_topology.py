@@ -173,7 +173,7 @@ def check_no_secrets_in_git():
     """C2: git ls-files 无 .key/.token 入库。"""
     try:
         r = subprocess.run(["git", "ls-files"], cwd=WORKSPACE,
-                           capture_output=True, text=True, timeout=30)
+                           capture_output=True, text=True, encoding='gbk', errors='replace', timeout=30)
         if r.returncode != 0:
             return Result("no_secrets_git", True, "非 git 仓库或 git 不可用（跳过）", "degraded")
         if not r.stdout:
