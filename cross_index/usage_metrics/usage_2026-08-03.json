@@ -1,0 +1,191 @@
+{
+  "scan_time": "2026-08-03T21:15:35.286550",
+  "zombie_days": 7,
+  "total_tools": 26,
+  "active_count": 26,
+  "zombie_count": 0,
+  "tools": [
+    {
+      "tool": "gen_golden_baseline.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "drift_analyzer.py",
+      "last_activity": "2026-08-03T15:45:50.447698",
+      "age_days": 0,
+      "evidence": "C:\\WinClaw_Vault\\logs/drift_analyzer.log",
+      "active": true
+    },
+    {
+      "tool": "rollback_to_baseline.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "restore_golden.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "watch_config.py",
+      "last_activity": "2026-07-31T18:45:56.224912",
+      "age_days": 3,
+      "evidence": "C:\\WinClaw_Vault\\logs/cross_chamber.log",
+      "active": true
+    },
+    {
+      "tool": "auto_fix_p0.py",
+      "last_activity": "2026-08-01T18:45:00.014928",
+      "age_days": 2,
+      "evidence": "C:\\WinClaw_Vault\\logs/auto_fix.log",
+      "active": true
+    },
+    {
+      "tool": "injection_scanner.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "adr_gate.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "canary_scorer.py",
+      "last_activity": "2026-08-03T12:22:15.721025",
+      "age_days": 0,
+      "evidence": "C:\\WinClaw_Vault\\logs/canary.log",
+      "active": true
+    },
+    {
+      "tool": "gen_hash_registry.py",
+      "last_activity": "2026-08-03T20:14:38.322362",
+      "age_days": 0,
+      "evidence": "C:\\WinClaw_Vault\\_governance/agents/rule_hash_registry.yaml",
+      "active": true
+    },
+    {
+      "tool": "sync_notes.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "knowledge_map.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "health_probe.py",
+      "last_activity": "2026-07-31T12:31:47.959912",
+      "age_days": 3,
+      "evidence": "C:\\WinClaw_Vault\\logs/health_dashboard.md",
+      "active": true
+    },
+    {
+      "tool": "faq_incubator.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "cost_guard.py",
+      "last_activity": "2026-08-01T13:31:51.999902",
+      "age_days": 2,
+      "evidence": "C:\\WinClaw_Vault\\logs/finops.log",
+      "active": true
+    },
+    {
+      "tool": "metrics_exporter.py",
+      "last_activity": "2026-08-03T15:45:50.609572",
+      "age_days": 0,
+      "evidence": "C:\\WinClaw_Vault\\cross_index/DASHBOARD.json",
+      "active": true
+    },
+    {
+      "tool": "audit_auditor.py",
+      "last_activity": "2026-08-03T21:06:07.896520",
+      "age_days": 0,
+      "evidence": "C:\\WinClaw_Vault\\_metrics/reports/double_verification.json",
+      "active": true
+    },
+    {
+      "tool": "query_pattern_detector.py",
+      "last_activity": "2026-08-03T21:06:56.495412",
+      "age_days": 0,
+      "evidence": "C:\\WinClaw_Vault\\_metrics/reports/behavior_scan.json",
+      "active": true
+    },
+    {
+      "tool": "golden_hour.py",
+      "last_activity": "2026-08-03T21:07:42.019752",
+      "age_days": 0,
+      "evidence": "C:\\WinClaw_Vault\\_reports/phase3_goldenhour/",
+      "active": true
+    },
+    {
+      "tool": "link_validator_v2.py",
+      "last_activity": "2026-08-03T21:05:56.291826",
+      "age_days": 0,
+      "evidence": "C:\\WinClaw_Vault\\_metrics/reports/link_validation_v2.json",
+      "active": true
+    },
+    {
+      "tool": "task_simulator.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "chaos_runner.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "par2_check.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "backup_git.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "breakglass_score.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    },
+    {
+      "tool": "anti_loop_guard.py",
+      "last_activity": "2026-08-03T21:15:35.092479",
+      "age_days": 0,
+      "evidence": "usage_metrics/calls_*.json",
+      "active": true
+    }
+  ]
+}
