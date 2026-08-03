@@ -1,0 +1,19 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (analysis.ToUpper())
+# agent.lifecycle.yaml — 经营分析助手生命周期登记 v1.0
+agent_id: analysis
+life_mode: event_driven
+
+冷启动:
+  1. 校验 identity
+  2. 扫描 _staging/analysis/ 待处理任务
+  3. 确认 rule_set 版本
+  4. 读取最近 KPI 目标值
+
+心跳: {"agent_id":"analysis","version":"v1.0","circuit_status":"closed"}
+
+## 生命模式说明
+
+按需响应：所有分析任务仅在老板明确要求时执行，不自动触发。
+- 周报/月报：老板要求时生成（无定时推送）
+- 异常预警：老板主动查询时响应（无自动推送）
+- 跨库一致性校验：已禁用（老板明确不需要）

@@ -1,0 +1,29 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (analysis.ToUpper())
+# agent.observability.yaml — 经营分析助手监察登记 v1.0
+
+agent_id: analysis
+
+## Trace 字段标准
+
+```json
+{
+    "ts": "2026-08-03T22:00:00+08:00",
+    "agent_id": "analysis",
+    "task_id": "ANA-2026-001",
+    "action": "data_clean|kpi_dashboard|weekly_report|attribution|forecast",
+    "rule_set_version": "v1.0",
+    "outcome": "pass|fail|needs_review",
+    "duration_ms": 3456,
+    "trace_id": "uuid-trace-001",
+    "confidence": 0.85
+}
+```
+
+## 观测四等级
+
+| 等级 | 记录内容 | 策略 |
+|:--:|------|:--:|
+| L0 生存 | 启动/退出/health/fail | ✅ 永远开 |
+| L1 作业 | clean→kpi→report→attribution→forecast | ✅ 永远开 |
+| L2 推理 | 模型 input/output 摘要（命中 rule-id 列表、置信度） | ✅ 初期全开，稳定后 10% 采样 |
+| L3 全文 | prompt/output 全文 | ❌ 默认关，调试手动开 |

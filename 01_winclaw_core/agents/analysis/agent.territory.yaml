@@ -1,0 +1,40 @@
+# M1_AUTHORIZATION: SYSTEM_AGENT_CONFIG (analysis.ToUpper())
+# agent.territory.yaml — 经营分析助手领土执照 v1.0
+
+agent_id: analysis
+
+## Read/Write 白名单（deny-by-default）
+
+| 领地 | 权限 | 路径 |
+|------|:--:|------|
+| 宪法与规则 | 只读 | _governance/ |
+| 经营知识库 | 只读 | _approved/finance/ |
+| 经营分析工作区 | 读写 | _staging/analysis/<task_id>/ |
+| 经营台账 | append-only | 03_共享中枢/analysis_ledger.jsonl |
+| 合同索引 | 只读 | 03_共享中枢/contract_history_index.jsonl |
+| 合同台账 | 只读 | 03_共享中枢/contract_ledger.jsonl |
+| 审计日志 | append-only | 03_共享中枢/audit.log |
+| 分析报告归档 | write-once | _archive/分析报告/ |
+
+## 禁区
+
+- .env、_approved/ 直接写入
+- 其他智能体业务库（合同台账/采购台账/投标台账写操作）
+- 不持有网络访问权（network_access: deny）
+- 不自动触发周报/月报推送（按需响应模式）
+
+## 数据来源（只读）
+
+| 来源 | 路径 |
+|------|------|
+| 经营报表 | 老板直接提供（Excel/CSV/截图） |
+| 历史报告 | knowledge/03_经验库/ |
+| 历史合同 | 01_合同管理执行库/05_历史合同/（只读） |
+
+## 检疫区
+
+```
+03_共享中枢/_数据原料库/analysis/inbox/<task_id>/
+```
+
+INTAKE.md 标记 quarantine_status: cleared 之前，不进入分析管线。
