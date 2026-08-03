@@ -1,0 +1,16 @@
+{
+  "tool": "query_pattern_detector.py",
+  "version": "1.0.0",
+  "timestamp": "2026-08-03T21:06:56.494412",
+  "stage": "behavior_boundary",
+  "mode": "scan",
+  "overall_status": "PASS",
+  "limits": {
+    "file_create_rate": 60,
+    "query_rate": 60,
+    "window_seconds": 60
+  },
+  "file_create_events_60s": 0,
+  "query_records_scanned": 0,
+  "alerts": []
+}

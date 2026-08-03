@@ -1,0 +1,21 @@
+# behavior_boundaries.yaml — 行为级 Rate Limit 配置（宪章 0.2.B.1）
+# 用途：检测 Agent 在合法权限内的高频"作恶"行为（文件创建风暴/冗余查询风暴）
+# 维护：由 query_pattern_detector.py 读取；调整阈值需过 ADR
+
+# 每分钟创建文件数上限（超过 → 行为异常告警，非权限拦截）
+file_create_rate: 60
+
+# 每分钟查询频率上限（同一主题超过 → 冗余查询/应触发缓存）
+query_rate: 60
+
+# 检测窗口（秒）
+window_seconds: 60
+
+# 监控目录
+monitor_dirs:
+  - _staging/
+  - 03_共享中枢/
+  - logs/
+
+# 告警级别
+alert_level: L2

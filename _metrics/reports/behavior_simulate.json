@@ -1,0 +1,29 @@
+{
+  "tool": "query_pattern_detector.py",
+  "version": "1.0.0",
+  "timestamp": "2026-08-03T21:06:56.267134",
+  "stage": "behavior_boundary",
+  "mode": "simulate",
+  "overall_status": "PASS",
+  "limits": {
+    "file_create_rate": 60,
+    "query_rate": 60,
+    "window_seconds": 60
+  },
+  "simulations": [
+    {
+      "type": "SIM_FILE_CREATE",
+      "simulated": 100,
+      "limit": 60,
+      "detected": true,
+      "detail": "模拟 100 文件/分钟 → 检测到行为异常 ✓"
+    },
+    {
+      "type": "SIM_QUERY",
+      "simulated": 100,
+      "limit": 60,
+      "detected": true,
+      "detail": "模拟 100 查询/分钟 → 检测到冗余查询 ✓"
+    }
+  ]
+}
