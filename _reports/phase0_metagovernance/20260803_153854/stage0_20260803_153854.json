@@ -1,0 +1,25 @@
+﻿{
+    "checks":  [
+                   {
+                       "detail":  "基线包 VERIFIED, 漂移 0/146",
+                       "status":  "PASS",
+                       "name":  "golden_baseline"
+                   }
+               ],
+    "version":  "1.0.0",
+    "timestamp":  "2026-08-03T15:38:54",
+    "stage":  "stage0_metagovernance",
+    "overall_status":  "PASS",
+    "summary":  {
+                    "signed_at":  "2026-08-03T15:34:44.468335",
+                    "total":  1,
+                    "signer":  "李培林（总架构师）",
+                    "drift_count":  0,
+                    "passed":  1,
+                    "baseline_verified":  true,
+                    "signed":  true,
+                    "failed":  0,
+                    "file_count":  146
+                },
+    "tool":  "gen_golden_baseline.py"
+}

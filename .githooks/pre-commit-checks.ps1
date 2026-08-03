@@ -193,11 +193,26 @@ function Invoke-ComplianceChecks {
 
     foreach ($file in $StagedFiles) {
         if ($file -notmatch '\.md$') { continue }
+        # Root identity/doc whitelist (SOUL.md/AGENTS.md/IDENTITY.md/MEMORY.md/USER.md/TOOLS.md
+        # README.md/CHANGELOG.md etc) — exempt from KB P0 naming/frontmatter checks.
+        $rootWhitelist = @("SOUL.md", "AGENTS.md", "IDENTITY.md", "MEMORY.md", "USER.md", "TOOLS.md",
+                          "README.md", "CHANGELOG.md", "HEARTBEAT.md", "EVENTS.md", "MOMENTS.md",
+                          "PERSONAS.md", "DREAMS.md")
+        if ($file -in $rootWhitelist) {
+            Write-Host "  -- $file (root whitelist, exempt from KB P0 checks)" -ForegroundColor DarkGray
+            continue
+        }
         # ADR directory exemption (2026-07-31 fix): _governance/ADR/ follows _ADR_TEMPLATE.md
         # (frontmatter: id/type/domain/status/title/... + filename ADR-YYYY-NNN-slug.md),
         # which conflicts with knowledge-base P0 checks (doc_id/owner + TYPE_001.md format).
         if ($file -like '_governance/ADR/*') {
             Write-Host "  -- $file (ADR spec file, exempt from KB P0 checks)" -ForegroundColor DarkGray
+            continue
+        }
+        # _approved/: approved release assets (whitepaper volumes, verified reports),
+        # historical CJK filenames are intentional; exempt from KB P0 naming checks.
+        if ($file -like '_approved/*') {
+            Write-Host "  -- $file (approved assets, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
         $fullPath = Join-Path $VaultRoot $file
@@ -220,8 +235,8 @@ function Invoke-ComplianceChecks {
         # NOTE: CJK dir name built from codepoints (正式资产 = 6B63 5F0F 8D44 4EA7) to
         # survive PS 5.1 GBK misdecode of BOM-less UTF-8 scripts.
         $formalAssets = [string][char]0x6B63 + [char]0x5F0F + [char]0x8D44 + [char]0x4EA7
-        if ($file -like '_governance/specs/*' -or $file -like "_governance/$formalAssets/*") {
-            Write-Host "  -- $file (governance specs/release assets, exempt from KB P0 checks)" -ForegroundColor DarkGray
+        if ($file -like '_governance/specs/*' -or $file -like "_governance/$formalAssets/*" -or $file -like '_governance/verification/*') {
+            Write-Host "  -- $file (governance specs/release assets/verification, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
 

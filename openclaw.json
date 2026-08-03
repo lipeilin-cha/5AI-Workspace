@@ -1320,7 +1320,7 @@
   "gateway": {
     "auth": {
       "mode": "token",
-      "token": "winclaw-622730422fbace027de201d9392a67e3"
+      "token": "${WINCLAW_GATEWAY_TOKEN}"
     },
     "controlUi": {
       "allowedOrigins": [

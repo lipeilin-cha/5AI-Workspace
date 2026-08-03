@@ -1,0 +1,57 @@
+{
+  "tool": "check_topology.py",
+  "version": "1.0.0",
+  "timestamp": "2026-08-03T09:29:00.832190",
+  "stage": "stage1_topology",
+  "overall_status": "FAIL",
+  "checks": [
+    {
+      "name": "core_dirs",
+      "passed": false,
+      "detail": "缺失: ['01_raw_inbox']",
+      "level": "required",
+      "fix": "mkdir 补齐缺失目录",
+      "veto": false
+    },
+    {
+      "name": "approved_subdirs",
+      "passed": false,
+      "detail": "_approved/ 缺失业务子目录: ['operation']",
+      "level": "required",
+      "fix": "补齐 _approved/ 业务子目录",
+      "veto": false
+    },
+    {
+      "name": "agents_dirs",
+      "passed": false,
+      "detail": "缺失 Agent 目录: ['bidding', 'operation']",
+      "level": "required",
+      "fix": "补齐 01_winclaw_core/agents/ 下 Agent 目录",
+      "veto": false
+    },
+    {
+      "name": "tools_scripts",
+      "passed": true,
+      "detail": "tools/ 核心脚本齐全",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "approved_readonly",
+      "passed": false,
+      "detail": "_approved/ 可写入（应为只读）",
+      "level": "required",
+      "fix": "收紧 _approved/ 权限为只读",
+      "veto": true
+    },
+    {
+      "name": "no_secrets_git",
+      "passed": true,
+      "detail": "git 检查异常（'NoneType' object has no attribute 'splitlines'），跳过",
+      "level": "degraded",
+      "fix": null,
+      "veto": false
+    }
+  ]
+}

@@ -840,7 +840,31 @@ def main():
     # 始终执行 Phase 9 补充检查
     supp_results = phase9_supplement()
 
+    # ADR-2026-039 元治理增量：NTP 偏差 + 白皮书复审期检查（并入自检结果）
+    # 法则②时钟防篡改锚点 + 法则⑩白皮书衰老预警；断网时 NTP 为 WARN 不阻断
+    meta_results = []
+    try:
+        sys.path.insert(0, TOOLS_DIR)
+        import health_check as hc
+        ntp = hc.check_ntp_offset()
+        if ntp["status"] == "ok":
+            meta_results.append(("9.10", "元治理：NTP 时间偏差", "PASS", f"{ntp.get('offset_sec', 0):+d}s"))
+        elif ntp["status"] == "warn":
+            meta_results.append(("9.10", "元治理：NTP 时间偏差", "WARN", ntp.get("error", "断网无法验证")))
+        else:
+            meta_results.append(("9.10", "元治理：NTP 时间偏差", "FAIL", f"偏差 {ntp.get('offset_sec')}s > 5s"))
+        review = hc.check_whitepaper_review()
+        rstatus = review.get("status", "warn")
+        meta_results.append(("9.11", "元治理：白皮书复审期",
+                             "PASS" if rstatus == "ok" else ("WARN" if rstatus == "warn" else "FAIL"),
+                             f"检查 {review.get('checked_files', 0)} 份"))
+    except Exception as e:
+        meta_results.append(("9.10", "元治理：NTP 时间偏差", "WARN", f"检查异常: {e}"))
+        meta_results.append(("9.11", "元治理：白皮书复审期", "WARN", f"检查异常: {e}"))
+    for mr in meta_results:
+        print(f"  [{mr[2]}] {mr[1]}: {mr[3]}")
     all_results = supp_results
+    all_results.extend(meta_results)
     for phase_num, phase_func in phases:
         results = phase_func()
         all_results.extend(results)

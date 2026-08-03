@@ -68,6 +68,13 @@ foreach ($file in $stagedFiles) {
     }
 
     # 4: frontmatter => BLOCK
+    # Root identity files (SOUL/AGENTS/IDENTITY/MEMORY/USER/TOOLS): managed by
+    # OpenClaw runtime (auto-regenerated during sessions, no frontmatter), not KB
+    # files; exempt from frontmatter checks (2026-08-02).
+    if ($fileName -in @('SOUL.md','AGENTS.md','IDENTITY.md','MEMORY.md','USER.md','TOOLS.md')) {
+        Write-Host "  -- $file (root identity file, managed by OpenClaw runtime, exempt from frontmatter check)" -ForegroundColor DarkGray
+        continue
+    }
     $content = Get-Content $fullPath -Raw -Encoding UTF8
     if ($content -match '^---\s*\n([\s\S]+?)\n---') {
         $fm = $matches[1]

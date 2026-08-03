@@ -1,0 +1,23 @@
+# Agent 域名映射表（agent_domain_map.yaml）
+# 用途：解耦"宪章定义名"与"实际目录名"
+# 宪章 v2.0 使用 bidding/operation 命名，实际目录沿用 bid/analysis（历史遗留命名）
+# check_agents.py / check_topology.py 读取本表，检查时：宪章名目录存在 OR 映射目录存在 → PASS
+# 维护规则：新增 Agent 时必须同步更新本表 + 版本号 + 登记 audit.log
+
+version: "1.0.0"
+last_updated: "2026-08-03"
+
+mappings:
+  # 宪章名: 实际目录名
+  main: "main"              # 主智能体
+  contract: "contract"      # 合同助手
+  purchase: "procurement"   # 采购助手（宪章原名 purchase）
+  bidding: "bid"            # 投标助手
+  operation: "analysis"     # 经营分析助手（宪章原名 operation）
+  system-analyst: "system-analyst"  # 系统分析师
+
+# 说明：
+# - 宪章 4.A.1 定义 6 Agent：main/contract/procurement/bidding/operation/system-analyst
+# - 实际目录：main/contract/procurement/bid/analysis/system-analyst
+# - 差异来源：历史命名（bid/analysis 早于宪章 v2.0 的 bidding/operation）
+# - 决策 ADR-2026-033：保持实际目录不变，用映射表解耦，避免破坏现有 6 助手

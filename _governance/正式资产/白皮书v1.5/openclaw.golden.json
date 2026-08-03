@@ -130,7 +130,7 @@
     "mode": "local",
     "auth": {
       "mode": "token",
-      "token": "winclaw-7bf2e9eaf2ca4071b1f2b88c8235f3ad"
+      "token": "${WINCLAW_GATEWAY_TOKEN}"
     },
     "controlUi": {
       "allowedOrigins": [

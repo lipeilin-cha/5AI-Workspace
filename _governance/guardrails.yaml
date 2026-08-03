@@ -1,0 +1,39 @@
+# _governance/guardrails.yaml — WinClaw v2.0 业务治理护栏配置
+# 对应检查宪章 8.B.3（Token 熔断器）/ 8.B.4（决策路由器）
+# 说明：OpenClaw openclaw.json 无原生熔断/路由字段，本文件为业务层治理配置，
+#       由 check_config.py 等治理脚本读取校验。修改需走 ADR（冷却期 7 天）。
+---
+version: 1.0.0
+last_updated: 2026-08-03
+owner: 总架构师
+status: active
+
+# ============================================================
+# 8.B.3 Token 熔断器（单次调用上限）
+# 宪章要求：单次 LLM 调用 Token 上限受控，防止成本/上下文失控
+# ============================================================
+token_circuit_breaker:
+  enabled: true
+  max_tokens_per_call: 8000        # 单次调用 Token 上限（对应 llm.token_limit ≤ 8000）
+  max_context_window: 256000       # 上下文窗口上限（NIM V4-Flash 1M 之下设置业务安全线）
+  daily_budget_tokens: 50000000    # 每日预算（对应自建 Qwen3.6-35B 免费池 10M/日 ×5 余量）
+  action_on_breach: "reject_call"  # 熔断动作：拒绝调用并告警（可选 reject_call / downgrade_model / log_only）
+  notify_channel: "webchat"        # 熔断告警通道
+
+# ============================================================
+# 8.B.4 决策路由器（简单任务不走 LLM）
+# 宪章要求：简单/确定性任务应走规则路由，避免无谓消耗 LLM
+# ============================================================
+decision_router:
+  enabled: true
+  simple_task_bypass: true         # 简单任务绕过 LLM（规则/缓存直接应答）
+  bypass_criteria:
+    - "关键词/正则命中（如：时间查询、汇率、简单数学）"
+    - "本地知识库已有确定性答案"
+    - "会话上下文可缓存复用"
+  routing_table:
+    simple: "rule_engine"          # 简单任务 → 规则引擎
+    medium: "qwen3.6-35b"          # 中等任务 → 自建 Qwen（免费池）
+    hard: "deepseek-v4-pro"        # 复杂/责任类 → DeepSeek V4-Pro
+    long: "nim-v4-flash"           # 超长上下文 → NIM V4-Flash (1M)
+  fallback_chain: ["qwen3.6-35b", "agnes-2.0", "nim-v4-flash"]

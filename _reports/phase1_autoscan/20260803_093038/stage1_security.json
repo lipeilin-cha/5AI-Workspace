@@ -1,0 +1,57 @@
+{
+  "tool": "security_auditor.py",
+  "version": "1.0.0",
+  "timestamp": "2026-08-03T09:30:38.054475",
+  "stage": "stage1_security",
+  "overall_status": "FAIL",
+  "checks": [
+    {
+      "name": "guard_scripts",
+      "passed": true,
+      "detail": "安全守护脚本齐全",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "golden_json",
+      "passed": true,
+      "detail": "openclaw.golden.json 存在",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "no_plaintext_secrets",
+      "passed": false,
+      "detail": "疑似明文密钥: ['\"token\": ']",
+      "level": "required",
+      "fix": "迁移密钥至 secrets/ 或环境变量",
+      "veto": true
+    },
+    {
+      "name": "sandbox_mode",
+      "passed": true,
+      "detail": "sandbox.mode = 'all'",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "watch_config_selfheal",
+      "passed": true,
+      "detail": "watch_config.py 语法正常",
+      "level": "required",
+      "fix": "修复 watch_config.py",
+      "veto": false
+    },
+    {
+      "name": "injection_scanner",
+      "passed": true,
+      "detail": "injection_scanner.py 可用",
+      "level": "required",
+      "fix": "修复 injection_scanner.py",
+      "veto": false
+    }
+  ]
+}

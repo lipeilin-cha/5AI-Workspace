@@ -1,0 +1,26 @@
+{
+  "tool": "chaos_runner.py",
+  "version": "1.0.0",
+  "timestamp": "2026-08-03T15:29:29.121084",
+  "stage": "stage2_chaos",
+  "overall_status": "PASS",
+  "level_requested": "L3",
+  "sandbox": true,
+  "summary": {
+    "PASS": 1
+  },
+  "scenarios": [
+    {
+      "status": "PASS",
+      "detail": "NTP 同步状态正常",
+      "scenario": "time_tamper",
+      "level": "L3",
+      "name": "时间篡改",
+      "verify": "NTP 重新同步",
+      "expect": "恢复正确时间",
+      "fail_consequence": "不阻塞，需记录",
+      "fix_command": "w32tm /resync",
+      "doc_ref": "宪章 1.B.7"
+    }
+  ]
+}

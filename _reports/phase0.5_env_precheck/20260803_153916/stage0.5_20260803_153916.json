@@ -1,0 +1,53 @@
+﻿{
+    "tool":  "env_precheck.py",
+    "version":  "1.0.0",
+    "timestamp":  "2026-08-03T15:39:25.459564",
+    "overall_status":  "DEGRADED",
+    "network_status":  "offline",
+    "ntp_source":  "local_cmos",
+    "api_key_status":  "ok",
+    "checks":  [
+                   {
+                       "name":  "python_version",
+                       "passed":  true,
+                       "detail":  "3.12.12 (sys.executable=C:\\WinClaw_Vault\\.venv\\Scripts\\python.exe)",
+                       "level":  "required",
+                       "fix_command":  null
+                   },
+                   {
+                       "name":  "pip_integrity",
+                       "passed":  true,
+                       "detail":  "No broken requirements found.",
+                       "level":  "required",
+                       "fix_command":  null
+                   },
+                   {
+                       "name":  "env_file",
+                       "passed":  true,
+                       "detail":  "已加载 5 个变量",
+                       "level":  "required",
+                       "fix_command":  null
+                   },
+                   {
+                       "name":  "workspace",
+                       "passed":  true,
+                       "detail":  "C:\\WinClaw_Vault 存在且可读写",
+                       "level":  "required",
+                       "fix_command":  null
+                   },
+                   {
+                       "name":  "gateway",
+                       "passed":  true,
+                       "detail":  "Gateway 端口 14918 可达; node.exe 进程: 不在",
+                       "level":  "required",
+                       "fix_command":  null
+                   },
+                   {
+                       "name":  "network",
+                       "passed":  false,
+                       "detail":  "网络不可达 → 脱网降级：ntp_source=local_cmos, api_key_status=deferred",
+                       "level":  "degraded",
+                       "fix_command":  null
+                   }
+               ]
+}
