@@ -35,13 +35,13 @@ change_log:
 # === 关系层 ===
 relates:
   - type: "relates_to"
-    target: "[[tpl_adr]]"
+    target: "`[[tpl_adr]]`"
   - type: "relates_to"
-    target: "[[tpl_rule]]"
+    target: "`[[tpl_rule]]`"
   - type: "relates_to"
-    target: "[[tpl_entity]]"
+    target: "`[[tpl_entity]]`"
   - type: "relates_to"
-    target: "[[tpl_case]]"
+    target: "`[[tpl_case]]`"
 
 # === 元数据 ===
 owner: 主智能体

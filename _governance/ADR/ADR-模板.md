@@ -11,13 +11,13 @@ review_cycle: 半年度
 # === 关系层 ===
 relates:
 - type: "relates_to"
-  target: "[[tpl_adr]]"
+  target: "`[[tpl_adr]]`"
 - type: "relates_to"
-  target: "[[tpl_rule]]"
+  target: "`[[tpl_rule]]`"
 - type: "relates_to"
-  target: "[[tpl_entity]]"
+  target: "`[[tpl_entity]]`"
 - type: "relates_to"
-  target: "[[tpl_case]]"
+  target: "`[[tpl_case]]`"
 
 # === 元数据 ===
 owner: 系统管理员
@@ -70,9 +70,9 @@ created: '2026-07-29'
 
 ## 相关规则
 
-- [[rule-xxx]]
-- [[entity-xxx]]
-- [[case-xxx]]
+- `[[rule-xxx]]`
+- `[[entity-xxx]]`
+- `[[case-xxx]]`
 
 ## 批准
 
