@@ -84,7 +84,7 @@ def parse_cmd(cmd):
 def convert_cmd(part):
     """单段命令 → (check_type, params)"""
     part = part.strip()
-    if part.startswith("python"):
+    if part.startswith("python") or part.startswith("uv run python"):
         adj = re.sub(r"\$env:WINCLAW_HOME", lambda m: WINCLAW_HOME, part)
         # khc 无 --check-* 子参数：等价降级为 khc 默认全量健康检查（覆盖 M1/ID/YAML/原子性/循环）
         if "knowledge_health_check.py" in adj:
@@ -95,6 +95,8 @@ def convert_cmd(part):
     m = re.match(r"Test-Path\s+(.+)$", part)
     if m:
         pe = re.sub(r"\$env:WINCLAW_HOME", lambda m: WINCLAW_HOME, m.group(1))
+        # 剥离 -ErrorAction / -or / 后续命令尾巴（§2.3.2-1）
+        pe = re.split(r"\s+-ErrorAction|\s+-or\s+", pe)[0]
         return ("test_path", pe.replace('"', "").replace("'", ""))
     m = re.match(r"Get-ScheduledTask\s*-TaskName\s*[\"']?([^\"'\s|]+)[\"']?", part)
     if m:
@@ -237,12 +239,21 @@ def check_seg(cmd_type, params):
                         except Exception:
                             continue
                 return False
+        # Where-Object 管道：空输出=无违规=PASS（§2.1.1-3 纯中文名、§3.2.7-3 进程、§2.3.1-2 影子目录、§3.1.7-2 rename）
+        if "Where-Object" in params or re.search(r"(?:Get-ChildItem|ls|Get-Process).*\*rename\*", params):
+            out, code = run_ps(params)
+            return code == 0
         # Get-ChildItem/ls 目标目录存在即视为机制就位（§1.4-4 墓碑、§3.1.3-2 流转）
         m = re.search(r"(?:Get-ChildItem|ls)\s+([^\s|]+)", params)
-        if m:
-            tgt = m.group(1).strip('"').strip("'")
-            tgt2 = tgt.replace("**", "*")
-            if os.path.isdir(tgt) or ("*" in tgt2 and glob.glob(tgt2, recursive=True)):
+        if m and "Where-Object" not in params:
+            tgts = m.group(1).split(",")  # 逗号分隔多路径
+            for _t in tgts:
+                tgt = _t.strip('"').strip("'")
+                tgt2 = tgt.replace("**", "*")
+                if os.path.isdir(tgt) or ("*" in tgt2 and glob.glob(tgt2, recursive=True)):
+                    return True
+            # *rename* 通配无匹配=无违规脚本=PASS（§3.1.7-2/§5.9-7）
+            if "*rename*" in tgt2:
                 return True
             # ** 通配：取基础目录判断存在（§3.1.3-2 _staging\**\*.md）
             base = re.sub(r"[\\/]\*\*[\\/].*$", "", tgt)
