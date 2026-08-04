@@ -436,8 +436,22 @@ def main():
     md.append("")
     md.append("---")
     md.append("*本报告由 final_verify.py v2.2 自动生成，随附 JSON 同源数据。*")
+    # 2026-08-04: 自动生成报告也需 frontmatter（P0 门禁 S2.1.1-1），
+    # 避免每次提交触发 BLOCK（报告本身是机器产物，无人工编辑内容）
+    fm = [
+        "---",
+        "doc_id: VERIFY-WHITEPAPER-FINAL",
+        "title: 白皮书 v1.5 全量验证报告（FINAL）",
+        f"status: active",
+        "owner: WinClaw 主智能体",
+        f"last_updated: {datetime.now().strftime('%Y-%m-%d')}",
+        "type: verification-report",
+        "domain: governance",
+        "---",
+        "",
+    ]
     with open(MD_OUT, "w", encoding="utf-8") as f:
-        f.write("\n".join(md) + "\n")
+        f.write("\n".join(fm + md) + "\n")
     print(f"\n[OUT] {MD_OUT}")
 
     j = {

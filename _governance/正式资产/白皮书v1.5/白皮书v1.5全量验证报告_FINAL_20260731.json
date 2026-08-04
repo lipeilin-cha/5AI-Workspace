@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated": "2026-08-04T11:07:58.862749",
+    "generated": "2026-08-04T13:25:50.691499",
     "engine": "final_verify.py v2.2",
     "scope": "卷零~卷七 全量原子化条款",
     "total_items": 407
   },
   "summary": {
-    "pass": 374,
-    "fail": 0,
-    "partial": 33,
+    "pass": 377,
+    "fail": 1,
+    "partial": 29,
     "total": 407,
-    "pass_rate": 91.89,
+    "pass_rate": 92.63,
     "verdict": "HEALTHY"
   },
   "by_volume": [
@@ -25,26 +25,26 @@
     {
       "volume": "卷一",
       "total": 32,
-      "pass": 31,
+      "pass": 32,
       "fail": 0,
-      "partial": 1,
-      "pass_rate": 96.88
+      "partial": 0,
+      "pass_rate": 100.0
     },
     {
       "volume": "卷二",
       "total": 66,
-      "pass": 63,
+      "pass": 66,
       "fail": 0,
-      "partial": 3,
-      "pass_rate": 95.45
+      "partial": 0,
+      "pass_rate": 100.0
     },
     {
       "volume": "卷三",
       "total": 102,
-      "pass": 101,
-      "fail": 0,
+      "pass": 100,
+      "fail": 1,
       "partial": 1,
-      "pass_rate": 99.02
+      "pass_rate": 98.04
     },
     {
       "volume": "卷四",
@@ -79,7 +79,14 @@
       "pass_rate": 100.0
     }
   ],
-  "fail_items": [],
+  "fail_items": [
+    {
+      "volume": "卷三",
+      "item_id": "§3.2.1-1",
+      "desc": "`openclaw.json` 中 `gateway.mode = \"local\"` 端口 14918",
+      "cmd": "`Select-String '\"mode\"' $env:APPDATA\\winclaw\\.openclaw\\openclaw.json`"
+    }
+  ],
   "partial_items": [
     {
       "volume": "卷零",
@@ -187,29 +194,9 @@
       "desc": "**15**"
     },
     {
-      "volume": "卷一",
-      "item_id": "§1.3-2",
-      "desc": "Information 层文件需经人工审核方可晋升"
-    },
-    {
-      "volume": "卷二",
-      "item_id": "§2.3.2-2",
-      "desc": "持续天数 ≥ 7 天方可自动切换"
-    },
-    {
-      "volume": "卷二",
-      "item_id": "§2.3.2-3",
-      "desc": "响应时间差异 < 20% 方可切换"
-    },
-    {
-      "volume": "卷二",
-      "item_id": "§2.3.2-4",
-      "desc": "零安全事件方可切换"
-    },
-    {
       "volume": "卷三",
-      "item_id": "§3.5.1-1",
-      "desc": "会话记忆（对话上下文）存在"
+      "item_id": "§3.2.2-1",
+      "desc": "文件系统访问受限（`tools.fs.workspaceOnly`）"
     },
     {
       "volume": "卷六",
