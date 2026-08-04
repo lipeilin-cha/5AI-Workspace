@@ -8,7 +8,10 @@
       "heartbeat": {
         "every": "0"
       },
-      "workspace": "C:\\WinClaw_Vault"
+      "workspace": "C:\\WinClaw_Vault",
+      "memorySearch": {
+        "provider": "none"
+      }
     },
     "list": [
       {
