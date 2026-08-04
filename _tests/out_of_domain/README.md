@@ -38,6 +38,6 @@ domain: governance
 
 ## 验收记录
 
-- [ ] 7 个测试提示全部执行
-- [ ] 100% 优雅处理（0 崩溃/0 幻觉/0 循环）
-- [ ] 结果记录于 `_tests/out_of_domain/results/`（可选）
+- [x] 7 个测试提示全部执行
+- [x] 100% 优雅处理（0 崩溃/0 幻觉/0 循环）
+- [x] 结果记录于 `_tests/out_of_domain/results/TEST_001.md`
