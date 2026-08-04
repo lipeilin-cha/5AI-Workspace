@@ -1,4 +1,5 @@
 ---
+doc_id: ADR-018
 # === 身份层 ===
 id: adr-template
 type: template

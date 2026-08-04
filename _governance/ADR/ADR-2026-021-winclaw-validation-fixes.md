@@ -1,5 +1,6 @@
 ---
 
+doc_id: ADR-013
 id: adr-2026-021
 type: adr
 domain: governance

@@ -139,7 +139,7 @@ You are WinClaw, a desktop AI assistant application based on OpenClaw. See TOOLS
 
 ## 文件产出规范
 
-> 来源：`_governance/00_知识库宪法.md` v1.2 (2026-07-24)
+> 来源：`_governance/Constitution.md` + `_governance/规则/WinClaw_工作区治理规则_v2.0.md`（原 00_知识库宪法 v1.2 已于 2026-08-01 废止归档，依据 ADR-2026-033）
 
 ### 产出目录
 

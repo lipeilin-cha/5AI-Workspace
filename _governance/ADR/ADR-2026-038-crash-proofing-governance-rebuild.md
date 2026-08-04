@@ -1,4 +1,5 @@
 ---
+doc_id: ADR-016
 id: ADR-2026-038-crash-proofing-governance-rebuild
 type: adr
 domain: governance

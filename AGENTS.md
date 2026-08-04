@@ -75,7 +75,7 @@ C:\WinClaw_Vault/
 
 | 情况 | 查阅章节 | 路径 |
 |------|---------|------|
-| 系统故障/异常 | _governance/00_知识库宪法.md | `_governance/00_知识库宪法.md` |
+| 系统故障/异常 | _governance/Constitution.md | `_governance/Constitution.md` |
 | 配置被清洗 | _governance/Constitution.md 第八章 | 同上 |
 | 不确定任务路由 | _governance/ADR/ | `_governance/ADR/` |
 | 合同审核卡住 | 合同助手 AGENTS.md | `01_winclaw_core/agents/contract/AGENTS.md` |
@@ -175,6 +175,7 @@ uv run python C:\WinClaw_Vault\tools\fix_correct.py
 4. **脚本修复配置类文件后重启前**：先 validate，预判 Doctor/sanitize 是否会在启动时改写配置
 5. **Gateway 启动失败时**：先读错误信息判断是否版本兼容性问题（字段名不符），不盲目反复恢复备份
 6. **版本升级/重装后**：用 config.schema.lookup 核对 schema 变化，同步更新本文件中的基线字段名（当前版本：tools.exec 同时接受 mode/security）
+7. **受保护字段锁定（2026-08-04 老板指令）**：`tools.exec.security`、`tools.exec.ask`、`gateway.bind` 三个字段为 Doctor/观察器强制管理的受保护路径，**软件更新前任何情况下不允许调整**（AI 直改、config.patch、脚本修复均会被观察器 size-drop 检测回滚）；保持运行时现状 `security=full`/`ask=off`/`bind` 不配置，golden 与运行时严格一致
 
 ### Ghost Agent 清理
 
@@ -302,7 +303,7 @@ uv run python C:\WinClaw_Vault\tools\fix_correct.py
 
 ## 文件存放与命名规范
 
-> **唯一真理源**：`_governance/规则/WinClaw_工作区治理规则_v2.0.md`（2026-08-01 颁布，替代旧分散规则）。
+> **唯一真理源**：`_governance/规则/WinClaw_工作区治理规则_v2.15.md`（2026-08-01 颁布，替代旧分散规则）。
 > 包含：7 层目录架构、四列权限矩阵（22 区）、三步归属判定法、文档/代码命名规范、六条红线、生命周期管理。
 > 产前必查 §二~§六 确定目标目录。
 
@@ -318,7 +319,7 @@ uv run python C:\WinClaw_Vault\tools\fix_correct.py
 
 ## 文档输出规则（硬性，2026-07-31 强化）
 
-> **以 SOUL.md 为准**：所有输出默认 Markdown 文本格式（.md 文件），并按 `_governance/规则/WinClaw_工作区治理规则_v2.0.md` 归档。**仅在老板明确提出需要 Word/Excel/PDF/PPT 等格式时**，才执行格式转换（win_document_convert / create）。
+> **以 SOUL.md 为准**：所有输出默认 Markdown 文本格式（.md 文件），并按 `_governance/规则/WinClaw_工作区治理规则_v2.15.md` 归档。**仅在老板明确提出需要 Word/Excel/PDF/PPT 等格式时**，才执行格式转换（win_document_convert / create）。
 > **优先级：本规则 > winclaw-office 自动生成契约**。2026-07-31 教训：主智能体在复盘类回复中默认生成 docx 被老板纠正；已记 MEMORY.md「用户偏好」+ USER.md「工作习惯」。
 
 ## Skill 安全基线（强制执行）

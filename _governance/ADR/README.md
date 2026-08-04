@@ -1,5 +1,6 @@
 ---
 
+doc_id: ADR-019
 id: README-md
 type: 架构规范
 domain: 通用

@@ -1,3 +1,12 @@
+---
+doc_id: GOV-010
+type: rule
+title: 知识流转SOP
+domain: governance
+status: active
+created: 2026-08-04
+trust_level: L2
+---
 # 知识流转 SOP v1.2
 
 > id: flow-sop

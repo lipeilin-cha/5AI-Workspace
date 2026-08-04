@@ -1,10 +1,13 @@
 ---
 
+doc_id: AGENT-001
 title: WinClaw 投标代理模块
 category: CoreAgents
 status: active
 created: 2026-07-31
 updated: 2026-07-31
+type: agent-readme
+domain: bidding
 compliance: verified
 ---
 trust_level: L2

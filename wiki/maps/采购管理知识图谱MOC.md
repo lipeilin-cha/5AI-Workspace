@@ -1,4 +1,5 @@
 ---
+doc_id: WIKI-004
 type: moc
 domain: procurement
 trust_level: L1

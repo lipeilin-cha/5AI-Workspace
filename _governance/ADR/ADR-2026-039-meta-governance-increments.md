@@ -1,4 +1,5 @@
 ---
+doc_id: ADR-017
 id: ADR-2026-039-meta-governance-increments
 type: adr
 domain: governance

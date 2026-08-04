@@ -1,5 +1,6 @@
 ---
 
+doc_id: ADR-015
 id: ADR-2026-032-winclaw-startup-failure-root-cause
 type: adr
 domain: governance

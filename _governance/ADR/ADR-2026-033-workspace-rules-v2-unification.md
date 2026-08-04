@@ -1,8 +1,18 @@
+---
+doc_id: ADR-030
+type: adr
+title: 工作区治理规则v2.0大一统
+domain: governance
+status: accepted
+created: 2026-08-01
+trust_level: L2
+---
 # ADR-2026-033-workspace-rules-v2-unification
 
 | 字段 | 值 |
 |:---|:---|
 | **ADR ID** | ADR-2026-033 |
+| **doc_id** | ADR-030 |
 | **标题** | 工作区治理规则大一统：颁布 WinClaw 工作区治理规则 v2.0 |
 | **日期** | 2026-08-01 |
 | **状态** | accepted |

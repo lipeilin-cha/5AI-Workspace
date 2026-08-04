@@ -1,5 +1,6 @@
-﻿---
+---
 id: ADR-2026-023-cross-domain-references
+doc_id: ADR-021
 type: adr
 domain: governance
 status: active

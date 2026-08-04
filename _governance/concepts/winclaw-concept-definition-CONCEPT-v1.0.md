@@ -1,3 +1,11 @@
+---
+type: governance
+title: 概念定义
+domain: governance
+status: active
+created: 2026-08-04
+tags: [intentional-island]
+---
 ﻿---
 id: winclaw-concept-definition
 type: concept

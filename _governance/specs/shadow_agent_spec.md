@@ -1,8 +1,10 @@
 ---
 
+doc_id: SPEC-001
 type: spec
 domain: governance
----
+tags: [intentional-island]
+------
 trust_level: L2
 # Shadow Agent 影子智能体 · 占位规范（文档化占位）
 

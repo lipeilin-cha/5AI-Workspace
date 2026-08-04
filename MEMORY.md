@@ -79,5 +79,6 @@ last_updated: 2026-07-31
 ## 关键决策
 
 > [2026-07-31] ⚠️ P0 网关崩溃：阶段 E（final_verify.py 修复）后重启 → Doctor/sanitize 注入 `tools.exec.security`，旧版校验器只认 `mode` → 启动失败 → 重装 OpenClaw 2026.7.1-2 (0790d9f) 恢复。**铁律**：改配置前必查 config.schema.lookup；五步铁律（备份→编辑→validate→golden→重启+复验守护）不可跳；重启后确认 Gateway+守护进程在线；升级/重装后核对 schema 变化。详见 memory/2026-07-31.md 与 .learnings/LEARNINGS.md LRN-20260731-001。
+> [2026-08-04] 老板指令：`tools.exec.security`/`tools.exec.ask`/`gateway.bind` 为受保护字段（Doctor/观察器强制管理，直改会被 size-drop 检测回滚），软件更新前任何情况下不允许调整；保持 full/off/无 bind 现状，golden 与运行时严格一致。详见 AGENTS.md 铁律第7条。
 > [2026-07-31] 新增 ADR-2026-032：WinClaw 重装打不开根因与铁律（长路径+仅为我安装+最小配置启动，禁止外部脚本写 openclaw.json；adr_gate 检查项由 allowedPaths/deniedPaths/sandbox 改为 tools.profile==full）。详见 `_governance/ADR/ADR-2026-032-winclaw-startup-failure-root-cause.md`
 > [2026-07-19] Auto-compressed: 3.1KB -> 2.4KB. Full history: MEMORY.md.bak

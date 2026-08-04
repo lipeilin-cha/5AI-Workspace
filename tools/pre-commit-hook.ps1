@@ -88,6 +88,12 @@ foreach ($file in $stagedFiles) {
         Write-Host "  -- $file (whitepaper managed zone, exempt from frontmatter check)" -ForegroundColor DarkGray
         continue
     }
+    # 根 README.md：根目录豁免清单 21 项之“根说明”，与 SOUL/AGENTS 等身份文件一致，豁免 frontmatter 检查
+    # （2026-08-04 补充：root README is navigation entry, not KB file）
+    if ($fileName -eq 'README.md' -and $file -notlike '*/*') {
+        Write-Host "  -- $file (root README, exempt from frontmatter check)" -ForegroundColor DarkGray
+        continue
+    }
     if ($fileName -in @('SOUL.md','AGENTS.md','IDENTITY.md','MEMORY.md','USER.md','TOOLS.md')) {
         Write-Host "  -- $file (root identity file, managed by OpenClaw runtime, exempt from frontmatter check)" -ForegroundColor DarkGray
         continue

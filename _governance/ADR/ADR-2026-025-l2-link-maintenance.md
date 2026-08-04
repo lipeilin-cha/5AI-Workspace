@@ -1,5 +1,6 @@
-﻿---
+---
 id: ADR-2026-025
+doc_id: ADR-023
 type: adr
 domain: governance
 status: active

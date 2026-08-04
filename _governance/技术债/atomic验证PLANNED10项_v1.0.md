@@ -1,3 +1,12 @@
+---
+doc_id: GOV-TECHDEBT-001
+type: techdebt
+title: atomic验证PLANNED10项
+domain: governance
+status: active
+created: 2026-08-01
+trust_level: L2
+---
 # atomic 白皮书落地验证技术债清单（PLANNED 10 项）
 
 > 登记日期：2026-08-01 | 来源：《atomic白皮书落地验证报告_v2.0》§四 | 归属：v1.6 演进目标

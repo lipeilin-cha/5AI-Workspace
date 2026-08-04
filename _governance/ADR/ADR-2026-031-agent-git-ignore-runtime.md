@@ -1,5 +1,6 @@
-﻿---
+---
 id: ADR-2026-031
+doc_id: ADR-029
 type: adr
 domain: governance
 status: active

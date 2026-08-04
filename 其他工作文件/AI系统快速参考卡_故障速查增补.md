@@ -1,5 +1,6 @@
 ---
 
+doc_id: WORK-001
 id: document-ops-quickref-troubleshooting-20260731
 type: document
 domain: ops

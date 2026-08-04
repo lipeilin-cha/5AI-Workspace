@@ -1,5 +1,6 @@
 ---
 
+doc_id: GOV-007
 id: constitution-amendment-governance-aesthetics
 type: adr
 domain: governance

@@ -1,5 +1,6 @@
-﻿---
+---
 id: ADR-2026-024
+doc_id: ADR-022
 type: adr
 domain: architecture
 status: active

@@ -1,4 +1,5 @@
 ---
+doc_id: WIKI-002
 type: moc
 domain: bidding
 trust_level: L1

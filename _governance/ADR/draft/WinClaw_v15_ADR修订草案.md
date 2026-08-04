@@ -1,3 +1,12 @@
+---
+doc_id: ADR-DRAFT-001
+type: adr-draft
+title: 白皮书v1.7修订候选清单（ADR草案）
+domain: governance
+status: draft
+created: 2026-08-04
+trust_level: L2
+---
 # WinClaw 白皮书 v1.7 修订候选清单（ADR 草案）
 
 > 本文档由 `WinClaw_v15_Final.ps1` 自动生成的「白皮书修订候选清单」整理而成，
