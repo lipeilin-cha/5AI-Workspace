@@ -209,6 +209,16 @@ function Invoke-ComplianceChecks {
             Write-Host "  -- $file (ADR spec file, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
+        # _governance/Constitution.md exemption (2026-08-04): governance core file,
+        # filename 'Constitution.md' is historical fact (TYPE_001 rename would break refs);
+        # frontmatter checks still apply via Test-FrontmatterIntegrity below.
+        if ($file -eq '_governance/Constitution.md') {
+            Write-Host "  -- $file (governance core file, exempt from KB P0 naming)" -ForegroundColor DarkGray
+            $fullPath = Join-Path $VaultRoot $file
+            $fmRes = Test-FrontmatterIntegrity -FilePath $fullPath
+            if (-not $fmRes) { $overallResult = $false; $p0BlockErrors += "${file}: frontmatter incomplete" }
+            continue
+        }
         # _approved/: approved release assets (whitepaper volumes, verified reports),
         # historical CJK filenames are intentional; exempt from KB P0 naming checks.
         if ($file -like '_approved/*') {
