@@ -60,6 +60,19 @@ def validate_golden():
 
 def restore_config(logger):
     """执行配置恢复（通过 restore_golden.py）"""
+    # PIR 措施 A：写入前快照检查 — 若当前配置与 golden 已一致，跳过恢复
+    # （正常操作如主智能体原子写配置，不应被守护进程覆盖）
+    try:
+        if os.path.exists(GOLDEN_FILE) and os.path.exists(TARGET_PATH):
+            with open(GOLDEN_FILE, "r", encoding="utf-8") as gf, open(TARGET_PATH, "r", encoding="utf-8") as tf:
+                golden_content = gf.read()
+                target_content = tf.read()
+            if golden_content == target_content:
+                logger.info("配置已与 golden 一致，跳过恢复（措施 A 快照检查）")
+                return True
+    except Exception as e:
+        logger.warning(f"措施 A 快照检查异常（继续恢复流程）: {e}")
+
     logger.warning("检测到配置变更，准备恢复...")
 
     # ADR-038: 先校验 golden 合法性
@@ -69,21 +82,59 @@ def restore_config(logger):
         return False
 
     logger.info("Golden 自检通过，执行恢复...")
+    # PIR 措施 B：封顶指数退避重试（WinError 33 文件锁不静默降级）
+    # 等待 = min(0.1 * 2^i, 30s)，最多 30 次，总时长约 5 分钟
+    import random
+    MAX_RETRY = 30
+    WAIT_BASE = 0.1
+    MAX_WAIT = 30.0
+
+    for attempt in range(MAX_RETRY):
+        try:
+            result = subprocess.run(
+                [sys.executable, RESTORE_SCRIPT, "--force"],
+                capture_output=True, text=True, timeout=30
+            )
+            output = (result.stdout + result.stderr).strip()
+            if result.returncode == 0 and "OK" in output:
+                logger.info(f"恢复成功: {output}")
+                return True
+            else:
+                # 非锁类失败：记错误并重试（可能 golden 短暂不一致）
+                wait_time = min(WAIT_BASE * (2 ** attempt), MAX_WAIT) + random.uniform(0, 0.5)
+                logger.error(f"恢复失败 (rc={result.returncode}): {output}，第 {attempt + 1}/{MAX_RETRY} 次重试，等待 {wait_time:.1f}s")
+                time.sleep(wait_time)
+        except PermissionError as e:
+            if "WinError 33" in str(e) or "另一个程序正在使用此文件" in str(e):
+                wait_time = min(WAIT_BASE * (2 ** attempt), MAX_WAIT) + random.uniform(0, 0.5)
+                logger.warning(f"文件被锁定（WinError 33），第 {attempt + 1}/{MAX_RETRY} 次重试，等待 {wait_time:.1f}s")
+                time.sleep(wait_time)
+                continue
+            else:
+                logger.error(f"权限异常: {e}")
+                time.sleep(2)
+        except Exception as e:
+            logger.error(f"恢复异常: {e}，第 {attempt + 1}/{MAX_RETRY} 次重试")
+            wait_time = min(WAIT_BASE * (2 ** attempt), MAX_WAIT)
+            time.sleep(wait_time)
+
+    # 30 次仍失败 → 紧急人工干预（非 0 退出，让计划任务感知失败）
+    logger.critical("连续 30 次无法恢复配置，进入紧急人工干预模式！")
+    _send_alert(logger)
+    return False
+
+
+def _send_alert(logger):
+    """紧急告警：写 audit.log + 尝试推送通知（无通知渠道则日志兜底）"""
     try:
-        result = subprocess.run(
-            [sys.executable, RESTORE_SCRIPT, "--force"],
-            capture_output=True, text=True, timeout=30
-        )
-        output = (result.stdout + result.stderr).strip()
-        if result.returncode == 0 and "OK" in output:
-            logger.info(f"恢复成功: {output}")
-            return True
-        else:
-            logger.error(f"恢复失败 (rc={result.returncode}): {output}")
-            return False
+        audit = os.path.join(WINCLAW_HOME, "cross_index", "audit.log")
+        os.makedirs(os.path.dirname(audit), exist_ok=True)
+        ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        with open(audit, "a", encoding="utf-8") as f:
+            f.write(f"{ts} [CRITICAL] watch_config: 连续 30 次恢复失败，需人工干预 (PIR-20260804-01 措施 B)\n")
+        logger.critical("已写入 audit.log，等待人工干预。")
     except Exception as e:
-        logger.error(f"恢复异常: {e}")
-        return False
+        logger.critical(f"告警写入失败: {e}")
 
 def main():
     logger = setup_logging()
@@ -131,13 +182,8 @@ def main():
                 else:
                     consecutive_failures += 1
                     logger.error(f"恢复失败（连续 {consecutive_failures} 次）")
-                    # 3 次连续失败后降级为告警模式（不再反复尝试）
-                    if consecutive_failures >= 3:
-                        logger.critical("连续 3 次恢复失败，进入降级告警模式（不再自动恢复）。"
-                                       "请人工检查 Golden 和当前配置状态。")
-                        # 退出监控（由外部健康检查或其他机制重新拉起）
-                        break
-
+                    # PIR 措施 B：不再 3 次后降级退出；由 restore_config 内部指数退避重试
+                    # 30 次仍失败会在 restore_config 内写 audit.log 告警（非静默）
                     last_mtime = current_mtime
 
             elif last_mtime is None:
