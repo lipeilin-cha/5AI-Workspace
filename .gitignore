@@ -137,3 +137,11 @@ tools/*.bak_*
 tools/*.bak
 _备份恢复/
 
+
+# --- 12. 运行时状态与配置（2026-08-05 敏感配置解除跟踪）---
+.openclaw/
+_governance/config/*.json
+_备份恢复/chaos_backups/
+
+_reports/
+
