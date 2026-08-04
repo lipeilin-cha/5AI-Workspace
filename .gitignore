@@ -116,3 +116,15 @@ _governance/verification/baseline_current_*.txt
 wiki/maps/*.md
 # 配置备份 json（含 apiKey/token 等敏感信息，严禁入库）
 _备份恢复/*.json
+# --- 9. 本地回滚快照（不入库，2026-08-04 v2.15 治理裁定）---
+# 备份快照仅本地回滚用，入库会污染仓库且可能含敏感信息
+_备份恢复/
+_backup/
+
+
+# --- 10. 白皮书管理区运行时/敏感文件（2026-08-04）---
+_governance/白皮书管理/v1.5_已封版/openclaw.golden.json*
+_governance/白皮书管理/**/*.docx
+_governance/白皮书管理/**/*.json
+_governance/白皮书管理/**/*.bak*
+
