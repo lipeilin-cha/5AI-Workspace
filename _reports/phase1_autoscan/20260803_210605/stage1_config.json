@@ -1,0 +1,73 @@
+{
+  "tool": "check_config.py",
+  "version": "1.0.0",
+  "timestamp": "2026-08-03T21:06:05.837089",
+  "stage": "stage1_config",
+  "overall_status": "PASS",
+  "checks": [
+    {
+      "name": "no_plaintext_secrets",
+      "passed": true,
+      "detail": "无明文密钥",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "secrets_migrated",
+      "passed": true,
+      "detail": ".env 存在 + SecretRef 引用（官方推荐方式）",
+      "level": "degraded",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "sandbox_mode",
+      "passed": true,
+      "detail": "sandbox.mode = 'all'",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "agent_exec_policy",
+      "passed": true,
+      "detail": "业务 Agent 执行权限合规",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "gateway_bind",
+      "passed": true,
+      "detail": "bind = 'loopback'",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "llm_timeout",
+      "passed": true,
+      "detail": "timeout=None retries=None token_limit=None",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "token_circuit",
+      "passed": true,
+      "detail": "guardrails: token_circuit_breaker enabled, max_tokens_per_call=8000        # 单次调用 Token 上限（对应 llm.token_limit ≤ 8000）",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "decision_router",
+      "passed": true,
+      "detail": "guardrails: decision_router enabled, simple_task_bypass=true         # 简单任务绕过 LLM（规则/缓存直接应答）",
+      "level": "degraded",
+      "fix": null,
+      "veto": false
+    }
+  ]
+}

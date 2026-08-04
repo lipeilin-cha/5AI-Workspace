@@ -4,7 +4,7 @@ type: rule
 title: 五阶段采购流程SOP
 domain: procurement
 version: v1.5.0
-status: draft
+status: approved
 created: 2026-07-30
 trust_level: L2
 ---

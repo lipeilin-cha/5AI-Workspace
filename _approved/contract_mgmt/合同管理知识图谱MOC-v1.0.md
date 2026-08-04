@@ -4,7 +4,7 @@ type: contract
 title: 合同管理知识图谱MOC-v1.0
 domain: contract_mgmt
 version: v1.5.0
-status: draft
+status: approved
 created: 2026-07-30
 trust_level: L2
 ---

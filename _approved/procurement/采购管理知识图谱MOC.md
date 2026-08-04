@@ -3,7 +3,7 @@ type: concept
 id: concept-procurement-moc-20260731
 title: 采购管理知识图谱MOC
 domain: procurement
-status: draft
+status: approved
 trust: L2
 trust_level: L2
 ---

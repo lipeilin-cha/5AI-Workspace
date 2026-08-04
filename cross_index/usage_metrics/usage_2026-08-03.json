@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-08-03T21:15:35.286550",
+  "scan_time": "2026-08-03T21:20:27.001865",
   "zombie_days": 7,
   "total_tools": 26,
   "active_count": 26,
@@ -49,9 +49,9 @@
     },
     {
       "tool": "injection_scanner.py",
-      "last_activity": "2026-08-03T21:15:35.092479",
+      "last_activity": "2026-08-03T21:18:46.168001",
       "age_days": 0,
-      "evidence": "usage_metrics/calls_*.json",
+      "evidence": "C:\\WinClaw_Vault\\_metrics/reports/",
       "active": true
     },
     {
@@ -70,7 +70,7 @@
     },
     {
       "tool": "gen_hash_registry.py",
-      "last_activity": "2026-08-03T20:14:38.322362",
+      "last_activity": "2026-08-03T21:19:41.200565",
       "age_days": 0,
       "evidence": "C:\\WinClaw_Vault\\_governance/agents/rule_hash_registry.yaml",
       "active": true
@@ -119,7 +119,7 @@
     },
     {
       "tool": "audit_auditor.py",
-      "last_activity": "2026-08-03T21:06:07.896520",
+      "last_activity": "2026-08-03T21:20:26.630262",
       "age_days": 0,
       "evidence": "C:\\WinClaw_Vault\\_metrics/reports/double_verification.json",
       "active": true
@@ -140,16 +140,16 @@
     },
     {
       "tool": "link_validator_v2.py",
-      "last_activity": "2026-08-03T21:05:56.291826",
+      "last_activity": "2026-08-03T21:19:36.603351",
       "age_days": 0,
       "evidence": "C:\\WinClaw_Vault\\_metrics/reports/link_validation_v2.json",
       "active": true
     },
     {
       "tool": "task_simulator.py",
-      "last_activity": "2026-08-03T21:15:35.092479",
+      "last_activity": "2026-08-03T21:20:26.622750",
       "age_days": 0,
-      "evidence": "usage_metrics/calls_*.json",
+      "evidence": "C:\\WinClaw_Vault\\_reports/phase1_autoscan/",
       "active": true
     },
     {

@@ -4,7 +4,7 @@ type: rule
 title: 采购需求提报与AI预审工作流
 domain: procurement
 version: v1.5.0
-status: draft
+status: approved
 created: 2026-07-30
 trust_level: L2
 ---

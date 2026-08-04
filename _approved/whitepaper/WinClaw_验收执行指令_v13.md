@@ -4,7 +4,7 @@ type: concept
 title: WinClaw_验收执行指令_v13
 domain: general
 version: v1.5.0
-status: draft
+status: approved
 created: 2026-07-30
 trust_level: L2
 ---

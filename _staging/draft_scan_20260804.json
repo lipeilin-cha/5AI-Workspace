@@ -1,0 +1,3067 @@
+{
+ "total": 510,
+ "batch1": [
+  {
+   "path": "bidding\\01_基础库\\governance-glossary-20260731.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\01_基础库\\redirect.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\01_基础库\\六阶段投标流程SOP.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\01_基础库\\历史投标索引.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 13:51",
+   "age_days": 2.8
+  },
+  {
+   "path": "bidding\\01_基础库\\商机品类匹配.md",
+   "domain": "bidding",
+   "mtime": "2026-08-02 06:25",
+   "age_days": 2.1
+  },
+  {
+   "path": "bidding\\01_基础库\\投标管理工作区管理规则-v1.0.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\01_基础库\\投标能力矩阵.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\01_基础库\\投标逃生舱手册.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\01_基础库\\招标信息源清单.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\01_基础库\\资质证书_标准清单.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\01_基础库\\资质证书库.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\01_基础库\\资质证书管理.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\01_基础库\\资质证书自动预警系统.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\redirect.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\redirect_预警系统.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\中标概率评估模型.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\中标趋势预测模型.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\历史中标价格趋势模型.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\围标检测规则与案例.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\废标条款清单.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\投标决策树.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\投标决策模型.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\投标报价决策模型.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\投标风险评估模型.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\招标投标法律要点速查.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\招标文件解析-智能综合结论模板.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\招标文件解析-老板核验清单模板.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\智能标书辅助系统.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\标书交叉校验规则库.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\标书提交前全面检查清单模板.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\标书提交前合规审查引擎.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\标书编制标准.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\标书自我检查与风险防控引擎.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\标前评分与策略分析引擎.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\河北省双盲评审规则.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\竞争对手情报分析模板.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\竞争对手自动监测系统.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\02_规则库\\评标办法解析.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\03_经验库\\FAQ.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\03_经验库\\中标分析库.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\03_经验库\\中标数据分析库.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\03_经验库\\失标教训库.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\03_经验库\\废标真实案例库.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\03_经验库\\投标复盘模板.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\03_经验库\\投标常见问题与对策.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\03_经验库\\投标急救措施库.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\03_经验库\\投标案例库.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\03_经验库\\招标文件陷阱识别库.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\04_模板\\商务偏离表模板.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\04_模板\\技术方案框架模板.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\04_模板\\标书封面与目录模板.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\05_制度法规\\中华人民共和国招标投标法.md",
+   "domain": "bidding",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "bidding\\投标流程-制度法规桥接表-v1.0.md",
+   "domain": "bidding",
+   "mtime": "2026-08-02 06:25",
+   "age_days": 2.1
+  },
+  {
+   "path": "bidding\\投标管理知识图谱MOC-v1.0.md",
+   "domain": "bidding",
+   "mtime": "2026-08-02 06:25",
+   "age_days": 2.1
+  },
+  {
+   "path": "contract_mgmt\\01_基础库\\redirect.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\01_基础库\\七阶段流程SOP.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\01_基础库\\合同分类与模板映射.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\01_基础库\\合同台账字段定义.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\01_基础库\\合同编码体系.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\01_基础库\\术语与定义.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\合同审核合规审查引擎.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\合同风险评估模型.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\01-物资采购审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\02-设备采购审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\03-设备维修审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\04-零星工程维修审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\05-检测技术服务审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\06-运输服务审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\07-处置服务审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\08-劳务服务审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\09-劳务派遣审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\10-房屋土地租赁审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\11-车辆设备租赁审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\12-物业服务审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\13-技术服务审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\14-保险合同审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\15-专业服务审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\16-综合采购审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\合同法律定性对照表.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\安全生产管理协议审核标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\审核要点总览.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\致命红线清单.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\审核标准\\附件完整性检查清单.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\法规库\\公司内部管理办法.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\法规库\\合同法律风险防范手册.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\法规库\\核心法规要点.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\法规库\\法规索引.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\02_规则库\\风险矩阵.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\00_合同编制工作台.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-02 12:17",
+   "age_days": 1.9
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\01-物资采购合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\附件一-标的物清单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\附件三-任务单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\附件二-结算单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\制式版\\附件四-验收单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\示例版\\01-物资采购合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\示例版\\附件一-标的物清单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\示例版\\附件三-任务单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\示例版\\附件二-结算单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\01-物资采购合同\\示例版\\附件四-验收单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\02-设备采购合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件一-设备清单及报价（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件三-备品备件清单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件二-设备技术规格书（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件五-设备验收单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件六-培训计划与售后服务承诺书（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\制式版\\附件四-安装调试方案（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\02-设备采购合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件一-设备清单及报价（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件三-备品备件清单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件二-设备技术规格书（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件五-设备验收单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件六-培训计划与售后服务承诺书（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\02-设备采购合同\\示例版\\附件四-安装调试方案（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\03-设备维修合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件一-维修设备清单（含备件报价）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件七-巡检计划表与故障响应矩阵.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件三-维修进度计划.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件二-维修范围与技术标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件五-安全生产管理协议.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件八-维修验收单.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件六-有限空间作业方案.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\制式版\\附件四-验收标准.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\03-设备维修合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件一-维修设备清单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件七-巡检计划表与故障响应矩阵（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件三-维修进度计划（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件二-维修范围与技术标准（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件八-维修验收单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件六-有限空间作业方案（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\03-设备维修合同\\示例版\\附件四-验收标准（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\04-零星工程维修合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件一-维修工程清单及单价（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件七-有限空间作业专项方案（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件三-安全文明施工协议（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件二-技术标准与验收规范（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件五-施工任务单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件六-工程量确认单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\制式版\\附件四-工程质量保修书（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\04-零星工程维修合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件一-维修工程清单及单价（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件七-有限空间作业专项方案（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件三-安全文明施工协议（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件二-技术标准与验收规范（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件五-施工任务单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件六-工程量确认单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\04-零星工程维修合同\\示例版\\附件四-工程质量保修书（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\05-检测技术服务合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件一-检测项目清单及单价（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件三-检测报告模板（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件二-检测标准与方法（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件五-在线监测设备清单及运维要求（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\制式版\\附件四-检测报告异议处理流程（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\05-检测技术服务合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件一-检测项目清单及单价（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件三-检测报告模板（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件二-检测标准与方法（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件五-在线监测设备清单及运维要求（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\05-检测技术服务合同\\示例版\\附件四-检测报告异议处理流程（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\06-运输服务合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件一-运输范围与路线（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件三-运输交接单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件二-运输单价及费用说明（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件五-运输质量检查表（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\06-运输服务合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件一-运输范围与路线（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件三-运输交接单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件二-运输单价及费用说明（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件五-运输质量检查表（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\06-运输服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\07-处置服务合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件一-处置单价清单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件七-处置方资质清单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件三-处置物交接单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件二-技术标准与验收规范（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件五-有限空间作业方案（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件六-结算确认单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\制式版\\附件四-安全生产管理协议（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\07-处置服务合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件一-处置单价清单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件七-处置方资质清单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件三-处置物交接单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件二-技术标准与验收规范（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件五-有限空间作业方案（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件六-结算确认单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\07-处置服务合同\\示例版\\附件四-安全生产管理协议（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\08-劳务服务合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件一-甲方技术规范（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件三-工作条件与现场配合（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件二-劳务服务单价明细表（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件五-安全生产管理协议（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件六-工作成果验收单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\制式版\\附件四-特种作业人员证书清单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\08-劳务服务合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件一-甲方技术规范（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件三-工作条件与现场配合（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件二-劳务服务单价明细表（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件五-安全生产管理协议（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件六-工作成果验收单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\08-劳务服务合同\\示例版\\附件四-特种作业人员证书清单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\09-劳务派遣合同\\制式版\\09-劳务派遣合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\09-劳务派遣合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\09-劳务派遣合同\\制式版\\附件一-派遣岗位说明书（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\09-劳务派遣合同\\制式版\\附件二-派遣人员名册（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\09-劳务派遣合同\\示例版\\09-劳务派遣合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\09-劳务派遣合同\\示例版\\附件一-派遣岗位说明书（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\09-劳务派遣合同\\示例版\\附件二-派遣人员名册（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\制式版\\10-房屋土地租赁合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\制式版\\附件一-租赁物交割清单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\制式版\\附件三-产权证明文件（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\制式版\\附件二-租赁物平面图（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\示例版\\10-房屋土地租赁合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\示例版\\附件一-租赁物交割清单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\示例版\\附件三-产权证明文件（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\10-房屋土地租赁合同\\示例版\\附件二-租赁物平面图（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\11-车辆设备租赁合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\附件一-租赁物进退场签认单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\附件三-安全生产管理协议（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\附件二-租赁物台班确认单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\附表一-租赁物丢失损坏赔偿标准（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\制式版\\附表二-租赁物维修标准（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\11-车辆设备租赁合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\附件一-租赁物进退场签认单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\附件三-安全生产管理协议（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\附件二-租赁物台班确认单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\附表一-租赁物丢失损坏赔偿标准（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\11-车辆设备租赁合同\\示例版\\附表二-租赁物维修标准（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\12-物业服务合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\附件一-物业服务标准及质量要求（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\附件三-服务质量考核评分表（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\附件二-食堂餐饮服务细则（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\制式版\\附件四-安全及保险要求（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\示例版\\12-物业服务合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\示例版\\附件一-物业服务标准及质量要求（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\示例版\\附件三-服务质量考核评分表（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\示例版\\附件二-食堂餐饮服务细则（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\12-物业服务合同\\示例版\\附件四-安全及保险要求（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\13-技术服务合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\附件一-服务水平协议SLA（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\附件三-验收标准及流程（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\附件二-技术需求说明书（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\制式版\\附件四-知识产权及数据安全条款（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\示例版\\13-技术服务合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\示例版\\附件一-服务水平协议SLA（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\示例版\\附件三-验收标准及流程（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\示例版\\附件二-技术需求说明书（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\13-技术服务合同\\示例版\\附件四-知识产权及数据安全条款（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\14-保险合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\附件一-保险条款（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\附件三-投保单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\附件二-保险单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\制式版\\附件四-特别约定事项（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\示例版\\14-保险合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\示例版\\附件一-保险条款（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\示例版\\附件三-投保单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\示例版\\附件二-保险单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\14-保险合同\\示例版\\附件四-特别约定事项（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\15-专业服务合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\附件一-服务范围与需求说明书（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\附件三-服务进度与付款计划表（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\附件二-项目团队配置表（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\附件五-授权委托书（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\制式版\\附件四-履约评价表（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\15-专业服务合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\附件一-服务范围与需求说明书（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\附件三-服务进度与付款计划表（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\附件二-项目团队配置表（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\附件五-授权委托书（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\15-专业服务合同\\示例版\\附件四-履约评价表（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\16-综合采购框架合同（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\合同使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\综合采购框架合同（阶段四修改）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\附件一-标的物清单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\附件三-任务单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\附件二-结算单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\制式版\\附件四-验收单（制式版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\示例版\\16-综合采购框架合同（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\示例版\\附件一-标的物清单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\示例版\\附件三-任务单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\示例版\\附件二-结算单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\16-综合采购框架合同\\示例版\\附件四-验收单（示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\制式合同编制工作手册.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\安全生产管理协议\\安全生产管理协议（通用版·示例版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\安全生产管理协议\\安全生产管理协议（通用版）.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_合同模板\\安全生产管理协议\\安全生产管理协议（通用版）使用说明.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_经验库\\FAQ.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_经验库\\供应商评级与知识图谱方案.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_经验库\\历史合同特征分析.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_经验库\\合同争议处理指南.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_经验库\\合同变更管理指南.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_经验库\\合同履行监控指南.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_经验库\\合同谈判要点.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_经验库\\审核案例库.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_经验库\\审核清单更新流程.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\03_经验库\\常见漏洞与对策.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\04_模板\\C02_审核意见标准模板.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\04_模板\\C03_常见合同风险条款库.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\04_模板\\合同素材库_README.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\04_模板\\合同编制信息收集卡.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\05_制度法规\\北京排水集团_合同法律风险防范手册-2025.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\05_制度法规\\合同法律风险防范培训_第一期.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\05_制度法规\\合同法律风险防范培训_第二期.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\05_制度法规\\雄安京水_合同管理办法-2025.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\05_制度法规\\雄安北排_合同管理办法-2025.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\KNOWLEDGE.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "contract_mgmt\\合同审核-制度法规桥接表-v1.0.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-02 08:01",
+   "age_days": 2.1
+  },
+  {
+   "path": "contract_mgmt\\合同管理知识图谱MOC-v1.0.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-02 08:01",
+   "age_days": 2.1
+  },
+  {
+   "path": "contract_mgmt\\合同管理知识图谱运维MOC.md",
+   "domain": "contract_mgmt",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "FAQ_孵化版_20260731.md",
+   "domain": "FAQ_孵化版_20260731.md",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\KPI指标体系.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\KPI指标说明.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\KPI目标值.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\redirect.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\报表模板库.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\数据字典.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\数据源说明.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\术语与定义.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\经营分析工作流SOP.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\经营管理工作区管理规则-v1.0.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\01_基础库\\经营逃生舱手册.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\KPI动态仪表盘.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\可视化标准.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\异常数据阈值规则.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\成本结构分析模型.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\战略决策模拟.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\数据纠错与清洗规则.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\智能报告生成器.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\经营健康度模型.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\经营异常根因分析.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\营收预测模型.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\财务分析模型.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\02_规则库\\预警分级响应机制.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\03_经验库\\FAQ.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\03_经验库\\历史报告索引.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\03_经验库\\异常案例库.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\03_经验库\\现金流预警案例.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\03_经验库\\经营分析常见问题.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\03_经验库\\经营改善案例.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\03_经验库\\行业对标数据.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\经营分析知识图谱MOC-v1.0.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "finance\\经营管理知识图谱运维MOC.md",
+   "domain": "finance",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\History_Contract_Price_Benchmark_v1.0.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\五阶段采购流程SOP.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\供应商分级体系.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\供应商基础库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\供应商报价行为库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\供应商绩效画像.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\供应商能力画像模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\公司信息.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\公司资质与许可清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\历史采购价格索引.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\原材料价格指数API配置.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\参数逻辑校验库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\各类型采购需求要素清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\国产替代品牌库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\成本构成模板库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\招标信息源清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\整改跟踪记录.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\术语与定义.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\联合体伙伴库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购品类与参数标准库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购品类编码.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购管理工作区管理规则-v2.0.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购逃生舱手册.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购需求完整性检查清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购需求审查引擎v2.0.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购需求审查引擎v3.0.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购需求审查能力增强方案.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购需求审核清单v3.0.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购需求提报与AI预审工作流.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购需求表.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\01_基础库\\采购需求表差距分析与改造建议.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\五大采购方式完整对比.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\价格异常波动预警规则.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\供应商绩效考核细则.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\供应商能力评估矩阵.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\供应商评价标准.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\供应商评估标准.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\动态比价权重模型.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\参数冲突解决方案库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\围标检测规则与案例.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\地区特殊资质要求库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\市场行情数据源.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\废标无效响应模式库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\投标人资质要求对照表.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\控制价计算模型.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\智能供应商推荐引擎.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\比价标准.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\法规库\\法规索引.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\法规库\\采购合规红线手册.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\直接采购唯一性论证模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\知识库与制度法规一致性检查报告.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\紧急采购条款模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\评分标准模板库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\评分标准解析模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\评审专家抽取与回避规则.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\资质关联推理库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\资质标准库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\邀请招标供应商核查清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购台账字段规范.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购合同风险条款库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购合同风险矩阵.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购合规审查引擎.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购合规审查清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购商机监控配置.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购文件模板索引.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购方式决策树.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购管理制度精要.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购谈判策略库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购趋势预测模型.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\采购风险预警体系.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\金额阈值与审批路径.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\02_规则库\\非招标方式采购规则.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\FAQ.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\价格谈判策略库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\供应商档案管理流程.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\供应商知识图谱数据模型.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\供应商风险事件库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\市场调研流程.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\比价案例库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\用户偏好记忆库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\知识库变更日志.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\行业对标基准库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\资质争议处理库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购价格基准库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购合规审查流程.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购失败案例库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购常见问题与对策.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购文件常见错误库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购文件编制流程.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购统计分析看板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购谈判案例库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购降本案例库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购需求审查案例库.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\03_经验库\\采购需求审查流程.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\04_模板\\公开招标采购需求表模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\04_模板\\招标文件_最低评标价_模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\04_模板\\招标文件_模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\04_模板\\直接采购文件_模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\04_模板\\评审报告标准模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\04_模板\\询比文件_模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\04_模板\\谈判文件_模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\04_模板\\谈判文件_综合评标_模板.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\04_模板\\谈判文件标准结构.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\1.采购管理办法\\供应商年度评价分数汇总表.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\2.招标管理规定\\1.采购需求文件\\1.招标\\1.公开招标\\redirect.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\2.招标管理规定\\1.采购需求文件\\1.招标\\1.公开招标\\采购需求变更函.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\4.法规\\中华人民共和国招标投标法.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\4.法规\\中华人民共和国招标投标法实施条例.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\4.法规\\河北省实施《中华人民共和国招标投标法》办法.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\公司_采购评审专家和评审专家库管理规定.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\公开招标_归档检查清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\直接采购_归档检查清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\竞争性谈判_归档检查清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\询比_归档检查清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\邀请招标_归档检查清单.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\雄安北排公司_招标采购管理规定.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\雄安北排公司_采购管理办法.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\05_制度法规\\雄安北排公司_非招标方式采购管理规定.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\KNOWLEDGE.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\redirect.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\采购助手-KNOWLEDGE_MOC-v1.0.md",
+   "domain": "procurement",
+   "mtime": "2026-08-02 07:58",
+   "age_days": 2.1
+  },
+  {
+   "path": "procurement\\采购流程-制度法规桥接表-v1.0.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "procurement\\采购管理知识图谱MOC.md",
+   "domain": "procurement",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "README.md",
+   "domain": "README.md",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "whitepaper\\0.WinClawAI_白皮书_v15_终极融合版框架.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 08:07",
+   "age_days": 2.1
+  },
+  {
+   "path": "whitepaper\\1.WinClawAI_白皮书_v15_卷零_快速启动指南_终版.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 08:07",
+   "age_days": 2.1
+  },
+  {
+   "path": "whitepaper\\10.README.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 19:38",
+   "age_days": 1.6
+  },
+  {
+   "path": "whitepaper\\11.WinClaw v1.5 生产就绪验证).md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "whitepaper\\12.WinClaw 零空窗实施方案.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "whitepaper\\13.WinClaw 自愈闭环实施指南.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "whitepaper\\14.任务准入与确认协议.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "whitepaper\\2.WinClawAI_白皮书_v15_卷一_总纲_数字生命体哲学_终版.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-03 08:37",
+   "age_days": 1.0
+  },
+  {
+   "path": "whitepaper\\3.WinClawAI_白皮书_v15_卷二_宪法_修正版.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-03 08:37",
+   "age_days": 1.0
+  },
+  {
+   "path": "whitepaper\\4.WinClawAI_白皮书_v15_卷三_经络_修正版.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 08:07",
+   "age_days": 2.1
+  },
+  {
+   "path": "whitepaper\\5.WinClawAI_白皮书_v15_卷四_躯体_修正版.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-03 08:37",
+   "age_days": 1.0
+  },
+  {
+   "path": "whitepaper\\6.WinClawAI_白皮书_v15_卷五：免疫——运维与应急体系.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 08:07",
+   "age_days": 2.1
+  },
+  {
+   "path": "whitepaper\\7.WinClawAI_白皮书_v15_卷六：演化——版本沿革与修正录系.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-03 08:37",
+   "age_days": 1.0
+  },
+  {
+   "path": "whitepaper\\8.WinClawAI_白皮书_v15_卷七：附录——工具箱与速查表.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 08:07",
+   "age_days": 2.1
+  },
+  {
+   "path": "whitepaper\\9.CHANGELOG.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 08:07",
+   "age_days": 2.1
+  },
+  {
+   "path": "whitepaper\\atomic\\卷一_原子化条款表.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 18:59",
+   "age_days": 1.6
+  },
+  {
+   "path": "whitepaper\\atomic\\卷七_原子化条款表.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 18:59",
+   "age_days": 1.6
+  },
+  {
+   "path": "whitepaper\\atomic\\卷三_原子化条款表.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 18:59",
+   "age_days": 1.6
+  },
+  {
+   "path": "whitepaper\\atomic\\卷二_原子化条款表.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 18:59",
+   "age_days": 1.6
+  },
+  {
+   "path": "whitepaper\\atomic\\卷五_原子化条款表.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 18:59",
+   "age_days": 1.6
+  },
+  {
+   "path": "whitepaper\\atomic\\卷六_原子化条款表.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 18:59",
+   "age_days": 1.6
+  },
+  {
+   "path": "whitepaper\\atomic\\卷四_原子化条款表.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 18:59",
+   "age_days": 1.6
+  },
+  {
+   "path": "whitepaper\\atomic\\卷零_框架核验表.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-02 18:59",
+   "age_days": 1.6
+  },
+  {
+   "path": "whitepaper\\WinClaw_验收总指挥文档_v13.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "whitepaper\\WinClaw_验收执行指令_v13.md",
+   "domain": "whitepaper",
+   "mtime": "2026-08-01 10:05",
+   "age_days": 3.0
+  },
+  {
+   "path": "设计思想溯源\\index.md",
+   "domain": "设计思想溯源",
+   "mtime": "2026-08-01 13:51",
+   "age_days": 2.8
+  }
+ ],
+ "batch2": [],
+ "batch3": []
+}

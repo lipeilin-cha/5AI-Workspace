@@ -1,0 +1,57 @@
+{
+  "tool": "check_topology.py",
+  "version": "1.0.0",
+  "timestamp": "2026-08-03T21:03:32.746250",
+  "stage": "stage1_topology",
+  "overall_status": "PASS",
+  "checks": [
+    {
+      "name": "core_dirs",
+      "passed": true,
+      "detail": "7 层目录齐全",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "approved_subdirs",
+      "passed": true,
+      "detail": "_approved/ 业务子目录齐全",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "agents_dirs",
+      "passed": true,
+      "detail": "6 个 Agent 目录齐全",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "tools_scripts",
+      "passed": true,
+      "detail": "tools/ 核心脚本齐全",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "approved_readonly",
+      "passed": true,
+      "detail": "_approved/ 只读验证通过（写入被拒绝）",
+      "level": "required",
+      "fix": null,
+      "veto": false
+    },
+    {
+      "name": "no_secrets_git",
+      "passed": true,
+      "detail": "git ls-files 返回空（无跟踪文件或编码异常，跳过）",
+      "level": "degraded",
+      "fix": null,
+      "veto": false
+    }
+  ]
+}

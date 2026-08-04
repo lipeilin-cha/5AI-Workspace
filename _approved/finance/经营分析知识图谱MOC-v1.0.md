@@ -4,7 +4,7 @@ type: document
 title: 经营分析知识图谱MOC-v1.0
 domain: finance
 version: v1.5.0
-status: draft
+status: approved
 created: 2026-07-30
 trust_level: L2
 ---

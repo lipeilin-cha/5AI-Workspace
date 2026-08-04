@@ -1,0 +1,222 @@
+[
+ {
+  "item_id": "§1.2-5",
+  "vol": "卷一",
+  "desc": "Tombstone 指针保留（堆肥）",
+  "cmd": "`Test-Path $env:WINCLAW_HOME\\_archive\\tombstones`",
+  "cls": "A",
+  "note": "_archive/tombstones 目录不存在（验证器期望路径不存在或已改名）",
+  "checks": [
+   "tombstones 目录: 不存在"
+  ]
+ },
+ {
+  "item_id": "§1.4-4",
+  "vol": "卷一",
+  "desc": "`_archive/tombstones/` 含 `.md` 文件",
+  "cmd": "`Get-ChildItem $env:WINCLAW_HOME\\_archive\\tombstones -Filter \"*.md\"`",
+  "cls": "A",
+  "note": "_archive/tombstones 目录不存在（验证器期望路径不存在或已改名）",
+  "checks": [
+   "tombstones 目录: 不存在"
+  ]
+ },
+ {
+  "item_id": "§2.1.1-2",
+  "vol": "卷二",
+  "desc": "抽查 10 个文件，ID 格式匹配",
+  "cmd": "`uv run python $env:WINCLAW_HOME\\tools\\knowledge_health_check.py --check-frontmatter`",
+  "cls": "B",
+  "note": "knowledge_health_check.py 存在，可能需重跑（当时环境/时序问题）",
+  "checks": [
+   "tools/knowledge_health_check.py: 存在"
+  ]
+ },
+ {
+  "item_id": "§2.1.1-3",
+  "vol": "卷二",
+  "desc": "禁止使用纯中文文件名",
+  "cmd": "`Get-ChildItem -Recurse -Filter \"*.md\" | Where-Object { $_.Name -notmatch \"[a-zA-Z0-9_-]\" }`",
+  "cls": "B",
+  "note": "纯中文文件名: 0 个",
+  "checks": [
+   "纯中文文件名扫描: 0 个"
+  ]
+ },
+ {
+  "item_id": "§2.1.1-5",
+  "vol": "卷二",
+  "desc": "L0 文件禁止直接出现在 `_approved/` 中",
+  "cmd": "`uv run python C:\\WinClaw_Vault\\_staging\\dev_wip\\check_l0_fm.py`",
+  "cls": "B",
+  "note": "check_l0_fm.py 存在，可能需重跑",
+  "checks": [
+   "check_l0_fm.py: 存在"
+  ]
+ },
+ {
+  "item_id": "§2.1.3-2",
+  "vol": "卷二",
+  "desc": "`pre-commit` 含 ID 重复检查",
+  "cmd": "`uv run python $env:WINCLAW_HOME\\tools\\knowledge_health_check.py --check-frontmatter`",
+  "cls": "B",
+  "note": "knowledge_health_check.py 存在，可能需重跑（当时环境/时序问题）",
+  "checks": [
+   "tools/knowledge_health_check.py: 存在"
+  ]
+ },
+ {
+  "item_id": "§2.1.3-3",
+  "vol": "卷二",
+  "desc": "`pre-commit` 含 YAML 解析检查",
+  "cmd": "`uv run python $env:WINCLAW_HOME\\tools\\knowledge_health_check.py --check-frontmatter`",
+  "cls": "B",
+  "note": "knowledge_health_check.py 存在，可能需重跑（当时环境/时序问题）",
+  "checks": [
+   "tools/knowledge_health_check.py: 存在"
+  ]
+ },
+ {
+  "item_id": "§2.1.3-4",
+  "vol": "卷二",
+  "desc": "`pre-commit` 含信任染色检查",
+  "cmd": "`uv run python $env:WINCLAW_HOME\\tools\\knowledge_health_check.py --check-frontmatter`",
+  "cls": "B",
+  "note": "knowledge_health_check.py 存在，可能需重跑（当时环境/时序问题）",
+  "checks": [
+   "tools/knowledge_health_check.py: 存在"
+  ]
+ },
+ {
+  "item_id": "§2.1.3-7",
+  "vol": "卷二",
+  "desc": "`tools.sandbox` 不配置为全开放沙箱（现行字段：`tools.sandbox.tools`）",
+  "cmd": "`uv run python $env:WINCLAW_HOME\\_staging\\dev_wip\\check_sandbox.py`",
+  "cls": "B",
+  "note": "check_sandbox.py 存在，可能需重跑",
+  "checks": [
+   "check_sandbox.py: 存在"
+  ]
+ },
+ {
+  "item_id": "§2.3.1-2",
+  "vol": "卷二",
+  "desc": "治理层/归档区无任何影子 Agent 目录（实测通过）",
+  "cmd": "`Get-ChildItem $env:WINCLAW_HOME\\_governance,$env:WINCLAW_HOME\\_archive -Directory | Where-Object { $_.Name -match \"shadow\" }`",
+  "cls": "A",
+  "note": "影子 Agent 目录: ['agents', 'legacy_main_agent_snapshot_20260802']",
+  "checks": [
+   "影子 Agent 目录扫描: ['agents', 'legacy_main_agent_snapshot_20260802']"
+  ]
+ },
+ {
+  "item_id": "§2.3.2-1",
+  "vol": "卷二",
+  "desc": "影子 Agent 切换需综合评分 ≥ 正式 Agent +10%",
+  "cmd": "`Test-Path $env:WINCLAW_HOME\\_staging\\dev_wip\\shadow_agent_spec.md -ErrorAction SilentlyContinue -or (Test-Path $env:WINCLAW_HOME\\tools\\trigger_evolution.py)`",
+  "cls": "B",
+  "note": "shadow_agent_spec.md 存在",
+  "checks": [
+   "shadow_agent_spec.md: 存在"
+  ]
+ },
+ {
+  "item_id": "§3.1.1-3",
+  "vol": "卷三",
+  "desc": "扫描文件名，无纯中文",
+  "cmd": "`uv run python $env:WINCLAW_HOME\\_staging\\dev_wip\\check_l0_fm.py`",
+  "cls": "B",
+  "note": "check_l0_fm.py 存在，可能需重跑",
+  "checks": [
+   "check_l0_fm.py: 存在"
+  ]
+ },
+ {
+  "item_id": "§3.1.4-1",
+  "vol": "卷三",
+  "desc": "墓碑文件保留在 `_archive/tombstones/`",
+  "cmd": "`Test-Path $env:WINCLAW_HOME\\_archive\\tombstones`",
+  "cls": "A",
+  "note": "_archive/tombstones 目录不存在（验证器期望路径不存在或已改名）",
+  "checks": [
+   "tombstones 目录: 不存在"
+  ]
+ },
+ {
+  "item_id": "§3.1.4-2",
+  "vol": "卷三",
+  "desc": "墓碑文件含 `overrides` 字段",
+  "cmd": "`Test-Path $env:WINCLAW_HOME\\_archive\\tombstones`",
+  "cls": "A",
+  "note": "_archive/tombstones 目录不存在（验证器期望路径不存在或已改名）",
+  "checks": [
+   "tombstones 目录: 不存在"
+  ]
+ },
+ {
+  "item_id": "§3.1.4-3",
+  "vol": "卷三",
+  "desc": "墓碑文件含 `revivable_after` 字段",
+  "cmd": "`Test-Path $env:WINCLAW_HOME\\_archive\\tombstones`",
+  "cls": "A",
+  "note": "_archive/tombstones 目录不存在（验证器期望路径不存在或已改名）",
+  "checks": [
+   "tombstones 目录: 不存在"
+  ]
+ },
+ {
+  "item_id": "§3.1.7-2",
+  "vol": "卷三",
+  "desc": "不搞运动式整改，让知识流动自然修正",
+  "cmd": "`ls $env:WINCLAW_HOME\\tools\\*rename*.py`",
+  "cls": "B",
+  "note": "tools/*rename*.py: 0 个",
+  "checks": [
+   "rename 脚本: 0 个"
+  ]
+ },
+ {
+  "item_id": "§3.2.7-4",
+  "vol": "卷三",
+  "desc": "`watch_config.py` 进程运行中",
+  "cmd": "`Get-Process -Name python* | Where-Object { (Get-WmiObject Win32_Process -Filter \"ProcessId=$($_.Id)\").CommandLine -match \"watch_config\" }`",
+  "cls": "B",
+  "note": "watch_config 守护进程: 运行中",
+  "checks": [
+   "守护进程: 运行中"
+  ]
+ },
+ {
+  "item_id": "§4.6-1",
+  "vol": "卷四",
+  "desc": "白皮书总行数 ≥ 3000 行",
+  "cmd": "`Get-ChildItem $env:WINCLAW_HOME\\_governance\\WinClawAI_白皮书\\*.md | ForEach-Object { (Get-Content $_.FullName).Count } | Measure-Object -Sum`",
+  "cls": "A",
+  "note": "白皮书总行数: 0（≥3000 不满足）",
+  "checks": [
+   "白皮书行数: 0"
+  ]
+ },
+ {
+  "item_id": "§5.9-7",
+  "vol": "卷五",
+  "desc": "禁止运动式批量修改 ID",
+  "cmd": "`ls $env:WINCLAW_HOME\\tools\\*rename*.py`",
+  "cls": "B",
+  "note": "tools/*rename*.py: 0 个",
+  "checks": [
+   "rename 脚本: 0 个"
+  ]
+ },
+ {
+  "item_id": "§5.9-9",
+  "vol": "卷五",
+  "desc": "禁止关闭零空窗守护进程",
+  "cmd": "`Get-Process -Name python* | Where-Object { (Get-WmiObject Win32_Process -Filter \"ProcessId=$($_.Id)\").CommandLine -match \"watch_config\" }`",
+  "cls": "B",
+  "note": "watch_config 守护进程: 运行中",
+  "checks": [
+   "守护进程: 运行中"
+  ]
+ }
+]

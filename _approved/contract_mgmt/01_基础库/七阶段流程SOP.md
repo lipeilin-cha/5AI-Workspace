@@ -4,7 +4,7 @@ type: contract
 title: 七阶段流程SOP
 domain: contract_mgmt
 version: v1.5.0
-status: draft
+status: approved
 created: 2026-07-30
 trust_level: L2
 ---

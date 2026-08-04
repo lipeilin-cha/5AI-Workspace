@@ -4,7 +4,7 @@ type: reference
 title: FAQ
 domain: bidding
 version: v1.5.0
-status: draft
+status: approved
 created: 2026-07-30
 trust_level: L2
 ---
