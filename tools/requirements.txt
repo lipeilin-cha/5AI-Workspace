@@ -1,0 +1,13 @@
+# WinClaw v2.2 工具链依赖
+# 安装：pip install -r requirements.txt
+
+# 核心依赖（归集 + 去重 + 深度推荐）
+scikit-learn>=1.3.0
+sentence-transformers>=2.2.0
+
+# YAML 解析（知识注册表）
+pyyaml>=6.0
+
+# 可选：加速 Embedding 推理
+# torch>=2.0.0
+# onnxruntime>=1.15.0

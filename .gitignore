@@ -128,3 +128,12 @@ _governance/白皮书管理/**/*.docx
 _governance/白皮书管理/**/*.json
 _governance/白皮书管理/**/*.bak*
 
+
+# --- 11. 运行时索引/报告/临时备份（2026-08-04）---
+cross_index/*.json
+_reports/phase3_goldenhour/*.json
+_metrics/reports/*.json
+tools/*.bak_*
+tools/*.bak
+_备份恢复/
+

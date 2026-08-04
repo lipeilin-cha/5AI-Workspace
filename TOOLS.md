@@ -39,7 +39,7 @@ last_updated: 2026-08-01
 |------|------|------|
 | 路由表 | `AGENTS.md §路由表` | 关键词→智能体映射（内嵌于 AGENTS.md） |
 | 系统知识库 | `_approved/whitepaper/` | 白皮书唯一真理源（卷零~卷七 + atomic/） |
-| 系统治理 | `_governance/00_知识库宪法.md` | 故障速查/配置守护/调度矩阵 |
+| 系统治理 | `_governance/Constitution.md` | 故障速查/配置守护/调度矩阵 |
 | 快参考卡 | `其他工作文件/AI系统快速参考卡_故障速查增补.md` | 命令/路径速查 |
 | 验收指令 | `_approved/whitepaper/WinClaw_验收执行指令_v13.md` | 系统验收 |
 
@@ -111,6 +111,7 @@ last_updated: 2026-08-01
 4. Golden → 同步 `openclaw.golden.json`
 5. 重启 → `gateway restart`
 6. 复验 → 重启后 30s 内确认 Gateway 正常 + 守护进程（restore_golden/watch_config）在线
+7. 锁定 → `tools.exec.security`/`tools.exec.ask`/`gateway.bind` 为受保护字段（Doctor 强制管理，2026-08-04 老板指令），**软件更新前任何情况下不允许调整**；保持 full/off/无 bind 现状，golden 与运行时严格一致
 **绝不跳过任何一步。**
 
 ## 权限
