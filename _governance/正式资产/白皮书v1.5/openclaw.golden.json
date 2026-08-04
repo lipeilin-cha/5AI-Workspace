@@ -15,7 +15,16 @@
         "id": "main",
         "default": true,
         "workspace": "C:\\WinClaw_Vault",
-        "agentDir": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\agents\\main\\agent"
+        "agentDir": "C:\\Users\\lipeilin\\AppData\\Roaming\\winclaw\\.openclaw\\agents\\main\\agent",
+        "subagents": {
+          "allowAgents": [
+            "contract",
+            "procurement",
+            "bid",
+            "analysis",
+            "system-analyst"
+          ]
+        }
       },
       {
         "id": "winclaw-sys",
@@ -82,6 +91,151 @@
           ]
         },
         "skills": []
+      },
+      {
+        "id": "contract",
+        "name": "合同助手",
+        "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\contract",
+        "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\contract",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_document_search",
+            "win_document_summarize",
+            "win_fs_read",
+            "win_fs_write",
+            "win_fs_list",
+            "win_fs_exec",
+            "win_http_request",
+            "win_web_read",
+            "win_lingxi_search",
+            "web_search",
+            "web_fetch",
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search"
+          ]
+        }
+      },
+      {
+        "id": "procurement",
+        "name": "采购助手",
+        "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\procurement",
+        "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\procurement",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_document_search",
+            "win_document_summarize",
+            "win_fs_read",
+            "win_fs_write",
+            "win_fs_list",
+            "win_fs_exec",
+            "win_http_request",
+            "win_web_read",
+            "win_lingxi_search",
+            "web_search",
+            "web_fetch",
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search"
+          ]
+        }
+      },
+      {
+        "id": "bid",
+        "name": "投标助手",
+        "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\bid",
+        "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\bid",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_document_search",
+            "win_document_summarize",
+            "win_fs_read",
+            "win_fs_write",
+            "win_fs_list",
+            "win_fs_exec",
+            "win_http_request",
+            "win_web_read",
+            "win_lingxi_search",
+            "web_search",
+            "web_fetch",
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search"
+          ]
+        }
+      },
+      {
+        "id": "analysis",
+        "name": "经营分析助手",
+        "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\analysis",
+        "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\analysis",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_document_search",
+            "win_document_summarize",
+            "win_fs_read",
+            "win_fs_write",
+            "win_fs_list",
+            "win_fs_exec",
+            "win_http_request",
+            "win_web_read",
+            "win_lingxi_search",
+            "web_search",
+            "web_fetch",
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search"
+          ]
+        }
+      },
+      {
+        "id": "system-analyst",
+        "name": "进化引擎",
+        "workspace": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\system-analyst",
+        "agentDir": "C:\\WinClaw_Vault\\01_winclaw_core\\agents\\system-analyst",
+        "tools": {
+          "allow": [
+            "win_document_read",
+            "win_document_create",
+            "win_document_convert",
+            "win_document_search",
+            "win_document_summarize",
+            "win_fs_read",
+            "win_fs_write",
+            "win_fs_list",
+            "win_fs_exec",
+            "win_http_request",
+            "win_web_read",
+            "win_lingxi_search",
+            "web_search",
+            "web_fetch",
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search"
+          ]
+        }
       }
     ]
   },
