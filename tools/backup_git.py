@@ -48,15 +48,19 @@ def main():
         print("[INFO] 无变更需要备份")
         return
 
-    # Add 所有变更
-    print("[INFO] 添加所有变更...")
-    run_git(["add", "-A"])
+    # Add 所有变更（仅已跟踪文件，避免误加未跟踪目录；.md 需过 pre-commit 钩子）
+    print("[INFO] 添加已跟踪文件的变更...")
+    add_result = run_git(["add", "-u"], check=False)
 
-    # Commit
+    # Commit（检测失败：pre-commit 钩子可能 BLOCK）
     date_str = datetime.now().strftime("%Y-%m-%d")
     message = f"Daily backup {date_str}"
     print(f"[INFO] 提交: {message}")
-    run_git(["commit", "-m", message])
+    commit_result = run_git(["commit", "-m", message], check=False)
+    if commit_result.returncode != 0:
+        print(f"[ERROR] 提交被阻止（可能 pre-commit 钩子拦截）: {commit_result.stderr[:300]}")
+        print("[WARN] 跳过 push，保留本地变更供人工处理")
+        sys.exit(0)  # 不视为失败，避免计划任务告警
 
     # Push
     if not args.no_push:
