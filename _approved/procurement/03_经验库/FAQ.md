@@ -1,4 +1,5 @@
 ---
+doc_id: PROC-073
 id: rule-procurement-03-jingyanku-faq-20260730
 type: rule
 title: FAQ

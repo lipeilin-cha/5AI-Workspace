@@ -1,4 +1,5 @@
 ---
+doc_id: PROC-002
 id: rule-procurement-01-jichuku-wujieduancaigouliucheng-20260730
 type: rule
 title: 五阶段采购流程SOP

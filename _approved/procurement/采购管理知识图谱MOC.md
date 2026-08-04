@@ -1,4 +1,5 @@
 ---
+doc_id: PROC-123
 type: concept
 id: concept-procurement-moc-20260731
 title: 采购管理知识图谱MOC

@@ -1,4 +1,5 @@
 ---
+doc_id: CONTRACT-267
 id: contract-contract_mgmt-04-muban-hetongsucaiku-20260730
 type: contract
 title: 合同素材库_README

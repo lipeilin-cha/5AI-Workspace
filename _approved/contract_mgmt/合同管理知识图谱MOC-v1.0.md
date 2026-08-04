@@ -1,4 +1,5 @@
 ---
+doc_id: CONTRACT-276
 id: contract-contract_mgmt-hetongguanlizhishitupu-v1-0-20260730
 type: contract
 title: 合同管理知识图谱MOC-v1.0
@@ -146,3 +147,14 @@ created: '2026-07-29'
 - [[审核清单更新流程]] — 审核要点维护流程
 - [[合同助手对标采购v8.0差距分析]] — 能力差距分析
 - [[FAQ]] — 常见问题
+
+## 附：补充引用（2026-08-04 孤岛治理）
+
+- [[CONTRACT-001]]
+- [[CONTRACT-039]]
+- [[CONTRACT-241]]
+- [[CONTRACT-252]]
+- [[CONTRACT-254]]
+- [[contract_mgmt_checklist]]
+- [[制式合同分类]]
+- [[CONTRACT-277]]

@@ -1,4 +1,5 @@
 ---
+doc_id: PROC-011
 id: rule-procurement-01-jichuku-yuancailiaojiagezhishu-peizhi-20260730
 type: rule
 title: 原材料价格指数API配置

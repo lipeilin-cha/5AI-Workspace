@@ -1,4 +1,5 @@
 ---
+doc_id: PROC-120
 id: rule-procurement-redirect-20260730
 type: rule
 title: redirect

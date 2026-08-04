@@ -1,4 +1,5 @@
 ---
+doc_id: CONTRACT-255
 id: contract-contract_mgmt-03-jingyanku-faq-20260730
 type: contract
 title: FAQ

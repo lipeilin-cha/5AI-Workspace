@@ -1,4 +1,5 @@
 ---
+doc_id: PROC-001
 id: rule-procurement-01-jichuku-history-contract-price-benchmark-v1-0-20260730
 type: rule
 title: History_Contract_Price_Benchmark_v1.0

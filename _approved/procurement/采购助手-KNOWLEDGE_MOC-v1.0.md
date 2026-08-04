@@ -1,4 +1,5 @@
 ---
+doc_id: PROC-121
 id: rule-procurement-caigouzhushou-v1-0-20260730
 type: rule
 title: 采购助手-KNOWLEDGE_MOC-v1.0

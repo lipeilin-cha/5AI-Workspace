@@ -1,4 +1,5 @@
 ---
+doc_id: FIN-003
 id: document-finance-01-jichuku-mubiaozhi-20260730
 type: document
 title: KPI目标值

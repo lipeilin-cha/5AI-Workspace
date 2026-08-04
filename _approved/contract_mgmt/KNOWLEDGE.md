@@ -1,4 +1,5 @@
 ---
+doc_id: CONTRACT-274
 id: contract-contract_mgmt-knowledge-20260730
 type: contract
 title: KNOWLEDGE

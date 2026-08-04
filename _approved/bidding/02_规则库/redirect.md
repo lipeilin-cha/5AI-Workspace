@@ -1,4 +1,5 @@
 ---
+doc_id: BID-014
 id: reference-bidding-02-guizeku-redirect-20260730
 type: reference
 title: redirect

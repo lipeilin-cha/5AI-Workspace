@@ -1,4 +1,5 @@
 ---
+doc_id: CONTRACT-002
 id: contract-contract_mgmt-01-jichuku-qijieduanliucheng-20260730
 type: contract
 title: 七阶段流程SOP

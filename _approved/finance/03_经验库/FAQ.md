@@ -1,4 +1,5 @@
 ---
+doc_id: FIN-024
 id: document-finance-03-jingyanku-faq-20260730
 type: document
 title: FAQ

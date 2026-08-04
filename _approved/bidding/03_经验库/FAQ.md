@@ -1,4 +1,5 @@
 ---
+doc_id: BID-039
 id: reference-bidding-03-jingyanku-faq-20260730
 type: reference
 title: FAQ

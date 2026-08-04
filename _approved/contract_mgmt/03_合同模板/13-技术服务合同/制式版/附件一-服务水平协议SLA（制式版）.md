@@ -1,4 +1,5 @@
 ---
+doc_id: CONTRACT-206
 id: contract-contract_mgmt-03-hetongmuban-13-jishufuwuhetong-zhishiban-fujianyi-fuwushuipingxieyi-zhishiban-20260730
 type: contract
 title: 附件一-服务水平协议SLA（制式版）

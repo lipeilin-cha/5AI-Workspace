@@ -1,4 +1,5 @@
 ---
+doc_id: PROC-029
 id: rule-procurement-01-jichuku-caigouxuqiutibaoyu-yushengongzuoliu-20260730
 type: rule
 title: 采购需求提报与AI预审工作流

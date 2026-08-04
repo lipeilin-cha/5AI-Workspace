@@ -1,4 +1,5 @@
 ---
+doc_id: WP-010
 id: concept-general-in-law-yanshouzongzhihuiwendang-v13-20260730
 type: concept
 title: WinClaw_验收总指挥文档_v13

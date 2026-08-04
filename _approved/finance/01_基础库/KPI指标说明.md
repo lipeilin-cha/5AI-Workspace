@@ -1,4 +1,5 @@
 ---
+doc_id: FIN-002
 id: document-finance-01-jichuku-zhibiaoshuoming-20260730
 type: document
 title: KPI指标说明

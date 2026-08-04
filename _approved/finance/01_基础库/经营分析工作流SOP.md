@@ -1,4 +1,5 @@
 ---
+doc_id: FIN-009
 id: document-finance-01-jichuku-jingyingfenxigongzuoliu-20260730
 type: document
 title: 经营分析工作流SOP

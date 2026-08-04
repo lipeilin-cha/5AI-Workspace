@@ -1,4 +1,5 @@
 ---
+doc_id: BID-001
 id: reference-bidding-glossary-20260731
 type: reference
 title: 术语与定义

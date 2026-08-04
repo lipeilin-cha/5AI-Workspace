@@ -1,4 +1,5 @@
 ---
+doc_id: BID-002
 id: reference-bidding-01-jichuku-redirect-20260730
 type: reference
 title: redirect

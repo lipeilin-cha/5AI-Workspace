@@ -1,4 +1,5 @@
 ---
+doc_id: CONTRACT-277
 type: concept
 id: concept-contract-ops-moc-20260731
 title: 合同管理知识图谱运维MOC

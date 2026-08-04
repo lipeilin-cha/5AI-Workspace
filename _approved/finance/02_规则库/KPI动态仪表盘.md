@@ -1,4 +1,5 @@
 ---
+doc_id: FIN-012
 id: document-finance-02-guizeku-dongtaiyibiaopan-20260730
 type: document
 title: KPI动态仪表盘

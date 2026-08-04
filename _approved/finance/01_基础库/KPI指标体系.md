@@ -1,4 +1,5 @@
 ---
+doc_id: FIN-001
 id: document-finance-01-jichuku-zhibiaotixi-20260730
 type: document
 title: KPI指标体系

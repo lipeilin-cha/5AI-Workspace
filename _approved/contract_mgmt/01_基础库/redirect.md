@@ -1,4 +1,5 @@
 ---
+doc_id: CONTRACT-001
 id: contract-contract_mgmt-01-jichuku-redirect-20260730
 type: contract
 title: redirect

@@ -1,4 +1,5 @@
 ---
+doc_id: FIN-004
 id: document-finance-01-jichuku-redirect-20260730
 type: document
 title: redirect

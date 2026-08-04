@@ -1,4 +1,5 @@
 ---
+doc_id: FIN-032
 type: concept
 id: concept-finance-ops-moc-20260731
 title: 经营管理知识图谱运维MOC

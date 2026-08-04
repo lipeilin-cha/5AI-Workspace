@@ -1,4 +1,5 @@
 ---
+doc_id: FIN-031
 id: document-finance-jingyingfenxizhishitupu-v1-0-20260730
 type: document
 title: 经营分析知识图谱MOC-v1.0
@@ -100,4 +101,6 @@ relates:
 - [[经营逃生舱手册]] — 故障应急预案
 - [[FAQ]] — 常见问答
 
+## 附：补充引用（2026-08-04 孤岛治理）
 
+- [[FIN-004]]

@@ -1,4 +1,5 @@
 ---
+doc_id: PROC-105
 id: rule-procurement-05-zhidufagui-2-zhaobiaoguanliguiding-1-caigouxuqiuwenjian-1-zhaobiao-1-gongkaizhaobiao-redirect-20260730
 type: rule
 title: redirect

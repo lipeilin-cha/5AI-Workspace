@@ -1,4 +1,5 @@
 ---
+doc_id: BID-003
 id: reference-bidding-01-jichuku-liujieduantoubiaoliucheng-20260730
 type: reference
 title: 六阶段投标流程SOP

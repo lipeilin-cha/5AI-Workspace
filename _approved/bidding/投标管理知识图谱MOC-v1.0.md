@@ -1,4 +1,5 @@
 ---
+doc_id: BID-054
 id: reference-bidding-toubiaoguanlizhishitupu-v1-0-20260730
 type: reference
 title: 投标管理知识图谱MOC-v1.0
@@ -128,4 +129,10 @@ relates:
 - [[投标风险评估模型]] — 风险评估
 - [[FAQ]] — 常见问答
 
+## 附：补充引用（2026-08-04 孤岛治理）
 
+- [[BID-002]]
+- [[BID-010]]
+- [[BID-011]]
+- [[BID-014]]
+- [[BID-015]]

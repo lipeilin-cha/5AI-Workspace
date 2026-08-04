@@ -1,4 +1,5 @@
 ---
+doc_id: PROC-119
 id: rule-procurement-knowledge-20260730
 type: rule
 title: KNOWLEDGE
