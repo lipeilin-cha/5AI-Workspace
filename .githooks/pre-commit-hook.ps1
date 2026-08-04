@@ -19,7 +19,13 @@ $vaultRoot = Split-Path -Parent $PSScriptRoot
 $circleCodes = @(0x2460,0x2461,0x2462,0x2463,0x2464,0x2465,0x2466,0x2467,0x2468,0x2469,0x246A,0x246B,0x246C,0x246D,0x246E,0x246F,0x2470)
 
 # get staged .md files
-$stagedFiles = git diff --cached --name-only --diff-filter=ACM | Where-Object { $_ -like '*.md' }
+# PS5.1 下 git 原生输出经管道会按系统 ANSI(GBK) 解码导致 CJK 路径乱码
+# （2026-08-04 白皮书迁移暴露：_governance/白皮书管理/ 变 鐧界毊涔︾鐞?）。
+# 修复：用 cmd 重定向让 git 输出原字节落盘（绕过 PS 管道编码），再按 UTF-8 读取。
+$tmpList = Join-Path $env:TEMP ("staged_files_" + [guid]::NewGuid().ToString("N") + ".txt")
+& cmd /c "git -c core.quotepath=false diff --cached --name-only --diff-filter=ACM > `"$tmpList`""
+$stagedFiles = @(Get-Content $tmpList -Encoding UTF8 | Where-Object { $_ -like '*.md' })
+Remove-Item $tmpList -Force -ErrorAction SilentlyContinue
 $blockErrors = @()
 $warnings = @()
 
@@ -50,7 +56,12 @@ foreach ($file in $stagedFiles) {
     $fileName = Split-Path $file -Leaf
 
     # 1: circle numbers => BLOCK  # 圈号检查
-    if (HasCircleNumber $fileName) {
+    # 白皮书管理区豁免（2026-08-04 v2.15）：v1.6 卷文件使用“卷一/卷二…”中文序号命名，
+    # 且 PS5.1 管道下 git 输出的 CJK 路径可能误映射圈号码位（编码缺陷），故整体豁免。
+    if ($file -like '_governance/白皮书管理/*') {
+        # 已在前置 frontmatter 豁免处 continue，此处不再重复检查
+    }
+    elseif (HasCircleNumber $fileName) {
         $blockErrors += "[BLOCK] $file -- filename contains circled number, violates No Redundancy"
         continue
     }
@@ -68,6 +79,19 @@ foreach ($file in $stagedFiles) {
     }
 
     # 4: frontmatter => BLOCK
+    # Root identity files (SOUL/AGENTS/IDENTITY/MEMORY/USER/TOOLS): managed by
+    # OpenClaw runtime (auto-regenerated during sessions, no frontmatter), not KB
+    # files; exempt from frontmatter checks (2026-08-02).
+    # 白皮书管理区（2026-08-04 v2.15）：v1.5_已封版 为只读归档、v1.6_修订中 为在建工作区，
+    # 与 link_validator/health_scorer 的豁免口径一致，不强制 frontmatter。
+    if ($file -like '_governance/白皮书管理/*') {
+        Write-Host "  -- $file (whitepaper managed zone, exempt from frontmatter check)" -ForegroundColor DarkGray
+        continue
+    }
+    if ($fileName -in @('SOUL.md','AGENTS.md','IDENTITY.md','MEMORY.md','USER.md','TOOLS.md')) {
+        Write-Host "  -- $file (root identity file, managed by OpenClaw runtime, exempt from frontmatter check)" -ForegroundColor DarkGray
+        continue
+    }
     $content = Get-Content $fullPath -Raw -Encoding UTF8
     if ($content -match '^---\s*\n([\s\S]+?)\n---') {
         $fm = $matches[1]

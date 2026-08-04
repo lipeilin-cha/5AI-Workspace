@@ -225,17 +225,6 @@ function Invoke-ComplianceChecks {
             Write-Host "  -- $file (approved assets, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
-        # _governance/正式资产/: formal release assets (whitepaper v1.5 golden config,
-        # auto-generated verification reports without frontmatter). 2026-08-04:
-        # CJK path did not match legacy 'formal-assets' pattern, causing BLOCK on
-        # 白皮书v1.5全量验证报告_FINAL_20260731.md (auto-generated, no frontmatter).
-        # CJK dir name built from codepoints (正式资产 = 6B63 5F0F 8D44 4EA7) to
-        # survive PS 5.1 GBK misdecode of BOM-less UTF-8 scripts.
-        $formalAssets = [string][char]0x6B63 + [char]0x5F0F + [char]0x8D44 + [char]0x4EA7
-        if ($file -like '_governance/specs/*' -or $file -like "_governance/$formalAssets/*" -or $file -like '_governance/verification/*') {
-            Write-Host "  -- $file (governance specs/release assets/verification, exempt from KB P0 checks)" -ForegroundColor DarkGray
-            continue
-        }
         $fullPath = Join-Path $VaultRoot $file
 
         # System core files (doc_id: SYS-*): lightweight frontmatter spec approved 2026-07-31
@@ -251,13 +240,15 @@ function Invoke-ComplianceChecks {
             Write-Host "  -- $file (.githooks/ hook dir, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
-        # _governance/specs/ + _governance/formal-assets/: governance design docs and
+        # _governance/specs/ + _governance/whitepaper-mgmt/: governance design docs and
         # release asset packages (MANIFEST-managed), not KB files; exempt from KB P0 checks.
         # NOTE: CJK dir name built from codepoints (正式资产 = 6B63 5F0F 8D44 4EA7) to
         # survive PS 5.1 GBK misdecode of BOM-less UTF-8 scripts.
+        # 2026-08-04: 正式资产/ 已迁至 白皮书管理/（767D 76AE 4E66 7BA1 7406），同步更新豁免。
         $formalAssets = [string][char]0x6B63 + [char]0x5F0F + [char]0x8D44 + [char]0x4EA7
-        if ($file -like '_governance/specs/*' -or $file -like "_governance/$formalAssets/*" -or $file -like '_governance/verification/*') {
-            Write-Host "  -- $file (governance specs/release assets/verification, exempt from KB P0 checks)" -ForegroundColor DarkGray
+        $whitepaperMgmt = [string][char]0x767D + [char]0x76AE + [char]0x4E66 + [char]0x7BA1 + [char]0x7406
+        if ($file -like '_governance/specs/*' -or $file -like "_governance/$formalAssets/*" -or $file -like "_governance/$whitepaperMgmt/*" -or $file -like '_governance/verification/*') {
+            Write-Host "  -- $file (governance specs/whitepaper-mgmt/verification, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
 
