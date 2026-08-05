@@ -1,4 +1,4 @@
----
+﻿---
 doc_id: GOV-RULE-001
 type: rule
 title: 工作区治理规则 v2.15
@@ -6,6 +6,7 @@ domain: governance
 status: approved
 created: 2026-08-01
 trust_level: L2
+owner: 李培林
 ---
 # WinClaw 工作区治理规则 v2.15
 
@@ -55,7 +56,7 @@ trust_level: L2
 
 | 目录 | 用途 | AI 权限 |
 |:---|:---|:---|
-| `_approved/whitepaper/` | 白皮书唯一真理源（卷零~卷七 + atomic/） | **只读** |
+| `_governance/01_在用/whitepaper/` | 白皮书唯一真理源（卷零~卷七 + atomic/） | **只读** |
 | `_approved/contract_mgmt/` | 合同知识库 | **只读** |
 | `_approved/procurement/` | 采购知识库 | **只读** |
 | `_approved/bidding/` | 投标知识库（唯一，bid/ 空壳已删） | **只读** |
@@ -280,7 +281,7 @@ raw_inbox/ → _staging/（AI 处理）→ _approved/（审核通过）→ _arch
 | 生成报告/清单 | 确认放入 `_metrics/reports/` 而非裸放 |
 | 清理 _staging | 确认归档而非删除 |
 | 修改 Agent 配置 | 确认经 ADR 记录 |
-| 白皮书内容变更 | 仅更新 `_approved/whitepaper/` |
+| 白皮书内容变更 | 仅更新 `_governance/01_在用/whitepaper/` |
 
 ---
 
@@ -353,6 +354,8 @@ raw_inbox/ → _staging/（AI 处理）→ _approved/（审核通过）→ _arch
 - **高频引用熔断**：单个共享文件入链 >50 条时触发拆分评估（采纳 §7.2.5.1）
 
 ### §11.4 白皮书双区管理修正案（特别裁定）
+
+> ⚠️ **2026-08-05 已被 ADR-2026-041 取代**：老板批准白皮书治理层归位（系统建设知识三分法），正本已迁至 `_governance/01_在用/whitepaper/`。本节三区结构失效，以 ADR-2026-041 为准；规则修订版（v2.16）将按三分法重写本节。
 
 **背景**：v2.1 要求"白皮书从业务层归入治理层"（`_approved/whitepaper/` → `_governance/whitepaper/`）。
 2026-08-04 实战裁定**否决该机械迁移**。

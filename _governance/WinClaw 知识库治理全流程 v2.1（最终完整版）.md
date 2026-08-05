@@ -1,4 +1,4 @@
----
+﻿---
 doc_id: GOV-011
 type: process
 title: 知识库治理全流程 v2.1
@@ -6,11 +6,17 @@ domain: governance
 status: approved
 created: 2026-08-04
 trust_level: L2
+owner: 李培林
 ---
 # WinClaw 知识库治理全流程 v2.1（最终完整版）
 
 > **版本**：v2.1
 > **状态**：✅ 最终批准，可进入执行阶段
+> 
+> ⚠️ **已被实战修正（2026-08-04~05），本文仅作方法论参考，执行以现行规则为准**：
+> ① v2.15 §11.1 终止物理归巢（contract_mgmt→contract、finance→operations 重命名冻结，不执行）
+> ② v2.15 §11.4 双区管理已于 2026-08-05 被 **ADR-2026-041** 取代（白皮书正本迁 `_governance/01_在用/whitepaper/`，三分法）
+> ③ 相关执行进度见 `_reports/governance/knowledge_governance_execution_plan_20260805.md`
 > **核心理念**：业务归巢 → 脊柱贯通 → 智能体托管 → 宪法固化
 > **适用范围**：C:\WinClaw_Vault 全库知识治理
 > 

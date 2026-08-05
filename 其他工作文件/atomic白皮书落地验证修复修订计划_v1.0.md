@@ -1,4 +1,4 @@
----
+﻿---
 
 doc_id: OTH-ATOMIC-FIXPLAN-001
 type: plan
@@ -9,6 +9,7 @@ status: approved
 created: 2026-08-01
 approved: 2026-08-01 09:17 (老板批复：D1-D6 全部批准 + 5 点微调全部采纳)
 trust_level: L1
+owner: 李培林
 ---
 
 # atomic 白皮书落地验证 · 修复修订计划（v1.1 已批准）
@@ -75,7 +76,7 @@ trust_level: L1
 | A5 | 守护进程状态确认（管理员权限）：restore_golden --watch + watch_config 是否在跑；未跑则修复 WinClaw_Daemons 启动链 | §3.2.7-3/4/§5.9-9 | H1 人工项；watch.log 最后写入 01:55，需确认 |
 
 ### 阶段 B：条款表修订（轨 B，1~2 次会话，核心产出）
-> 修订对象：`_approved/whitepaper/atomic/` 8 份条款表（**真理源**）；同步更新 LEGACY_COPY 或标注。
+> 修订对象：`_governance/01_在用/whitepaper/atomic/` 8 份条款表（**真理源**）；同步更新 LEGACY_COPY 或标注。
 > **修订原则**：验证命令必须指向"现行 schema 真实存在的能力 + 真实实现机制"，不虚构字段。**全部命令已过阶段 0.5 沙箱实跑验证**（见 §十）。
 
 | 项 | 修订内容 | 涉及条款 | 沙箱验证 |

@@ -1,4 +1,4 @@
-version: '1.0'
+﻿version: '1.0'
 entries:
 - path: .githooks/README.md
   doc_id: null
@@ -1815,82 +1815,82 @@ entries:
 - path: _approved/procurement/采购管理知识图谱MOC.md
   doc_id: PROC-123
   title: 采购管理知识图谱MOC
-- path: _approved/whitepaper/0.WinClawAI_白皮书_v15_终极融合版框架.md
+- path: _governance/01_在用/whitepaper/0.WinClawAI_白皮书_v15_终极融合版框架.md
   doc_id: SYS-WP-000
   title: 0.WinClawAI_白皮书_v15_终极融合版框架
-- path: _approved/whitepaper/1.WinClawAI_白皮书_v15_卷零_快速启动指南_终版.md
+- path: _governance/01_在用/whitepaper/1.WinClawAI_白皮书_v15_卷零_快速启动指南_终版.md
   doc_id: SYS-WP-001
   title: 1.WinClawAI_白皮书_v15_卷零_快速启动指南_终版
-- path: _approved/whitepaper/10.README.md
+- path: _governance/01_在用/whitepaper/10.README.md
   doc_id: WP-001
   title: 10.README
-- path: _approved/whitepaper/11.WinClaw v1.5 生产就绪验证).md
+- path: _governance/01_在用/whitepaper/11.WinClaw v1.5 生产就绪验证).md
   doc_id: WP-002
   title: 11.WinClaw v1.5 生产就绪验证)
-- path: _approved/whitepaper/12.WinClaw 零空窗实施方案.md
+- path: _governance/01_在用/whitepaper/12.WinClaw 零空窗实施方案.md
   doc_id: WP-003
   title: 12.WinClaw 零空窗实施方案
-- path: _approved/whitepaper/13.WinClaw 自愈闭环实施指南.md
+- path: _governance/01_在用/whitepaper/13.WinClaw 自愈闭环实施指南.md
   doc_id: WP-004
   title: 13.WinClaw 自愈闭环实施指南
-- path: _approved/whitepaper/14.任务准入与确认协议.md
+- path: _governance/01_在用/whitepaper/14.任务准入与确认协议.md
   doc_id: WP-005
   title: 14.任务准入与确认协议
-- path: _approved/whitepaper/2.WinClawAI_白皮书_v15_卷一_总纲_数字生命体哲学_终版.md
+- path: _governance/01_在用/whitepaper/2.WinClawAI_白皮书_v15_卷一_总纲_数字生命体哲学_终版.md
   doc_id: WP-006
   title: 2.WinClawAI_白皮书_v15_卷一_总纲_数字生命体哲学_终版
-- path: _approved/whitepaper/3.WinClawAI_白皮书_v15_卷二_宪法_修正版.md
+- path: _governance/01_在用/whitepaper/3.WinClawAI_白皮书_v15_卷二_宪法_修正版.md
   doc_id: WP-007
   title: 3.WinClawAI_白皮书_v15_卷二_宪法_修正版
-- path: _approved/whitepaper/4.WinClawAI_白皮书_v15_卷三_经络_修正版.md
+- path: _governance/01_在用/whitepaper/4.WinClawAI_白皮书_v15_卷三_经络_修正版.md
   doc_id: SYS-WP-003
   title: 4.WinClawAI_白皮书_v15_卷三_经络_修正版
-- path: _approved/whitepaper/5.WinClawAI_白皮书_v15_卷四_躯体_修正版.md
+- path: _governance/01_在用/whitepaper/5.WinClawAI_白皮书_v15_卷四_躯体_修正版.md
   doc_id: WP-008
   title: 5.WinClawAI_白皮书_v15_卷四_躯体_修正版
-- path: _approved/whitepaper/6.WinClawAI_白皮书_v15_卷五：免疫——运维与应急体系.md
+- path: _governance/01_在用/whitepaper/6.WinClawAI_白皮书_v15_卷五：免疫——运维与应急体系.md
   doc_id: SYS-WP-005
   title: 6.WinClawAI_白皮书_v15_卷五：免疫——运维与应急体系
-- path: _approved/whitepaper/7.WinClawAI_白皮书_v15_卷六：演化——版本沿革与修正录系.md
+- path: _governance/01_在用/whitepaper/7.WinClawAI_白皮书_v15_卷六：演化——版本沿革与修正录系.md
   doc_id: WP-009
   title: 7.WinClawAI_白皮书_v15_卷六：演化——版本沿革与修正录系
-- path: _approved/whitepaper/8.WinClawAI_白皮书_v15_卷七：附录——工具箱与速查表.md
+- path: _governance/01_在用/whitepaper/8.WinClawAI_白皮书_v15_卷七：附录——工具箱与速查表.md
   doc_id: SYS-WP-007
   title: 8.WinClawAI_白皮书_v15_卷七：附录——工具箱与速查表
-- path: _approved/whitepaper/9.CHANGELOG.md
+- path: _governance/01_在用/whitepaper/9.CHANGELOG.md
   doc_id: SYS-WP-CHANGELOG
   title: 9.CHANGELOG
-- path: _approved/whitepaper/WinClaw_验收总指挥文档_v13.md
+- path: _governance/01_在用/whitepaper/WinClaw_验收总指挥文档_v13.md
   doc_id: WP-010
   title: WinClaw_验收总指挥文档_v13
-- path: _approved/whitepaper/WinClaw_验收执行指令_v13.md
+- path: _governance/01_在用/whitepaper/WinClaw_验收执行指令_v13.md
   doc_id: WP-011
   title: WinClaw_验收执行指令_v13
-- path: _approved/whitepaper/atomic/卷一_原子化条款表.md
+- path: _governance/01_在用/whitepaper/atomic/卷一_原子化条款表.md
   doc_id: WP-012
   title: 卷一_原子化条款表
-- path: _approved/whitepaper/atomic/卷七_原子化条款表.md
+- path: _governance/01_在用/whitepaper/atomic/卷七_原子化条款表.md
   doc_id: WP-013
   title: 卷七_原子化条款表
-- path: _approved/whitepaper/atomic/卷三_原子化条款表.md
+- path: _governance/01_在用/whitepaper/atomic/卷三_原子化条款表.md
   doc_id: WP-014
   title: 卷三_原子化条款表
-- path: _approved/whitepaper/atomic/卷二_原子化条款表.md
+- path: _governance/01_在用/whitepaper/atomic/卷二_原子化条款表.md
   doc_id: WP-015
   title: 卷二_原子化条款表
-- path: _approved/whitepaper/atomic/卷五_原子化条款表.md
+- path: _governance/01_在用/whitepaper/atomic/卷五_原子化条款表.md
   doc_id: WP-016
   title: 卷五_原子化条款表
-- path: _approved/whitepaper/atomic/卷六_原子化条款表.md
+- path: _governance/01_在用/whitepaper/atomic/卷六_原子化条款表.md
   doc_id: WP-017
   title: 卷六_原子化条款表
-- path: _approved/whitepaper/atomic/卷四_原子化条款表.md
+- path: _governance/01_在用/whitepaper/atomic/卷四_原子化条款表.md
   doc_id: WP-018
   title: 卷四_原子化条款表
-- path: _approved/whitepaper/atomic/卷零_框架核验表.md
+- path: _governance/01_在用/whitepaper/atomic/卷零_框架核验表.md
   doc_id: WP-019
   title: 卷零_框架核验表
-- path: _approved/whitepaper/atomic白皮书落地验证报告_v2.2.md
+- path: _governance/01_在用/whitepaper/atomic白皮书落地验证报告_v2.2.md
   doc_id: WP-020
   title: atomic白皮书落地验证报告_v2.2
 - path: _approved/设计思想溯源/index.md

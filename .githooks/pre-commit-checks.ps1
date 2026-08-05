@@ -251,6 +251,21 @@ function Invoke-ComplianceChecks {
             Write-Host "  -- $file (governance specs/whitepaper-mgmt/verification, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
+        # 2026-08-05 (批4 白皮书迁入治理层后新增豁免): _governance/ 治理区其余文件
+        # （规则/技术债/01_在用/02_过时/03_暂未使用/根级治理文档）+ 其他工作文件：
+        # 治理与方案类文档，历史中文名与 KB TYPE_001 格式不同（重命名会断引用），
+        # 豁免命名检查；保留 frontmatter/yaml 检查（同 Constitution.md 模式）。
+        # CJK codepoint: 其他工作文件=5176 4ED6 5DE5 4F5C 6587 4EF6
+        $govQiTaGongZuo = [string][char]0x5176 + [char]0x4ED6 + [char]0x5DE5 + [char]0x4F5C + [char]0x6587 + [char]0x4EF6
+        if ($file -like '_governance/*' -or $file -like "$govQiTaGongZuo/*") {
+            Write-Host "  -- $file (governance zone, exempt from KB P0 naming, content checks apply)" -ForegroundColor DarkGray
+            $fullPath = Join-Path $VaultRoot $file
+            $fmRes = Test-FrontmatterIntegrity -FilePath $fullPath
+            if (-not $fmRes) { $overallResult = $false; $p0BlockErrors += "${file}: frontmatter incomplete" }
+            $yamlRes = Test-YamlValidity -FilePath $fullPath
+            if (-not $yamlRes) { $overallResult = $false; $p0BlockErrors += "${file}: yaml syntax error" }
+            continue
+        }
 
         Write-Host "  -- $file" -ForegroundColor Gray
 

@@ -1,4 +1,4 @@
----
+﻿---
 
 doc_id: OTH-ATOMIC-VERIFY-001
 type: report
@@ -8,6 +8,7 @@ version: v1.0
 status: active
 created: 2026-08-01
 trust_level: L1
+owner: 李培林
 ---
 
 # atomic 白皮书落地验证报告
@@ -113,7 +114,7 @@ trust_level: L1
 | F-02 | 影子 Agent A/B 调度规范 | ✅ PASS | 卷二含影子Agent/§2.3.2；卷四含影子Agent |
 | F-03 | 前端 500 字符置顶策略 | ✅ PASS | 卷二含500字符/§2.5.1；ADR-2026-020 存在 |
 | F-04 | ADM 规范 | ✅ PASS | 卷七含 ADM/§7.10；卷六含 ADM |
-| F-05~F-12 | 卷零~卷七正文文件存在 | ✅ PASS | 8 卷正文文件均在 `_approved/whitepaper/` |
+| F-05~F-12 | 卷零~卷七正文文件存在 | ✅ PASS | 8 卷正文文件均在 `_governance/01_在用/whitepaper/` |
 | F-13 | 17 份来源文件 100% 覆盖声明 | ✅ PASS | 框架文件含覆盖声明 |
 | F-14 | 3 处遗漏补强融入 | ✅ 派生 PASS | F-01/F-02/F-03 全 PASS |
 | F-15 | ADM 规范融入 | ✅ 派生 PASS | F-04 PASS |
@@ -156,7 +157,7 @@ trust_level: L1
 
 ## 九、双份漂移清单（S1）
 
-**真理源**：`_approved/whitepaper/atomic/`（8 份，2026-07-31 19:49 更新）
+**真理源**：`_governance/01_在用/whitepaper/atomic/`（8 份，2026-07-31 19:49 更新）
 **LEGACY_COPY**：`_governance/正式资产/白皮书v1.5/`（8 份，2026-07-30/31 更新）
 
 | 文件 | 真理源大小(B) | LEGACY大小(B) | 差异 |
@@ -175,7 +176,7 @@ trust_level: L1
 **白皮书三副本核查（F3）**：
 | 副本 | 路径 | 状态 |
 |:---|:---|:---|
-| 真理源 | `_approved/whitepaper/`（26 文件，含 atomic/ 8 份） | ✅ 现行 |
+| 真理源 | `_governance/01_在用/whitepaper/`（26 文件，含 atomic/ 8 份） | ✅ 现行 |
 | 副本2 | `_governance/WinClawAI_白皮书/` | ⚠️ 存在（未逐一比对哈希） |
 | 副本3 | `_governance/正式资产/白皮书v1.5/` | ⚠️ 存在（含 golden/验收报告/LEGACY 条款表） |
 > 三副本引用完整性（索引指向无幽灵文件）建议下次维护时用 `link_validator_v2.py` 全量扫描。

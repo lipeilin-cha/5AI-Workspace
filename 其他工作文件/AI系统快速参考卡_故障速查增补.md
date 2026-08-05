@@ -1,4 +1,4 @@
----
+﻿---
 
 doc_id: WORK-001
 id: document-ops-quickref-troubleshooting-20260731
@@ -6,6 +6,8 @@ type: document
 domain: ops
 status: active
 created: 2026-07-31
+title: AI系统快速参考卡_故障速查增补
+owner: 李培林
 ---
 trust_level: L1
 
@@ -109,7 +111,7 @@ Get-FileHash "$env:APPDATA\winclaw\.openclaw\openclaw.json","C:\WinClaw_Vault\_�
 
 | 方案 | 位置 | 说明 |
 |:--|:--|:--|
-| A | `_approved/whitepaper/` 或新建 `_approved/系统建设/` 下 | 正式知识库，需老板授权写入（_approved 只读区） |
+| A | `_governance/01_在用/whitepaper/` 或新建 `_approved/系统建设/` 下 | 正式知识库，需老板授权写入（_approved 只读区） |
 | B | `其他工作文件/` 下 | 非业务线综合文件默认位置，可立即落 |
 | C | 并入现有运维文档（如白皮书卷或执行报告附录） | 由老板指定并入目标 |
 

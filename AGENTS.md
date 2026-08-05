@@ -1,4 +1,4 @@
----
+﻿---
 doc_id: SYS-AGENTS-001 # 对应文件名缩写，全局唯一
 status: active
 version: v6.0
@@ -80,7 +80,7 @@ C:\WinClaw_Vault/
 | 不确定任务路由 | _governance/ADR/ | `_governance/ADR/` |
 | 合同审核卡住 | 合同助手 AGENTS.md | `01_winclaw_core/agents/contract/AGENTS.md` |
 | 需要命令/路径 | 快速参考卡 | `其他工作文件/AI系统快速参考卡_故障速查增补.md` |
-| 需要验收系统 | 白皮书验收指令 | `_approved/whitepaper/WinClaw_验收执行指令_v13.md` |
+| 需要验收系统 | 白皮书验收指令 | `_governance/01_在用/whitepaper/WinClaw_验收执行指令_v13.md` |
 | 设计新功能 | 第二十章·待建设路线图 | 知识库完整版 |
 
 > 规则：不确定的知识不要编造，先查知识库。知识库查不到再提示"数据不足"。

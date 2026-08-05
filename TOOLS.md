@@ -1,4 +1,4 @@
----
+﻿---
 doc_id: SYS-TOOLS-001 # 对应文件名缩写，全局唯一
 status: active
 version: v6.0
@@ -38,10 +38,10 @@ last_updated: 2026-08-01
 | 资源 | 路径 | 说明 |
 |------|------|------|
 | 路由表 | `AGENTS.md §路由表` | 关键词→智能体映射（内嵌于 AGENTS.md） |
-| 系统知识库 | `_approved/whitepaper/` | 白皮书唯一真理源（卷零~卷七 + atomic/） |
+| 系统知识库 | `_governance/01_在用/whitepaper/` | 白皮书唯一真理源（卷零~卷七 + atomic/） |
 | 系统治理 | `_governance/Constitution.md` | 故障速查/配置守护/调度矩阵 |
 | 快参考卡 | `其他工作文件/AI系统快速参考卡_故障速查增补.md` | 命令/路径速查 |
-| 验收指令 | `_approved/whitepaper/WinClaw_验收执行指令_v13.md` | 系统验收 |
+| 验收指令 | `_governance/01_在用/whitepaper/WinClaw_验收执行指令_v13.md` | 系统验收 |
 
 ## 业务智能体索引
 

@@ -1,17 +1,23 @@
+﻿---
+type: changelog
+title: WinClaw 变更日志
+domain: governance
+status: active
+---
 # WinClaw Changelog
 
 ## v2.0-workspace-restructured (2026-08-01)
 
 ### 🏗️ 工作区重构（P0~P4 全阶段）
 
-- **白皮书五合一**：`_approved/whitepaper/` 定为唯一真理源；3 份副本归档至 `_archive/whitepaper_legacy_20260801/`；`正式资产/` 目录 5 个占位符卷文件删除
+- **白皮书五合一**：`_governance/01_在用/whitepaper/` 定为唯一真理源；3 份副本归档至 `_archive/whitepaper_legacy_20260801/`；`正式资产/` 目录 5 个占位符卷文件删除
 - **Agent 身份统一**：purchase stub → procurement（唯一）；核心名单 5→6（含 system-analyst）；main 目录 stub 补齐七件套
 - **根目录净化**：65 项 → 41 项（-37%）；vault_* 3 个空壳删除；17 个脚本已先前迁入 tools/
 - **_staging 清洗**：52 个调试文件 → `_archive/staging_cleanup_20260801/`；现仅 8 项（含 3 份 ADR draft + 重构方案）
 
 ### 🔗 路径引用全面修复
 
-- **AGENTS.md**：16 条 `00_大脑_Obsidian` / `01_手脚_WinClaw` 旧路径 → 真实路径（`_approved/whitepaper/` / `_governance/` / `tools/`）
+- **AGENTS.md**：16 条 `00_大脑_Obsidian` / `01_手脚_WinClaw` 旧路径 → 真实路径（`_governance/01_在用/whitepaper/` / `_governance/` / `tools/`）
 - **TOOLS.md**：5 条知识库索引 + 4 条 Agent 工作区 + 2 条系统内核路径全部更新
 - **README.md**：`00_core_brain/` → 实际目录；Agent 数 5→6
 - **最终验证**：`findstr` 全库 `00_大脑_Obsidian` / `01_手脚_WinClaw` / `purchase` 残留 = 0
