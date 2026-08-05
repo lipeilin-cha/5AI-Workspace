@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 WinClaw v2.2 - health_scorer.py (Performance Optimized)
@@ -184,7 +184,7 @@ def scan_all() -> Dict[str, Any]:
         if rel in root_system or ("" == rel and file_path.name in root_system):
             return True
         # 归档/在建类：非活跃知识，不要求入链
-        if "/白皮书管理/" in rel:
+        if "/白皮书管理/" in rel or "/02_过时/" in rel or "/03_暂未使用/" in rel:
             return True
         if rel.startswith("_approved/设计思想溯源/"):
             return True

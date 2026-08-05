@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 WinClaw v2.0 - Drift Analyzer v3.0 (综合增强版)
@@ -12,7 +12,7 @@ WinClaw v2.0 - Drift Analyzer v3.0 (综合增强版)
 
 使用方法：
   python tools/drift_analyzer.py
-  python tools/drift_analyzer.py --baseline _governance/verification/baselines/golden_baseline_20260803_085130.pkg
+  python tools/drift_analyzer.py --baseline _governance/03_暂未使用/verification/baselines/golden_baseline_20260803_085130.pkg
   python tools/drift_analyzer.py --auto-rollback --threshold 15
 """
 

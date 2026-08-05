@@ -1,4 +1,4 @@
-﻿---
+---
 doc_id: GOV-BLUEPRINT-2026-001
 title: WinClaw v2.0 上线执行最终蓝图
 status: active

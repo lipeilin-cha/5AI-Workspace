@@ -2019,61 +2019,61 @@ entries:
 - path: _governance/WinClaw 知识库治理全流程 v2.1（最终完整版）.md
   doc_id: GOV-011
   title: WinClaw 知识库治理全流程 v2.1（最终完整版）
-- path: _governance/白皮书管理/v1.6_修订中/Phase1_Closure_Report.md
+- path: _governance/03_暂未使用/白皮书草案/Phase1_Closure_Report.md
   doc_id: null
   title: Phase1_Closure_Report
-- path: _governance/白皮书管理/v1.6_修订中/Phase2_ADR_Compliance_Todo.md
+- path: _governance/03_暂未使用/白皮书草案/Phase2_ADR_Compliance_Todo.md
   doc_id: null
   title: Phase2_ADR_Compliance_Todo
-- path: _governance/白皮书管理/v1.6_修订中/Phase2_Isolated_Nodes_Todo.md
+- path: _governance/03_暂未使用/白皮书草案/Phase2_Isolated_Nodes_Todo.md
   doc_id: null
   title: Phase2_Isolated_Nodes_Todo
-- path: _governance/白皮书管理/v1.6_修订中/Phase3_Acceptance_Plan.md
+- path: _governance/03_暂未使用/白皮书草案/Phase3_Acceptance_Plan.md
   doc_id: null
   title: Phase3_Acceptance_Plan
-- path: _governance/白皮书管理/v1.6_修订中/drafts/卷七_工具与运维/ADM与决策规范增补.md
+- path: _governance/03_暂未使用/白皮书草案/drafts/卷七_工具与运维/ADM与决策规范增补.md
   doc_id: null
   title: ADM与决策规范增补
-- path: _governance/白皮书管理/v1.6_修订中/drafts/卷七_工具与运维/WIP与钩子规范增补.md
+- path: _governance/03_暂未使用/白皮书草案/drafts/卷七_工具与运维/WIP与钩子规范增补.md
   doc_id: null
   title: WIP与钩子规范增补
-- path: _governance/白皮书管理/v1.6_修订中/drafts/卷七_工具与运维/v1.4_验收脚本升级草案.md
+- path: _governance/03_暂未使用/白皮书草案/drafts/卷七_工具与运维/v1.4_验收脚本升级草案.md
   doc_id: null
   title: v1.4_验收脚本升级草案
-- path: _governance/白皮书管理/v1.6_修订中/drafts/卷三_知识规范/Frontmatter与知识流转增补.md
+- path: _governance/03_暂未使用/白皮书草案/drafts/卷三_知识规范/Frontmatter与知识流转增补.md
   doc_id: null
   title: Frontmatter与知识流转增补
-- path: _governance/白皮书管理/v1.6_修订中/drafts/卷二_物理架构/目录规范增补.md
+- path: _governance/03_暂未使用/白皮书草案/drafts/卷二_物理架构/目录规范增补.md
   doc_id: null
   title: 目录规范增补
-- path: _governance/白皮书管理/v1.6_修订中/tracking/Phase2_Tracking.md
+- path: _governance/03_暂未使用/白皮书草案/tracking/Phase2_Tracking.md
   doc_id: null
   title: Phase2_Tracking
-- path: _governance/白皮书管理/v1.6_修订中/tracking/Phase4_ADR_Completion.md
+- path: _governance/03_暂未使用/白皮书草案/tracking/Phase4_ADR_Completion.md
   doc_id: null
   title: Phase4_ADR_Completion
-- path: _governance/白皮书管理/v1.6_修订中/tracking/卷七_修订追踪.md
+- path: _governance/03_暂未使用/白皮书草案/tracking/卷七_修订追踪.md
   doc_id: null
   title: 卷七_修订追踪
-- path: _governance/白皮书管理/v1.6_修订中/tracking/卷三_修订追踪.md
+- path: _governance/03_暂未使用/白皮书草案/tracking/卷三_修订追踪.md
   doc_id: null
   title: 卷三_修订追踪
-- path: _governance/白皮书管理/v1.6_修订中/tracking/卷二_修订追踪.md
+- path: _governance/03_暂未使用/白皮书草案/tracking/卷二_修订追踪.md
   doc_id: null
   title: 卷二_修订追踪
-- path: _governance/白皮书管理/v1.6_修订中/卷一_总纲_数字生命体哲学_终版.md
+- path: _governance/03_暂未使用/白皮书草案/卷一_总纲_数字生命体哲学_终版.md
   doc_id: GOV-002
   title: 卷一_总纲_数字生命体哲学_终版
-- path: _governance/白皮书管理/v1.6_修订中/卷三_经络_修正版.md
+- path: _governance/03_暂未使用/白皮书草案/卷三_经络_修正版.md
   doc_id: GOV-003
   title: 卷三_经络_修正版
-- path: _governance/白皮书管理/v1.6_修订中/卷二_宪法_修正版.md
+- path: _governance/03_暂未使用/白皮书草案/卷二_宪法_修正版.md
   doc_id: GOV-004
   title: 卷二_宪法_修正版
-- path: _governance/白皮书管理/v1.6_修订中/卷四_躯体_修正版.md
+- path: _governance/03_暂未使用/白皮书草案/卷四_躯体_修正版.md
   doc_id: GOV-005
   title: 卷四_躯体_修正版
-- path: _governance/白皮书管理/v1.6_修订中/卷零_快速启动指南_终版.md
+- path: _governance/03_暂未使用/白皮书草案/卷零_快速启动指南_终版.md
   doc_id: GOV-006
   title: 卷零_快速启动指南_终版
 - path: _governance/concepts/winclaw-concept-definition-CONCEPT-v1.0.md
@@ -2085,22 +2085,22 @@ entries:
 - path: _governance/specs/shadow_agent_spec.md
   doc_id: SPEC-001
   title: shadow_agent_spec
-- path: _governance/verification/AUDIT_001_上线检查执行报告.md
+- path: _governance/03_暂未使用/verification/AUDIT_001_上线检查执行报告.md
   doc_id: FINAL-AUDIT-2026-001
   title: AUDIT_001_上线检查执行报告
-- path: _governance/verification/README_TASKS_S4U_20260804.md
+- path: _governance/03_暂未使用/verification/README_TASKS_S4U_20260804.md
   doc_id: OPS-TASKS-S4U-20260804
   title: README_TASKS_S4U_20260804
-- path: _governance/verification/WinClaw_v2.0_上线执行最终蓝图.md
+- path: _governance/03_暂未使用/verification/WinClaw_v2.0_上线执行最终蓝图.md
   doc_id: null
   title: WinClaw_v2.0_上线执行最终蓝图
-- path: _governance/verification/WinClaw_v2.0_终极上线检查宪章.md
+- path: _governance/03_暂未使用/verification/WinClaw_v2.0_终极上线检查宪章.md
   doc_id: null
   title: WinClaw_v2.0_终极上线检查宪章
-- path: _governance/verification/draft_review_20260804.md
+- path: _governance/03_暂未使用/verification/draft_review_20260804.md
   doc_id: GOV-VER-DRAFT-REVIEW-20260804
   title: draft_review_20260804
-- path: _governance/verification/whitepaper_fail_analysis_20260804.md
+- path: _governance/03_暂未使用/verification/whitepaper_fail_analysis_20260804.md
   doc_id: GOV-VER-WP-FAIL-ANALYSIS-20260804
   title: whitepaper_fail_analysis_20260804
 - path: _governance/宪法修正案：WinClaw治理美学三原则.md
@@ -2121,175 +2121,175 @@ entries:
 - path: _governance/术语统一表.md
   doc_id: GOV-TERM-001
   title: 术语统一表
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-023-工作区文件存放规则.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-023-工作区文件存放规则.md
   doc_id: ASSET-001
   title: ADR-023-工作区文件存放规则
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-001-三层目录隔离架构升级.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-001-三层目录隔离架构升级.md
   doc_id: ASSET-002
   title: ADR-2026-001-三层目录隔离架构升级
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-003-知识库三层结构化.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-003-知识库三层结构化.md
   doc_id: ASSET-003
   title: ADR-2026-003-知识库三层结构化
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-006_AI信任分级机制.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-006_AI信任分级机制.md
   doc_id: ASSET-004
   title: ADR-2026-006_AI信任分级机制
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-007_Pre-commit Hook 机制.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-007_Pre-commit Hook 机制.md
   doc_id: ASSET-005
   title: ADR-2026-007_Pre-commit Hook 机制
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-008_灾备恢复自动化.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-008_灾备恢复自动化.md
   doc_id: ASSET-006
   title: ADR-2026-008_灾备恢复自动化
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-009_知识治理评估与渐进采纳.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-009_知识治理评估与渐进采纳.md
   doc_id: ASSET-007
   title: ADR-2026-009_知识治理评估与渐进采纳
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-010_创建进化引擎智能体.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-010_创建进化引擎智能体.md
   doc_id: ASSET-008
   title: ADR-2026-010_创建进化引擎智能体
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-011_四阶段系统修复.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-011_四阶段系统修复.md
   doc_id: ASSET-009
   title: ADR-2026-011_四阶段系统修复
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-013-固态迁移记录.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-013-固态迁移记录.md
   doc_id: ASSET-010
   title: ADR-2026-013-固态迁移记录
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-020-frontend-load-strategy.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-020-frontend-load-strategy.md
   doc_id: ASSET-011
   title: ADR-2026-020-frontend-load-strategy
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-021-whitepaper-v1.6-revision.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-021-whitepaper-v1.6-revision.md
   doc_id: ASSET-012
   title: ADR-2026-021-whitepaper-v1.6-revision
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-021-winclaw-validation-fixes.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-021-winclaw-validation-fixes.md
   doc_id: ASSET-013
   title: ADR-2026-021-winclaw-validation-fixes
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-022-selfhealing-l1-l4.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-022-selfhealing-l1-l4.md
   doc_id: ASSET-014
   title: ADR-2026-022-selfhealing-l1-l4
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-023-cross-domain-references.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-023-cross-domain-references.md
   doc_id: null
   title: ADR-2026-023-cross-domain-references
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-024-wikilink-standardization.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-024-wikilink-standardization.md
   doc_id: null
   title: ADR-2026-024-wikilink-standardization
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-025-l2-link-maintenance.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-025-l2-link-maintenance.md
   doc_id: null
   title: ADR-2026-025-l2-link-maintenance
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-026-five-piece-set.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-026-five-piece-set.md
   doc_id: null
   title: ADR-2026-026-five-piece-set
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-027-self-healing-tests.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-027-self-healing-tests.md
   doc_id: null
   title: ADR-2026-027-self-healing-tests
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-028-acceptance-release.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-028-acceptance-release.md
   doc_id: null
   title: ADR-2026-028-acceptance-release
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-029-terminology-maintenance.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-029-terminology-maintenance.md
   doc_id: null
   title: ADR-2026-029-terminology-maintenance
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-030-agent-three-tier-architecture.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-030-agent-three-tier-architecture.md
   doc_id: null
   title: ADR-2026-030-agent-three-tier-architecture
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-2026-031-agent-git-ignore-runtime.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-2026-031-agent-git-ignore-runtime.md
   doc_id: null
   title: ADR-2026-031-agent-git-ignore-runtime
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/ADR-模板.md
+- path: _governance/02_过时/封版快照/ADR归档/ADR-模板.md
   doc_id: ASSET-015
   title: ADR-模板
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/README.md
+- path: _governance/02_过时/封版快照/ADR归档/README.md
   doc_id: ASSET-016
   title: README
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/WinClaw_v15_ADR修订草案.md
+- path: _governance/02_过时/封版快照/ADR归档/WinClaw_v15_ADR修订草案.md
   doc_id: ASSET-017
   title: WinClaw_v15_ADR修订草案
-- path: _governance/白皮书管理/v1.5_已封版/ADR归档/_ADR_TEMPLATE.md
+- path: _governance/02_过时/封版快照/ADR归档/_ADR_TEMPLATE.md
   doc_id: ASSET-018
   title: _ADR_TEMPLATE
-- path: _governance/白皮书管理/v1.5_已封版/Phase1_Closure_Report.md
+- path: _governance/02_过时/封版快照/Phase1_Closure_Report.md
   doc_id: ASSET-019
   title: Phase1_Closure_Report
-- path: _governance/白皮书管理/v1.5_已封版/Phase2_ADR_Compliance_Todo.md
+- path: _governance/02_过时/封版快照/Phase2_ADR_Compliance_Todo.md
   doc_id: ASSET-020
   title: Phase2_ADR_Compliance_Todo
-- path: _governance/白皮书管理/v1.5_已封版/Phase2_Isolated_Nodes_Todo.md
+- path: _governance/02_过时/封版快照/Phase2_Isolated_Nodes_Todo.md
   doc_id: ASSET-021
   title: Phase2_Isolated_Nodes_Todo
-- path: _governance/白皮书管理/v1.5_已封版/Phase3_Acceptance_Plan.md
+- path: _governance/02_过时/封版快照/Phase3_Acceptance_Plan.md
   doc_id: ASSET-022
   title: Phase3_Acceptance_Plan
-- path: _governance/白皮书管理/v1.5_已封版/README.md
+- path: _governance/02_过时/封版快照/README.md
   doc_id: ASSET-023
   title: README
-- path: _governance/白皮书管理/v1.5_已封版/acceptance_report_agents_autonomy.md
+- path: _governance/02_过时/封版快照/acceptance_report_agents_autonomy.md
   doc_id: ASSET-024
   title: acceptance_report_agents_autonomy
-- path: _governance/白皮书管理/v1.5_已封版/acceptance_report_agents_deploy.md
+- path: _governance/02_过时/封版快照/acceptance_report_agents_deploy.md
   doc_id: ASSET-025
   title: acceptance_report_agents_deploy
-- path: _governance/白皮书管理/v1.5_已封版/acceptance_report_agents_routing.md
+- path: _governance/02_过时/封版快照/acceptance_report_agents_routing.md
   doc_id: ASSET-026
   title: acceptance_report_agents_routing
-- path: _governance/白皮书管理/v1.5_已封版/acceptance_report_kb_governance.md
+- path: _governance/02_过时/封版快照/acceptance_report_kb_governance.md
   doc_id: ASSET-027
   title: acceptance_report_kb_governance
-- path: _governance/白皮书管理/v1.5_已封版/acceptance_report_kb_links.md
+- path: _governance/02_过时/封版快照/acceptance_report_kb_links.md
   doc_id: ASSET-028
   title: acceptance_report_kb_links
-- path: _governance/白皮书管理/v1.5_已封版/acceptance_report_security_backup.md
+- path: _governance/02_过时/封版快照/acceptance_report_security_backup.md
   doc_id: null
   title: acceptance_report_security_backup
-- path: _governance/白皮书管理/v1.5_已封版/acceptance_report_security_compliance.md
+- path: _governance/02_过时/封版快照/acceptance_report_security_compliance.md
   doc_id: ASSET-029
   title: acceptance_report_security_compliance
-- path: _governance/白皮书管理/v1.5_已封版/atomic白皮书落地验证报告_v2.0.md
+- path: _governance/02_过时/封版快照/atomic白皮书落地验证报告_v2.0.md
   doc_id: null
   title: atomic白皮书落地验证报告_v2.0
-- path: _governance/白皮书管理/v1.5_已封版/atomic白皮书落地验证报告_v2.1.md
+- path: _governance/02_过时/封版快照/atomic白皮书落地验证报告_v2.1.md
   doc_id: null
   title: atomic白皮书落地验证报告_v2.1
-- path: _governance/白皮书管理/v1.5_已封版/atomic白皮书落地验证报告_v2.2.md
+- path: _governance/02_过时/封版快照/atomic白皮书落地验证报告_v2.2.md
   doc_id: null
   title: atomic白皮书落地验证报告_v2.2
-- path: _governance/白皮书管理/v1.5_已封版/卷一_原子化条款表.md
+- path: _governance/02_过时/封版快照/卷一_原子化条款表.md
   doc_id: ASSET-030
   title: 卷一_原子化条款表
-- path: _governance/白皮书管理/v1.5_已封版/卷七_原子化条款表.md
+- path: _governance/02_过时/封版快照/卷七_原子化条款表.md
   doc_id: ASSET-031
   title: 卷七_原子化条款表
-- path: _governance/白皮书管理/v1.5_已封版/卷三_原子化条款表.md
+- path: _governance/02_过时/封版快照/卷三_原子化条款表.md
   doc_id: ASSET-032
   title: 卷三_原子化条款表
-- path: _governance/白皮书管理/v1.5_已封版/卷二_原子化条款表.md
+- path: _governance/02_过时/封版快照/卷二_原子化条款表.md
   doc_id: ASSET-033
   title: 卷二_原子化条款表
-- path: _governance/白皮书管理/v1.5_已封版/卷五_原子化条款表.md
+- path: _governance/02_过时/封版快照/卷五_原子化条款表.md
   doc_id: ASSET-034
   title: 卷五_原子化条款表
-- path: _governance/白皮书管理/v1.5_已封版/卷六_原子化条款表.md
+- path: _governance/02_过时/封版快照/卷六_原子化条款表.md
   doc_id: ASSET-035
   title: 卷六_原子化条款表
-- path: _governance/白皮书管理/v1.5_已封版/卷四_原子化条款表.md
+- path: _governance/02_过时/封版快照/卷四_原子化条款表.md
   doc_id: ASSET-036
   title: 卷四_原子化条款表
-- path: _governance/白皮书管理/v1.5_已封版/卷零_框架核验表.md
+- path: _governance/02_过时/封版快照/卷零_框架核验表.md
   doc_id: ASSET-037
   title: 卷零_框架核验表
-- path: _governance/白皮书管理/v1.5_已封版/执行报告归档/P0修复执行报告.md
+- path: _governance/02_过时/封版快照/执行报告归档/P0修复执行报告.md
   doc_id: ASSET-038
   title: P0修复执行报告
-- path: _governance/白皮书管理/v1.5_已封版/执行报告归档/阶段B配置修复报告.md
+- path: _governance/02_过时/封版快照/执行报告归档/阶段B配置修复报告.md
   doc_id: ASSET-039
   title: 阶段B配置修复报告
-- path: _governance/白皮书管理/v1.5_已封版/执行报告归档/阶段C-Step1c-Step2执行验证报告.md
+- path: _governance/02_过时/封版快照/执行报告归档/阶段C-Step1c-Step2执行验证报告.md
   doc_id: ASSET-040
   title: 阶段C-Step1c-Step2执行验证报告
-- path: _governance/白皮书管理/v1.5_已封版/执行报告归档/阶段C-Step3执行验证报告.md
+- path: _governance/02_过时/封版快照/执行报告归档/阶段C-Step3执行验证报告.md
   doc_id: ASSET-041
   title: 阶段C-Step3执行验证报告
-- path: _governance/白皮书管理/v1.5_已封版/执行报告归档/阶段D执行报告.md
+- path: _governance/02_过时/封版快照/执行报告归档/阶段D执行报告.md
   doc_id: ASSET-042
   title: 阶段D执行报告
-- path: _governance/白皮书管理/v1.5_已封版/技术债遗留声明_v1.6.md
+- path: _governance/02_过时/封版快照/技术债遗留声明_v1.6.md
   doc_id: ASSET-043
   title: 技术债遗留声明_v1.6
-- path: _governance/白皮书管理/v1.5_已封版/白皮书v1.5全量验证报告_FINAL_20260731.md
+- path: _governance/02_过时/封版快照/白皮书v1.5全量验证报告_FINAL_20260731.md
   doc_id: VERIFY-WHITEPAPER-FINAL
   title: 白皮书v1.5全量验证报告_FINAL_20260731
 - path: _governance/治理中枢 MOC.md

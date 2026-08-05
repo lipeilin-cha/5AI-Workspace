@@ -58,7 +58,7 @@ foreach ($file in $stagedFiles) {
     # 1: circle numbers => BLOCK  # 圈号检查
     # 白皮书管理区豁免（2026-08-04 v2.15）：v1.6 卷文件使用“卷一/卷二…”中文序号命名，
     # 且 PS5.1 管道下 git 输出的 CJK 路径可能误映射圈号码位（编码缺陷），故整体豁免。
-    if ($file -like '_governance/白皮书管理/*') {
+    if ($file -like '_governance/白皮书管理/*' -or $file -like '_governance/02_过时/*' -or $file -like '_governance/03_暂未使用/*') {
         # 已在前置 frontmatter 豁免处 continue，此处不再重复检查
     }
     elseif (HasCircleNumber $fileName) {
@@ -84,7 +84,7 @@ foreach ($file in $stagedFiles) {
     # files; exempt from frontmatter checks (2026-08-02).
     # 白皮书管理区（2026-08-04 v2.15）：v1.5_已封版 为只读归档、v1.6_修订中 为在建工作区，
     # 与 link_validator/health_scorer 的豁免口径一致，不强制 frontmatter。
-    if ($file -like '_governance/白皮书管理/*') {
+    if ($file -like '_governance/白皮书管理/*' -or $file -like '_governance/02_过时/*' -or $file -like '_governance/03_暂未使用/*') {
         Write-Host "  -- $file (whitepaper managed zone, exempt from frontmatter check)" -ForegroundColor DarkGray
         continue
     }

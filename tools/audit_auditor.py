@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 tools/audit_auditor.py — 双重验证审计器（Double Verification Auditor）
@@ -11,7 +11,7 @@ tools/audit_auditor.py — 双重验证审计器（Double Verification Auditor�
     0.1.C.1 随机抽 10 个"有效性"检查项，自动重测与人工签字 100% 一致
     0.1.C.2（一票否决）差异率 > 5% → 强制降级"有条件通过"，禁止上线
 
-A 路径（人工签字）：_governance/verification/signoffs/*.json
+A 路径（人工签字）：_governance/03_暂未使用/verification/signoffs/*.json
     每份签字文件结构：
     { "signoffs": [ { "check_id": "0.0.C.1", "result": "PASS", "signer": "李培林",
                       "timestamp": "2026-08-03T18:00:00+08:00", "comment": "..." } ] }

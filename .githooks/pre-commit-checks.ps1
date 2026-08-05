@@ -1,4 +1,4 @@
-# ============================================================================
+﻿# ============================================================================
 # WinClaw Pre-Commit Checks Module
 # Version: 1.0
 # Purpose: Implements P0 checks for Whitepaper v1.5 compliance
@@ -247,8 +247,11 @@ function Invoke-ComplianceChecks {
         # 2026-08-04: 正式资产/ 已迁至 白皮书管理/（767D 76AE 4E66 7BA1 7406），同步更新豁免。
         $formalAssets = [string][char]0x6B63 + [char]0x5F0F + [char]0x8D44 + [char]0x4EA7
         $whitepaperMgmt = [string][char]0x767D + [char]0x76AE + [char]0x4E66 + [char]0x7BA1 + [char]0x7406
-        if ($file -like '_governance/specs/*' -or $file -like "_governance/$formalAssets/*" -or $file -like "_governance/$whitepaperMgmt/*" -or $file -like '_governance/verification/*') {
-            Write-Host "  -- $file (governance specs/whitepaper-mgmt/verification, exempt from KB P0 checks)" -ForegroundColor DarkGray
+        # 2026-08-05 (批5a 三分法归位): 02_过时=8FC7 65F6, 03_暂未使用=6682 672A 4F7F 7528
+        $guoShi = [string][char]0x8FC7 + [char]0x65F6
+        $zanWeiShiYong = [string][char]0x6682 + [char]0x672A + [char]0x4F7F + [char]0x7528
+        if ($file -like '_governance/specs/*' -or $file -like "_governance/$formalAssets/*" -or $file -like "_governance/$whitepaperMgmt/*" -or $file -like '_governance/03_暂未使用/verification/*' -or $file -like "_governance/02_$guoShi/*" -or $file -like "_governance/03_$zanWeiShiYong/*") {
+            Write-Host "  -- $file (governance archive/draft zone, exempt from KB P0 checks)" -ForegroundColor DarkGray
             continue
         }
         # 2026-08-05 (批4 白皮书迁入治理层后新增豁免): _governance/ 治理区其余文件
@@ -257,6 +260,17 @@ function Invoke-ComplianceChecks {
         # 豁免命名检查；保留 frontmatter/yaml 检查（同 Constitution.md 模式）。
         # CJK codepoint: 其他工作文件=5176 4ED6 5DE5 4F5C 6587 4EF6
         $govQiTaGongZuo = [string][char]0x5176 + [char]0x4ED6 + [char]0x5DE5 + [char]0x4F5C + [char]0x6587 + [char]0x4EF6
+        # cross_index/ technical index zone (registry/MOC/audit reports): machine-maintained,
+        # historical filenames (MOC-ROOT.md, FINAL_AUDIT_REPORT.md) not TYPE_001; exempt naming only.
+        if ($file -like 'cross_index/*') {
+            Write-Host "  -- $file (cross_index technical zone, exempt from KB P0 naming, content checks apply)" -ForegroundColor DarkGray
+            $fullPath = Join-Path $VaultRoot $file
+            $fmRes = Test-FrontmatterIntegrity -FilePath $fullPath
+            if (-not $fmRes) { $overallResult = $false; $p0BlockErrors += "${file}: frontmatter incomplete" }
+            $yamlRes = Test-YamlValidity -FilePath $fullPath
+            if (-not $yamlRes) { $overallResult = $false; $p0BlockErrors += "${file}: yaml syntax error" }
+            continue
+        }
         if ($file -like '_governance/*' -or $file -like "$govQiTaGongZuo/*") {
             Write-Host "  -- $file (governance zone, exempt from KB P0 naming, content checks apply)" -ForegroundColor DarkGray
             $fullPath = Join-Path $VaultRoot $file

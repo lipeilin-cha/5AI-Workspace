@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 WinClaw v2.2 - link_validator_v2.py
@@ -361,7 +361,7 @@ def main():
         # 归档/在建类豁免：非活跃知识，不要求入链
         def is_archive_exempt(path: str) -> bool:
             p = path.replace(chr(92), "/")
-            if "/白皮书管理/" in p:
+            if "/白皮书管理/" in p or "/02_过时/" in p or "/03_暂未使用/" in p:
                 return True
             if p.startswith("_approved/设计思想溯源/"):
                 return True

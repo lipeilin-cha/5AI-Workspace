@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 tools/gen_golden_baseline.py — WinClaw v2.0 上线执行蓝图 · 阶段 0 黄金基线生成
@@ -23,7 +23,7 @@ tools/gen_golden_baseline.py — WinClaw v2.0 上线执行蓝图 · 阶段 0 黄
     uv run python tools/gen_golden_baseline.py --json            # JSON 输出
 
 输出目录：
-    _governance/verification/baselines/golden_baseline_<ts>.pkg
+    _governance/03_暂未使用/verification/baselines/golden_baseline_<ts>.pkg
 
 版本：v1.0.0（2026-08-03）
 状态：对应蓝图 v2.0.1

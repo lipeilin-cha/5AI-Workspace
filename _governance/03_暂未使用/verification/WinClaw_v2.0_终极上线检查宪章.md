@@ -1,4 +1,4 @@
-﻿---
+---
 doc_id: GOV-CHARTER-2026-001
 title: WinClaw v2.0 终极上线检查宪章
 status: active

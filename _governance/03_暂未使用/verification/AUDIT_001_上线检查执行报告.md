@@ -1,4 +1,4 @@
----
+﻿---
 doc_id: FINAL-AUDIT-2026-001
 title: WinClaw v2.0 上线检查执行报告
 status: final
@@ -14,7 +14,7 @@ charter_ref: GOV-CHARTER-2026-001 (WinClaw_v2.0_终极上线检查宪章.md)
 > **审计方**：总架构师特派审计官（AI-Agent 自动执行）
 > **受检方**：WinClaw v2.0 Production Instance（`C:\WinClaw_Vault`）
 > **执行时间**：2026-08-03 17:46 – 18:30 (GMT+8)
-> **依据**：`_governance/verification/WinClaw_v2.0_终极上线检查宪章.md`（380 检查点 / 28 一票否决 / 1 皇冠否决）
+> **依据**：`_governance/03_暂未使用/verification/WinClaw_v2.0_终极上线检查宪章.md`（380 检查点 / 28 一票否决 / 1 皇冠否决）
 > **执行方式**：自动化工具检验为主（文件存在性 / 哈希重算 / ACL 实测 / 进程探测 / 配置解析 / 官方配套脚本复跑 / 混沌演练记录核验），需人工主观判断项标记 `[MANUAL]`
 
 ---
@@ -631,7 +631,7 @@ charter_ref: GOV-CHARTER-2026-001 (WinClaw_v2.0_终极上线检查宪章.md)
 
 **检查方**：总架构师特派审计官（AI-Agent 自动化执行）
 **受检方**：WinClaw v2.0 Production Instance（`C:\WinClaw_Vault`）
-**检查依据**：`_governance/verification/WinClaw_v2.0_终极上线检查宪章.md`（GOV-CHARTER-2026-001）
+**检查依据**：`_governance/03_暂未使用/verification/WinClaw_v2.0_终极上线检查宪章.md`（GOV-CHARTER-2026-001）
 **检查时间**：2026-08-03 17:46 – 18:30 (GMT+8)
 
 **检查结论**：
