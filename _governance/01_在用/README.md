@@ -1,4 +1,4 @@
-﻿---
+---
 doc_id: GOV-ACTIVE-README
 type: index
 title: 系统建设知识·在用区
@@ -16,7 +16,7 @@ created: 2026-08-05
 当前**正在使用、引用、执行**的系统建设知识：
 
 1. 被现行流程/文档引用（MOC、AGENTS、脚本、巡检）
-2. 正在执行中的规则（如 v2.15 治理规则、Constitution）
+2. 正在执行中的规则（如 v2.16 治理规则、Constitution）
 3. 当前有效版本（如白皮书 v1.5 正本、现行 ADR）
 
 ## 子目录

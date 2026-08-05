@@ -1,4 +1,4 @@
-﻿---
+---
 doc_id: GOV-011
 type: process
 title: 知识库治理全流程 v2.1
